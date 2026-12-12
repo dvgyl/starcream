@@ -1,0 +1,949 @@
+{
+  "JWST": {
+    "bands": {
+      "F070W": {
+        "dark_stellar_uJy": 0.0,
+        "luminous_grid_uJy": [
+          0.350276,
+          0.72697
+        ],
+        "luminous_reference_uJy": [
+          0.505954,
+          0.555918
+        ]
+      },
+      "F115W": {
+        "dark_stellar_uJy": 0.0,
+        "luminous_grid_uJy": [
+          0.63342,
+          1.520881
+        ],
+        "luminous_reference_uJy": [
+          0.914941,
+          1.163027
+        ]
+      },
+      "F150W": {
+        "dark_stellar_uJy": 0.0,
+        "luminous_grid_uJy": [
+          0.707855,
+          1.862179
+        ],
+        "luminous_reference_uJy": [
+          1.022458,
+          1.424019
+        ]
+      },
+      "F200W": {
+        "dark_stellar_uJy": 0.0,
+        "luminous_grid_uJy": [
+          0.770589,
+          2.234368
+        ],
+        "luminous_reference_uJy": [
+          1.113072,
+          1.708634
+        ]
+      },
+      "F277W": {
+        "dark_stellar_uJy": 0.0,
+        "luminous_grid_uJy": [
+          0.538629,
+          1.644612
+        ],
+        "luminous_reference_uJy": [
+          0.778019,
+          1.257644
+        ]
+      },
+      "F356W": {
+        "dark_stellar_uJy": 0.0,
+        "luminous_grid_uJy": [
+          0.35714,
+          1.117607
+        ],
+        "luminous_reference_uJy": [
+          0.51587,
+          0.85464
+        ]
+      },
+      "F444W": {
+        "dark_stellar_uJy": 0.0,
+        "luminous_grid_uJy": [
+          0.288743,
+          0.903073
+        ],
+        "luminous_reference_uJy": [
+          0.417073,
+          0.690585
+        ]
+      }
+    },
+    "preregistration_sha256": "f71b326c810d300a1255e55d004df0b203bbe21753da2dea05ada52e143003da",
+    "program": {
+      "PI": "Qiuhan He",
+      "extra_forecast_only": "F150W",
+      "id": 12088,
+      "module": "B",
+      "observed_pairs_s": [
+        [
+          "F070W",
+          "F444W",
+          5862.276
+        ],
+        [
+          "F115W",
+          "F356W",
+          3306.925
+        ],
+        [
+          "F200W",
+          "F277W",
+          2029.25
+        ]
+      ],
+      "plan_url": "https://www.stsci.edu/jwst/phase2-public/12088.pdf",
+      "plan_window": [
+        "2027-11-18",
+        "2027-12-16"
+      ],
+      "status": "Flight Ready",
+      "visit_url": "https://www.stsci.edu/jwst-program-info/visits/?program=12088"
+    }
+  },
+  "PSF_mismatch_control065_pass": 0,
+  "PSF_mismatch_target065_pass": 0,
+  "allowed_arc_colours": [
+    [
+      0.715,
+      5.135
+    ],
+    [
+      0.846,
+      6.177
+    ],
+    [
+      0.0,
+      2.624
+    ],
+    [
+      0.0,
+      8.192
+    ]
+  ],
+  "allowed_arc_ratio_order": [
+    "F814W/F438W",
+    "F814W/F336W",
+    "F160W/F814W",
+    "F160W/F438W"
+  ],
+  "injections": {
+    "colour": {
+      "by_flux_native_F814W_uJy": {
+        "0.3": {
+          "control_pass": [
+            0,
+            24
+          ],
+          "target_pass": [
+            0,
+            3
+          ]
+        },
+        "0.65": {
+          "control_pass": [
+            0,
+            24
+          ],
+          "target_pass": [
+            0,
+            3
+          ]
+        },
+        "1.0": {
+          "control_pass": [
+            3,
+            24
+          ],
+          "target_pass": [
+            1,
+            3
+          ]
+        },
+        "2.0": {
+          "control_pass": [
+            8,
+            24
+          ],
+          "target_pass": [
+            3,
+            3
+          ]
+        },
+        "4.0": {
+          "control_pass": [
+            20,
+            24
+          ],
+          "target_pass": [
+            3,
+            3
+          ]
+        }
+      },
+      "target_fraction_recovered_at_065": [
+        [
+          0.672724039404845,
+          0.564289147867489
+        ],
+        [
+          0.8027768289341466,
+          0.7923335628671371
+        ]
+      ]
+    },
+    "forward": {
+      "by_flux_native_F814W_uJy": {
+        "0.3": {
+          "control_pass": [
+            0,
+            16
+          ],
+          "target_pass": [
+            0,
+            2
+          ]
+        },
+        "0.65": {
+          "control_pass": [
+            0,
+            16
+          ],
+          "target_pass": [
+            2,
+            2
+          ]
+        },
+        "1.0": {
+          "control_pass": [
+            1,
+            16
+          ],
+          "target_pass": [
+            2,
+            2
+          ]
+        },
+        "2.0": {
+          "control_pass": [
+            9,
+            16
+          ],
+          "target_pass": [
+            2,
+            2
+          ]
+        },
+        "4.0": {
+          "control_pass": [
+            16,
+            16
+          ],
+          "target_pass": [
+            2,
+            2
+          ]
+        }
+      },
+      "target_fraction_recovered_at_065": [
+        [
+          0.956023066147094,
+          0.9443688235141132
+        ],
+        [
+          0.956023066147094,
+          0.9443768806833908
+        ]
+      ]
+    }
+  },
+  "interpretation": "Both zero stellar light and a 0.65 uJy F814W satellite satisfy the admitted model. The signed residuals are positive. The controls and injections do not establish a detection or an exclusion at that flux.",
+  "mass_to_light": {
+    "F160W": {
+      "intrinsic_1kpc_upper_uJy": 5.611753530150797,
+      "lower_Msun_per_Lsun_at_2p2e9": 2.013393657573226,
+      "lower_Msun_per_Lsun_at_3p4e9": 3.111608379885894,
+      "luminosity_upper_Lsun": 1092682492.4300666,
+      "max_intrinsic_1kpc_to_matched": 2.2062517392493763,
+      "one_solar_luminosity_uJy": 5.135758620668079e-09
+    },
+    "F814W": {
+      "intrinsic_1kpc_upper_uJy": 2.923948119159769,
+      "lower_Msun_per_Lsun_at_2p2e9": 3.735948552944942,
+      "lower_Msun_per_Lsun_at_3p4e9": 5.773738672733091,
+      "luminosity_upper_Lsun": 588873205.5118378,
+      "max_intrinsic_1kpc_to_matched": 2.205140632367551,
+      "one_solar_luminosity_uJy": 4.965327156664101e-09
+    }
+  },
+  "matched_marker": {
+    "all_lens_cases_uJy": {
+      "PSF_broad": [
+        0.6205869966252866,
+        1.3182016486422974
+      ],
+      "PSF_narrow": [
+        0.5961120333330392,
+        1.2890790918894623
+      ],
+      "angular_host": [
+        0.5147932196946972,
+        1.0119594764065525
+      ],
+      "coarser": [
+        0.48113490775428147,
+        1.139544112517921
+      ],
+      "finer": [
+        0.6448719225031745,
+        1.3635242328274622
+      ],
+      "fitted_geometry": [
+        0.38985542282096297,
+        1.041063167445941
+      ],
+      "reference": [
+        0.612258037988326,
+        1.3097718303941939
+      ],
+      "shallow": [
+        0.5845213793404742,
+        1.3295345579695486
+      ],
+      "steep": [
+        0.5965812872536294,
+        1.2899691519067709
+      ]
+    },
+    "colour_uJy": [
+      0.5194875299280766,
+      0.8095530882879488
+    ],
+    "forward_reference_uJy": [
+      0.612258037988326,
+      1.3097718303941939
+    ]
+  },
+  "optics": {
+    "EE034_actual_range_under_nominal_operator": [
+      [
+        0.5509390470651385,
+        0.5530548529564491,
+        0.5499243659907662,
+        0.5298849681069883
+      ],
+      [
+        0.5983945996304489,
+        0.5955373455432729,
+        0.5982466704748979,
+        0.6194525781113615
+      ]
+    ],
+    "aperture_PSF_uJy": [
+      0.008513,
+      0.00312,
+      0.063133,
+      0.109151
+    ],
+    "aperture_registration_uJy": [
+      0.005998,
+      0.010116,
+      0.000368,
+      0.113431
+    ],
+    "aperture_wing_uJy": [
+      0.007624,
+      0.014301,
+      0.076134,
+      0.333103
+    ],
+    "common_FWHM_stress_range_arcsec": [
+      0.27655197643861285,
+      0.3833280006173655
+    ],
+    "nominal_EE034": 0.5746748829728391,
+    "nominal_common_FWHM_arcsec": 0.32768214418929204
+  },
+  "past_native_uJy": {
+    "F160W": 10.013,
+    "F814W": 7.261
+  },
+  "placebo": {
+    "colour": {
+      "control_MAD_uJy": [
+        0.08926651204066303,
+        0.6060625721128178
+      ],
+      "control_SD_uJy": [
+        0.14347310197518046,
+        0.5346799438812505
+      ],
+      "control_exceeds_each": [
+        0,
+        0
+      ],
+      "control_median_uJy": [
+        -0.05112521933830916,
+        -0.1474681030626923
+      ],
+      "cut_uJy": [
+        0.566771928534207,
+        1.6707196132757611
+      ],
+      "illustrative_binomial_95": [
+        0.0,
+        0.3694166475528192
+      ],
+      "joint_rank": 0.1111111111111111,
+      "joint_target_pass": false,
+      "leave_one_out_joint_false_positive": [
+        0,
+        8
+      ],
+      "noise_floor": [
+        0.2059657159575054,
+        0.5260438185110229
+      ],
+      "one_sided_rank_per_band": [
+        0.1111111111111111,
+        0.1111111111111111
+      ]
+    },
+    "control_PA_deg": [
+      73.7560983151598,
+      113.7560983151598,
+      153.75609831515982,
+      193.75609831515982,
+      233.75609831515982,
+      273.7560983151598,
+      313.7560983151598,
+      353.7560983151598
+    ],
+    "forward": {
+      "control_MAD_uJy": [
+        0.25320986392844896,
+        0.34250836585438416
+      ],
+      "control_SD_uJy": [
+        0.25459208324203275,
+        0.3711194759374412
+      ],
+      "control_exceeds_each": [
+        0,
+        0
+      ],
+      "control_median_uJy": [
+        0.030581269588051185,
+        0.007582956135040675
+      ],
+      "cut_uJy": [
+        0.790210861373398,
+        1.5857144116681092
+      ],
+      "illustrative_binomial_95": [
+        0.0,
+        0.3694166475528192
+      ],
+      "joint_rank": 0.1111111111111111,
+      "joint_target_pass": false,
+      "leave_one_out_joint_false_positive": [
+        0,
+        8
+      ],
+      "noise_floor": [
+        0.2059657159575054,
+        0.5260438185110229
+      ],
+      "one_sided_rank_per_band": [
+        0.1111111111111111,
+        0.1111111111111111
+      ]
+    },
+    "forward_measurements": [
+      [
+        0.612258037988326,
+        1.3097718303941939
+      ],
+      [
+        0.07765838067189357,
+        0.25929757040883317
+      ],
+      [
+        -0.23566675802605985,
+        0.1664536330320452
+      ],
+      [
+        -0.22106421375887741,
+        -0.19055990196795847
+      ],
+      [
+        -0.05934867392114995,
+        0.5472990005584428
+      ],
+      [
+        -0.016495841495791197,
+        -0.5922525401921384
+      ],
+      [
+        0.08961903789643699,
+        -0.15128772076196384
+      ],
+      [
+        0.4708115718199757,
+        -0.20273988521558906
+      ],
+      [
+        0.37185552753007656,
+        0.35060570072393915
+      ]
+    ]
+  },
+  "published_F814W_uJy": {
+    "He_peak_circle": [
+      0.653587958286374,
+      0.6980069148270165
+    ],
+    "He_peak_pixel_centres": [
+      0.6548698133812233,
+      0.6994527670488832
+    ],
+    "marker_circle": [
+      0.5630862274138955,
+      0.6076733646817344
+    ],
+    "marker_pixel_centres": [
+      0.5569865383528959,
+      0.6010641131189313
+    ],
+    "old_circle": [
+      0.6285348869743781,
+      0.6730621987596571
+    ],
+    "old_pixel_centres": [
+      0.6256331418902152,
+      0.6697584096982914
+    ]
+  },
+  "raw_inputs": {
+    "F160W": {
+      "exposure_s": 2396.926268,
+      "file": "hst_cutout_skycell-p1537x06y11-ra146d7361-decn10d1146_wfc3_ir_f160w.fits",
+      "pivot_angstrom": 15369.176,
+      "sha256": "48d6f82b087819dd24e9a396162b6073fc7008c1d7225362b7712a3539317e7d",
+      "uJy_per_electron_s": 0.15266150104251192
+    },
+    "F336W": {
+      "exposure_s": 5772.0,
+      "file": "hst_cutout_skycell-p1537x06y11-ra146d7361-decn10d1146_wfc3_uvis_f336w.fits",
+      "pivot_angstrom": 3354.57375,
+      "sha256": "ca71c150410d3e2dc73b2ddc988e00c0e0be1265b5c6eab5d6fcf1bc5aafa7d3",
+      "uJy_per_electron_s": 0.4828159422535396
+    },
+    "F438W": {
+      "exposure_s": 2520.0,
+      "file": "hst_cutout_skycell-p1537x06y11-ra146d7361-decn10d1146_wfc3_uvis_f438w.fits",
+      "pivot_angstrom": 4325.688,
+      "sha256": "555948aacd5ed7832f8c8cc6fbeaf5b851042bd8c7620871d387417b9cae4ed6",
+      "uJy_per_electron_s": 0.42235123391684193
+    },
+    "F814W": {
+      "exposure_s": 2096.0,
+      "file": "hst_cutout_skycell-p1537x06y11-ra146d7361-decn10d1146_acs_wfc_f814w.fits",
+      "pivot_angstrom": 8045.1919,
+      "sha256": "32241ecfcdc437cfc65508978713cf97ff6278072064a14deb59735202e68bd2",
+      "uJy_per_electron_s": 0.153965478902204
+    }
+  },
+  "safe_bounds": {
+    "colour": {
+      "matched": {
+        "F160W": {
+          "AB_lower_bound_from_upper_flux": 22.141116960068324,
+          "exact_uJy": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "5053351",
+              "1000000"
+            ]
+          ],
+          "interval_uJy": [
+            0.0,
+            5.053351
+          ]
+        },
+        "F814W": {
+          "AB_lower_bound_from_upper_flux": 23.17613727321499,
+          "exact_uJy": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "1947921",
+              "1000000"
+            ]
+          ],
+          "interval_uJy": [
+            0.0,
+            1.947921
+          ]
+        }
+      },
+      "native": {
+        "F160W": {
+          "AB_lower_bound_from_upper_flux": 21.573973034346523,
+          "exact_uJy": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "4259974893",
+              "500000000"
+            ]
+          ],
+          "interval_uJy": [
+            0.0,
+            8.519949786
+          ]
+        },
+        "F814W": {
+          "AB_lower_bound_from_upper_flux": 22.426824388275897,
+          "exact_uJy": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "1942077237",
+              "500000000"
+            ]
+          ],
+          "interval_uJy": [
+            0.0,
+            3.884154474
+          ]
+        }
+      }
+    },
+    "coupled": {
+      "matched": {
+        "F160W": {
+          "AB_lower_bound_from_upper_flux": 22.886456813940566,
+          "exact_uJy": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "2543569",
+              "1000000"
+            ]
+          ],
+          "interval_uJy": [
+            0.0,
+            2.543569
+          ]
+        },
+        "F814W": {
+          "AB_lower_bound_from_upper_flux": 23.593732195380174,
+          "exact_uJy": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "1325969",
+              "1000000"
+            ]
+          ],
+          "interval_uJy": [
+            0.0,
+            1.325969
+          ]
+        }
+      },
+      "native": {
+        "F160W": {
+          "AB_lower_bound_from_upper_flux": 22.319312888218757,
+          "exact_uJy": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "2144228667",
+              "500000000"
+            ]
+          ],
+          "interval_uJy": [
+            0.0,
+            4.288457334
+          ]
+        },
+        "F814W": {
+          "AB_lower_bound_from_upper_flux": 22.844419310441076,
+          "exact_uJy": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "1321991093",
+              "500000000"
+            ]
+          ],
+          "interval_uJy": [
+            0.0,
+            2.643982186
+          ]
+        }
+      }
+    },
+    "foreground": {
+      "matched": {
+        "F160W": {
+          "AB_lower_bound_from_upper_flux": 22.141116960068324,
+          "exact_uJy": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "5053351",
+              "1000000"
+            ]
+          ],
+          "interval_uJy": [
+            0.0,
+            5.053351
+          ]
+        },
+        "F814W": {
+          "AB_lower_bound_from_upper_flux": 23.17613727321499,
+          "exact_uJy": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "1947921",
+              "1000000"
+            ]
+          ],
+          "interval_uJy": [
+            0.0,
+            1.947921
+          ]
+        }
+      },
+      "native": {
+        "F160W": {
+          "AB_lower_bound_from_upper_flux": 21.573973034346523,
+          "exact_uJy": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "4259974893",
+              "500000000"
+            ]
+          ],
+          "interval_uJy": [
+            0.0,
+            8.519949786
+          ]
+        },
+        "F814W": {
+          "AB_lower_bound_from_upper_flux": 22.426824388275897,
+          "exact_uJy": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "1942077237",
+              "500000000"
+            ]
+          ],
+          "interval_uJy": [
+            0.0,
+            3.884154474
+          ]
+        }
+      }
+    },
+    "forward": {
+      "matched": {
+        "F160W": {
+          "AB_lower_bound_from_upper_flux": 22.886456813940566,
+          "exact_uJy": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "2543569",
+              "1000000"
+            ]
+          ],
+          "interval_uJy": [
+            0.0,
+            2.543569
+          ]
+        },
+        "F814W": {
+          "AB_lower_bound_from_upper_flux": 23.593732195380174,
+          "exact_uJy": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "1325969",
+              "1000000"
+            ]
+          ],
+          "interval_uJy": [
+            0.0,
+            1.325969
+          ]
+        }
+      },
+      "native": {
+        "F160W": {
+          "AB_lower_bound_from_upper_flux": 22.319312888218757,
+          "exact_uJy": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "2144228667",
+              "500000000"
+            ]
+          ],
+          "interval_uJy": [
+            0.0,
+            4.288457334
+          ]
+        },
+        "F814W": {
+          "AB_lower_bound_from_upper_flux": 22.844419310441076,
+          "exact_uJy": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "1321991093",
+              "500000000"
+            ]
+          ],
+          "interval_uJy": [
+            0.0,
+            2.643982186
+          ]
+        }
+      }
+    }
+  },
+  "sky_position_checks": {
+    "He_peak_colour_uJy": [
+      0.6652427908198959,
+      1.2141312693086042
+    ],
+    "He_peak_forward_uJy": [
+      0.7556126125767975,
+      1.5633777276371958
+    ],
+    "old_centre_colour_uJy": [
+      0.605572624410577,
+      1.0507612407945044
+    ],
+    "old_centre_forward_uJy": [
+      0.7053295374994466,
+      1.4705829148598077
+    ]
+  },
+  "target": {
+    "PA_deg": 33.756098315159804,
+    "dec_deg": 10.114951810797066,
+    "host_xy": [
+      67.40085638846192,
+      82.12892660746539
+    ],
+    "marker_xy": [
+      51.19657996749935,
+      106.54968730095965
+    ],
+    "ra_deg": 146.73636681266495,
+    "radius_arcsec": 1.1720076139503828,
+    "radius_of_aperture_arcsec": 0.34,
+    "separation_from_He_peak_arcsec": 0.19736310728997575
+  },
+  "target_joint_threshold_brackets_uJy": [
+    {
+      "first_crossing_uJy": [
+        1.6,
+        1.61
+      ],
+      "number_of_scan_transitions": 1,
+      "position": 0,
+      "scan_max_uJy": 8.0,
+      "template": 0
+    },
+    {
+      "first_crossing_uJy": [
+        1.2,
+        1.21
+      ],
+      "number_of_scan_transitions": 1,
+      "position": 0,
+      "scan_max_uJy": 8.0,
+      "template": 2
+    },
+    {
+      "first_crossing_uJy": [
+        0.81,
+        0.8200000000000001
+      ],
+      "number_of_scan_transitions": 1,
+      "position": 0,
+      "scan_max_uJy": 8.0,
+      "template": 5
+    }
+  ],
+  "verification": {
+    "all_js_BigInt": true,
+    "all_python": true,
+    "certificate_pairs": 35,
+    "exact_065_native_scenes": [
+      "certificates/coupled_scene_red0.certificate.json",
+      "certificates/coupled_scene_red5.certificate.json"
+    ],
+    "exact_dark_scene": "certificates/coupled_scene_dark.certificate.json",
+    "rejected_tamper_mutations": 211,
+    "standalone": "Admitted four calibrated FITS cutouts and 35 certificate/model pairs."
+  },
+  "versions": {
+    "astropy": "8.0.2",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "starcream": "0.1.0"
+  }
+}

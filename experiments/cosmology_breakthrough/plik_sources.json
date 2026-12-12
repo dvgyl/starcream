@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/heatherprince/planck-lite-py/2c0d0f67e59ce781654cf62dd7fb10757b0e60be/data/planck2018_plik_lite/cl_cmb_plik_v22.dat",
+    "sha256": "dac0d9d493213e77c940a10a968cf0da3c5730bae60e1356c4cd8bcff96377ff",
+    "bytes": 37393
+  },
+  {
+    "url": "https://raw.githubusercontent.com/heatherprince/planck-lite-py/2c0d0f67e59ce781654cf62dd7fb10757b0e60be/data/planck2018_plik_lite/c_matrix_plik_v22.dat",
+    "sha256": "ad90378c50bd67841764179c90ae6711fa4317c649966ab2b0712143b31e0a32",
+    "bytes": 3006160
+  },
+  {
+    "url": "https://raw.githubusercontent.com/heatherprince/planck-lite-py/2c0d0f67e59ce781654cf62dd7fb10757b0e60be/data/planck2018_plik_lite/blmin.dat",
+    "sha256": "325b351cbf8f694556bb13e98f285344e8d66811bb8eef18bcdcf1626518719d",
+    "bytes": 16125
+  },
+  {
+    "url": "https://raw.githubusercontent.com/heatherprince/planck-lite-py/2c0d0f67e59ce781654cf62dd7fb10757b0e60be/data/planck2018_plik_lite/blmax.dat",
+    "sha256": "c28ade0fa5270c7e87ba07bdcb68aef8783b132b352bfaa36c04d17694ab4014",
+    "bytes": 16125
+  },
+  {
+    "url": "https://raw.githubusercontent.com/heatherprince/planck-lite-py/2c0d0f67e59ce781654cf62dd7fb10757b0e60be/data/planck2018_plik_lite/bweight.dat",
+    "sha256": "8afcbd8bad769e2de96bacd80177e6543f96b2b406e6c2da1fd0d26718c9e415",
+    "bytes": 185925
+  },
+  {
+    "url": "https://raw.githubusercontent.com/heatherprince/planck-lite-py/2c0d0f67e59ce781654cf62dd7fb10757b0e60be/data/planck2018_low_ell/blmin_low_ell.dat",
+    "sha256": "526718b75ee8689e97e6e4162c5319f0a937c19fe31d5c37f1927813184badf8",
+    "bytes": 50
+  },
+  {
+    "url": "https://raw.githubusercontent.com/heatherprince/planck-lite-py/2c0d0f67e59ce781654cf62dd7fb10757b0e60be/data/planck2018_low_ell/blmax_low_ell.dat",
+    "sha256": "e4449d2230545c8da4cd2b6ab228de2a953b9b113bee16d06bde50b152ddb400",
+    "bytes": 50
+  },
+  {
+    "url": "https://raw.githubusercontent.com/heatherprince/planck-lite-py/2c0d0f67e59ce781654cf62dd7fb10757b0e60be/data/planck2018_low_ell/bweight_low_ell.dat",
+    "sha256": "5973300301bfedad94ec1c7d298afa4f3745207eb33094a173d581444a995b1a",
+    "bytes": 700
+  },
+  {
+    "url": "https://raw.githubusercontent.com/heatherprince/planck-lite-py/2c0d0f67e59ce781654cf62dd7fb10757b0e60be/data/planck2018_low_ell/CTT_bin_low_ell_2018.dat",
+    "sha256": "5d8220fc16b9f9faa330b20b85751988843ae30386a9a5faf2b2f560d7ee65b7",
+    "bytes": 150
+  }
+]

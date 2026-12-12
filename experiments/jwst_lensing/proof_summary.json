@@ -1,0 +1,65 @@
+[
+  {
+    "name": "red_5_4",
+    "margin": 20322111,
+    "av_data": "243345236",
+    "radius": "223023124",
+    "objective": "0"
+  },
+  {
+    "name": "red_5_5",
+    "margin": 23184093,
+    "av_data": "244727176",
+    "radius": "221543082",
+    "objective": "0"
+  },
+  {
+    "name": "red_5_6",
+    "margin": 10186612,
+    "av_data": "241343826",
+    "radius": "231157213",
+    "objective": "0"
+  },
+  {
+    "name": "red_7_4",
+    "margin": 20587666,
+    "av_data": "247278214",
+    "radius": "226690547",
+    "objective": "0"
+  },
+  {
+    "name": "red_7_5",
+    "margin": 23784518,
+    "av_data": "248757930",
+    "radius": "224973411",
+    "objective": "0"
+  },
+  {
+    "name": "red_7_6",
+    "margin": 9532102,
+    "av_data": "243030563",
+    "radius": "233498460",
+    "objective": "0"
+  },
+  {
+    "name": "red_9_4",
+    "margin": 15838366,
+    "av_data": "275224163",
+    "radius": "259385796",
+    "objective": "0"
+  },
+  {
+    "name": "red_9_5",
+    "margin": 20811426,
+    "av_data": "274519111",
+    "radius": "253707684",
+    "objective": "0"
+  },
+  {
+    "name": "peak",
+    "margin": 77048922,
+    "av_data": "274158680",
+    "radius": "197109757",
+    "objective": "449569861"
+  }
+]

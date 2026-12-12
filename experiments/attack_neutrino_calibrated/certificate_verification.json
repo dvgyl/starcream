@@ -1,0 +1,818 @@
+[
+  {
+    "family": "LCDM",
+    "catalog": "Pantheon+",
+    "lensing": "fixed",
+    "tau": 0.04,
+    "source": "proofs/PantheonPlus_fixed_LCDM.source",
+    "model": "proofs/PantheonPlus_fixed_LCDM.model.json",
+    "certificate": "proofs/PantheonPlus_fixed_LCDM.cert.json",
+    "certified_lower": 6.5248795,
+    "certified_upper_open": 6.5248796,
+    "exact_minima": {
+      "NO": "352380459004139255782871760643085148057467634497360291293055223459167842821198462078077662130455640349473200014730775984311707890416543/172982484352203574680875379926176225109034064851511275708641177756615046676150498841274144000000000000000000000000000000000000000000",
+      "IO": "117836382957072232340486283084303057678775295404751136309763953663024409508546758318405804424154516123453845132061805165117235963472181/57660828117401191560291793308725408369678021617170425236213725918871682225383499613758048000000000000000000000000000000000000000000"
+    },
+    "python": "VERIFIED [ALGEBRA_ONLY] kind=distance domain=local ordering gap | LCDM | Pantheon+ | fixed | 0.040 claim=6.52487950 (13049759/2000000) sha256=54981079f30e... (0.051 ms)",
+    "javascript": {
+      "ok": true,
+      "kind": "distance",
+      "domain": "local ordering gap | LCDM | Pantheon+ | fixed | 0.040",
+      "model_sha256": "54981079f30e2f0ebc560b6867f972812465e10c473965ec7ab8af2cf48cd463",
+      "claim": [
+        "65248795",
+        "10000000"
+      ],
+      "claim_float": 6.5248795,
+      "margin": "440894479327125483823081488212509757366504576911374076654936535119291290797583155132715289846839070659506008380718559",
+      "variance": "29791805613741182206052874622498185491558274750241471562740965583661826342427883759749419907668021897749063104368026549450948572700786062346036450976453429811190404150476889707541916517646066030552276421287500000000000000000000000000",
+      "elapsed_ms": 0.7792,
+      "negative_tests_rejected": 9,
+      "negative_tests_total": 9
+    },
+    "tamper": "Tamper suite: 8/8 adversarial mutations rejected.",
+    "tamper_detail": "PASS (rejected)    float_claim                      -> Invalid canonical integer string: 1.5\n  PASS (rejected)    underscore_int                   -> Invalid canonical integer string: '1_000'\n  PASS (rejected)    trailing_newline                 -> Invalid canonical integer string: '5\\n'\n  PASS (rejected)    negative_zero                    -> Invalid canonical integer string: '-0'\n  PASS (rejected)    inflated_claim                   -> Exact Cauchy-Schwarz distance bound margin^2 * den >= num * (w^T C w) failed\n  PASS (rejected)    negated_witness_entry            -> Dual cone violation (slack != 0 for free variable) at variable 0\n  PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans\n  PASS (rejected)    non_pd_covariance                -> Covariance matrix is not positive definite at pivot 0\nTamper suite: 8/8 adversarial mutations rejected."
+  },
+  {
+    "family": "canonical",
+    "catalog": "Pantheon+",
+    "lensing": "fixed",
+    "tau": 0.04,
+    "source": "proofs/PantheonPlus_fixed_canonical.source",
+    "model": "proofs/PantheonPlus_fixed_canonical.model.json",
+    "certificate": "proofs/PantheonPlus_fixed_canonical.cert.json",
+    "certified_lower": 7.0355042,
+    "certified_upper_open": 7.0355043,
+    "exact_minima": {
+      "NO": "1760238895982791199735656183970630393651147747566089271014822170893075195630398935343301527853430067723888801224171211595503082579778490294221425961753277/865090440172035663748307174652669743864870852552276331289243222217572101729541607381457704412047373329607400000000000000000000000000000000000000000000",
+      "IO": "1766325243486548426846829685140913657079680077758219711721775549233504234633935266798529811859476847659427307617054467226165100355670976886221425961753277/865090440172035663748307174652669743864870852552276331289243222217572101729541607381457704412047373329607400000000000000000000000000000000000000000000"
+    },
+    "python": "VERIFIED [ALGEBRA_ONLY] kind=distance domain=local ordering gap | canonical | Pantheon+ | fixed | 0.040 claim=7.03550420 (35177521/5000000) sha256=0824e1f08b54... (0.055 ms)",
+    "javascript": {
+      "ok": true,
+      "kind": "distance",
+      "domain": "local ordering gap | canonical | Pantheon+ | fixed | 0.040",
+      "model_sha256": "0824e1f08b54c6b6561c9262058997011f997cfb3366586ae9f7b644fb36b0e0",
+      "claim": [
+        "70355042",
+        "10000000"
+      ],
+      "claim_float": 7.0355042,
+      "margin": "13585597106600953373155136540810855867259665607434019435163790938457676347179311283991705370640133784684166055542981318442003964045729",
+      "variance": "26233862011047662664404994944515660544254978445039236817185766972764731041282411985845412361730668122535448781482697589805420978546579488438322375827694539328163957837528325818579753433908350148002777207288796915551745997959963613221466059375000000000000000000000000",
+      "elapsed_ms": 0.3184,
+      "negative_tests_rejected": 9,
+      "negative_tests_total": 9
+    },
+    "tamper": "Tamper suite: 8/8 adversarial mutations rejected.",
+    "tamper_detail": "PASS (rejected)    float_claim                      -> Invalid canonical integer string: 1.5\n  PASS (rejected)    underscore_int                   -> Invalid canonical integer string: '1_000'\n  PASS (rejected)    trailing_newline                 -> Invalid canonical integer string: '5\\n'\n  PASS (rejected)    negative_zero                    -> Invalid canonical integer string: '-0'\n  PASS (rejected)    inflated_claim                   -> Exact Cauchy-Schwarz distance bound margin^2 * den >= num * (w^T C w) failed\n  PASS (rejected)    negated_witness_entry            -> Dual cone violation (slack != 0 for free variable) at variable 0\n  PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans\n  PASS (rejected)    non_pd_covariance                -> Covariance matrix is not positive definite at pivot 0\nTamper suite: 8/8 adversarial mutations rejected."
+  },
+  {
+    "family": "nonphantom",
+    "catalog": "Pantheon+",
+    "lensing": "fixed",
+    "tau": 0.04,
+    "source": "proofs/PantheonPlus_fixed_nonphantom.source",
+    "model": "proofs/PantheonPlus_fixed_nonphantom.model.json",
+    "certificate": "proofs/PantheonPlus_fixed_nonphantom.cert.json",
+    "certified_lower": 6.6431526,
+    "certified_upper_open": 6.6431527,
+    "exact_minima": {
+      "NO": "39833216457885943800691666867529827119586790249035916309238203930500035739506811591674216376087386344565563264204086779430180807531593129438095955211122997/19558370112587878715850509154350967771993671159972979197367356836054483818930100123175732066490431960581195000000000000000000000000000000000000000000000",
+      "IO": "39963145695709496200499110537922848513825650189396865917627301165053018849380108673714347195053889826362854291089715564634486635151217919118095955211122997/19558370112587878715850509154350967771993671159972979197367356836054483818930100123175732066490431960581195000000000000000000000000000000000000000000000"
+    },
+    "python": "VERIFIED [ALGEBRA_ONLY] kind=distance domain=local ordering gap | nonphantom | Pantheon+ | fixed | 0.040 claim=6.64315260 (33215763/5000000) sha256=07b829050eb9... (0.054 ms)",
+    "javascript": {
+      "ok": true,
+      "kind": "distance",
+      "domain": "local ordering gap | nonphantom | Pantheon+ | fixed | 0.040",
+      "model_sha256": "07b829050eb99b47a1133d5d69dd0182035dfe2e3cb8cf73b249bbe28160415f",
+      "claim": [
+        "66431526",
+        "10000000"
+      ],
+      "claim_float": 6.6431526,
+      "margin": "232016496113486428227577982844681061140821322073124300694816490273184124773744789357376462440184788923733976581479973579117549320758553",
+      "variance": "8103329470023883353134331077357112534419919965738603001689070566170946071654072860721435641138081982122044593541570529136722645047408236664658843298456114277579768430654812079541572090216346922903499330275149392899828989200014128628834305062500000000000000000000000000",
+      "elapsed_ms": 0.3053,
+      "negative_tests_rejected": 9,
+      "negative_tests_total": 9
+    },
+    "tamper": "Tamper suite: 8/8 adversarial mutations rejected.",
+    "tamper_detail": "PASS (rejected)    float_claim                      -> Invalid canonical integer string: 1.5\n  PASS (rejected)    underscore_int                   -> Invalid canonical integer string: '1_000'\n  PASS (rejected)    trailing_newline                 -> Invalid canonical integer string: '5\\n'\n  PASS (rejected)    negative_zero                    -> Invalid canonical integer string: '-0'\n  PASS (rejected)    inflated_claim                   -> Exact Cauchy-Schwarz distance bound margin^2 * den >= num * (w^T C w) failed\n  PASS (rejected)    negated_witness_entry            -> Dual cone violation (slack != 0 for free variable) at variable 0\n  PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans\n  PASS (rejected)    non_pd_covariance                -> Covariance matrix is not positive definite at pivot 0\nTamper suite: 8/8 adversarial mutations rejected."
+  },
+  {
+    "family": "crossing",
+    "catalog": "Pantheon+",
+    "lensing": "fixed",
+    "tau": 0.04,
+    "source": "proofs/PantheonPlus_fixed_crossing.source",
+    "model": "proofs/PantheonPlus_fixed_crossing.model.json",
+    "certificate": "proofs/PantheonPlus_fixed_crossing.cert.json",
+    "certified_lower": 2.6744302,
+    "certified_upper_open": 2.6744303,
+    "exact_minima": {
+      "NO": "232499824486413821715416162106561485895441047596640924402362325437004588703790277378447818533411296465408081605824899807322551361180611085186196528150282574347684912869/114888233809425957583476122213792979398185451371996454392606951748327534886369222959279897280727986785885553087510908410300000000000000000000000000000000000000000000",
+      "IO": "13694534415117736294226764978534959113888901439166922621383594084553866091136729752461697798538450513338549390283007978666091306007734174010393938949584357314569700757/6758131400554468093145654247870175258716791257176262023094526573431031463904071938781170428278116869757973711030053435900000000000000000000000000000000000000000000"
+    },
+    "python": "VERIFIED [ALGEBRA_ONLY] kind=distance domain=local ordering gap | crossing | Pantheon+ | fixed | 0.040 claim=2.67443020 (13372151/5000000) sha256=f9d890107b9f... (0.054 ms)",
+    "javascript": {
+      "ok": true,
+      "kind": "distance",
+      "domain": "local ordering gap | crossing | Pantheon+ | fixed | 0.040",
+      "model_sha256": "f9d890107b9f668eee6a56c6a0a2ee20cc01ce297e3da84eecd78696b19c97df",
+      "claim": [
+        "26744302",
+        "10000000"
+      ],
+      "claim_float": 2.6744302,
+      "margin": "614521141175390572877685057065638081340553738393520322317548000822269691068256826802088083484724522694516057972471660002001681901739745981000867985303",
+      "variance": "141202497096387058307911986216971028831539907049797420497408708470041795783237025590666879817797524760386833586578119287136080913006475269388581029940507895692384596416622941561117127349016170413493207573297877600383914842196745884860638970170909276797019491304638987641800000000000000000000000000000",
+      "elapsed_ms": 0.3987,
+      "negative_tests_rejected": 9,
+      "negative_tests_total": 9
+    },
+    "tamper": "Tamper suite: 8/8 adversarial mutations rejected.",
+    "tamper_detail": "PASS (rejected)    float_claim                      -> Invalid canonical integer string: 1.5\n  PASS (rejected)    underscore_int                   -> Invalid canonical integer string: '1_000'\n  PASS (rejected)    trailing_newline                 -> Invalid canonical integer string: '5\\n'\n  PASS (rejected)    negative_zero                    -> Invalid canonical integer string: '-0'\n  PASS (rejected)    inflated_claim                   -> Exact Cauchy-Schwarz distance bound margin^2 * den >= num * (w^T C w) failed\n  PASS (rejected)    negated_witness_entry            -> Dual cone violation (slack != 0 for free variable) at variable 0\n  PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans\n  PASS (rejected)    non_pd_covariance                -> Covariance matrix is not positive definite at pivot 0\nTamper suite: 8/8 adversarial mutations rejected."
+  },
+  {
+    "family": "LCDM",
+    "catalog": "Pantheon+",
+    "lensing": "free",
+    "tau": 0.04,
+    "source": "proofs/PantheonPlus_free_LCDM.source",
+    "model": "proofs/PantheonPlus_free_LCDM.model.json",
+    "certificate": "proofs/PantheonPlus_free_LCDM.cert.json",
+    "certified_lower": 3.9335574,
+    "certified_upper_open": 3.9335575,
+    "exact_minima": {
+      "NO": "47373392508493028937279207798656297446221832303386810744113824166346453671024667918716284437222701230548123721629098110495058542614699981418626509659/23408124347996403275063870301617297850598309494063712975707373343551873411981082083605480867958826406793750000000000000000000000000000000000000000",
+      "IO": "47465469710548160413229798098599167402903236554833219341432669196271960758132636080495828794868766797247794833111265418838283281246461731418626509659/23408124347996403275063870301617297850598309494063712975707373343551873411981082083605480867958826406793750000000000000000000000000000000000000000"
+    },
+    "python": "VERIFIED [ALGEBRA_ONLY] kind=distance domain=local ordering gap | LCDM | Pantheon+ | free | 0.040 claim=3.93355740 (19667787/5000000) sha256=1933e437c7ce... (0.052 ms)",
+    "javascript": {
+      "ok": true,
+      "kind": "distance",
+      "domain": "local ordering gap | LCDM | Pantheon+ | free | 0.040",
+      "model_sha256": "1933e437c7ce362c617eb5b7ef4a9bad592e0215c3cc0860b968d780e766d632",
+      "claim": [
+        "39335574",
+        "10000000"
+      ],
+      "claim_float": 3.9335574,
+      "margin": "368308808220525903802361199771479826725617005785634389275380119702028348431872647118177430584262266798684445928669233372898954527047",
+      "variance": "34485673525153721026744136015597071679622391800024189627030394047986637228538928024936693352432375448518688830311696833807356481488886824744996182705936589953993559328755795216136329310449839757409265485703104971696635479253799835702225000000000000000000000000000",
+      "elapsed_ms": 0.3037,
+      "negative_tests_rejected": 9,
+      "negative_tests_total": 9
+    },
+    "tamper": "Tamper suite: 8/8 adversarial mutations rejected.",
+    "tamper_detail": "PASS (rejected)    float_claim                      -> Invalid canonical integer string: 1.5\n  PASS (rejected)    underscore_int                   -> Invalid canonical integer string: '1_000'\n  PASS (rejected)    trailing_newline                 -> Invalid canonical integer string: '5\\n'\n  PASS (rejected)    negative_zero                    -> Invalid canonical integer string: '-0'\n  PASS (rejected)    inflated_claim                   -> Exact Cauchy-Schwarz distance bound margin^2 * den >= num * (w^T C w) failed\n  PASS (rejected)    negated_witness_entry            -> Dual cone violation (slack != 0 for free variable) at variable 0\n  PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans\n  PASS (rejected)    non_pd_covariance                -> Covariance matrix is not positive definite at pivot 0\nTamper suite: 8/8 adversarial mutations rejected."
+  },
+  {
+    "family": "canonical",
+    "catalog": "Pantheon+",
+    "lensing": "free",
+    "tau": 0.04,
+    "source": "proofs/PantheonPlus_free_canonical.source",
+    "model": "proofs/PantheonPlus_free_canonical.model.json",
+    "certificate": "proofs/PantheonPlus_free_canonical.cert.json",
+    "certified_lower": 4.4731465,
+    "certified_upper_open": 4.4731466,
+    "exact_minima": {
+      "NO": "73974442159608125184051427682544534711637725482827102082563090126911152383377335380507095316582671812919280235906847383316192476534021279119685573966863023169875212599/36614094552319638037692981939188557226301970524018848057483093300486351033951287559035465149358761855315430280492789420450000000000000000000000000000000000000000000",
+      "IO": "74138222371710636068449490063689804735451019064053253784190993488153634310009532005078502366542450979580216151911180367471665057820010200502809211264611023169875212599/36614094552319638037692981939188557226301970524018848057483093300486351033951287559035465149358761855315430280492789420450000000000000000000000000000000000000000000"
+    },
+    "python": "VERIFIED [ALGEBRA_ONLY] kind=distance domain=local ordering gap | canonical | Pantheon+ | free | 0.040 claim=4.47314650 (8946293/2000000) sha256=9826770762dd... (0.071 ms)",
+    "javascript": {
+      "ok": true,
+      "kind": "distance",
+      "domain": "local ordering gap | canonical | Pantheon+ | free | 0.040",
+      "model_sha256": "9826770762dd0a959b4b0bf9d5ad49711ae4463123d33636910239cba6818639",
+      "claim": [
+        "44731465",
+        "10000000"
+      ],
+      "claim_float": 4.4731465,
+      "margin": "5849293289375388728502227898045357993331913615219703629567977187231497379721308020407394641420684523604854143011892291266877903071032906540129903491",
+      "variance": "7648806341479972734144368086340332254515324863512831364517448994463362213731959245463399235233666099349699858062304789491949718344760889005295273864642636123196502008504701239503233417148249513032055445536009781411509661508799416242096393244811560583169188894440063962500000000000000000000000000",
+      "elapsed_ms": 0.4038,
+      "negative_tests_rejected": 9,
+      "negative_tests_total": 9
+    },
+    "tamper": "Tamper suite: 8/8 adversarial mutations rejected.",
+    "tamper_detail": "PASS (rejected)    float_claim                      -> Invalid canonical integer string: 1.5\n  PASS (rejected)    underscore_int                   -> Invalid canonical integer string: '1_000'\n  PASS (rejected)    trailing_newline                 -> Invalid canonical integer string: '5\\n'\n  PASS (rejected)    negative_zero                    -> Invalid canonical integer string: '-0'\n  PASS (rejected)    inflated_claim                   -> Exact Cauchy-Schwarz distance bound margin^2 * den >= num * (w^T C w) failed\n  PASS (rejected)    negated_witness_entry            -> Dual cone violation (slack != 0 for free variable) at variable 0\n  PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans\n  PASS (rejected)    non_pd_covariance                -> Covariance matrix is not positive definite at pivot 0\nTamper suite: 8/8 adversarial mutations rejected."
+  },
+  {
+    "family": "nonphantom",
+    "catalog": "Pantheon+",
+    "lensing": "free",
+    "tau": 0.04,
+    "source": "proofs/PantheonPlus_free_nonphantom.source",
+    "model": "proofs/PantheonPlus_free_nonphantom.model.json",
+    "certificate": "proofs/PantheonPlus_free_nonphantom.cert.json",
+    "certified_lower": 4.5297846,
+    "certified_upper_open": 4.5297847,
+    "exact_minima": {
+      "NO": "2311196254673373142255127024944555356055109226255287370507410750098799608844166644778574849479201220267697897317586853536699797545950762494611036906480964176865092293/1142823254374870949421269416342394682517054235375236981628169936235823705243126260795451165524510140498890801198210505184375000000000000000000000000000000000000000",
+      "IO": "2316372997933526256824738769185245825109410993374375186826556683026402674109526788610306508205521329805790983962258341897928220538574351379421860068796214176865092293/1142823254374870949421269416342394682517054235375236981628169936235823705243126260795451165524510140498890801198210505184375000000000000000000000000000000000000000"
+    },
+    "python": "VERIFIED [ALGEBRA_ONLY] kind=distance domain=local ordering gap | nonphantom | Pantheon+ | free | 0.040 claim=4.52978460 (22648923/5000000) sha256=5b57e7b4ddf9... (0.049 ms)",
+    "javascript": {
+      "ok": true,
+      "kind": "distance",
+      "domain": "local ordering gap | nonphantom | Pantheon+ | free | 0.040",
+      "model_sha256": "5b57e7b4ddf993f67645ebb94cd5479de18f84690a302c3977c4ccb3958ebb15",
+      "claim": [
+        "45297846",
+        "10000000"
+      ],
+      "claim_float": 4.5297846,
+      "margin": "20706973040612458278446976962761876217207068476351265276583731710412261061440575326926634905280438152372346578685953444913691970494355539243292649261",
+      "variance": "94657641274101785464356138008589602989283608834057236003203313268213264592536581292040320958696570711175311321703767431922280349882261466461658922482345205637166854545615992138552777000134656131855121161252871083433984812747901776505579335297913400358017927171076049987500000000000000000000000000",
+      "elapsed_ms": 0.3535,
+      "negative_tests_rejected": 9,
+      "negative_tests_total": 9
+    },
+    "tamper": "Tamper suite: 8/8 adversarial mutations rejected.",
+    "tamper_detail": "PASS (rejected)    float_claim                      -> Invalid canonical integer string: 1.5\n  PASS (rejected)    underscore_int                   -> Invalid canonical integer string: '1_000'\n  PASS (rejected)    trailing_newline                 -> Invalid canonical integer string: '5\\n'\n  PASS (rejected)    negative_zero                    -> Invalid canonical integer string: '-0'\n  PASS (rejected)    inflated_claim                   -> Exact Cauchy-Schwarz distance bound margin^2 * den >= num * (w^T C w) failed\n  PASS (rejected)    negated_witness_entry            -> Dual cone violation (slack != 0 for free variable) at variable 0\n  PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans\n  PASS (rejected)    non_pd_covariance                -> Covariance matrix is not positive definite at pivot 0\nTamper suite: 8/8 adversarial mutations rejected."
+  },
+  {
+    "family": "crossing",
+    "catalog": "Pantheon+",
+    "lensing": "free",
+    "tau": 0.04,
+    "source": "proofs/PantheonPlus_free_crossing.source",
+    "model": "proofs/PantheonPlus_free_crossing.model.json",
+    "certificate": "proofs/PantheonPlus_free_crossing.cert.json",
+    "certified_lower": 1.8542609,
+    "certified_upper_open": 1.854261,
+    "exact_minima": {
+      "NO": "4065210420809488323098217018220479283399137170341359898342588400143950497926262316343749264287275712699342696996720187653719085864229124491350745745305449685966670053119431381206487/2017344421152457040303839806675835889692312590002736939144917861772737845301720953266339488696685182710485446540932892830580576760812359375000000000000000000000000000000000000000",
+      "IO": "4068951103760572546635135964548003503136272894164448149924679414330329627249684447257091929738099941335612379569297750355083099179191722043925013837887037912530508460275681381206487/2017344421152457040303839806675835889692312590002736939144917861772737845301720953266339488696685182710485446540932892830580576760812359375000000000000000000000000000000000000000"
+    },
+    "python": "VERIFIED [ALGEBRA_ONLY] kind=distance domain=local ordering gap | crossing | Pantheon+ | free | 0.040 claim=1.85426090 (18542609/10000000) sha256=798f176032d9... (0.050 ms)",
+    "javascript": {
+      "ok": true,
+      "kind": "distance",
+      "domain": "local ordering gap | crossing | Pantheon+ | free | 0.040",
+      "model_sha256": "798f176032d90ed33a7a433807bf65a2e5247bbfebbc23b5ca532b48f4993751",
+      "claim": [
+        "18542609",
+        "10000000"
+      ],
+      "claim_float": 1.8542609,
+      "margin": "2442894988463166391457271071036225134455982904873960216875764366614941598969554882182965192375006456339384537193510335584661756710267789436256713522669862245772021",
+      "variance": "3218390580530589141887480877147883833692445817467928214388717509939045405212651007332289918585571373867972510695163234480051387029320170183732152911531024649289689672756111738158093686007302062659460866480469918175629020379610990745184839363772383690576925946726968779581856336088954302787536569500000000000000000000000000000",
+      "elapsed_ms": 0.3041,
+      "negative_tests_rejected": 9,
+      "negative_tests_total": 9
+    },
+    "tamper": "Tamper suite: 8/8 adversarial mutations rejected.",
+    "tamper_detail": "PASS (rejected)    float_claim                      -> Invalid canonical integer string: 1.5\n  PASS (rejected)    underscore_int                   -> Invalid canonical integer string: '1_000'\n  PASS (rejected)    trailing_newline                 -> Invalid canonical integer string: '5\\n'\n  PASS (rejected)    negative_zero                    -> Invalid canonical integer string: '-0'\n  PASS (rejected)    inflated_claim                   -> Exact Cauchy-Schwarz distance bound margin^2 * den >= num * (w^T C w) failed\n  PASS (rejected)    negated_witness_entry            -> Dual cone violation (slack != 0 for free variable) at variable 0\n  PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans\n  PASS (rejected)    non_pd_covariance                -> Covariance matrix is not positive definite at pivot 0\nTamper suite: 8/8 adversarial mutations rejected."
+  },
+  {
+    "family": "LCDM",
+    "catalog": "Dovekie",
+    "lensing": "fixed",
+    "tau": 0.04,
+    "source": "proofs/Dovekie_fixed_LCDM.source",
+    "model": "proofs/Dovekie_fixed_LCDM.model.json",
+    "certificate": "proofs/Dovekie_fixed_LCDM.cert.json",
+    "certified_lower": 6.4124713,
+    "certified_upper_open": 6.4124714,
+    "exact_minima": {
+      "NO": "69802711393754857665101894530159946064796221395078030915743540266079574368508987869638131800342799181290557862725203352473323745103192689/30801499320321460340865502587352206851091307571514415749089020314309250920672176680358452000000000000000000000000000000000000000000000",
+      "IO": "70000225126073173338362480952664752551284346678496667243816919938913388727383214923559720230401264435495028089234309261149323745103192689/30801499320321460340865502587352206851091307571514415749089020314309250920672176680358452000000000000000000000000000000000000000000000"
+    },
+    "python": "VERIFIED [ALGEBRA_ONLY] kind=distance domain=local ordering gap | LCDM | Dovekie | fixed | 0.040 claim=6.41247130 (64124713/10000000) sha256=162dff3a8f97... (0.052 ms)",
+    "javascript": {
+      "ok": true,
+      "kind": "distance",
+      "domain": "local ordering gap | LCDM | Dovekie | fixed | 0.040",
+      "model_sha256": "162dff3a8f978f1f798dcc29885765894ef646be834b0463a14faf91f24963e2",
+      "claim": [
+        "64124713",
+        "10000000"
+      ],
+      "claim_float": 6.4124713,
+      "margin": "7054061868511274045020943660885945946004474407808440288334988315493369959793823354342443930659473364445365232468068167",
+      "variance": "7759845780301983501528007992979336891160929229631871367125034306231272179774196242836736645557716943248509862622265040876456233742900282780099646806692740152450609593827490091806199251694570172013911807053000000000000000000000000000000",
+      "elapsed_ms": 0.3078,
+      "negative_tests_rejected": 9,
+      "negative_tests_total": 9
+    },
+    "tamper": "Tamper suite: 8/8 adversarial mutations rejected.",
+    "tamper_detail": "PASS (rejected)    float_claim                      -> Invalid canonical integer string: 1.5\n  PASS (rejected)    underscore_int                   -> Invalid canonical integer string: '1_000'\n  PASS (rejected)    trailing_newline                 -> Invalid canonical integer string: '5\\n'\n  PASS (rejected)    negative_zero                    -> Invalid canonical integer string: '-0'\n  PASS (rejected)    inflated_claim                   -> Exact Cauchy-Schwarz distance bound margin^2 * den >= num * (w^T C w) failed\n  PASS (rejected)    negated_witness_entry            -> Dual cone violation (slack != 0 for free variable) at variable 0\n  PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans\n  PASS (rejected)    non_pd_covariance                -> Covariance matrix is not positive definite at pivot 0\nTamper suite: 8/8 adversarial mutations rejected."
+  },
+  {
+    "family": "canonical",
+    "catalog": "Dovekie",
+    "lensing": "fixed",
+    "tau": 0.04,
+    "source": "proofs/Dovekie_fixed_canonical.source",
+    "model": "proofs/Dovekie_fixed_canonical.model.json",
+    "certificate": "proofs/Dovekie_fixed_canonical.cert.json",
+    "certified_lower": 7.1541318,
+    "certified_upper_open": 7.1541319,
+    "exact_minima": {
+      "NO": "4372360897578343825737142258362312154165648316359981595150522893080919792824609580496028964927030581543034572144865423249704648204327972415652512416762699/1932740288436794617834163586315783116614386346712529203592574057886352244487345941910410712571570071041024400000000000000000000000000000000000000000000",
+      "IO": "4386187976398267205090636456339559531611051831475358443444572991606494931287721104216044809040517922318876502115010950615644798606879579291652512416762699/1932740288436794617834163586315783116614386346712529203592574057886352244487345941910410712571570071041024400000000000000000000000000000000000000000000"
+    },
+    "python": "VERIFIED [ALGEBRA_ONLY] kind=distance domain=local ordering gap | canonical | Dovekie | fixed | 0.040 claim=7.15413180 (35770659/5000000) sha256=df17ec685f57... (0.054 ms)",
+    "javascript": {
+      "ok": true,
+      "kind": "distance",
+      "domain": "local ordering gap | canonical | Dovekie | fixed | 0.040",
+      "model_sha256": "df17ec685f578f43bd5e7401f779bd2b2c1d64fdfea4a067c9412694c286a556",
+      "claim": [
+        "71541318",
+        "10000000"
+      ],
+      "claim_float": 7.1541318,
+      "margin": "493824243568692119767649927758834908764411254120601724787503518770540659396840132857708718338833599137211784648054548783576800091128817",
+      "variance": "34086928962572711681781785861769913212302416959305186735096586166442215859647582221687221061255939548451897476842850276301853033782324361159295032619154523929298174695232371860264186694027257841499149923577683890916159351570588589089715719100000000000000000000000000000",
+      "elapsed_ms": 0.3171,
+      "negative_tests_rejected": 9,
+      "negative_tests_total": 9
+    },
+    "tamper": "Tamper suite: 8/8 adversarial mutations rejected.",
+    "tamper_detail": "PASS (rejected)    float_claim                      -> Invalid canonical integer string: 1.5\n  PASS (rejected)    underscore_int                   -> Invalid canonical integer string: '1_000'\n  PASS (rejected)    trailing_newline                 -> Invalid canonical integer string: '5\\n'\n  PASS (rejected)    negative_zero                    -> Invalid canonical integer string: '-0'\n  PASS (rejected)    inflated_claim                   -> Exact Cauchy-Schwarz distance bound margin^2 * den >= num * (w^T C w) failed\n  PASS (rejected)    negated_witness_entry            -> Dual cone violation (slack != 0 for free variable) at variable 0\n  PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans\n  PASS (rejected)    non_pd_covariance                -> Covariance matrix is not positive definite at pivot 0\nTamper suite: 8/8 adversarial mutations rejected."
+  },
+  {
+    "family": "nonphantom",
+    "catalog": "Dovekie",
+    "lensing": "fixed",
+    "tau": 0.04,
+    "source": "proofs/Dovekie_fixed_nonphantom.source",
+    "model": "proofs/Dovekie_fixed_nonphantom.model.json",
+    "certificate": "proofs/Dovekie_fixed_nonphantom.cert.json",
+    "certified_lower": 6.8189148,
+    "certified_upper_open": 6.8189149,
+    "exact_minima": {
+      "NO": "203183575803369232598522023233823558118216266619363298185698843415134008958100228349308114397938167145388273819776526161073080231505156607160628365329231/89693926191437855505184777862899657157056054128642166279380962857488873518410689451670175302672127350571044921875000000000000000000000000000000000000",
+      "IO": "203795191045314791096971243285667772897910884188668113898279506176219797773531634345627884534528675249150626738911750485073757539518595202121565865329231/89693926191437855505184777862899657157056054128642166279380962857488873518410689451670175302672127350571044921875000000000000000000000000000000000000"
+    },
+    "python": "VERIFIED [ALGEBRA_ONLY] kind=distance domain=local ordering gap | nonphantom | Dovekie | fixed | 0.040 claim=6.81891480 (17047287/2500000) sha256=21efe3245deb... (0.049 ms)",
+    "javascript": {
+      "ok": true,
+      "kind": "distance",
+      "domain": "local ordering gap | nonphantom | Dovekie | fixed | 0.040",
+      "model_sha256": "21efe3245deb2b36df5b75d5f5c01fbd08b19f0548e73aaaf40b3a7ae1063b03",
+      "claim": [
+        "68189148",
+        "10000000"
+      ],
+      "claim_float": 6.8189148,
+      "margin": "2236764313400899651471433332458842622883172824886183177437852383399456239291999072255159356673858208045176389980248956345334155020575433",
+      "variance": "733711262112265015224684981323082534058788122554859006423305846469476759698443557186876835334185719945902826539173442646869420429166885973799977324452466478861256527417499198644027125056166023533279933271508031525329073635825208070898055881250000000000000000000000000000",
+      "elapsed_ms": 0.3046,
+      "negative_tests_rejected": 9,
+      "negative_tests_total": 9
+    },
+    "tamper": "Tamper suite: 8/8 adversarial mutations rejected.",
+    "tamper_detail": "PASS (rejected)    float_claim                      -> Invalid canonical integer string: 1.5\n  PASS (rejected)    underscore_int                   -> Invalid canonical integer string: '1_000'\n  PASS (rejected)    trailing_newline                 -> Invalid canonical integer string: '5\\n'\n  PASS (rejected)    negative_zero                    -> Invalid canonical integer string: '-0'\n  PASS (rejected)    inflated_claim                   -> Exact Cauchy-Schwarz distance bound margin^2 * den >= num * (w^T C w) failed\n  PASS (rejected)    negated_witness_entry            -> Dual cone violation (slack != 0 for free variable) at variable 0\n  PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans\n  PASS (rejected)    non_pd_covariance                -> Covariance matrix is not positive definite at pivot 0\nTamper suite: 8/8 adversarial mutations rejected."
+  },
+  {
+    "family": "crossing",
+    "catalog": "Dovekie",
+    "lensing": "fixed",
+    "tau": 0.04,
+    "source": "proofs/Dovekie_fixed_crossing.source",
+    "model": "proofs/Dovekie_fixed_crossing.model.json",
+    "certificate": "proofs/Dovekie_fixed_crossing.cert.json",
+    "certified_lower": 2.4088905,
+    "certified_upper_open": 2.4088906,
+    "exact_minima": {
+      "NO": "6648489795790857677147927149394860787188288871305448830799803290822606094002313705432421982777231933669235870086962270145110396143659147099466333667735961996909763931837/2955733368598952536436626213372212503788415647222797271413383854325468512645026132583729283127151714160978487357383938400000000000000000000000000000000000000000000000",
+      "IO": "153079026179567497227909229726962306655789647831171213373033852717088760092614490497545167110965432268262376270774781303781611451712485806556946220205878105928924570432251/67981867477775908338042402907560887587133559886124337242507828649485775790835601049425773511924489425702505209219830583200000000000000000000000000000000000000000000000"
+    },
+    "python": "VERIFIED [ALGEBRA_ONLY] kind=distance domain=local ordering gap | crossing | Dovekie | fixed | 0.040 claim=2.40889050 (4817781/2000000) sha256=29279e1a142a... (0.054 ms)",
+    "javascript": {
+      "ok": true,
+      "kind": "distance",
+      "domain": "local ordering gap | crossing | Dovekie | fixed | 0.040",
+      "model_sha256": "29279e1a142abedf6828504060b45198aee99d5f4dff56f08404113c83cb3f0d",
+      "claim": [
+        "24088905",
+        "10000000"
+      ],
+      "claim_float": 2.4088905,
+      "margin": "167102935079357809700923766204600561692861011373357412896303089968183602613546196530062762335814075377501284463927643310277898375842268642061781477501",
+      "variance": "11591805701747238426523078107288340508273899096516539752590210295799765647935614695496139334942194638319819336993169541017786370735832157217921953146347652748149243918112657641558209100896502397226481961165736069232986055963107492690201924570455736208859464631635212840000000000000000000000000000000",
+      "elapsed_ms": 0.3178,
+      "negative_tests_rejected": 9,
+      "negative_tests_total": 9
+    },
+    "tamper": "Tamper suite: 8/8 adversarial mutations rejected.",
+    "tamper_detail": "PASS (rejected)    float_claim                      -> Invalid canonical integer string: 1.5\n  PASS (rejected)    underscore_int                   -> Invalid canonical integer string: '1_000'\n  PASS (rejected)    trailing_newline                 -> Invalid canonical integer string: '5\\n'\n  PASS (rejected)    negative_zero                    -> Invalid canonical integer string: '-0'\n  PASS (rejected)    inflated_claim                   -> Exact Cauchy-Schwarz distance bound margin^2 * den >= num * (w^T C w) failed\n  PASS (rejected)    negated_witness_entry            -> Dual cone violation (slack != 0 for free variable) at variable 0\n  PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans\n  PASS (rejected)    non_pd_covariance                -> Covariance matrix is not positive definite at pivot 0\nTamper suite: 8/8 adversarial mutations rejected."
+  },
+  {
+    "family": "LCDM",
+    "catalog": "Dovekie",
+    "lensing": "free",
+    "tau": 0.04,
+    "source": "proofs/Dovekie_free_LCDM.source",
+    "model": "proofs/Dovekie_free_LCDM.model.json",
+    "certificate": "proofs/Dovekie_free_LCDM.cert.json",
+    "certified_lower": 3.8227759,
+    "certified_upper_open": 3.822776,
+    "exact_minima": {
+      "NO": "188058414882889715677088846523385519311980445199583363708073609388189935330375829153481003768841033859183721063065738354093119257262778816292919028351/83464857717138572503435961655855608456895352989750303809345013596389973048521856996634003604296284349403125000000000000000000000000000000000000000",
+      "IO": "20930831370453518493317088037830007032367503665452548537678824162448353552643301103600833344085916865269252814240167120072801298032628882365879892039/9273873079682063611492884628428400939655039221083367089927223732932219227613539666292667067144031594378125000000000000000000000000000000000000000"
+    },
+    "python": "VERIFIED [ALGEBRA_ONLY] kind=distance domain=local ordering gap | LCDM | Dovekie | free | 0.040 claim=3.82277590 (38227759/10000000) sha256=e24d094992a6... (0.053 ms)",
+    "javascript": {
+      "ok": true,
+      "kind": "distance",
+      "domain": "local ordering gap | LCDM | Dovekie | free | 0.040",
+      "model_sha256": "e24d094992a65282773db0d3d457709a920b4b7aa552a080eb297dc7f0ba611a",
+      "claim": [
+        "38227759",
+        "10000000"
+      ],
+      "claim_float": 3.8227759,
+      "margin": "33149865058903975352202162813978595254762367739176429198525514165739911004039561446908709395555109427486157412547088473983628574637",
+      "variance": "287464807322988445353455077220993922738221527305755646073599590130725430102557944329882447977884601882754750765122348146982336192630817525862587240191721919871067271771308134233611189426991109265270462376280842707732868749794464983225000000000000000000000000000",
+      "elapsed_ms": 2.1494,
+      "negative_tests_rejected": 9,
+      "negative_tests_total": 9
+    },
+    "tamper": "Tamper suite: 8/8 adversarial mutations rejected.",
+    "tamper_detail": "PASS (rejected)    float_claim                      -> Invalid canonical integer string: 1.5\n  PASS (rejected)    underscore_int                   -> Invalid canonical integer string: '1_000'\n  PASS (rejected)    trailing_newline                 -> Invalid canonical integer string: '5\\n'\n  PASS (rejected)    negative_zero                    -> Invalid canonical integer string: '-0'\n  PASS (rejected)    inflated_claim                   -> Exact Cauchy-Schwarz distance bound margin^2 * den >= num * (w^T C w) failed\n  PASS (rejected)    negated_witness_entry            -> Dual cone violation (slack != 0 for free variable) at variable 0\n  PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans\n  PASS (rejected)    non_pd_covariance                -> Covariance matrix is not positive definite at pivot 0\nTamper suite: 8/8 adversarial mutations rejected."
+  },
+  {
+    "family": "canonical",
+    "catalog": "Dovekie",
+    "lensing": "free",
+    "tau": 0.04,
+    "source": "proofs/Dovekie_free_canonical.source",
+    "model": "proofs/Dovekie_free_canonical.model.json",
+    "certificate": "proofs/Dovekie_free_canonical.cert.json",
+    "certified_lower": 4.5763055,
+    "certified_upper_open": 4.5763056,
+    "exact_minima": {
+      "NO": "91904354714393884577438456232961843482041183488334996456330240075497239036446920239796495806000364033056121903637817729012196469227887985176107572421601706328759263849/40888854943232903036042459479453474893585938688659844840713623102906701757925653663085455395544978324005989178793505334675000000000000000000000000000000000000000000",
+      "IO": "92091474606835053952308919654866980887682654603231594333115380996138855389218512168659199627927113186529124150331455085059065796430829617704567205028979706328759263849/40888854943232903036042459479453474893585938688659844840713623102906701757925653663085455395544978324005989178793505334675000000000000000000000000000000000000000000"
+    },
+    "python": "VERIFIED [ALGEBRA_ONLY] kind=distance domain=local ordering gap | canonical | Dovekie | free | 0.040 claim=4.57630550 (9152611/2000000) sha256=74999b1720cf... (0.052 ms)",
+    "javascript": {
+      "ok": true,
+      "kind": "distance",
+      "domain": "local ordering gap | canonical | Dovekie | free | 0.040",
+      "model_sha256": "74999b1720cf34caa0e6eb4d1c837996aa73b5c8989f68daff0924d5ff514d43",
+      "claim": [
+        "45763055",
+        "10000000"
+      ],
+      "claim_float": 4.5763055,
+      "margin": "212154073062550311644516351366368940636588565642401220844830975784145524684344590547283244814908337270977603961040086220940280275444027810044934929",
+      "variance": "9835302856089177762128247856464856961048180584155520057654095413209239436045935520967318989497335637340687508221348673140104092153274578057799174293786358326171944853065382662320200782837127518539615189000863841905070575025955084594407439956125590621215169642565037500000000000000000000000000",
+      "elapsed_ms": 0.3136,
+      "negative_tests_rejected": 9,
+      "negative_tests_total": 9
+    },
+    "tamper": "Tamper suite: 8/8 adversarial mutations rejected.",
+    "tamper_detail": "PASS (rejected)    float_claim                      -> Invalid canonical integer string: 1.5\n  PASS (rejected)    underscore_int                   -> Invalid canonical integer string: '1_000'\n  PASS (rejected)    trailing_newline                 -> Invalid canonical integer string: '5\\n'\n  PASS (rejected)    negative_zero                    -> Invalid canonical integer string: '-0'\n  PASS (rejected)    inflated_claim                   -> Exact Cauchy-Schwarz distance bound margin^2 * den >= num * (w^T C w) failed\n  PASS (rejected)    negated_witness_entry            -> Dual cone violation (slack != 0 for free variable) at variable 0\n  PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans\n  PASS (rejected)    non_pd_covariance                -> Covariance matrix is not positive definite at pivot 0\nTamper suite: 8/8 adversarial mutations rejected."
+  },
+  {
+    "family": "nonphantom",
+    "catalog": "Dovekie",
+    "lensing": "free",
+    "tau": 0.04,
+    "source": "proofs/Dovekie_free_nonphantom.source",
+    "model": "proofs/Dovekie_free_nonphantom.model.json",
+    "certificate": "proofs/Dovekie_free_nonphantom.cert.json",
+    "certified_lower": 4.6632643,
+    "certified_upper_open": 4.6632644,
+    "exact_minima": {
+      "NO": "169340711829247055715695494073137444857873629594344788015633106835070541943223759033116712707888860800132200680730113791099679822348898943988148966762114169865512112757/75239177164128625604399919320010485053309227044358782128081030713678781835848551868653031320124869908493612996612977379600000000000000000000000000000000000000000000",
+      "IO": "169691571998548598781177910497846254734306886931392344582095509879033978127923095351086791608061897359345673753099089787185690489601483823040802032751393169865512112757/75239177164128625604399919320010485053309227044358782128081030713678781835848551868653031320124869908493612996612977379600000000000000000000000000000000000000000000"
+    },
+    "python": "VERIFIED [ALGEBRA_ONLY] kind=distance domain=local ordering gap | nonphantom | Dovekie | free | 0.040 claim=4.66326430 (46632643/10000000) sha256=5b1743f98353... (0.053 ms)",
+    "javascript": {
+      "ok": true,
+      "kind": "distance",
+      "domain": "local ordering gap | nonphantom | Dovekie | free | 0.040",
+      "model_sha256": "5b1743f98353ce95d66ba5430df451220ce6c751c26ba0f684596bfde5590868",
+      "claim": [
+        "46632643",
+        "10000000"
+      ],
+      "claim_float": 4.6632643,
+      "margin": "2386803872799612690356574317747005962131002292840520860288456081383919623805008965782849661041065028663082124959020381537487532330509381310565074757",
+      "variance": "1221640540419036625653359780681435398854187743620132556045803878031782366801476671344551447233891304173848394057391502696744617996301765381162726374426420656266920218722757186236811390783219807530098887960808095688996637083358821986397919750748755433565546202884127600000000000000000000000000000",
+      "elapsed_ms": 0.3074,
+      "negative_tests_rejected": 9,
+      "negative_tests_total": 9
+    },
+    "tamper": "Tamper suite: 8/8 adversarial mutations rejected.",
+    "tamper_detail": "PASS (rejected)    float_claim                      -> Invalid canonical integer string: 1.5\n  PASS (rejected)    underscore_int                   -> Invalid canonical integer string: '1_000'\n  PASS (rejected)    trailing_newline                 -> Invalid canonical integer string: '5\\n'\n  PASS (rejected)    negative_zero                    -> Invalid canonical integer string: '-0'\n  PASS (rejected)    inflated_claim                   -> Exact Cauchy-Schwarz distance bound margin^2 * den >= num * (w^T C w) failed\n  PASS (rejected)    negated_witness_entry            -> Dual cone violation (slack != 0 for free variable) at variable 0\n  PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans\n  PASS (rejected)    non_pd_covariance                -> Covariance matrix is not positive definite at pivot 0\nTamper suite: 8/8 adversarial mutations rejected."
+  },
+  {
+    "family": "crossing",
+    "catalog": "Dovekie",
+    "lensing": "free",
+    "tau": 0.04,
+    "source": "proofs/Dovekie_free_crossing.source",
+    "model": "proofs/Dovekie_free_crossing.model.json",
+    "certificate": "proofs/Dovekie_free_crossing.cert.json",
+    "certified_lower": 1.5648619,
+    "certified_upper_open": 1.564862,
+    "exact_minima": {
+      "NO": "24757935688342964025465804920418987436469493187495618499713831420379184798239722316863029369863199877363105749779796028363321535486702823727269509106775877022366227313045039487435273/11046725031780525528418087155224098148950825545891585392137268940692512690067023888941544279975350869234982409188042520920388151552735095000000000000000000000000000000000000000000",
+      "IO": "24775222288098560319016088918393551126153560656216651478183141463880828570037564694801175572850652047642062838579765481607054304609186878337839520556618711282734876715645039487435273/11046725031780525528418087155224098148950825545891585392137268940692512690067023888941544279975350869234982409188042520920388151552735095000000000000000000000000000000000000000000"
+    },
+    "python": "VERIFIED [ALGEBRA_ONLY] kind=distance domain=local ordering gap | crossing | Dovekie | free | 0.040 claim=1.56486190 (15648619/10000000) sha256=60cd75f383a2... (0.053 ms)",
+    "javascript": {
+      "ok": true,
+      "kind": "distance",
+      "domain": "local ordering gap | crossing | Dovekie | free | 0.040",
+      "model_sha256": "60cd75f383a2c6b1121b5061d9a598f646375d4eb4c01900e34e39ed512c0995",
+      "claim": [
+        "15648619",
+        "10000000"
+      ],
+      "claim_float": 1.5648619,
+      "margin": "1763938750571050362273877344343233641231374359289079435643881989963650183453303871239408468107364314179294775507087065687017257396332103119388923453350434731494837",
+      "variance": "1988341464332743551661129434380042366843167970621071952183582569353383870784271367532013987193968479396635316022673933057413236321548503769183158005730326524620458036816554408985056296231042497887183657699636448037918748947111149686419463917969419042789269716242585273787738874626030824539308286175000000000000000000000000000",
+      "elapsed_ms": 0.3253,
+      "negative_tests_rejected": 9,
+      "negative_tests_total": 9
+    },
+    "tamper": "Tamper suite: 8/8 adversarial mutations rejected.",
+    "tamper_detail": "PASS (rejected)    float_claim                      -> Invalid canonical integer string: 1.5\n  PASS (rejected)    underscore_int                   -> Invalid canonical integer string: '1_000'\n  PASS (rejected)    trailing_newline                 -> Invalid canonical integer string: '5\\n'\n  PASS (rejected)    negative_zero                    -> Invalid canonical integer string: '-0'\n  PASS (rejected)    inflated_claim                   -> Exact Cauchy-Schwarz distance bound margin^2 * den >= num * (w^T C w) failed\n  PASS (rejected)    negated_witness_entry            -> Dual cone violation (slack != 0 for free variable) at variable 0\n  PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans\n  PASS (rejected)    non_pd_covariance                -> Covariance matrix is not positive definite at pivot 0\nTamper suite: 8/8 adversarial mutations rejected."
+  },
+  {
+    "family": "LCDM",
+    "catalog": "Union3.1",
+    "lensing": "fixed",
+    "tau": 0.04,
+    "source": "proofs/Union3.1_fixed_LCDM.source",
+    "model": "proofs/Union3.1_fixed_LCDM.model.json",
+    "certificate": "proofs/Union3.1_fixed_LCDM.cert.json",
+    "certified_lower": 6.6530057,
+    "certified_upper_open": 6.6530058,
+    "exact_minima": {
+      "NO": "9845509089099038467484918553600771140365241002556509761088113008208408288258884368410057502596466457718716683580515951975887119301293581/14868465279808134486282151359432555403395791105488104666998963804817384276433567469845796200000000000000000000000000000000000000000000",
+      "IO": "9944429074292681134236518331692832238349165721254738674018622164099509734833167944966303561262641934865590116911114043777887119301293581/14868465279808134486282151359432555403395791105488104666998963804817384276433567469845796200000000000000000000000000000000000000000000"
+    },
+    "python": "VERIFIED [ALGEBRA_ONLY] kind=distance domain=local ordering gap | LCDM | Union3.1 | fixed | 0.040 claim=6.65300570 (66530057/10000000) sha256=e2e2929878d5... (0.052 ms)",
+    "javascript": {
+      "ok": true,
+      "kind": "distance",
+      "domain": "local ordering gap | LCDM | Union3.1 | fixed | 0.040",
+      "model_sha256": "e2e2929878d5ac5dd08605484b14f7062102a8ffe78d2bc482c3f8ad118b72fe",
+      "claim": [
+        "66530057",
+        "10000000"
+      ],
+      "claim_float": 6.6530057,
+      "margin": "7065713228117333339399984149432935570280337049873493780750653992221531898163112611160432761869676939062388095042720843",
+      "variance": "7504022272095973130339956395542465346685883755492135177575733343580633370573701825245176727920371850058818250835711840388179374122199288539785025970975980698787738281531197456621773362547714606102035262156900000000000000000000000000000",
+      "elapsed_ms": 0.316,
+      "negative_tests_rejected": 9,
+      "negative_tests_total": 9
+    },
+    "tamper": "Tamper suite: 8/8 adversarial mutations rejected.",
+    "tamper_detail": "PASS (rejected)    float_claim                      -> Invalid canonical integer string: 1.5\n  PASS (rejected)    underscore_int                   -> Invalid canonical integer string: '1_000'\n  PASS (rejected)    trailing_newline                 -> Invalid canonical integer string: '5\\n'\n  PASS (rejected)    negative_zero                    -> Invalid canonical integer string: '-0'\n  PASS (rejected)    inflated_claim                   -> Exact Cauchy-Schwarz distance bound margin^2 * den >= num * (w^T C w) failed\n  PASS (rejected)    negated_witness_entry            -> Dual cone violation (slack != 0 for free variable) at variable 0\n  PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans\n  PASS (rejected)    non_pd_covariance                -> Covariance matrix is not positive definite at pivot 0\nTamper suite: 8/8 adversarial mutations rejected."
+  },
+  {
+    "family": "canonical",
+    "catalog": "Union3.1",
+    "lensing": "fixed",
+    "tau": 0.04,
+    "source": "proofs/Union3.1_fixed_canonical.source",
+    "model": "proofs/Union3.1_fixed_canonical.model.json",
+    "certificate": "proofs/Union3.1_fixed_canonical.cert.json",
+    "certified_lower": 7.2049223,
+    "certified_upper_open": 7.2049224,
+    "exact_minima": {
+      "NO": "18820593377029931895033718327520405559464844083470173500489603958674836498993839420009441479691924457531153671659392763471109220443035713282676224723177/28530837774281927626949062865138007600216992169567261973591169971725501365461869886293229980018810937384400000000000000000000000000000000000000000000",
+      "IO": "19026155848504197219490554152906005605365779131073908165164011394590571870765197776740433080591277828680659618648130447879377914671291009282676224723177/28530837774281927626949062865138007600216992169567261973591169971725501365461869886293229980018810937384400000000000000000000000000000000000000000000"
+    },
+    "python": "VERIFIED [ALGEBRA_ONLY] kind=distance domain=local ordering gap | canonical | Union3.1 | fixed | 0.040 claim=7.20492230 (72049223/10000000) sha256=a32a210f538c... (0.053 ms)",
+    "javascript": {
+      "ok": true,
+      "kind": "distance",
+      "domain": "local ordering gap | canonical | Union3.1 | fixed | 0.040",
+      "model_sha256": "a32a210f538c615c9ad19e1f3447d31e5997d9275631a5d65e55c957eaccfb4b",
+      "claim": [
+        "72049223",
+        "10000000"
+      ],
+      "claim_float": 7.2049223,
+      "margin": "3211913616785395694638059771650000717202110118808354135537616186183365183927474323921743764052396424211030421699026318879198347316489",
+      "variance": "1431852911648613361250972082663183001697080253113495742768415899790664193930095485719172522344695008607205963347560098279384614509625244068712095126903557255936444603753603877257020106317209004972000810824141332762271106863413099197677681250000000000000000000000000",
+      "elapsed_ms": 0.3138,
+      "negative_tests_rejected": 9,
+      "negative_tests_total": 9
+    },
+    "tamper": "Tamper suite: 8/8 adversarial mutations rejected.",
+    "tamper_detail": "PASS (rejected)    float_claim                      -> Invalid canonical integer string: 1.5\n  PASS (rejected)    underscore_int                   -> Invalid canonical integer string: '1_000'\n  PASS (rejected)    trailing_newline                 -> Invalid canonical integer string: '5\\n'\n  PASS (rejected)    negative_zero                    -> Invalid canonical integer string: '-0'\n  PASS (rejected)    inflated_claim                   -> Exact Cauchy-Schwarz distance bound margin^2 * den >= num * (w^T C w) failed\n  PASS (rejected)    negated_witness_entry            -> Dual cone violation (slack != 0 for free variable) at variable 0\n  PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans\n  PASS (rejected)    non_pd_covariance                -> Covariance matrix is not positive definite at pivot 0\nTamper suite: 8/8 adversarial mutations rejected."
+  },
+  {
+    "family": "nonphantom",
+    "catalog": "Union3.1",
+    "lensing": "fixed",
+    "tau": 0.04,
+    "source": "proofs/Union3.1_fixed_nonphantom.source",
+    "model": "proofs/Union3.1_fixed_nonphantom.model.json",
+    "certificate": "proofs/Union3.1_fixed_nonphantom.cert.json",
+    "certified_lower": 6.5922066,
+    "certified_upper_open": 6.5922067,
+    "exact_minima": {
+      "NO": "1211606655049770897824337380086449448516524035004875426951324303203600521593475193038527445670320890583290340303746237121812889545291869655493/1830506632034624634060098091099097980866224454415101138907358720507817187139021258994345450000000000000000000000000000000000000000000000000",
+      "IO": "1223673733041461167889120224603896476678524472777959717548000715546945926548040127574172816464291647214285696842096287797674889545291869655493/1830506632034624634060098091099097980866224454415101138907358720507817187139021258994345450000000000000000000000000000000000000000000000000"
+    },
+    "python": "VERIFIED [ALGEBRA_ONLY] kind=distance domain=local ordering gap | nonphantom | Union3.1 | fixed | 0.040 claim=6.59220660 (32961033/5000000) sha256=4764bde0f749... (0.077 ms)",
+    "javascript": {
+      "ok": true,
+      "kind": "distance",
+      "domain": "local ordering gap | nonphantom | Union3.1 | fixed | 0.040",
+      "model_sha256": "4764bde0f749ebbecc2184517bf4494e908765f06a60484c1f3649ffcbd62bce",
+      "claim": [
+        "65922066",
+        "10000000"
+      ],
+      "claim_float": 6.5922066,
+      "margin": "861934142263590718913060322674787725857174126648877899762600881667528925326066752546097913855054045071096895596432191133",
+      "variance": "112698297413612746954556150631685761215447640708623842122808097345016643010407345892280516758312161848074596777602648968040347030529832819400474938969614057273206679447387020963189384546942217103106485759206775000000000000000000000000000000",
+      "elapsed_ms": 0.3121,
+      "negative_tests_rejected": 9,
+      "negative_tests_total": 9
+    },
+    "tamper": "Tamper suite: 8/8 adversarial mutations rejected.",
+    "tamper_detail": "PASS (rejected)    float_claim                      -> Invalid canonical integer string: 1.5\n  PASS (rejected)    underscore_int                   -> Invalid canonical integer string: '1_000'\n  PASS (rejected)    trailing_newline                 -> Invalid canonical integer string: '5\\n'\n  PASS (rejected)    negative_zero                    -> Invalid canonical integer string: '-0'\n  PASS (rejected)    inflated_claim                   -> Exact Cauchy-Schwarz distance bound margin^2 * den >= num * (w^T C w) failed\n  PASS (rejected)    negated_witness_entry            -> Dual cone violation (slack != 0 for free variable) at variable 0\n  PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans\n  PASS (rejected)    non_pd_covariance                -> Covariance matrix is not positive definite at pivot 0\nTamper suite: 8/8 adversarial mutations rejected."
+  },
+  {
+    "family": "crossing",
+    "catalog": "Union3.1",
+    "lensing": "fixed",
+    "tau": 0.04,
+    "source": "proofs/Union3.1_fixed_crossing.source",
+    "model": "proofs/Union3.1_fixed_crossing.model.json",
+    "certificate": "proofs/Union3.1_fixed_crossing.cert.json",
+    "certified_lower": 2.2161018,
+    "certified_upper_open": 2.2161019,
+    "exact_minima": {
+      "NO": "3195184396430624998897567334222095678102913091898652171483486171779371002945515855940663315375328991995626277686325269473503574846338043690713026481803635796813188194449/4950718469850330444680123160234766537481724905301081206277195813136133197700593410392703629179488816847778206749314164199600000000000000000000000000000000000000000000",
+      "IO": "3206155692717537011626764841691702835720932191919965055908104565815598501996287359383829594928657464564359013846581349763691397585441672631427949001223035796813188194449/4950718469850330444680123160234766537481724905301081206277195813136133197700593410392703629179488816847778206749314164199600000000000000000000000000000000000000000000"
+    },
+    "python": "VERIFIED [ALGEBRA_ONLY] kind=distance domain=local ordering gap | crossing | Union3.1 | fixed | 0.040 claim=2.21610180 (11080509/5000000) sha256=157d657e4b64... (0.067 ms)",
+    "javascript": {
+      "ok": true,
+      "kind": "distance",
+      "domain": "local ordering gap | crossing | Union3.1 | fixed | 0.040",
+      "model_sha256": "157d657e4b64745b38356cdd9fae5c2d2dcd8a5845d9aa37805abd8c45e14e46",
+      "claim": [
+        "22161018",
+        "10000000"
+      ],
+      "claim_float": 2.2161018,
+      "margin": "7836640204937151949426791049719398298585071443794917446155995740162499321979645316547342538091766120523382971611485921562730527931163529082087513871",
+      "variance": "27712142431538597778963505945932825339159208099239484225255149344418228066107687818755868033330188598345064653416582909080720538563416647830614372335982911559674013036178599631378656621135889195437355086839625476617874396271726941549492677049863355036306187051026151894000000000000000000000000000",
+      "elapsed_ms": 0.3272,
+      "negative_tests_rejected": 9,
+      "negative_tests_total": 9
+    },
+    "tamper": "Tamper suite: 8/8 adversarial mutations rejected.",
+    "tamper_detail": "PASS (rejected)    float_claim                      -> Invalid canonical integer string: 1.5\n  PASS (rejected)    underscore_int                   -> Invalid canonical integer string: '1_000'\n  PASS (rejected)    trailing_newline                 -> Invalid canonical integer string: '5\\n'\n  PASS (rejected)    negative_zero                    -> Invalid canonical integer string: '-0'\n  PASS (rejected)    inflated_claim                   -> Exact Cauchy-Schwarz distance bound margin^2 * den >= num * (w^T C w) failed\n  PASS (rejected)    negated_witness_entry            -> Dual cone violation (slack != 0 for free variable) at variable 0\n  PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans\n  PASS (rejected)    non_pd_covariance                -> Covariance matrix is not positive definite at pivot 0\nTamper suite: 8/8 adversarial mutations rejected."
+  },
+  {
+    "family": "LCDM",
+    "catalog": "Union3.1",
+    "lensing": "free",
+    "tau": 0.04,
+    "source": "proofs/Union3.1_free_LCDM.source",
+    "model": "proofs/Union3.1_free_LCDM.model.json",
+    "certificate": "proofs/Union3.1_free_LCDM.cert.json",
+    "certified_lower": 4.0586422,
+    "certified_upper_open": 4.0586423,
+    "exact_minima": {
+      "NO": "59582903064234459720643557502992386752235963878036411329124471465749123498800123294398888046997332808235406059518013153183060383526006800809790157513/91858574912806072955908043777600866726221867771409152165999987867350713871238253164532758776901883129950000000000000000000000000000000000000000000",
+      "IO": "59955724156305841208908418334742391419719526149328378686269390881413868287846883264369293569219073427037810353412448479702418007075765800809790157513/91858574912806072955908043777600866726221867771409152165999987867350713871238253164532758776901883129950000000000000000000000000000000000000000000"
+    },
+    "python": "VERIFIED [ALGEBRA_ONLY] kind=distance domain=local ordering gap | LCDM | Union3.1 | free | 0.040 claim=4.05864220 (20293211/5000000) sha256=1188ab9a86b2... (0.055 ms)",
+    "javascript": {
+      "ok": true,
+      "kind": "distance",
+      "domain": "local ordering gap | LCDM | Union3.1 | free | 0.040",
+      "model_sha256": "1188ab9a86b22953a2fe8a26f530087927df18cb124300808219265361f7406c",
+      "claim": [
+        "40586422",
+        "10000000"
+      ],
+      "claim_float": 4.0586422,
+      "margin": "124273697357127162754953610583334889161187423763989119048306471888248263015586656656801840740580206267468097964811775506452541183253",
+      "variance": "3805201579457018521202067892283795976330248605966319089110467274916520983374153454485331956072542762253251978001074240662206644436868277453628265320739084866305280635565966137652367858554960288229515999531812020582541413937164054242450000000000000000000000000000",
+      "elapsed_ms": 0.3678,
+      "negative_tests_rejected": 9,
+      "negative_tests_total": 9
+    },
+    "tamper": "Tamper suite: 8/8 adversarial mutations rejected.",
+    "tamper_detail": "PASS (rejected)    float_claim                      -> Invalid canonical integer string: 1.5\n  PASS (rejected)    underscore_int                   -> Invalid canonical integer string: '1_000'\n  PASS (rejected)    trailing_newline                 -> Invalid canonical integer string: '5\\n'\n  PASS (rejected)    negative_zero                    -> Invalid canonical integer string: '-0'\n  PASS (rejected)    inflated_claim                   -> Exact Cauchy-Schwarz distance bound margin^2 * den >= num * (w^T C w) failed\n  PASS (rejected)    negated_witness_entry            -> Dual cone violation (slack != 0 for free variable) at variable 0\n  PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans\n  PASS (rejected)    non_pd_covariance                -> Covariance matrix is not positive definite at pivot 0\nTamper suite: 8/8 adversarial mutations rejected."
+  },
+  {
+    "family": "canonical",
+    "catalog": "Union3.1",
+    "lensing": "free",
+    "tau": 0.04,
+    "source": "proofs/Union3.1_free_canonical.source",
+    "model": "proofs/Union3.1_free_canonical.model.json",
+    "certificate": "proofs/Union3.1_free_canonical.cert.json",
+    "certified_lower": 4.6460698,
+    "certified_upper_open": 4.6460699,
+    "exact_minima": {
+      "NO": "198171208984882159573666947942522218820733170023277197229439407779096382831135968699192548467840784534644180456544835516108357730284531492504872292247339299259203/307285294806895115003441647269107548930643859523309609931234718568059468491940334231737717882506791337227527316333510625000000000000000000000000000000000000000",
+      "IO": "199598877916896645246155215748244834678127972645353017292681670036420888176661770335283969220271203040673718277338747388510702500830138790137402484034839299259203/307285294806895115003441647269107548930643859523309609931234718568059468491940334231737717882506791337227527316333510625000000000000000000000000000000000000000"
+    },
+    "python": "VERIFIED [ALGEBRA_ONLY] kind=distance domain=local ordering gap | canonical | Union3.1 | free | 0.040 claim=4.64606980 (23230349/5000000) sha256=7d84514235db... (0.052 ms)",
+    "javascript": {
+      "ok": true,
+      "kind": "distance",
+      "domain": "local ordering gap | canonical | Union3.1 | free | 0.040",
+      "model_sha256": "7d84514235db4a2aa41c66280365282d8bb475c6019dd6d6737e3e1e853d17b5",
+      "claim": [
+        "46460698",
+        "10000000"
+      ],
+      "claim_float": 4.6460698,
+      "margin": "114213514561158853799061424457809268591584209766065605059380980585960427642064130887313660194433480482363025663512949792187581643648583810602415343",
+      "variance": "2807690679428584506969690979081852345523726543325665371506629952431972584897383346018869371126832763006419818499823342960177614906980156783510638239378858187544715307898824967497398558378113675600112473487946427159429816938349949772027805275797597131912204444281550000000000000000000000000000",
+      "elapsed_ms": 0.3172,
+      "negative_tests_rejected": 9,
+      "negative_tests_total": 9
+    },
+    "tamper": "Tamper suite: 8/8 adversarial mutations rejected.",
+    "tamper_detail": "PASS (rejected)    float_claim                      -> Invalid canonical integer string: 1.5\n  PASS (rejected)    underscore_int                   -> Invalid canonical integer string: '1_000'\n  PASS (rejected)    trailing_newline                 -> Invalid canonical integer string: '5\\n'\n  PASS (rejected)    negative_zero                    -> Invalid canonical integer string: '-0'\n  PASS (rejected)    inflated_claim                   -> Exact Cauchy-Schwarz distance bound margin^2 * den >= num * (w^T C w) failed\n  PASS (rejected)    negated_witness_entry            -> Dual cone violation (slack != 0 for free variable) at variable 0\n  PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans\n  PASS (rejected)    non_pd_covariance                -> Covariance matrix is not positive definite at pivot 0\nTamper suite: 8/8 adversarial mutations rejected."
+  },
+  {
+    "family": "nonphantom",
+    "catalog": "Union3.1",
+    "lensing": "free",
+    "tau": 0.04,
+    "source": "proofs/Union3.1_free_nonphantom.source",
+    "model": "proofs/Union3.1_free_nonphantom.model.json",
+    "certificate": "proofs/Union3.1_free_nonphantom.cert.json",
+    "certified_lower": 4.4451216,
+    "certified_upper_open": 4.4451217,
+    "exact_minima": {
+      "NO": "5116288728344907735693573702912886619309038740015802705740406369611984137221407341852907067508328237270364148492980917862581072918900831553370683032494356077205732523/7896592437566948117122311245230136687824699672186570055953190973434107054250842915637474598655899043359792558260671640715000000000000000000000000000000000000000000",
+      "IO": "5151390042367188898060933358024676964425651067742470006671963048034805542835320006932040921873776516029505163260638531834162604035894184880654332847495156077205732523/7896592437566948117122311245230136687824699672186570055953190973434107054250842915637474598655899043359792558260671640715000000000000000000000000000000000000000000"
+    },
+    "python": "VERIFIED [ALGEBRA_ONLY] kind=distance domain=local ordering gap | nonphantom | Union3.1 | free | 0.040 claim=4.44512160 (2778201/625000) sha256=5a514cffcd8f... (0.152 ms)",
+    "javascript": {
+      "ok": true,
+      "kind": "distance",
+      "domain": "local ordering gap | nonphantom | Union3.1 | free | 0.040",
+      "model_sha256": "5a514cffcd8f6e50811cb81ba31a13cc439860310b83fcd6ff0887c74f93fc2a",
+      "claim": [
+        "44451216",
+        "10000000"
+      ],
+      "claim_float": 4.4451216,
+      "margin": "2089363929897688236152360423320853875988829031349244103068849906120321762732896730900824664610016592806012783789143688784614947440080555195455346131",
+      "variance": "982074726675907384251390854204638302017577702263073855751646759907223591282995284737442545381226972675532279275696712867121292634621564084641065626942869083649542378391497027674627077416527513306091225744757372518734434230417798053153398399345777786628314612261745456250000000000000000000000000",
+      "elapsed_ms": 0.3309,
+      "negative_tests_rejected": 9,
+      "negative_tests_total": 9
+    },
+    "tamper": "Tamper suite: 8/8 adversarial mutations rejected.",
+    "tamper_detail": "PASS (rejected)    float_claim                      -> Invalid canonical integer string: 1.5\n  PASS (rejected)    underscore_int                   -> Invalid canonical integer string: '1_000'\n  PASS (rejected)    trailing_newline                 -> Invalid canonical integer string: '5\\n'\n  PASS (rejected)    negative_zero                    -> Invalid canonical integer string: '-0'\n  PASS (rejected)    inflated_claim                   -> Exact Cauchy-Schwarz distance bound margin^2 * den >= num * (w^T C w) failed\n  PASS (rejected)    negated_witness_entry            -> Dual cone violation (slack != 0 for free variable) at variable 0\n  PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans\n  PASS (rejected)    non_pd_covariance                -> Covariance matrix is not positive definite at pivot 0\nTamper suite: 8/8 adversarial mutations rejected."
+  },
+  {
+    "family": "crossing",
+    "catalog": "Union3.1",
+    "lensing": "free",
+    "tau": 0.04,
+    "source": "proofs/Union3.1_free_crossing.source",
+    "model": "proofs/Union3.1_free_crossing.model.json",
+    "certificate": "proofs/Union3.1_free_crossing.cert.json",
+    "certified_lower": 1.3873187,
+    "certified_upper_open": 1.3873188,
+    "exact_minima": {
+      "NO": "32212577609691288012893284667840790582469415478076234975570480756644907685879391507436751387677531071525805608913737440803180981408830119620344713833671717797125898348663172816669509/50528323142749481685624108385072641683158636188067344729727709504199108844458211642056788738490405800010132182815400001969584170176538912500000000000000000000000000000000000000000",
+      "IO": "10760892166194421575632317892313603573069565264064588155477073842826075157601555554983881316999898979994344218427035166966040438797495660273198495854946511929008210253721057605556503/16842774380916493895208036128357547227719545396022448243242569834733036281486070547352262912830135266670044060938466667323194723392179637500000000000000000000000000000000000000000"
+    },
+    "python": "VERIFIED [ALGEBRA_ONLY] kind=distance domain=local ordering gap | crossing | Union3.1 | free | 0.040 claim=1.38731870 (13873187/10000000) sha256=8227debdfeb4... (0.063 ms)",
+    "javascript": {
+      "ok": true,
+      "kind": "distance",
+      "domain": "local ordering gap | crossing | Union3.1 | free | 0.040",
+      "model_sha256": "8227debdfeb48bfab5439229a3d14fa97a41976bdd2c04046db50df740f0480e",
+      "claim": [
+        "13873187",
+        "10000000"
+      ],
+      "claim_float": 1.3873187,
+      "margin": "801130158765448160041931532571658705591775018486051324122751678095060422003144657313057866539038496654023387055634972513603828384649842277151699784775062741699799",
+      "variance": "462625869045745837678215844617240442867336555811874020945388550776872407673080157305450143069208552860507170546394078083853924938662867814475168947170197825573667380139099491256369770560922773854368139267878974017278715417340109288715654705815016718826911070143576525756449930735961555666067622041000000000000000000000000000",
+      "elapsed_ms": 0.6511,
+      "negative_tests_rejected": 9,
+      "negative_tests_total": 9
+    },
+    "tamper": "Tamper suite: 8/8 adversarial mutations rejected.",
+    "tamper_detail": "PASS (rejected)    float_claim                      -> Invalid canonical integer string: 1.5\n  PASS (rejected)    underscore_int                   -> Invalid canonical integer string: '1_000'\n  PASS (rejected)    trailing_newline                 -> Invalid canonical integer string: '5\\n'\n  PASS (rejected)    negative_zero                    -> Invalid canonical integer string: '-0'\n  PASS (rejected)    inflated_claim                   -> Exact Cauchy-Schwarz distance bound margin^2 * den >= num * (w^T C w) failed\n  PASS (rejected)    negated_witness_entry            -> Dual cone violation (slack != 0 for free variable) at variable 0\n  PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans\n  PASS (rejected)    non_pd_covariance                -> Covariance matrix is not positive definite at pivot 0\nTamper suite: 8/8 adversarial mutations rejected."
+  }
+]

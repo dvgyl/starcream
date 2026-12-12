@@ -1,0 +1,87 @@
+{
+  "url": "https://irsa.ipac.caltech.edu/data/Planck/release_3/ancillary-data/cosmoparams/COM_CosmoParams_fullGrid_R3.01.zip",
+  "chains": [
+    {
+      "member": "base/plikHM_TTTEEE_lowl/base_plikHM_TTTEEE_lowl_1.txt",
+      "sha256": "a50c646e32f8e4e1da7e10c11b34820c5719b6d942bdd94eaead42458732dbc1",
+      "rows": 9313
+    },
+    {
+      "member": "base/plikHM_TTTEEE_lowl/base_plikHM_TTTEEE_lowl_2.txt",
+      "sha256": "610febbb0f363a6920c79581a90d0faeb64419b3d753d97134f6afbad27e2ef6",
+      "rows": 9047
+    },
+    {
+      "member": "base/plikHM_TTTEEE_lowl/base_plikHM_TTTEEE_lowl_3.txt",
+      "sha256": "99a44d9dedde0eaa59bd646ab2cef125ad734b205a187f8cebccfad519a88525",
+      "rows": 9242
+    },
+    {
+      "member": "base/plikHM_TTTEEE_lowl/base_plikHM_TTTEEE_lowl_4.txt",
+      "sha256": "1d366529cb22e7ce473b6d67124716da289258df922147357c833a74cf716734",
+      "rows": 9112
+    }
+  ],
+  "likelihoods": [
+    "1\tCMB\tlowl\tcommander_dx12_v3_2_29\t",
+    "1\tCMB\tplik\tplik_rd12_HM_v22b_TTTEEE\t"
+  ],
+  "fields": [
+    "theta_star",
+    "omega_b",
+    "omega_c",
+    "ln(1e10 As)-2 tau",
+    "ns"
+  ],
+  "mean": [
+    0.010412540371163471,
+    0.022513968954913036,
+    0.11851146551867782,
+    2.9313517851874957,
+    0.9707056752831253
+  ],
+  "cov": [
+    [
+      1.0292992174871598e-11,
+      2.1141775774216945e-10,
+      -2.0471779844180433e-09,
+      -4.3270807312923655e-09,
+      6.812017087677383e-09
+    ],
+    [
+      2.1141775774216945e-10,
+      2.6306729113324735e-08,
+      -1.6146596855462994e-07,
+      -2.9258676423256953e-07,
+      4.795946553079419e-07
+    ],
+    [
+      -2.0471779844180433e-09,
+      -1.6146596855462994e-07,
+      2.3707834980612086e-06,
+      5.758908361143246e-06,
+      -6.3590006607613e-06
+    ],
+    [
+      -4.3270807312923655e-09,
+      -2.9258676423256953e-07,
+      5.758908361143246e-06,
+      4.203401843236569e-05,
+      -1.7180447753832375e-05
+    ],
+    [
+      6.812017087677383e-09,
+      4.795946553079419e-07,
+      -6.3590006607613e-06,
+      -1.7180447753832375e-05,
+      2.654403256999849e-05
+    ]
+  ],
+  "max_chain_mean_offset_sigma": [
+    0.04415405757497073,
+    0.05907091684075971,
+    0.02177696076215234,
+    0.029242539625778073,
+    0.04256585679051162
+  ]
+}

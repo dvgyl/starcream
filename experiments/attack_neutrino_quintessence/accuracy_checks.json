@@ -1,0 +1,434 @@
+[
+  {
+    "family": "lambda",
+    "branch": "zero",
+    "k": 0,
+    "source": "profiles_lambda_zero.json",
+    "index": 0,
+    "baseline": 619.0518014927463,
+    "boosted": 619.0721898350666,
+    "change": 0.0203883423203024,
+    "fstar": 1.366867403590605e-09,
+    "interpolant_w_range": [
+      -1.0,
+      -1.0
+    ],
+    "tau": 0.05937605584294685
+  },
+  {
+    "family": "lambda",
+    "branch": "zero",
+    "k": 1,
+    "source": "profiles_lambda_zero.json",
+    "index": 1,
+    "baseline": 618.3142524974588,
+    "boosted": 618.3797089040469,
+    "change": 0.06545640658805496,
+    "fstar": 1.3686841127254331e-09,
+    "interpolant_w_range": [
+      -1.0,
+      -1.0
+    ],
+    "tau": 0.06153685506661874
+  },
+  {
+    "family": "lambda",
+    "branch": "zero",
+    "k": 2,
+    "source": "profiles_lambda_zero.json",
+    "index": 2,
+    "baseline": 617.1948199258247,
+    "boosted": 617.2638649519304,
+    "change": 0.06904502610564123,
+    "fstar": 1.37565132571994e-09,
+    "interpolant_w_range": [
+      -1.0,
+      -1.0
+    ],
+    "tau": 0.07024005770486808
+  },
+  {
+    "family": "lambda",
+    "branch": "NO",
+    "k": 0,
+    "source": "profiles_lambda_NO.json",
+    "index": 0,
+    "baseline": 623.3119876245128,
+    "boosted": 623.2783992480648,
+    "change": -0.03358837644793766,
+    "fstar": 1.3560718316007098e-09,
+    "interpolant_w_range": [
+      -1.0,
+      -1.0
+    ],
+    "tau": 0.06197488369340804
+  },
+  {
+    "family": "lambda",
+    "branch": "NO",
+    "k": 1,
+    "source": "profiles_lambda_NO.json",
+    "index": 1,
+    "baseline": 622.3730766318035,
+    "boosted": 622.3413163681367,
+    "change": -0.03176026366679707,
+    "fstar": 1.357289674129006e-09,
+    "interpolant_w_range": [
+      -1.0,
+      -1.0
+    ],
+    "tau": 0.06354373132016868
+  },
+  {
+    "family": "lambda",
+    "branch": "NO",
+    "k": 2,
+    "source": "profiles_lambda_NO.json",
+    "index": 2,
+    "baseline": 619.7172282172719,
+    "boosted": 619.678454667675,
+    "change": -0.038773549596839985,
+    "fstar": 1.367957840960343e-09,
+    "interpolant_w_range": [
+      -1.0,
+      -1.0
+    ],
+    "tau": 0.07712899547492436
+  },
+  {
+    "family": "lambda",
+    "branch": "IO",
+    "k": 0,
+    "source": "profiles_lambda_IO.json",
+    "index": 0,
+    "baseline": 627.7508061823636,
+    "boosted": 627.7042655928203,
+    "change": -0.04654058954326956,
+    "fstar": 1.3477929687602717e-09,
+    "interpolant_w_range": [
+      -1.0,
+      -1.0
+    ],
+    "tau": 0.06399483541419541
+  },
+  {
+    "family": "lambda",
+    "branch": "IO",
+    "k": 1,
+    "source": "profiles_lambda_IO.json",
+    "index": 1,
+    "baseline": 626.6747880278905,
+    "boosted": 626.628804270331,
+    "change": -0.04598375755949746,
+    "fstar": 1.3486494532951663e-09,
+    "interpolant_w_range": [
+      -1.0,
+      -1.0
+    ],
+    "tau": 0.06513064959727542
+  },
+  {
+    "family": "lambda",
+    "branch": "IO",
+    "k": 2,
+    "source": "profiles_lambda_IO.json",
+    "index": 2,
+    "baseline": 622.386683865858,
+    "boosted": 622.3466530015189,
+    "change": -0.0400308643390872,
+    "fstar": 1.3618327098645596e-09,
+    "interpolant_w_range": [
+      -1.0,
+      -1.0
+    ],
+    "tau": 0.08223635764898928
+  },
+  {
+    "family": "regular",
+    "branch": "zero",
+    "k": 0,
+    "source": "profiles_regular_zero.json",
+    "index": 0,
+    "baseline": 617.6462527289482,
+    "boosted": 617.5839371616104,
+    "change": -0.06231556733780508,
+    "fstar": 0.0005206842122178295,
+    "interpolant_w_range": [
+      -0.9999799999999949,
+      0.9999783221929772
+    ],
+    "tau": 0.05988661273120112
+  },
+  {
+    "family": "fine",
+    "branch": "zero",
+    "k": 1,
+    "source": "refine_fine_zero.json",
+    "index": 1,
+    "baseline": 616.8862068513071,
+    "boosted": 616.8163236623855,
+    "change": -0.06988318892160805,
+    "fstar": 0.0005282970832679748,
+    "interpolant_w_range": [
+      -0.9999999999999948,
+      0.999998336787182
+    ],
+    "tau": 0.06191566005075205
+  },
+  {
+    "family": "regular",
+    "branch": "zero",
+    "k": 2,
+    "source": "cross_depth_zero.json",
+    "index": 1,
+    "baseline": 615.5404185070065,
+    "boosted": 615.4809547264812,
+    "change": -0.05946378052533419,
+    "fstar": 0.0004701631218417747,
+    "interpolant_w_range": [
+      -0.9999799999999947,
+      0.9996556795408061
+    ],
+    "tau": 0.073
+  },
+  {
+    "family": "fine",
+    "branch": "NO",
+    "k": 0,
+    "source": "profiles_fine_NO.json",
+    "index": 0,
+    "baseline": 622.2127023141331,
+    "boosted": 622.0936106643323,
+    "change": -0.11909164980079368,
+    "fstar": 0.0006212694354605765,
+    "interpolant_w_range": [
+      -0.9999999999999961,
+      0.9999985349552437
+    ],
+    "tau": 0.062114090521243934
+  },
+  {
+    "family": "fine",
+    "branch": "NO",
+    "k": 1,
+    "source": "profiles_fine_NO.json",
+    "index": 1,
+    "baseline": 621.2578743462299,
+    "boosted": 621.1399985579302,
+    "change": -0.1178757882996706,
+    "fstar": 0.0006236527577171815,
+    "interpolant_w_range": [
+      -0.9999999999999961,
+      0.9999985359748026
+    ],
+    "tau": 0.06367470606913525
+  },
+  {
+    "family": "fine",
+    "branch": "NO",
+    "k": 2,
+    "source": "cross_depth_NO.json",
+    "index": 2,
+    "baseline": 618.3574474170621,
+    "boosted": 618.2456156485866,
+    "change": -0.11183176847544019,
+    "fstar": 0.0005436570479764707,
+    "interpolant_w_range": [
+      -0.9999999999999961,
+      0.9999983762143101
+    ],
+    "tau": 0.078
+  },
+  {
+    "family": "fine",
+    "branch": "IO",
+    "k": 0,
+    "source": "profiles_fine_IO.json",
+    "index": 0,
+    "baseline": 626.6651107267649,
+    "boosted": 626.5304107263603,
+    "change": -0.13470000040456398,
+    "fstar": 0.0006545613629400967,
+    "interpolant_w_range": [
+      -0.9999999999999968,
+      0.9999986013652613
+    ],
+    "tau": 0.06376086307184602
+  },
+  {
+    "family": "fine",
+    "branch": "IO",
+    "k": 1,
+    "source": "refine_fine_IO.json",
+    "index": 1,
+    "baseline": 625.5928215634149,
+    "boosted": 625.4605308056257,
+    "change": -0.13229075778917831,
+    "fstar": 0.0006514988118955874,
+    "interpolant_w_range": [
+      -0.9999999999999968,
+      0.9999985948844048
+    ],
+    "tau": 0.06508932682614527
+  },
+  {
+    "family": "fine",
+    "branch": "IO",
+    "k": 2,
+    "source": "refine_fine_IO.json",
+    "index": 2,
+    "baseline": 621.200170373963,
+    "boosted": 621.0851619435505,
+    "change": -0.11500843041255848,
+    "fstar": 0.0005640195896514918,
+    "interpolant_w_range": [
+      -0.9999999999999958,
+      0.9999984275389439
+    ],
+    "tau": 0.08290046536090538
+  },
+  {
+    "family": "CPL",
+    "branch": "zero",
+    "k": 0,
+    "source": "profiles_CPL_zero.json",
+    "index": 0,
+    "baseline": 613.1432504485686,
+    "boosted": 613.2249596767983,
+    "change": 0.08170922822978355,
+    "fstar": 4.321761342552461e-15,
+    "interpolant_w_range": [
+      -1.7647015010653437,
+      -0.577079392389571
+    ],
+    "tau": 0.05521784852935383
+  },
+  {
+    "family": "CPL",
+    "branch": "zero",
+    "k": 1,
+    "source": "profiles_CPL_zero.json",
+    "index": 1,
+    "baseline": 612.9962306595202,
+    "boosted": 613.0713794213776,
+    "change": 0.07514876185746289,
+    "fstar": 1.1226972380671689e-14,
+    "interpolant_w_range": [
+      -1.708112749190015,
+      -0.6014759826056824
+    ],
+    "tau": 0.05847571605934906
+  },
+  {
+    "family": "CPL",
+    "branch": "zero",
+    "k": 2,
+    "source": "profiles_CPL_zero.json",
+    "index": 2,
+    "baseline": 612.9503330685427,
+    "boosted": 613.0257889865461,
+    "change": 0.07545591800339935,
+    "fstar": 1.8828952185076648e-14,
+    "interpolant_w_range": [
+      -1.6775920058342109,
+      -0.6140211294500866
+    ],
+    "tau": 0.060992942408978235
+  },
+  {
+    "family": "CPL",
+    "branch": "NO",
+    "k": 0,
+    "source": "profiles_CPL_NO.json",
+    "index": 0,
+    "baseline": 613.5609763895358,
+    "boosted": 613.5598667457649,
+    "change": -0.0011096437708602025,
+    "fstar": 6.581470504067105e-17,
+    "interpolant_w_range": [
+      -2.0115386025704853,
+      -0.4793286964748671
+    ],
+    "tau": 0.05645567729678847
+  },
+  {
+    "family": "CPL",
+    "branch": "NO",
+    "k": 1,
+    "source": "profiles_CPL_NO.json",
+    "index": 1,
+    "baseline": 613.2475251181861,
+    "boosted": 613.2463864914257,
+    "change": -0.0011386267603938904,
+    "fstar": 1.4173629674416174e-16,
+    "interpolant_w_range": [
+      -1.9662902894059364,
+      -0.49746865069434276
+    ],
+    "tau": 0.059334769152087796
+  },
+  {
+    "family": "CPL",
+    "branch": "NO",
+    "k": 2,
+    "source": "profiles_CPL_NO.json",
+    "index": 2,
+    "baseline": 613.0305127823433,
+    "boosted": 613.02614720667,
+    "change": -0.0043655756733187445,
+    "fstar": 5.775237800788298e-16,
+    "interpolant_w_range": [
+      -1.8833387767512288,
+      -0.5309762230770183
+    ],
+    "tau": 0.06409647365775417
+  },
+  {
+    "family": "CPL",
+    "branch": "IO",
+    "k": 0,
+    "source": "profiles_CPL_IO.json",
+    "index": 0,
+    "baseline": 614.1849244923661,
+    "boosted": 614.173984823149,
+    "change": -0.010939669217123082,
+    "fstar": 1.6154784952044343e-18,
+    "interpolant_w_range": [
+      -2.2303536554484893,
+      -0.39184714557001343
+    ],
+    "tau": 0.05733149949541371
+  },
+  {
+    "family": "CPL",
+    "branch": "IO",
+    "k": 1,
+    "source": "profiles_CPL_IO.json",
+    "index": 1,
+    "baseline": 613.7374760528189,
+    "boosted": 613.7272600454733,
+    "change": -0.010216007345661637,
+    "fstar": 3.0674463082508148e-18,
+    "interpolant_w_range": [
+      -2.1925423829771686,
+      -0.40694861852385644
+    ],
+    "tau": 0.06000575190107516
+  },
+  {
+    "family": "CPL",
+    "branch": "IO",
+    "k": 2,
+    "source": "profiles_CPL_IO.json",
+    "index": 2,
+    "baseline": 613.266067296252,
+    "boosted": 613.2468311665923,
+    "change": -0.019236129659702783,
+    "fstar": 1.844854431010723e-17,
+    "interpolant_w_range": [
+      -2.0866160746945672,
+      -0.44962111153621753
+    ],
+    "tau": 0.0666199801184896
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "model": "pulse",
+  "mode": "low",
+  "amplitude": "standard",
+  "As": 2.127124029945481e-09,
+  "low": [
+    68414.70572906536,
+    10.000114972357817
+  ],
+  "output_header": "# 1:l     2:TT                     3:EE                     4:TE                     5:BB                     6:phiphi                 7:TPhi                   8:Ephi               "
+}

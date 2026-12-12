@@ -1,0 +1,29 @@
+{
+  "Pshape": {
+    "n": 1590,
+    "sn_only": 1103.7141577639595,
+    "joint": 1110.2170027914622,
+    "joint_sn": 1109.5564652679104,
+    "joint_bao": 0.6605375235517702,
+    "shape_cost": 6.502845027502644,
+    "identifiable_ruler": false
+  },
+  "DES": {
+    "n": 1820,
+    "sn_only": 1409.267129909093,
+    "joint": 1412.3841824707922,
+    "joint_sn": 1411.8803982469844,
+    "joint_bao": 0.5037842238078457,
+    "shape_cost": 3.117052561699211,
+    "identifiable_ruler": false
+  },
+  "Union": {
+    "n": 22,
+    "sn_only": 6.697381096012607e-24,
+    "joint": 1.6870283485611118e-22,
+    "joint_sn": 1.604057760227599e-22,
+    "joint_bao": 8.297058833351282e-24,
+    "shape_cost": 1.6200545376009857e-22,
+    "identifiable_ruler": false
+  }
+}

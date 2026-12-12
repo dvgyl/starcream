@@ -1,0 +1,240 @@
+{
+  "input_directory": "/Users/devg/Documents/Starcream/datasets/cosmology",
+  "input_sha256": {
+    "mean.txt": "9ac154ab583ce759c0f7eef3c978c7c70a6ead2d18774caceadf1a350a640585",
+    "cov.txt": "252a143274c8a07c78694c119617d36594f6d7965d00319ca611c6ffb886e509",
+    "plik.npz": "86dea2d35eaf39a39e807cd63ec853a6f59d58b5e2ac2645e08b94ca8d487b49",
+    "lens_response.npz": "6900f6fa26a1413e5145b11d6becc49eab43d7357b10fa33e289715a2e3fed01",
+    "pantheon_plus.dat": "1cb0fc379ef066afdc2ffd1857681cc478024570d8a3eba284fb645775198cf8",
+    "pantheon_plus_cov.txt": "abf806d966485e64afdb359c87bffc0ecc00d05eff0a31ced66f247385df0fdc",
+    "des_dovekie_hd.csv": "2f57019d783eaa976df80a41b0054171a2d994ee9808d715ce850c2df5720aaf",
+    "des_dovekie_cov.npz": "ffd3124b32148b1372bd95fda9299269f0352a9f8eee02d416c610e38495463b",
+    "des_dovekie_lik.py": "78526c0e6013619e3586a5509be504f0bc5f0461d1e55a3d5bec0154353645ff",
+    "union3p1.fits": "bfebb15f64f2c39eb33fca91a6b370cfaebbe8946fcdd58c8d1019ea302482b9",
+    "union3.fits": "ef98b7dde1025ee7134f3242aaea3f1f0ed3f2b29a718458c550a8e4e24d0349"
+  },
+  "reusable_source_sha256": {
+    "experiments/attack_neutrino_quintessence/sky.py": "b58c3fc9bca3eaa32940bc95ba335f511d5a10592cb25ec41435fe012cf2e2b0",
+    "experiments/attack_neutrino_quintessence/models.py": "f4e81315f823fec397e5fcf0dbd2531a2e9653c9c0337d8b6a5b0d8040a4b5ab",
+    "experiments/attack_neutrino_quintessence/profiles.py": "98b50283e12386fcd82e40357315a92db0098ffd701802f534d37f51a33f62ab",
+    "experiments/attack_neutrino_quintessence/admit_peak.py": "169b462d8ff8196c100deb9e39240406748ad5fe1dfa5debcef724738affbe68",
+    "experiments/attack_neutrino_quintessence/admit_response.py": "dea3c6b5db31b6ca58acb9a76b15749d1331d40cf2f24ee3f408862fa2864386",
+    "experiments/cosmology_breakthrough/calibrate.py": "9d4afdf1e8ff9d121cc2ff6ce5a2444d61b8c84ad8958c45a5034bbb00634f1f",
+    "experiments/cosmology_breakthrough/spectra_profile.py": "654e5b06bf7fa089cc20ba21ed77a1aa8611586b3a8642223e66f5c2b0be0dc5",
+    "experiments/cosmology_breakthrough/physical_floors.py": "ca3d21b37f85f32d6e478470cedf11e6cdff15250e2c8fb4654752928a9efb8c",
+    "experiments/cosmology_breakthrough/lens_validation.json": "d0123ab00db3be7ad4ebd21c354e592d9c1fb1a5ab78ca139d14aa1a45f92185",
+    "experiments/cosmology_breakthrough/plik_sources.json": "39d678a190be8e8bf7e1ce60ff30001d42d30cc2da73eecc8c6e417807d96d01",
+    "experiments/cosmology_breakthrough/lens_sources.json": "8020b1ad2ef697165e8e353ed22730107744f253557f814e1c3f68e43ab955b0",
+    "starcream/js/verify.mjs": "9b5397c1d92d7091f4877f1dbcb9a32ed198bc91873620e80f84d42af7b28ce3",
+    "starcream/verifier.py": "17e335baaefb3d0479cc838c0db049fc50d39d57522939b36a378c6cfc445fbc"
+  },
+  "environment": {
+    "python": "3.12.13 (main, Aug  7 2026, 02:15:23) [Clang 22.1.3 ]",
+    "executable": "/Users/devg/.venvs/astro/bin/python3",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "packages": {
+      "starcream": "0.1.0",
+      "camb": "2.0.5",
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "astropy": "8.0.2",
+      "matplotlib": "3.11.2",
+      "act-dr6-lenslike": "1.2.1"
+    },
+    "camb_path": "/Users/devg/.t3/userdata/providers/antigravity/7be9b928ae8cba283f02640839db79b9ad29c4740201527659e873129d9e1991/antigravity-acp/brain/e64b29d4-e89a-477f-b5c2-feaf89489d6b/scratch/astra_v14/deps/camb/__init__.py",
+    "OMP_NUM_THREADS": 2,
+    "OPENBLAS_NUM_THREADS": 2
+  },
+  "camb_dark_energy_classes": [
+    "DarkEnergyFluid",
+    "DarkEnergyPPF",
+    "AxionEffectiveFluid",
+    "Quintessence",
+    "EarlyQuintessence"
+  ],
+  "camb_recombination_interfaces": [
+    "Recfast",
+    "HyRec",
+    "CosmoRec"
+  ],
+  "recombination_used": "Recfast",
+  "theory": {
+    "flat": true,
+    "curvature": 0,
+    "nonlinear": "Mead 2016",
+    "lmax": 4000,
+    "lens_output_margin": 1250,
+    "lens_potential_accuracy": 4,
+    "baseline_neff": 3.044,
+    "baseline_mnu_eV": 0.06,
+    "tau_prior": [
+      0.054,
+      0.007
+    ],
+    "calibration_prior": [
+      1,
+      0.0025
+    ],
+    "scalar_index": 3,
+    "initial_angle": 2.8,
+    "zc": [
+      3000,
+      4000,
+      5000
+    ],
+    "single_massive_species": true
+  },
+  "physical_coordinate_bounds": {
+    "ombh2": [
+      0.019,
+      0.027
+    ],
+    "omch2": [
+      0.09,
+      0.16
+    ],
+    "H0": [
+      54.0,
+      82.0
+    ],
+    "log_amp": [
+      2.78,
+      3.09
+    ],
+    "ns": [
+      0.86,
+      1.1
+    ],
+    "tau": [
+      0.018,
+      0.12
+    ],
+    "cal": [
+      0.98,
+      1.02
+    ],
+    "delta_neff": [
+      0.0,
+      1.8
+    ],
+    "delta_YHe": [
+      -0.1,
+      0.1
+    ],
+    "fde": [
+      0.0,
+      0.23
+    ],
+    "w0_plus1": [
+      -0.8,
+      0.8
+    ],
+    "w_early_plus1": [
+      -2.0,
+      0.75
+    ],
+    "mnu": [
+      0.06,
+      0.55
+    ],
+    "recfast_fudge": [
+      0.6,
+      1.65
+    ]
+  },
+  "data_definition": {
+    "pantheon_total": 1701,
+    "pantheon_calibrated_rows": 1657,
+    "calibrator_rows": 77,
+    "pantheon_shape_rows": 1590,
+    "DES_rows": 1820,
+    "Union3p1_nodes": 22,
+    "BAO_distances": 13,
+    "primary_high_bins": 613,
+    "primary_low_TT_bins": 2,
+    "lensing_bins": 19,
+    "local_rate_sensitivity": [
+      73.04,
+      1.04
+    ],
+    "DES_Union_absolute_zero_point": "unidentified"
+  },
+  "reproduce": [
+    "./run.sh verify",
+    "./run.sh point main-194",
+    "./run.sh ladder",
+    "./run.sh sky",
+    "./run.sh report"
+  ],
+  "output_sha256": {
+    "K0p5_certificate.json": "a670567419c429ca862da971f038219a06a5b3aa595ec40123c794818059783b",
+    "K0p5_model.json": "e68343a44f8a9f1de97f69cde4092ab10f4dd7d8b89c8cfbcd5dc2e448d13b99",
+    "K2p0_certificate.json": "abd9575faaec3c3d9774daf021639497754e497fb095c8886cd5596496a4fc0a",
+    "K2p0_model.json": "52ae85da165061089d16d291db22324cabce2c3f30a328da56aff164ad4c712c",
+    "METHODS.md": "a3942151fe8f3f9cdc9e98db4665883da2dea95c8bb97f1a4cffaea76648f035",
+    "REPORT.md": "0c1d84a1888231c7074061812ea5c2318f8205cddd5ca68e1edfcc64b43ec998",
+    "accuracy.py": "83ac3f807188ce3d4a04c64e3ec135e247a8d093df5ae1843e723619485ed22b",
+    "accuracy_checks.json": "e73256f271e4a30ce2af4b3461e945879489517d3fbf46637817c469d21bc911",
+    "admit.py": "932341082673181a10ec7ac221824cbd796de341da15916667ffab6ebbb3d4d9",
+    "audit.py": "d084a59a46cfb62b114bb8a753410e54826cdc505d376eda00d3205ec0b030c3",
+    "check_proofs.py": "54e8588ebce4fdc09edb404860d6e152e660a9ad1b49596ce5fc9a9aef6b3fdd",
+    "components.csv": "c724ebffa6d740b1c3d75998d219ebb8d1b6ec32aa54c8b03106571aec946570",
+    "constant_history.json": "49b518cc7ef40910582e37d3d04bcb277d877d0908e69c69cf20a5cc8ea18270",
+    "constant_history.py": "e756c6f5141c211726caf7cca53885de1361517140817ed49f7769b0a7fb77e1",
+    "cross_accuracy.json": "5de6013574021a27f4431ae10bd014269f0adc0a71b0074316b29833e1a568e6",
+    "cross_accuracy.py": "e77fdbc2993fbce2aaaabbe13b68a1c030008af169c2614023d536164f82e706",
+    "dense_ladder.py": "46cd9c5159e09bb0c38467ee982ceb0cc25dbae6033e9ef1ba87ff149a6e9db9",
+    "distance_ladder.png": "35bb9803fab6ce6bd464dc84d3754bc91f8f5b15f262fc6738d500269f6777cc",
+    "dual_weights.json": "1b0f7029318c8743d7e4b5b72b835955dc8a4cac3d9cf79f5856419f078ee885",
+    "endpoint.py": "350bacc4ccb4b7a9896ef7c5a6dba33056866343a416aeb5b9e3dc979213c9b7",
+    "endpoint_bounds.json": "0d39f658854c93125a45a4df7fcaac3d29d00be70d18f08aa6cfbc01de11c5d1",
+    "figures.py": "7c967d9b8cfd11b24a7051c78d363a8eac56d75796aee93c67c4f146ed4a1bf5",
+    "fixed_certificate.json": "754a4edfdb7238dc647810e6877be489ea38cdf0b86c764e0a8eed98deae089e",
+    "fixed_model.json": "58cb756e87007ebb15d947cfa65899da4e60f3e8bc3ef5059f14161c66e28af5",
+    "fixed_steps.json": "f1b4c1ce7c5adcd1c82438afa28edec493274d217e778fac9c01761311a79441",
+    "fixed_steps.py": "6f53ea574b98ab435f378b9aa398d13743e246eee0c64662ad418bb925d3a537",
+    "free_certificate.json": "16fa936c985bb1b19d6a764e6950055e2ad39f8247ee72aa7326da4b493c075c",
+    "free_model.json": "f22133f97ca9b562e2edfebefb3a89c5c545bab5b85ec3ea4391e410ba744b76",
+    "frontier_z.py": "5c41bf8cfac5fc1e4f53be26ed53e6b97bc25aec4bedd824c501955b889feb7a",
+    "ladder_checks.json": "d8231cd5e5469b5b766e61b5d8f6f121c31d39a689c00e0eaf0216494b3e0922",
+    "ladder_checks.py": "70ce4247d6fcf0a066438e52655896c70bc9416970ec60b02a9b54555605f2c6",
+    "likelihood.py": "b0329b1a695b29c095f0f569ffbbabd2e35587edad8a098b8fbae706281283cf",
+    "make_weights.py": "02acaa9d5ae72823412ffd6a6ff228480cdc845fe6e6cfbf7bb1d209ca1f529d",
+    "manifest.py": "554258f6c886234c80a2ddf1bbe94777d32095b1fa25c92014424c4784a2268a",
+    "order_fit.py": "8187a007abcfba7420f8b8221edf033f1ecbae26db9e3eb58da6752780c00d85",
+    "order_fits.json": "900abef73ae2482f8417dcdedfe558dbe189d5896ac9b9ad50d24d224531b075",
+    "polish.py": "8f0bbb24d57010b84329de7b51c377bd12626a4487586fda2e81207ad83bf8b5",
+    "polish_fits.json": "ccb1eda4b71f56e50965fbada8faf38614f891d1f7759efbed4dba83148cb499",
+    "primal.py": "ae42271b1f749ace33193d1b0b21b3e125223bb9562b589f7f07f143c8f093ee",
+    "primal_bounds.json": "6f070dcd9ba9b4dda98cf14500e23ba4f5f93856a78eb2c0f2ebc7552ccfe0fd",
+    "relative_ladders.json": "db7be7899e038cf553f968d46553eca4b42d66503b9a2d0c1050a8ec4d6c7cc7",
+    "relative_ladders.py": "6b767054b317fb27d63925bbe47fa97746a30580dfd04559a622303dc9ffa7fa",
+    "replay_check.json": "71d8687fbc9eefbcc2d4ff9b38cfefdd20636ca453e113dc07f09bb59baa1959",
+    "replay_point.py": "9d6118f0351934c0a9d02eb4645c8fea3ad3af7e5c799599a7f130d2631c0b1e",
+    "report.py": "96d335d012aaa8ee10c8a824a76e3594e85b2f75bcbd7c1d1bca9a7be4a44257",
+    "results.py": "a2c2006f76a27ad98b1dc171457071b68ff3408d3ebf91119efb7e95c9c5281a",
+    "run.sh": "1b65bd16cabda0d9ae4e1174e4c0b9dcf6e0794a46bd64233c42ee9bbf390bb0",
+    "screen_fits.json": "cea85f80aeea0b150105f723fbf2d5888954626a9f747aea0a36add20c7760ad",
+    "sky_audit.py": "96866013fb0cbe1532acb7cd906524bc01393f253b3522ceff1247c49908d102",
+    "sky_bank.npz": "2e883edd509d7213d25b3e77d566e8e24bb76734871b56deb011bc9a9c34b68b",
+    "sky_frontier.png": "9bfb35d5112d88238d1db3ac189dcd68de5264a3a196e386212580104a9da2c0",
+    "sky_points.json": "70b522c9476d9e8e2ef4c8b717891ca1e4b1aab2c00e5b416be2b70d9c8847e0",
+    "sky_response.npz": "9d87d8c0aa99eb287d166bea8a5cdb281bea42a8227bcf9212d76876f4ac8639",
+    "sky_screen.py": "add1c413173dfc02c1a68fc1257226352ce419985b2bb1384635f6bab3cd2dff",
+    "slope_bounds.json": "46085ffdc579aea478036a7ef33564e9c1e8348bc281cc33286385b8559b3e89",
+    "slope_relaxation.json": "d67d204f9a06e4d68eb06e8c1d68d03cb963b3bd5a70ebea2adf3cd4b6606290",
+    "slope_weights.json": "bb0829d59c685c6bcf19793f91de60450eb7d46310ef4848e37b95869ef12f7e",
+    "slope_witness.py": "b4df6ce7a4715c2bd0fdb7d610da43d0bd4995f50e86b2d0b1e282c6d0091073",
+    "smooth_fits.json": "c8faf2a2f1a54c2149a333594d37a75673c127f421fdc4455584db333d458874",
+    "smooth_ladder.py": "29d95298419242b136940e824f5d470a2573b04573ae7da29b9440d1d01cc8bb",
+    "smooth_upper.py": "ed4c0aadae994a22d8bcf3d2e9c6dc13651756e0823839006e5e16e8ba476f9a",
+    "smooth_upper_bounds.json": "d56491b90e240945d4d8a25c75ef3d1c51ee3d41a906608ee2db9a9dae4d7d93",
+    "smoothness_bounds.png": "3cb5027db136a357f93b4a10e964bbd9297a6f64d444cac8f0556d3c39970960",
+    "sn_certificate.json": "3c1c8d17f6cf301271947f55f6cd2d91fd103a1d47249b0153fe9668b3a32235",
+    "sn_model.json": "5dd3797a69a25cc2b68ecbdf63f7e437c7c24da4b00f5730058c9b58096d41da",
+    "steps.json": "cf6f94dcf0dfddedae1827c3c4bf764c64c08c0d0dbdcbb05d308bdd1e222cd2",
+    "summary.json": "63e4d0ac5baa4d520e752056778073b1e3cd79fc8bdef0f8799af72968fbafdd",
+    "transition_points.json": "40052b1a3eaba0a449ea084836f508f693598f913e8add50c3b24e9e611fbaa0",
+    "verification.json": "7fb3a28eaa9169786f6814dadf85284336137adb5da0a0ff0d29f11491024478"
+  }
+}

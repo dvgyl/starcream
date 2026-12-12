@@ -1,0 +1,310 @@
+[
+  {
+    "case": "released_crust208",
+    "model_sha256": "cca7edd88ce6bbca8a0aa071b9083f6adceed7b44a1aa034df8740903503fee5",
+    "stable_mass": [
+      2.0818783232,
+      2.0818783233
+    ],
+    "Lambda14": [
+      577.690486,
+      577.702948
+    ],
+    "R14_km": [
+      12.4773021,
+      12.4773023
+    ],
+    "pc_heavy": [
+      270.0,
+      270.0
+    ],
+    "total_steps": 7455,
+    "byte_identical_replay": true
+  },
+  {
+    "case": "drischler_high201",
+    "model_sha256": "430d5a084de55f4d2ad335a025301fefe189622e5f10c04aebdbee2d400805e3",
+    "stable_mass": [
+      2.0101228098,
+      2.0101228099
+    ],
+    "Lambda14": [
+      559.885456,
+      559.909512
+    ],
+    "R14_km": [
+      12.8560451,
+      12.8560452
+    ],
+    "pc_heavy": [
+      286.0,
+      286.0
+    ],
+    "total_steps": 5168,
+    "byte_identical_replay": true
+  },
+  {
+    "case": "eft_mass208",
+    "model_sha256": "19a6ca5514a1f95243fa4e8858fffa18e7a6e8c4de3102276cd87722d04e3728",
+    "stable_mass": [
+      2.0802738353,
+      2.0802738354
+    ],
+    "Lambda14": [
+      578.261401,
+      578.2922
+    ],
+    "R14_km": [
+      12.5128101,
+      12.5128103
+    ],
+    "pc_heavy": [
+      266.0,
+      266.0
+    ],
+    "total_steps": 8524,
+    "byte_identical_replay": true
+  },
+  {
+    "case": "eft_mass201",
+    "model_sha256": "ba32b2cec6e16cc9b7a3cda091f254a46ab30f4230e630f1c39fbfb60d64655f",
+    "stable_mass": [
+      2.0100980302,
+      2.0100980303
+    ],
+    "Lambda14": [
+      521.340273,
+      521.370735
+    ],
+    "R14_km": [
+      12.6450622,
+      12.6450624
+    ],
+    "pc_heavy": [
+      285.0,
+      285.0
+    ],
+    "total_steps": 9369,
+    "byte_identical_replay": true
+  },
+  {
+    "case": "stiff_knot",
+    "model_sha256": "03e932ecf8adfeb92c60bee72e3358061278786c009fddd26008422a5c0dbae5",
+    "stable_mass": [
+      2.0050265905,
+      2.0050265906
+    ],
+    "Lambda14": [
+      579.300276,
+      579.326009
+    ],
+    "R14_km": [
+      12.9487393,
+      12.9487395
+    ],
+    "pc_heavy": [
+      275.0,
+      275.0
+    ],
+    "total_steps": 4630,
+    "byte_identical_replay": true
+  },
+  {
+    "case": "hebeler_mass208",
+    "model_sha256": "04811a6794baefd732bff7d725b22e3a1e950d2d01c3d506b9a403b09824f389",
+    "stable_mass": [
+      2.0801821141,
+      2.0801821142
+    ],
+    "Lambda14": [
+      579.868856,
+      579.88479
+    ],
+    "R14_km": [
+      12.5445859,
+      12.544586
+    ],
+    "pc_heavy": [
+      265.0,
+      265.0
+    ],
+    "total_steps": 4584,
+    "byte_identical_replay": true
+  },
+  {
+    "case": "crust_witness",
+    "model_sha256": "fede87fad430c01956ed12ced92751c7d9a91dbd60217ac8748dde01288b5e95",
+    "stable_mass": [
+      2.0813084303,
+      2.0813084304
+    ],
+    "Lambda14": [
+      578.8707,
+      578.871955
+    ],
+    "R14_km": [
+      12.4639992,
+      12.4639993
+    ],
+    "pc_heavy": [
+      270.0,
+      270.0
+    ],
+    "total_steps": 4687,
+    "byte_identical_replay": true
+  },
+  {
+    "case": "poly_soft201",
+    "model_sha256": "d7875f3b2b97c0ff268c3c3e6688e359e4b662441f13ee03df79d162fa417f63",
+    "stable_mass": [
+      2.0101058337,
+      2.0101058338
+    ],
+    "Lambda14": [
+      483.173318,
+      483.200722
+    ],
+    "R14_km": [
+      12.2099868,
+      12.209987
+    ],
+    "pc_heavy": [
+      289.0,
+      289.0
+    ],
+    "total_steps": 4776,
+    "byte_identical_replay": true
+  },
+  {
+    "case": "poly_band208",
+    "model_sha256": "740bf2cf55c7f1e4d8d04e4920c0261c7fb809ed1619701f7d31cbf7588dc431",
+    "stable_mass": [
+      2.0802590765,
+      2.0802590766
+    ],
+    "Lambda14": [
+      579.921485,
+      579.950114
+    ],
+    "R14_km": [
+      12.5454393,
+      12.5454394
+    ],
+    "pc_heavy": [
+      269.0,
+      269.0
+    ],
+    "total_steps": 4658,
+    "byte_identical_replay": true
+  },
+  {
+    "case": "poly_soft208",
+    "model_sha256": "ac7b3c595e2688fd6a0d26c88ef82358b1dc707db3a65c95c4eb1d7f8faf8cbd",
+    "stable_mass": [
+      2.0800930177,
+      2.0800930178
+    ],
+    "Lambda14": [
+      579.662873,
+      579.694649
+    ],
+    "R14_km": [
+      12.544609,
+      12.5446091
+    ],
+    "pc_heavy": [
+      270.0,
+      270.0
+    ],
+    "total_steps": 4694,
+    "byte_identical_replay": true
+  },
+  {
+    "case": "poly_mid201",
+    "model_sha256": "4bc63ade8b5668c4bc0a0f0c0bc6835f0e27fc61dff48ea70febb84f690d0e02",
+    "stable_mass": [
+      2.0100103163,
+      2.0100103164
+    ],
+    "Lambda14": [
+      506.729704,
+      506.769732
+    ],
+    "R14_km": [
+      12.4110932,
+      12.4110933
+    ],
+    "pc_heavy": [
+      288.5,
+      288.5
+    ],
+    "total_steps": 4835,
+    "byte_identical_replay": true
+  },
+  {
+    "case": "poly_stiff_edge",
+    "model_sha256": "2640dc25c01e70ea9aad8e40d22a910425a300b45c4044a4cfb7ebfe9d729ecd",
+    "stable_mass": [
+      1.996636695,
+      1.9966366951
+    ],
+    "Lambda14": [
+      575.968432,
+      576.015186
+    ],
+    "R14_km": [
+      12.9442879,
+      12.9442881
+    ],
+    "pc_heavy": [
+      275.0,
+      275.0
+    ],
+    "total_steps": 4683,
+    "byte_identical_replay": true
+  },
+  {
+    "case": "subcap208",
+    "model_sha256": "0a795898c8b419aad4a35ba2f04d186ed1e7ae0438a497529ca4fc29bd009338",
+    "stable_mass": [
+      2.0800967023,
+      2.0800967024
+    ],
+    "Lambda14": [
+      579.874336,
+      579.890341
+    ],
+    "R14_km": [
+      12.5191862,
+      12.5191863
+    ],
+    "pc_heavy": [
+      268.0,
+      268.0
+    ],
+    "total_steps": 4602,
+    "byte_identical_replay": true
+  },
+  {
+    "case": "subcap201",
+    "model_sha256": "1f5af6cb9eae626011a3b7f11596756670e43e10038e9d237c64131a8d7e5c3d",
+    "stable_mass": [
+      2.0151588156,
+      2.0151588157
+    ],
+    "Lambda14": [
+      579.727713,
+      579.751406
+    ],
+    "R14_km": [
+      12.5409535,
+      12.5409536
+    ],
+    "pc_heavy": [
+      249.0,
+      249.0
+    ],
+    "total_steps": 4666,
+    "byte_identical_replay": true
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "url": "https://github.com/CobayaSampler/planck_native_data/releases/download/v1/CamSpec_NPIPE.zip",
+  "release_bytes": 85421478,
+  "transferred": 18056965,
+  "range_sha256": [
+    {
+      "start": 85267649,
+      "end": 85267816,
+      "sha256": "f4fd0250a809c5170ef59f09437720f3c225be8c6133b2726b489c6322b5c7c5"
+    },
+    {
+      "start": 85267817,
+      "end": 85324613,
+      "sha256": "18bffb41fb212369c88bd0caf21ffe421333b79810de2d46e368cd8ab071e16c"
+    },
+    {
+      "start": 194471,
+      "end": 18194470,
+      "sha256": "9c46ec42c1b00334718679242d23a8498879da5547c059678d66b49011f42fd7"
+    }
+  ],
+  "channel": "143x143 TT",
+  "multipoles": [
+    30,
+    979
+  ],
+  "bins": 38,
+  "width": 25,
+  "available_covariance_rows": 2338,
+  "covariance_order": 11286,
+  "product_sha256": "2342dcd0604f36c5b9a0c1c09d2e63d6e9a4b624e6f03f2f03b648c8070b500d"
+}

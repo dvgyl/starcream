@@ -1,0 +1,478 @@
+[
+  {
+    "lens": "COSJ095920+015851",
+    "band": "F150W",
+    "trials": [
+      {
+        "equal_ratio_enforced": false,
+        "aperture_native": [
+          54.72056467925978,
+          157.10887711923863
+        ],
+        "ratio": 0.3482970897801613,
+        "sky": 0.0032176228966073308,
+        "max_full_sigma": 3.760418795412994,
+        "max_inner_sigma": 3.526227652069307,
+        "full_above_six": 0,
+        "inner_above_six": 0,
+        "worst_bank_fraction": 0.38072413952913664
+      },
+      {
+        "equal_ratio_enforced": true,
+        "aperture_native": [
+          42.25449910447803,
+          169.01799585859698
+        ],
+        "ratio": 0.25000000082730117,
+        "sky": 0.0029980115916116426,
+        "max_full_sigma": 3.7724147087391837,
+        "max_inner_sigma": 3.7724147087391837,
+        "full_above_six": 0,
+        "inner_above_six": 0,
+        "worst_bank_fraction": 0.8738995424216645
+      }
+    ]
+  },
+  {
+    "lens": "COSJ095920+015851",
+    "band": "F277W",
+    "trials": [
+      {
+        "equal_ratio_enforced": false,
+        "aperture_native": [
+          33.7923236239254,
+          140.74977858624646
+        ],
+        "ratio": 0.24008793451293894,
+        "sky": 0.005849604748048053,
+        "max_full_sigma": 4.704516579070987,
+        "max_inner_sigma": 4.704516579070987,
+        "full_above_six": 0,
+        "inner_above_six": 0,
+        "worst_bank_fraction": 0.6767112103253646
+      },
+      {
+        "equal_ratio_enforced": true,
+        "aperture_native": [
+          35.17443626155024,
+          140.69774423152376
+        ],
+        "ratio": 0.25000000144756623,
+        "sky": 0.005935397226530537,
+        "max_full_sigma": 4.706539193663925,
+        "max_inner_sigma": 4.706539193663925,
+        "full_above_six": 0,
+        "inner_above_six": 0,
+        "worst_bank_fraction": 0.6038425420811128
+      }
+    ]
+  },
+  {
+    "lens": "COSJ095921+020638",
+    "band": "F150W",
+    "trials": [
+      {
+        "equal_ratio_enforced": false,
+        "aperture_native": [
+          61.39430645508089,
+          43.61058746529261
+        ],
+        "ratio": 1.4077844400500545,
+        "sky": 0.003922755240891138,
+        "max_full_sigma": 25.130922889837812,
+        "max_inner_sigma": 25.130922889837812,
+        "full_above_six": 17,
+        "inner_above_six": 17,
+        "worst_bank_fraction": 0.7540539755885497
+      },
+      {
+        "equal_ratio_enforced": true,
+        "aperture_native": [
+          54.06240097583082,
+          54.06240096889157
+        ],
+        "ratio": 1.0000000001283562,
+        "sky": 0.003827253136625726,
+        "max_full_sigma": 25.13171060987771,
+        "max_inner_sigma": 25.13171060987771,
+        "full_above_six": 17,
+        "inner_above_six": 17,
+        "worst_bank_fraction": 0.7541897027192441
+      }
+    ]
+  },
+  {
+    "lens": "COSJ095921+020638",
+    "band": "F277W",
+    "trials": [
+      {
+        "equal_ratio_enforced": false,
+        "aperture_native": [
+          21.42175639421653,
+          16.191610530619737
+        ],
+        "ratio": 1.3230157897947294,
+        "sky": 0.0057449685711386395,
+        "max_full_sigma": 37.34503061854287,
+        "max_inner_sigma": 37.34503061854287,
+        "full_above_six": 24,
+        "inner_above_six": 24,
+        "worst_bank_fraction": 0.758425064772944
+      },
+      {
+        "equal_ratio_enforced": true,
+        "aperture_native": [
+          19.01147859018646,
+          19.011478604912632
+        ],
+        "ratio": 0.9999999992254063,
+        "sky": 0.005847902289134176,
+        "max_full_sigma": 37.34920124867831,
+        "max_inner_sigma": 37.34920124867831,
+        "full_above_six": 24,
+        "inner_above_six": 24,
+        "worst_bank_fraction": 0.7587842431285903
+      }
+    ]
+  },
+  {
+    "lens": "COSJ095953+023319",
+    "band": "F150W",
+    "trials": [
+      {
+        "equal_ratio_enforced": false,
+        "aperture_native": [
+          62.42292482876336,
+          124.5092522584537
+        ],
+        "ratio": 0.5013516963316682,
+        "sky": 0.005821367503690938,
+        "max_full_sigma": 5.370315794319589,
+        "max_inner_sigma": 5.054361146308604,
+        "full_above_six": 0,
+        "inner_above_six": 0,
+        "worst_bank_fraction": 0.6932195683649678
+      },
+      {
+        "equal_ratio_enforced": true,
+        "aperture_native": [
+          85.17652911258214,
+          85.17652911880971
+        ],
+        "ratio": 0.9999999999268864,
+        "sky": 0.005400366906962942,
+        "max_full_sigma": 8.003408713592846,
+        "max_inner_sigma": 8.003408713592846,
+        "full_above_six": 6,
+        "inner_above_six": 4,
+        "worst_bank_fraction": 2.1468727192268373
+      }
+    ]
+  },
+  {
+    "lens": "COSJ095953+023319",
+    "band": "F277W",
+    "trials": [
+      {
+        "equal_ratio_enforced": false,
+        "aperture_native": [
+          39.85235928908481,
+          47.9276314193457
+        ],
+        "ratio": 0.8315111368720517,
+        "sky": 0.014575743104215338,
+        "max_full_sigma": 10.497212859045948,
+        "max_inner_sigma": 10.497212859045948,
+        "full_above_six": 2,
+        "inner_above_six": 2,
+        "worst_bank_fraction": 0.5787081750042719
+      },
+      {
+        "equal_ratio_enforced": true,
+        "aperture_native": [
+          44.62028638926387,
+          44.62028637999567
+        ],
+        "ratio": 1.0000000002077127,
+        "sky": 0.014488248337230687,
+        "max_full_sigma": 10.448731172016869,
+        "max_inner_sigma": 10.448731172016869,
+        "full_above_six": 2,
+        "inner_above_six": 2,
+        "worst_bank_fraction": 0.814562976860785
+      }
+    ]
+  },
+  {
+    "lens": "COSJ100018+022138",
+    "band": "F150W",
+    "trials": [
+      {
+        "equal_ratio_enforced": false,
+        "aperture_native": [
+          37.96198357012371,
+          34.797972876307796
+        ],
+        "ratio": 1.090925143974985,
+        "sky": -0.001233267286648457,
+        "max_full_sigma": 3.7239350723730476,
+        "max_inner_sigma": 3.7239350723730476,
+        "full_above_six": 0,
+        "inner_above_six": 0,
+        "worst_bank_fraction": 0.29322384968826953
+      },
+      {
+        "equal_ratio_enforced": true,
+        "aperture_native": [
+          36.45028022594021,
+          36.450280219846356
+        ],
+        "ratio": 1.0000000001671827,
+        "sky": -0.0012373187775609716,
+        "max_full_sigma": 3.7240342424334982,
+        "max_inner_sigma": 3.7240342424334982,
+        "full_above_six": 0,
+        "inner_above_six": 0,
+        "worst_bank_fraction": 0.2956576038078234
+      }
+    ]
+  },
+  {
+    "lens": "COSJ100018+022138",
+    "band": "F277W",
+    "trials": [
+      {
+        "equal_ratio_enforced": false,
+        "aperture_native": [
+          29.199287913584357,
+          16.058987128968358
+        ],
+        "ratio": 1.8182521524606354,
+        "sky": -0.0010493924458667325,
+        "max_full_sigma": 2.6325599021890747,
+        "max_inner_sigma": 2.6325599021890747,
+        "full_above_six": 0,
+        "inner_above_six": 0,
+        "worst_bank_fraction": 0.24679359694545958
+      },
+      {
+        "equal_ratio_enforced": true,
+        "aperture_native": [
+          22.394098502199142,
+          22.3940985128015
+        ],
+        "ratio": 0.9999999995265558,
+        "sky": -0.0014632664563161946,
+        "max_full_sigma": 4.96948599004066,
+        "max_inner_sigma": 4.96948599004066,
+        "full_above_six": 0,
+        "inner_above_six": 0,
+        "worst_bank_fraction": 0.9552137163794022
+      }
+    ]
+  },
+  {
+    "lens": "COSJ100025+015245",
+    "band": "F150W",
+    "trials": [
+      {
+        "equal_ratio_enforced": false,
+        "aperture_native": [
+          25.415280062318296,
+          23.644198693412402
+        ],
+        "ratio": 1.0749055356821773,
+        "sky": 0.0008448112550367905,
+        "max_full_sigma": 3.3442117605778194,
+        "max_inner_sigma": 2.6632979268118304,
+        "full_above_six": 0,
+        "inner_above_six": 0,
+        "worst_bank_fraction": 0.41248831967003363
+      },
+      {
+        "equal_ratio_enforced": true,
+        "aperture_native": [
+          24.629408748582772,
+          24.629408736895698
+        ],
+        "ratio": 1.000000000474517,
+        "sky": 0.0008434270035456098,
+        "max_full_sigma": 3.34415349265187,
+        "max_inner_sigma": 2.6631125931779778,
+        "full_above_six": 0,
+        "inner_above_six": 0,
+        "worst_bank_fraction": 0.38546184887555446
+      }
+    ]
+  },
+  {
+    "lens": "COSJ100025+015245",
+    "band": "F277W",
+    "trials": [
+      {
+        "equal_ratio_enforced": false,
+        "aperture_native": [
+          17.194373207252276,
+          19.750160085467034
+        ],
+        "ratio": 0.8705941183689235,
+        "sky": 0.0008248782211930778,
+        "max_full_sigma": 1.7999365921738786,
+        "max_inner_sigma": 1.7999365921738786,
+        "full_above_six": 0,
+        "inner_above_six": 0,
+        "worst_bank_fraction": 0.28095696590362607
+      },
+      {
+        "equal_ratio_enforced": true,
+        "aperture_native": [
+          17.958174894635654,
+          17.958174895057162
+        ],
+        "ratio": 0.9999999999765283,
+        "sky": 0.0008295919201078979,
+        "max_full_sigma": 1.8021065977615136,
+        "max_inner_sigma": 1.8021065977615136,
+        "full_above_six": 0,
+        "inner_above_six": 0,
+        "worst_bank_fraction": 0.5032855922064392
+      }
+    ]
+  },
+  {
+    "lens": "COSJ100028+021928",
+    "band": "F150W",
+    "trials": [
+      {
+        "equal_ratio_enforced": false,
+        "aperture_native": [
+          154.58994653702817,
+          70.40448515256837
+        ],
+        "ratio": 2.1957400327838164,
+        "sky": 0.005363069097261651,
+        "max_full_sigma": 10.47678304108095,
+        "max_inner_sigma": 10.47678304108095,
+        "full_above_six": 4,
+        "inner_above_six": 4,
+        "worst_bank_fraction": 0.6018832273351746
+      },
+      {
+        "equal_ratio_enforced": true,
+        "aperture_native": [
+          155.45264682202526,
+          77.72632337097673
+        ],
+        "ratio": 2.000000001030176,
+        "sky": 0.005291879596770238,
+        "max_full_sigma": 10.43290900242382,
+        "max_inner_sigma": 10.43290900242382,
+        "full_above_six": 4,
+        "inner_above_six": 4,
+        "worst_bank_fraction": 0.5905172661710621
+      }
+    ]
+  },
+  {
+    "lens": "COSJ100028+021928",
+    "band": "F277W",
+    "trials": [
+      {
+        "equal_ratio_enforced": false,
+        "aperture_native": [
+          65.64475814103018,
+          33.37692312442387
+        ],
+        "ratio": 1.9667708103684978,
+        "sky": 0.009135673388480571,
+        "max_full_sigma": 19.45112630012709,
+        "max_inner_sigma": 19.45112630012709,
+        "full_above_six": 5,
+        "inner_above_six": 5,
+        "worst_bank_fraction": 0.34567628574219617
+      },
+      {
+        "equal_ratio_enforced": true,
+        "aperture_native": [
+          65.48876855238765,
+          32.7443842563383
+        ],
+        "ratio": 2.0000000012127592,
+        "sky": 0.009021157302698982,
+        "max_full_sigma": 19.46097887795426,
+        "max_inner_sigma": 19.46097887795426,
+        "full_above_six": 5,
+        "inner_above_six": 5,
+        "worst_bank_fraction": 0.440705243944424
+      }
+    ]
+  },
+  {
+    "lens": "COSJ100119+014849",
+    "band": "F150W",
+    "trials": [
+      {
+        "equal_ratio_enforced": false,
+        "aperture_native": [
+          0.3390055945888264,
+          0.035690558057832424
+        ],
+        "ratio": 9.498467186741856,
+        "sky": 0.00023796397008407218,
+        "max_full_sigma": 4.915533825309634,
+        "max_inner_sigma": 3.0561085020453307,
+        "full_above_six": 0,
+        "inner_above_six": 0,
+        "worst_bank_fraction": 0.21355234104500456
+      },
+      {
+        "equal_ratio_enforced": true,
+        "aperture_native": [
+          0.2987861887866585,
+          0.29878618783478517
+        ],
+        "ratio": 1.0000000031858012,
+        "sky": 0.00023623994436666813,
+        "max_full_sigma": 4.915484901638297,
+        "max_inner_sigma": 3.0560568019004464,
+        "full_above_six": 0,
+        "inner_above_six": 0,
+        "worst_bank_fraction": 0.2135680799706272
+      }
+    ]
+  },
+  {
+    "lens": "COSJ100119+014849",
+    "band": "F277W",
+    "trials": [
+      {
+        "equal_ratio_enforced": false,
+        "aperture_native": [
+          0.0038682682043983244,
+          0.005278616560781877
+        ],
+        "ratio": 0.732818563321703,
+        "sky": 0.00019103661655541683,
+        "max_full_sigma": 3.56755141531629,
+        "max_inner_sigma": 3.56755141531629,
+        "full_above_six": 0,
+        "inner_above_six": 0,
+        "worst_bank_fraction": 0.2011313720601092
+      },
+      {
+        "equal_ratio_enforced": true,
+        "aperture_native": [
+          0.004750698864381942,
+          0.004750698847345758
+        ],
+        "ratio": 1.0000000035860375,
+        "sky": 0.0001910401096314364,
+        "max_full_sigma": 3.5675513457263457,
+        "max_inner_sigma": 3.5675513457263457,
+        "full_above_six": 0,
+        "inner_above_six": 0,
+        "worst_bank_fraction": 0.20113137762194896
+      }
+    ]
+  }
+]

@@ -1,0 +1,370 @@
+[
+  {
+    "family": "fine",
+    "branch": "IO",
+    "k": null,
+    "source": "escape_fine_IO.json",
+    "index": 1,
+    "baseline": 626.2997592322744,
+    "boosted": 626.1614921693508,
+    "change": -0.1382670629235463,
+    "fstar": 0.0006773626317854626,
+    "interpolant_w_range": [
+      -0.9999999999999968,
+      0.9999986372509515
+    ],
+    "tau": 0.06
+  },
+  {
+    "family": "fine",
+    "branch": "IO",
+    "k": null,
+    "source": "cross_depth_IO.json",
+    "index": 4,
+    "baseline": 618.6466489339965,
+    "boosted": 618.5318628740565,
+    "change": -0.1147860599400019,
+    "fstar": 0.000570823287036274,
+    "interpolant_w_range": [
+      -0.9999999999999954,
+      0.9999984405488362
+    ],
+    "tau": 0.084
+  },
+  {
+    "family": "fine",
+    "branch": "IO",
+    "k": null,
+    "source": "cross_depth_IO.json",
+    "index": 5,
+    "baseline": 618.2686870905835,
+    "boosted": 618.1552626074919,
+    "change": -0.11342448309164865,
+    "fstar": 0.000572774866057363,
+    "interpolant_w_range": [
+      -0.9999999999999954,
+      0.9999984412973645
+    ],
+    "tau": 0.086
+  },
+  {
+    "family": "fine",
+    "branch": "IO",
+    "k": null,
+    "source": "cross_depth_IO.json",
+    "index": 7,
+    "baseline": 616.8923470068189,
+    "boosted": 616.7833828346068,
+    "change": -0.10896417221215415,
+    "fstar": 0.0005374610499558757,
+    "interpolant_w_range": [
+      -0.9999999999999957,
+      0.9999983563334461
+    ],
+    "tau": 0.098
+  },
+  {
+    "family": "fine",
+    "branch": "IO",
+    "k": null,
+    "source": "escape_fine_IO.json",
+    "index": 6,
+    "baseline": 616.8091219942463,
+    "boosted": 616.6994766161226,
+    "change": -0.10964537812367325,
+    "fstar": 0.0005275151513698394,
+    "interpolant_w_range": [
+      -0.9999999999999948,
+      0.9999983312547587
+    ],
+    "tau": 0.101
+  },
+  {
+    "family": "fine",
+    "branch": "NO",
+    "k": null,
+    "source": "escape_fine_NO.json",
+    "index": 1,
+    "baseline": 621.5953564022426,
+    "boosted": 621.4708503437618,
+    "change": -0.12450605848084706,
+    "fstar": 0.000618838951375004,
+    "interpolant_w_range": [
+      -0.999999999999996,
+      0.9999985337164485
+    ],
+    "tau": 0.06
+  },
+  {
+    "family": "turn",
+    "branch": "NO",
+    "k": null,
+    "source": "escape_turn_NO.json",
+    "index": 2,
+    "baseline": 620.0800158206337,
+    "boosted": 619.9716549909823,
+    "change": -0.10836082965136029,
+    "fstar": 0.0005900313314188614,
+    "interpolant_w_range": [
+      -1.0009869663803608,
+      0.9999784839231054
+    ],
+    "tau": 0.065
+  },
+  {
+    "family": "fine",
+    "branch": "NO",
+    "k": null,
+    "source": "cross_depth_NO.json",
+    "index": 0,
+    "baseline": 619.8081134757005,
+    "boosted": 619.6960774281215,
+    "change": -0.11203604757895391,
+    "fstar": 0.0006095800928496945,
+    "interpolant_w_range": [
+      -0.9999999999999961,
+      0.9999985121426327
+    ],
+    "tau": 0.0655
+  },
+  {
+    "family": "fine",
+    "branch": "NO",
+    "k": null,
+    "source": "escape_fine_NO.json",
+    "index": 2,
+    "baseline": 619.3757209108439,
+    "boosted": 619.2630775597113,
+    "change": -0.11264335113264679,
+    "fstar": 0.0005903978303121347,
+    "interpolant_w_range": [
+      -0.9999999999999954,
+      0.9999984781525662
+    ],
+    "tau": 0.067
+  },
+  {
+    "family": "turn",
+    "branch": "NO",
+    "k": null,
+    "source": "escape_turn_NO.json",
+    "index": 7,
+    "baseline": 615.8286739252106,
+    "boosted": 615.7370415206728,
+    "change": -0.09163240453779053,
+    "fstar": 0.0005134423930746372,
+    "interpolant_w_range": [
+      -1.001933428649309,
+      0.9999782987893959
+    ],
+    "tau": 0.09
+  },
+  {
+    "family": "regular",
+    "branch": "NO",
+    "k": null,
+    "source": "cross_depth_NO.json",
+    "index": 6,
+    "baseline": 615.6294475406798,
+    "boosted": 615.5324567277443,
+    "change": -0.0969908129355872,
+    "fstar": 0.0004989892949312703,
+    "interpolant_w_range": [
+      -0.9999799999999947,
+      0.9993367710408532
+    ],
+    "tau": 0.092
+  },
+  {
+    "family": "turn",
+    "branch": "NO",
+    "k": null,
+    "source": "escape_turn_NO.json",
+    "index": 8,
+    "baseline": 615.7241484470129,
+    "boosted": 615.6334242280365,
+    "change": -0.09072421897644745,
+    "fstar": 0.0005038375251235118,
+    "interpolant_w_range": [
+      -0.9999804067889869,
+      0.9999782721444613
+    ],
+    "tau": 0.094
+  },
+  {
+    "family": "fine",
+    "branch": "zero",
+    "k": null,
+    "source": "escape_fine_zero.json",
+    "index": 1,
+    "baseline": 616.9123074622294,
+    "boosted": 616.8424129423853,
+    "change": -0.06989451984406969,
+    "fstar": 0.00047161584961333855,
+    "interpolant_w_range": [
+      -0.9999999999999951,
+      0.9999982096585038
+    ],
+    "tau": 0.06
+  },
+  {
+    "family": "turn",
+    "branch": "zero",
+    "k": null,
+    "source": "escape_turn_zero.json",
+    "index": 2,
+    "baseline": 616.0531680135816,
+    "boosted": 616.0045966108814,
+    "change": -0.04857140270019045,
+    "fstar": 0.0005218175686559342,
+    "interpolant_w_range": [
+      -1.0017620392386462,
+      0.9999783276369112
+    ],
+    "tau": 0.065
+  },
+  {
+    "family": "fine",
+    "branch": "zero",
+    "k": null,
+    "source": "cross_depth_zero.json",
+    "index": 0,
+    "baseline": 615.7608494905089,
+    "boosted": 615.6984146627709,
+    "change": -0.06243482773800224,
+    "fstar": 0.000462727237807075,
+    "interpolant_w_range": [
+      -0.9999999999999937,
+      0.9999981788629416
+    ],
+    "tau": 0.0655
+  },
+  {
+    "family": "fine",
+    "branch": "zero",
+    "k": null,
+    "source": "escape_fine_zero.json",
+    "index": 2,
+    "baseline": 615.5116852884003,
+    "boosted": 615.4584909941364,
+    "change": -0.05319429426390343,
+    "fstar": 0.0004562720239597376,
+    "interpolant_w_range": [
+      -0.999999999999994,
+      0.999998161287129
+    ],
+    "tau": 0.067
+  },
+  {
+    "family": "regular",
+    "branch": "zero",
+    "k": null,
+    "source": "cross_depth_zero.json",
+    "index": 4,
+    "baseline": 614.4096735506301,
+    "boosted": 614.3586025059351,
+    "change": -0.05107104469504975,
+    "fstar": 0.00046031874767493984,
+    "interpolant_w_range": [
+      -0.999979999999994,
+      0.9999781480796303
+    ],
+    "tau": 0.084
+  },
+  {
+    "family": "fine",
+    "branch": "zero",
+    "k": null,
+    "source": "cross_depth_zero.json",
+    "index": 5,
+    "baseline": 614.4879860147227,
+    "boosted": 614.4282628457411,
+    "change": -0.059723168981577146,
+    "fstar": 0.0005360658055677236,
+    "interpolant_w_range": [
+      -0.9999999999999939,
+      0.9977928932476474
+    ],
+    "tau": 0.086
+  },
+  {
+    "family": "turn",
+    "branch": "zero",
+    "k": null,
+    "source": "escape_turn_zero.json",
+    "index": 7,
+    "baseline": 614.7541395292019,
+    "boosted": 614.7068839142428,
+    "change": -0.04725561495911279,
+    "fstar": 0.00048949634941614,
+    "interpolant_w_range": [
+      -0.9999805136485904,
+      0.9996132549717033
+    ],
+    "tau": 0.09
+  },
+  {
+    "family": "regular",
+    "branch": "zero",
+    "k": null,
+    "source": "cross_depth_zero.json",
+    "index": 6,
+    "baseline": 614.92250845703,
+    "boosted": 614.8722526644757,
+    "change": -0.050255792554253276,
+    "fstar": 0.0005346211347740376,
+    "interpolant_w_range": [
+      -0.9999799999999947,
+      0.9978015960390235
+    ],
+    "tau": 0.092
+  },
+  {
+    "family": "fine",
+    "branch": "zero",
+    "k": null,
+    "source": "escape_fine_zero.json",
+    "index": 5,
+    "baseline": 615.1374589123004,
+    "boosted": 615.0806763160786,
+    "change": -0.05678259622186488,
+    "fstar": 0.0006650237046267173,
+    "interpolant_w_range": [
+      -0.9999999999999947,
+      0.9984354595097736
+    ],
+    "tau": 0.094
+  },
+  {
+    "family": "fine",
+    "branch": "zero",
+    "k": null,
+    "source": "cross_depth_zero.json",
+    "index": 7,
+    "baseline": 615.6844847975349,
+    "boosted": 615.635119907904,
+    "change": -0.049364889630851394,
+    "fstar": 0.0007452813286199292,
+    "interpolant_w_range": [
+      -0.9999999999999939,
+      0.9988990787936364
+    ],
+    "tau": 0.098
+  },
+  {
+    "family": "fine",
+    "branch": "zero",
+    "k": null,
+    "source": "cross_depth_zero.json",
+    "index": 8,
+    "baseline": 616.2015511829854,
+    "boosted": 616.143229683838,
+    "change": -0.05832149914749607,
+    "fstar": 0.0009800077952065516,
+    "interpolant_w_range": [
+      -0.9999999999999947,
+      0.9991969234318462
+    ],
+    "tau": 0.101
+  }
+]

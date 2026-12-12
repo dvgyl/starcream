@@ -1,0 +1,462 @@
+{
+  "0.0480000": {
+    "zero": {
+      "chi2": 620.5742086690093,
+      "file": "escape_fine_zero.json",
+      "index": 0,
+      "family": "fine"
+    },
+    "NO": {
+      "chi2": 626.6199121195443,
+      "file": "escape_regular_NO.json",
+      "index": 0,
+      "family": "regular"
+    },
+    "IO": {
+      "chi2": 632.3402844991965,
+      "file": "escape_regular_IO.json",
+      "index": 0,
+      "family": "regular"
+    }
+  },
+  "0.0600000": {
+    "zero": {
+      "chi2": 616.9123074622294,
+      "file": "escape_fine_zero.json",
+      "index": 1,
+      "family": "fine"
+    },
+    "NO": {
+      "chi2": 621.5953564022426,
+      "file": "escape_fine_NO.json",
+      "index": 1,
+      "family": "fine"
+    },
+    "IO": {
+      "chi2": 626.2997592322744,
+      "file": "escape_fine_IO.json",
+      "index": 1,
+      "family": "fine"
+    }
+  },
+  "0.0610000": {
+    "zero": {
+      "chi2": 616.6771858947416,
+      "file": "escape_regular_zero.json",
+      "index": 1,
+      "family": "regular"
+    },
+    "NO": {
+      "chi2": 621.2613843246337,
+      "file": "escape_regular_NO.json",
+      "index": 1,
+      "family": "regular"
+    },
+    "IO": {
+      "chi2": 625.8858014386082,
+      "file": "escape_regular_IO.json",
+      "index": 1,
+      "family": "regular"
+    }
+  },
+  "0.0650000": {
+    "zero": {
+      "chi2": 616.0531680135816,
+      "file": "escape_turn_zero.json",
+      "index": 2,
+      "family": "turn"
+    },
+    "NO": {
+      "chi2": 620.0800158206337,
+      "file": "escape_turn_NO.json",
+      "index": 2,
+      "family": "turn"
+    },
+    "IO": {
+      "chi2": 624.2973156624271,
+      "file": "escape_turn_IO.json",
+      "index": 2,
+      "family": "turn"
+    }
+  },
+  "0.0655000": {
+    "zero": {
+      "chi2": 615.7608494905089,
+      "file": "cross_depth_zero.json",
+      "index": 0,
+      "family": "fine"
+    },
+    "NO": {
+      "chi2": 619.8081134757005,
+      "file": "cross_depth_NO.json",
+      "index": 0,
+      "family": "fine"
+    },
+    "IO": {
+      "chi2": 624.0386408609908,
+      "file": "cross_depth_IO.json",
+      "index": 0,
+      "family": "fine"
+    }
+  },
+  "0.0670000": {
+    "zero": {
+      "chi2": 615.5116852884003,
+      "file": "escape_fine_zero.json",
+      "index": 2,
+      "family": "fine"
+    },
+    "NO": {
+      "chi2": 619.3757209108439,
+      "file": "escape_fine_NO.json",
+      "index": 2,
+      "family": "fine"
+    },
+    "IO": {
+      "chi2": 623.4794667281839,
+      "file": "escape_fine_IO.json",
+      "index": 2,
+      "family": "fine"
+    }
+  },
+  "0.0730000": {
+    "zero": {
+      "chi2": 614.7893073958954,
+      "file": "cross_depth_zero.json",
+      "index": 1,
+      "family": "regular"
+    },
+    "NO": {
+      "chi2": 617.8898691274748,
+      "file": "cross_depth_NO.json",
+      "index": 1,
+      "family": "fine"
+    },
+    "IO": {
+      "chi2": 621.4549904145674,
+      "file": "cross_depth_IO.json",
+      "index": 1,
+      "family": "fine"
+    }
+  },
+  "0.0750000": {
+    "zero": {
+      "chi2": 614.7497339612257,
+      "file": "escape_canonical_zero.json",
+      "index": 4,
+      "family": "canonical"
+    },
+    "NO": {
+      "chi2": 617.7004639645684,
+      "file": "escape_canonical_NO.json",
+      "index": 4,
+      "family": "canonical"
+    },
+    "IO": {
+      "chi2": 621.0953295167792,
+      "file": "escape_canonical_IO.json",
+      "index": 4,
+      "family": "canonical"
+    }
+  },
+  "0.0770000": {
+    "zero": {
+      "chi2": 614.6131580781778,
+      "file": "escape_canonical_zero.json",
+      "index": 5,
+      "family": "canonical"
+    },
+    "NO": {
+      "chi2": 617.0895667348195,
+      "file": "escape_fine_NO.json",
+      "index": 3,
+      "family": "fine"
+    },
+    "IO": {
+      "chi2": 620.293573154624,
+      "file": "escape_fine_IO.json",
+      "index": 3,
+      "family": "fine"
+    }
+  },
+  "0.0780000": {
+    "zero": {
+      "chi2": 614.4734329600072,
+      "file": "cross_depth_zero.json",
+      "index": 2,
+      "family": "fine"
+    },
+    "NO": {
+      "chi2": 616.917447417062,
+      "file": "cross_depth_NO.json",
+      "index": 2,
+      "family": "fine"
+    },
+    "IO": {
+      "chi2": 620.029503088179,
+      "file": "cross_depth_IO.json",
+      "index": 2,
+      "family": "fine"
+    }
+  },
+  "0.0830000": {
+    "zero": {
+      "chi2": 614.4085360157452,
+      "file": "cross_depth_zero.json",
+      "index": 3,
+      "family": "fine"
+    },
+    "NO": {
+      "chi2": 616.2082926827165,
+      "file": "cross_depth_NO.json",
+      "index": 3,
+      "family": "fine"
+    },
+    "IO": {
+      "chi2": 618.8541306474267,
+      "file": "cross_depth_IO.json",
+      "index": 3,
+      "family": "fine"
+    }
+  },
+  "0.0840000": {
+    "zero": {
+      "chi2": 614.4096735506301,
+      "file": "cross_depth_zero.json",
+      "index": 4,
+      "family": "regular"
+    },
+    "NO": {
+      "chi2": 616.0986136911993,
+      "file": "cross_depth_NO.json",
+      "index": 4,
+      "family": "fine"
+    },
+    "IO": {
+      "chi2": 618.6466489339965,
+      "file": "cross_depth_IO.json",
+      "index": 4,
+      "family": "fine"
+    }
+  },
+  "0.0860000": {
+    "zero": {
+      "chi2": 614.4879860147227,
+      "file": "cross_depth_zero.json",
+      "index": 5,
+      "family": "fine"
+    },
+    "NO": {
+      "chi2": 615.9080028869511,
+      "file": "cross_depth_NO.json",
+      "index": 5,
+      "family": "fine"
+    },
+    "IO": {
+      "chi2": 618.2686870905835,
+      "file": "cross_depth_IO.json",
+      "index": 5,
+      "family": "fine"
+    }
+  },
+  "0.0900000": {
+    "zero": {
+      "chi2": 614.7541395292019,
+      "file": "escape_turn_zero.json",
+      "index": 7,
+      "family": "turn"
+    },
+    "NO": {
+      "chi2": 615.8286739252106,
+      "file": "escape_turn_NO.json",
+      "index": 7,
+      "family": "turn"
+    },
+    "IO": {
+      "chi2": 617.7699232472348,
+      "file": "escape_turn_IO.json",
+      "index": 7,
+      "family": "turn"
+    }
+  },
+  "0.0920000": {
+    "zero": {
+      "chi2": 614.92250845703,
+      "file": "cross_depth_zero.json",
+      "index": 6,
+      "family": "regular"
+    },
+    "NO": {
+      "chi2": 615.6294475406798,
+      "file": "cross_depth_NO.json",
+      "index": 6,
+      "family": "regular"
+    },
+    "IO": {
+      "chi2": 617.3843381994418,
+      "file": "cross_depth_IO.json",
+      "index": 6,
+      "family": "fine"
+    }
+  },
+  "0.0940000": {
+    "zero": {
+      "chi2": 615.1374589123004,
+      "file": "escape_fine_zero.json",
+      "index": 5,
+      "family": "fine"
+    },
+    "NO": {
+      "chi2": 615.7241484470129,
+      "file": "escape_turn_NO.json",
+      "index": 8,
+      "family": "turn"
+    },
+    "IO": {
+      "chi2": 617.1744321083489,
+      "file": "escape_fine_IO.json",
+      "index": 5,
+      "family": "fine"
+    }
+  },
+  "0.0980000": {
+    "zero": {
+      "chi2": 615.6844847975349,
+      "file": "cross_depth_zero.json",
+      "index": 7,
+      "family": "fine"
+    },
+    "NO": {
+      "chi2": 615.7492968993574,
+      "file": "cross_depth_NO.json",
+      "index": 7,
+      "family": "regular"
+    },
+    "IO": {
+      "chi2": 616.8923470068189,
+      "file": "cross_depth_IO.json",
+      "index": 7,
+      "family": "fine"
+    }
+  },
+  "0.1010000": {
+    "zero": {
+      "chi2": 616.2015511829854,
+      "file": "cross_depth_zero.json",
+      "index": 8,
+      "family": "fine"
+    },
+    "NO": {
+      "chi2": 615.9829254051755,
+      "file": "cross_depth_NO.json",
+      "index": 8,
+      "family": "regular"
+    },
+    "IO": {
+      "chi2": 616.8091219942463,
+      "file": "escape_fine_IO.json",
+      "index": 6,
+      "family": "fine"
+    }
+  },
+  "0.1020000": {
+    "zero": {
+      "chi2": 616.4386062298827,
+      "file": "escape_canonical_zero.json",
+      "index": 13,
+      "family": "canonical"
+    },
+    "NO": {
+      "chi2": 616.1707104294732,
+      "file": "escape_canonical_NO.json",
+      "index": 13,
+      "family": "canonical"
+    },
+    "IO": {
+      "chi2": 617.0669907985847,
+      "file": "escape_canonical_IO.json",
+      "index": 13,
+      "family": "canonical"
+    }
+  },
+  "0.1040000": {
+    "zero": {
+      "chi2": 616.8964142457207,
+      "file": "escape_turn_zero.json",
+      "index": 11,
+      "family": "turn"
+    },
+    "NO": {
+      "chi2": 616.2911022575113,
+      "file": "escape_turn_NO.json",
+      "index": 11,
+      "family": "turn"
+    },
+    "IO": {
+      "chi2": 616.9466752052738,
+      "file": "escape_turn_IO.json",
+      "index": 11,
+      "family": "turn"
+    }
+  },
+  "0.1050000": {
+    "zero": {
+      "chi2": 617.0932333653304,
+      "file": "escape_canonical_zero.json",
+      "index": 14,
+      "family": "canonical"
+    },
+    "NO": {
+      "chi2": 616.5134803226847,
+      "file": "escape_canonical_NO.json",
+      "index": 14,
+      "family": "canonical"
+    },
+    "IO": {
+      "chi2": 617.0318629179296,
+      "file": "escape_canonical_IO.json",
+      "index": 14,
+      "family": "canonical"
+    }
+  },
+  "0.1080000": {
+    "zero": {
+      "chi2": 617.775159331899,
+      "file": "escape_regular_zero.json",
+      "index": 7,
+      "family": "regular"
+    },
+    "NO": {
+      "chi2": 616.8447120075496,
+      "file": "escape_regular_NO.json",
+      "index": 7,
+      "family": "regular"
+    },
+    "IO": {
+      "chi2": 617.0665703848822,
+      "file": "escape_regular_IO.json",
+      "index": 7,
+      "family": "regular"
+    }
+  },
+  "0.1200000": {
+    "zero": {
+      "chi2": 621.6515023704975,
+      "file": "escape_regular_zero.json",
+      "index": 8,
+      "family": "regular"
+    },
+    "NO": {
+      "chi2": 619.512696801288,
+      "file": "escape_regular_NO.json",
+      "index": 8,
+      "family": "regular"
+    },
+    "IO": {
+      "chi2": 618.8209708219874,
+      "file": "escape_turn_IO.json",
+      "index": 12,
+      "family": "turn"
+    }
+  }
+}

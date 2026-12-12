@@ -1,0 +1,11 @@
+NO threshold 1 between 9202831/100000000 and 575177/6250000.
+NO threshold 4 between 3263911/50000000 and 6527823/100000000.
+IO threshold 1 between 5241681/50000000 and 2620841/25000000.
+IO threshold 4 between 1720817/20000000 and 4302043/50000000.
+Acoustic bound 252686602837/100000000
+Acoustic bound for L at least 400 times P 1158391843663/100000000
+Affine IO bound 62579843377/100000000
+Checked four stored sky ratios, four unique thresholds and fifteen rejected physical mutations.
+PARITY PASS: Python (0.053 ms) == JS BigInt (0.355 ms) | negative_tests_rejected=7/7 | sha256=5665ffe772f5...
+PARITY PASS: Python (0.052 ms) == JS BigInt (0.346 ms) | negative_tests_rejected=7/7 | sha256=6409eeac33e1...
+PARITY PASS: Python (0.057 ms) == JS BigInt (0.358 ms) | negative_tests_rejected=7/7 | sha256=7ea2d5521641...

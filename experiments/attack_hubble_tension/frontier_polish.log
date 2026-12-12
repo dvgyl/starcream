@@ -1,0 +1,7 @@
+scalar Pshape None 4000 local False 70.6126 2024.5995 point 286 gain 0.036
+scalar DES None 4000 local False 70.6126 2254.1094 point 286 gain 0.0
+scalar Union None 4000 local False 70.8416 649.2677 point 295 gain 0.009
+scalar Pcal 73.0 3000 local False 73.0 2088.2116 point 303 gain 57.843
+scalar Pcal 73.0 5000 local False 73.0 2087.9186 point 308 gain 53.308
+fluid_EDE_CPL Pcal 73.0 3000 local False 73.0 2121.2717 point 310 gain 5.201
+fluid_EDE_CPL Pcal 73.0 5000 local False 73.0 2131.0193 point 315 gain 4.927

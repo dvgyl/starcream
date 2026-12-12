@@ -1,0 +1,349 @@
+{
+  "m25": [
+    {
+      "lens": "COSJ095920+015851",
+      "band": "F150W",
+      "stamp_covariance_max_eigenvalue": 1.3063191649923713,
+      "median_outer_pixel": 0.001112979487515986,
+      "inner_pixels": 11289,
+      "sparse_scene_pixels_above_six_sigma": 2198,
+      "max_inner_sigma": 14736.090006356653,
+      "full_array_column_min_signed": 0.43089691366904675,
+      "full_array_zero_columns": 0,
+      "full_array_negative_columns": 0,
+      "arbitrary_correlation_dual_margins_native": {
+        "field_upper": -56619.04388799428,
+        "A_lower": 0.0,
+        "A_upper": -213.69754216875,
+        "B_lower": 0.0,
+        "B_upper": -581.45308700081
+      }
+    },
+    {
+      "lens": "COSJ095920+015851",
+      "band": "F277W",
+      "stamp_covariance_max_eigenvalue": 0.4883184162608607,
+      "median_outer_pixel": 0.003722307737916708,
+      "inner_pixels": 2821,
+      "sparse_scene_pixels_above_six_sigma": 1122,
+      "max_inner_sigma": 4117.249249770312,
+      "full_array_column_min_signed": 0.4387292626041421,
+      "full_array_zero_columns": 0,
+      "full_array_negative_columns": 0,
+      "arbitrary_correlation_dual_margins_native": {
+        "field_upper": -12119.9165971555,
+        "A_lower": 0.0,
+        "A_upper": -90.97562671069,
+        "B_lower": 0.0,
+        "B_upper": -329.04416019836
+      }
+    },
+    {
+      "lens": "COSJ095921+020638",
+      "band": "F150W",
+      "stamp_covariance_max_eigenvalue": 1.2838692592013925,
+      "median_outer_pixel": 0.0002291870187036693,
+      "inner_pixels": 10645,
+      "sparse_scene_pixels_above_six_sigma": 1119,
+      "max_inner_sigma": 1559.9900780771281,
+      "full_array_column_min_signed": 0.4315804010084374,
+      "full_array_zero_columns": 0,
+      "full_array_negative_columns": 0,
+      "arbitrary_correlation_dual_margins_native": {
+        "field_upper": -88388.19384291072,
+        "A_lower": 0.0,
+        "A_upper": -302.20836907319,
+        "B_lower": 0.0,
+        "B_upper": -279.65152009528
+      }
+    },
+    {
+      "lens": "COSJ095921+020638",
+      "band": "F277W",
+      "stamp_covariance_max_eigenvalue": 0.8596818885692061,
+      "median_outer_pixel": 0.0028855775017291307,
+      "inner_pixels": 2676,
+      "sparse_scene_pixels_above_six_sigma": 1046,
+      "max_inner_sigma": 2034.1831103995657,
+      "full_array_column_min_signed": 0.43034948769697323,
+      "full_array_zero_columns": 0,
+      "full_array_negative_columns": 0,
+      "arbitrary_correlation_dual_margins_native": {
+        "field_upper": -13936.14513005952,
+        "A_lower": 0.0,
+        "A_upper": -111.91123390888,
+        "B_lower": 0.0,
+        "B_upper": -88.69172109788
+      }
+    },
+    {
+      "lens": "COSJ095953+023319",
+      "band": "F150W",
+      "stamp_covariance_max_eigenvalue": 1.6613268182840106,
+      "median_outer_pixel": -0.00012932454410474747,
+      "inner_pixels": 10736,
+      "sparse_scene_pixels_above_six_sigma": 4423,
+      "max_inner_sigma": 15236.824127241794,
+      "full_array_column_min_signed": 0.42887544008163414,
+      "full_array_zero_columns": 0,
+      "full_array_negative_columns": 0,
+      "arbitrary_correlation_dual_margins_native": {
+        "field_upper": -96681.66780349704,
+        "A_lower": 0.0,
+        "A_upper": -206.71467276107,
+        "B_lower": 0.0,
+        "B_upper": -459.22452033897
+      }
+    },
+    {
+      "lens": "COSJ095953+023319",
+      "band": "F277W",
+      "stamp_covariance_max_eigenvalue": 1.9602522828480482,
+      "median_outer_pixel": 0.011077985167503357,
+      "inner_pixels": 2690,
+      "sparse_scene_pixels_above_six_sigma": 2414,
+      "max_inner_sigma": 6923.070430419376,
+      "full_array_column_min_signed": 0.44248016753370667,
+      "full_array_zero_columns": 0,
+      "full_array_negative_columns": 0,
+      "arbitrary_correlation_dual_margins_native": {
+        "field_upper": -16581.36094588029,
+        "A_lower": -5.96811860103,
+        "A_upper": -90.38980255696,
+        "B_lower": 0.0,
+        "B_upper": -150.71223591605
+      }
+    },
+    {
+      "lens": "COSJ100018+022138",
+      "band": "F150W",
+      "stamp_covariance_max_eigenvalue": 1.5642122115463657,
+      "median_outer_pixel": -0.0013194124912843108,
+      "inner_pixels": 10925,
+      "sparse_scene_pixels_above_six_sigma": 466,
+      "max_inner_sigma": 2656.481629974931,
+      "full_array_column_min_signed": 0.42047309242211284,
+      "full_array_zero_columns": 0,
+      "full_array_negative_columns": 0,
+      "arbitrary_correlation_dual_margins_native": {
+        "field_upper": -62888.12986396808,
+        "A_lower": 0.0,
+        "A_upper": -189.09699496109,
+        "B_lower": 0.0,
+        "B_upper": -145.74401404329
+      }
+    },
+    {
+      "lens": "COSJ100018+022138",
+      "band": "F277W",
+      "stamp_covariance_max_eigenvalue": 0.3909885429191444,
+      "median_outer_pixel": -0.0013698196853511035,
+      "inner_pixels": 2703,
+      "sparse_scene_pixels_above_six_sigma": 333,
+      "max_inner_sigma": 1700.4888096551506,
+      "full_array_column_min_signed": 0.44571522040447703,
+      "full_array_zero_columns": 0,
+      "full_array_negative_columns": 0,
+      "arbitrary_correlation_dual_margins_native": {
+        "field_upper": -10016.51033520208,
+        "A_lower": 0.0,
+        "A_upper": -96.06952843072,
+        "B_lower": 0.0,
+        "B_upper": -73.21479912037
+      }
+    },
+    {
+      "lens": "COSJ100025+015245",
+      "band": "F150W",
+      "stamp_covariance_max_eigenvalue": 1.4654613250264004,
+      "median_outer_pixel": 0.0004415939038153738,
+      "inner_pixels": 10711,
+      "sparse_scene_pixels_above_six_sigma": 548,
+      "max_inner_sigma": 2463.3063838720313,
+      "full_array_column_min_signed": 0.433616353802574,
+      "full_array_zero_columns": 0,
+      "full_array_negative_columns": 0,
+      "arbitrary_correlation_dual_margins_native": {
+        "field_upper": -55892.60345730435,
+        "A_lower": 0.0,
+        "A_upper": -120.76541129398,
+        "B_lower": 0.0,
+        "B_upper": -114.66649524446
+      }
+    },
+    {
+      "lens": "COSJ100025+015245",
+      "band": "F277W",
+      "stamp_covariance_max_eigenvalue": 0.28823327500988194,
+      "median_outer_pixel": 0.0002238189335912466,
+      "inner_pixels": 2693,
+      "sparse_scene_pixels_above_six_sigma": 231,
+      "max_inner_sigma": 99.2780899153319,
+      "full_array_column_min_signed": 0.44472282678138375,
+      "full_array_zero_columns": 0,
+      "full_array_negative_columns": 0,
+      "arbitrary_correlation_dual_margins_native": {
+        "field_upper": -10228.62731675096,
+        "A_lower": 0.0,
+        "A_upper": -58.77483386315,
+        "B_lower": 0.0,
+        "B_upper": -48.06893036543
+      }
+    },
+    {
+      "lens": "COSJ100028+021928",
+      "band": "F150W",
+      "stamp_covariance_max_eigenvalue": 1.6270211650254436,
+      "median_outer_pixel": 0.0006459783762693405,
+      "inner_pixels": 11289,
+      "sparse_scene_pixels_above_six_sigma": 1108,
+      "max_inner_sigma": 448.96685522865334,
+      "full_array_column_min_signed": 0.4284576374823195,
+      "full_array_zero_columns": 0,
+      "full_array_negative_columns": 0,
+      "arbitrary_correlation_dual_margins_native": {
+        "field_upper": -107918.886368848,
+        "A_lower": 0.0,
+        "A_upper": -694.60260143669,
+        "B_lower": 0.0,
+        "B_upper": -307.25241372251
+      }
+    },
+    {
+      "lens": "COSJ100028+021928",
+      "band": "F277W",
+      "stamp_covariance_max_eigenvalue": 6.415349413765126,
+      "median_outer_pixel": 0.005791501607745886,
+      "inner_pixels": 2821,
+      "sparse_scene_pixels_above_six_sigma": 1421,
+      "max_inner_sigma": 9262.275925454656,
+      "full_array_column_min_signed": 0.4379385399516461,
+      "full_array_zero_columns": 0,
+      "full_array_negative_columns": 0,
+      "arbitrary_correlation_dual_margins_native": {
+        "field_upper": -16061.80301557,
+        "A_lower": 0.0,
+        "A_upper": -220.7827994387,
+        "B_lower": 0.0,
+        "B_upper": -90.41756375393
+      }
+    },
+    {
+      "lens": "COSJ100119+014849",
+      "band": "F150W",
+      "stamp_covariance_max_eigenvalue": 1.3791575368083244,
+      "median_outer_pixel": -0.0005602613091468811,
+      "inner_pixels": 11289,
+      "sparse_scene_pixels_above_six_sigma": 895,
+      "max_inner_sigma": 12612.788988856717,
+      "full_array_column_min_signed": -5.4592603627394135e-08,
+      "full_array_zero_columns": 5920,
+      "full_array_negative_columns": 20,
+      "arbitrary_correlation_dual_margins_native": {
+        "field_upper": -74537.24437375902,
+        "A_lower": 0.0,
+        "A_upper": -80.79021436569,
+        "B_lower": 0.0,
+        "B_upper": -101.31176749105
+      }
+    },
+    {
+      "lens": "COSJ100119+014849",
+      "band": "F277W",
+      "stamp_covariance_max_eigenvalue": 0.6544297681722635,
+      "median_outer_pixel": -0.000323523476254195,
+      "inner_pixels": 2821,
+      "sparse_scene_pixels_above_six_sigma": 433,
+      "max_inner_sigma": 348.49284345773765,
+      "full_array_column_min_signed": 0.00010937834507398697,
+      "full_array_zero_columns": 0,
+      "full_array_negative_columns": 0,
+      "arbitrary_correlation_dual_margins_native": {
+        "field_upper": -9871.7726428853,
+        "A_lower": 0.0,
+        "A_upper": -13.12825034169,
+        "B_lower": 0.0,
+        "B_upper": -13.47582410467
+      }
+    }
+  ],
+  "snr_screen": {
+    "COSJ095914+021219": [
+      1.5494379015854325,
+      3.614766690544911
+    ],
+    "COSJ095917+015424": [
+      6.65726896890429,
+      25.935666644549258
+    ],
+    "COSJ095920+015851": [
+      11.269257548940114,
+      41.55128957232021
+    ],
+    "COSJ095921+020638": [
+      21.3474737890347,
+      16.387391031454243
+    ],
+    "COSJ095950+022057": [
+      2.877024948529072,
+      2.916916096096735
+    ],
+    "COSJ095953+023319": [
+      18.339598312899238,
+      42.675848464405696
+    ],
+    "COSJ095955+021900": [
+      19.083488216638575,
+      7.91042153709937
+    ],
+    "COSJ100012+022015": [
+      7.9433879405949845,
+      12.97944203722638
+    ],
+    "COSJ100013+023424": [
+      0.602370850507204,
+      9.707732013792606
+    ],
+    "COSJ100018+022138": [
+      20.16381292832901,
+      30.048341194156293
+    ],
+    "COSJ100024+015334": [
+      7.614529675508594,
+      21.218501668533445
+    ],
+    "COSJ100024+021749": [
+      4.48057700042465,
+      13.208186214580452
+    ],
+    "COSJ100025+015245": [
+      11.81893097064308,
+      28.581954922973942
+    ],
+    "COSJ100028+021928": [
+      10.62324549824873,
+      43.732419935712834
+    ],
+    "COSJ100047+015023": [
+      7.923811258068612,
+      22.262090130151307
+    ],
+    "COSJ100119+014849": [
+      16.660222924173564,
+      85.76556634463275
+    ],
+    "COSJ100121+022740": [
+      3.000359247765206,
+      7.9289075172686845
+    ]
+  },
+  "published_model": {
+    "aperture_uJy_printed_range": [
+      0.6256331418902152,
+      0.6697584096982913
+    ],
+    "figure_peak_rate": 0.12904174015285128,
+    "original_model_pixel_arcsec": 0.05,
+    "figure_url": "https://arxiv.org/html/2506.07978v1/normalized_residuals.png"
+  }
+}

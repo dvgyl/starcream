@@ -1,0 +1,1566 @@
+{
+  "nominal_1d_overlap": [
+    0.25,
+    0.5,
+    0.25
+  ],
+  "screen": [
+    {
+      "lens": "COSJ095914+021219",
+      "snr": [
+        1.5494379015854325,
+        3.614766690544911
+      ],
+      "selected": false
+    },
+    {
+      "lens": "COSJ095917+015424",
+      "snr": [
+        6.65726896890429,
+        25.935666644549258
+      ],
+      "selected": false
+    },
+    {
+      "lens": "COSJ095920+015851",
+      "snr": [
+        11.269257548940114,
+        41.55128957232021
+      ],
+      "selected": true
+    },
+    {
+      "lens": "COSJ095921+020638",
+      "snr": [
+        21.3474737890347,
+        16.387391031454243
+      ],
+      "selected": true
+    },
+    {
+      "lens": "COSJ095950+022057",
+      "snr": [
+        2.877024948529072,
+        2.916916096096735
+      ],
+      "selected": false
+    },
+    {
+      "lens": "COSJ095953+023319",
+      "snr": [
+        18.339598312899238,
+        42.675848464405696
+      ],
+      "selected": true
+    },
+    {
+      "lens": "COSJ095955+021900",
+      "snr": [
+        19.083488216638575,
+        7.91042153709937
+      ],
+      "selected": false
+    },
+    {
+      "lens": "COSJ100012+022015",
+      "snr": [
+        7.9433879405949845,
+        12.97944203722638
+      ],
+      "selected": false
+    },
+    {
+      "lens": "COSJ100013+023424",
+      "snr": [
+        0.602370850507204,
+        9.707732013792606
+      ],
+      "selected": false
+    },
+    {
+      "lens": "COSJ100018+022138",
+      "snr": [
+        20.16381292832901,
+        30.048341194156293
+      ],
+      "selected": true
+    },
+    {
+      "lens": "COSJ100024+015334",
+      "snr": [
+        7.614529675508594,
+        21.218501668533445
+      ],
+      "selected": false
+    },
+    {
+      "lens": "COSJ100024+021749",
+      "snr": [
+        4.48057700042465,
+        13.208186214580452
+      ],
+      "selected": false
+    },
+    {
+      "lens": "COSJ100025+015245",
+      "snr": [
+        11.81893097064308,
+        28.581954922973942
+      ],
+      "selected": true
+    },
+    {
+      "lens": "COSJ100028+021928",
+      "snr": [
+        10.62324549824873,
+        43.732419935712834
+      ],
+      "selected": true
+    },
+    {
+      "lens": "COSJ100047+015023",
+      "snr": [
+        7.923811258068612,
+        22.262090130151307
+      ],
+      "selected": false
+    },
+    {
+      "lens": "COSJ100119+014849",
+      "snr": [
+        16.660222924173564,
+        85.76556634463275
+      ],
+      "selected": true
+    },
+    {
+      "lens": "COSJ100121+022740",
+      "snr": [
+        3.000359247765206,
+        7.9289075172686845
+      ],
+      "selected": false
+    }
+  ],
+  "alpha": 0.05,
+  "common_cell_arcsec": 0.015,
+  "table": [
+    {
+      "lens": "COSJ095920+015851",
+      "snr": [
+        11.269257548940114,
+        41.55128957232021
+      ],
+      "positions": 2,
+      "status": "UNCONSTRAINED",
+      "delta_m_min_mag": null,
+      "holm_adjusted_p": 1.0
+    },
+    {
+      "lens": "COSJ095921+020638",
+      "snr": [
+        21.3474737890347,
+        16.387391031454243
+      ],
+      "positions": 4,
+      "status": "UNCONSTRAINED",
+      "delta_m_min_mag": null,
+      "holm_adjusted_p": 1.0
+    },
+    {
+      "lens": "COSJ095953+023319",
+      "snr": [
+        18.339598312899238,
+        42.675848464405696
+      ],
+      "positions": 3,
+      "status": "UNCONSTRAINED",
+      "delta_m_min_mag": null,
+      "holm_adjusted_p": 1.0
+    },
+    {
+      "lens": "COSJ100018+022138",
+      "snr": [
+        20.16381292832901,
+        30.048341194156293
+      ],
+      "positions": 4,
+      "status": "UNCONSTRAINED",
+      "delta_m_min_mag": null,
+      "holm_adjusted_p": 1.0
+    },
+    {
+      "lens": "COSJ100025+015245",
+      "snr": [
+        11.81893097064308,
+        28.581954922973942
+      ],
+      "positions": 3,
+      "status": "UNCONSTRAINED",
+      "delta_m_min_mag": null,
+      "holm_adjusted_p": 1.0
+    },
+    {
+      "lens": "COSJ100028+021928",
+      "snr": [
+        10.62324549824873,
+        43.732419935712834
+      ],
+      "positions": 2,
+      "status": "UNCONSTRAINED",
+      "delta_m_min_mag": null,
+      "holm_adjusted_p": 1.0
+    },
+    {
+      "lens": "COSJ100119+014849",
+      "snr": [
+        16.660222924173564,
+        85.76556634463275
+      ],
+      "positions": 3,
+      "status": "UNCONSTRAINED",
+      "delta_m_min_mag": null,
+      "holm_adjusted_p": 1.0
+    }
+  ],
+  "rows": [
+    {
+      "lens": "COSJ095920+015851",
+      "snr": [
+        11.269257548940114,
+        41.55128957232021
+      ],
+      "positions": 2,
+      "apertures": [
+        {
+          "center_cell": [
+            -12,
+            -48
+          ],
+          "half_cells": 12
+        },
+        {
+          "center_cell": [
+            0,
+            16
+          ],
+          "half_cells": 12
+        }
+      ],
+      "bands": {
+        "F150W": {
+          "pixel_arcsec": 0.03,
+          "shape": [
+            419,
+            419
+          ],
+          "PSF_side": 73,
+          "PSF_negative_pixels": 263,
+          "PSF_signed_centroid_offset_yx": [
+            0.029452306603950262,
+            0.07510988297880061
+          ],
+          "noise_zeros": 0,
+          "stamps": 3202,
+          "sky_center": 0.0009999084169976414,
+          "sky_halfwidth": 0.01715593507904761,
+          "covariance_lag_0_1": 8.396782210511333e-05,
+          "variance_center": 0.00029091284860666643,
+          "valid_pixels": 166152,
+          "q_pix": 5.540895206689378,
+          "q_group": 3.624201940415593,
+          "active_pixels": 487,
+          "padded_native_pixels": 19321,
+          "registration_yx": [
+            -0.02137570128725,
+            -0.033992522301
+          ],
+          "dual_groups": 69,
+          "flux_bounds": [
+            {
+              "lower": {
+                "status": "NUMERICAL",
+                "bound": -0.0,
+                "iterations": 4,
+                "max_scaled_source_violation": 0.0,
+                "max_scaled_foreground_violation": 0.0,
+                "delta_lens": 0.0,
+                "sky_allowance": 0.0,
+                "noise_allowance": 0.0,
+                "nonzero_detector_weights": 0,
+                "certified_floor": 0
+              },
+              "upper": {
+                "status": "NO_FINITE_UPPER_DUAL",
+                "proof": "color_proofs/COSJ095920+015851_F150W.certificate.json",
+                "touch_native_cells": 196,
+                "conditional_primal_upper": "UNBOUNDED_IF_FEASIBLE"
+              }
+            },
+            {
+              "lower": {
+                "status": "SEARCH_INCONCLUSIVE",
+                "reason": "The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Infeasible)",
+                "iterations": 14,
+                "certified_floor": 0
+              },
+              "upper": {
+                "status": "NO_FINITE_UPPER_DUAL",
+                "proof": "color_proofs/COSJ095920+015851_F150W.certificate.json",
+                "touch_native_cells": 196,
+                "conditional_primal_upper": "UNBOUNDED_IF_FEASIBLE"
+              }
+            }
+          ],
+          "raw_sha256": {
+            "data.fits": "e900aa74444d9dd3c29b8c29a9090f46184a48a84fb8aebd87bda63f2811086d",
+            "noise_map.fits": "37f070ae62555835217a5501a330ce05a3ebdba46e081242539be1d75ce758c2",
+            "mask_extra_galaxies.fits": "a3a414343b9e6d61ae9690e96bb85ae7f27e7d4c6fd9c1cd3546b233f36e8f34",
+            "psf_71x71.fits": "fa4a5a3294309732a1c28ba6c7ee4e5c6b2acbc48eda0629a5b0f3a1e602976d",
+            "psf.fits": "b6bcd87e38bd998647e4e039890dd741c94bda4c2f9816834370bc50f39d211e",
+            "result/sie_model.results": "3d3782ebe328646ac85b0999f7e04a1f8d0735f52ed47beed21c56251bb26b7b"
+          }
+        },
+        "F277W": {
+          "pixel_arcsec": 0.06,
+          "shape": [
+            209,
+            209
+          ],
+          "PSF_side": 73,
+          "PSF_negative_pixels": 386,
+          "PSF_signed_centroid_offset_yx": [
+            0.016289908394398367,
+            0.04266978006955924
+          ],
+          "noise_zeros": 0,
+          "stamps": 766,
+          "sky_center": 0.0025754039140883835,
+          "sky_halfwidth": 0.00950837451984586,
+          "covariance_lag_0_1": 1.4525766388661357e-05,
+          "variance_center": 3.548642713477137e-05,
+          "valid_pixels": 41365,
+          "q_pix": 5.292167450798848,
+          "q_group": 3.4873651347156795,
+          "active_pixels": 196,
+          "padded_native_pixels": 11449,
+          "registration_yx": [
+            -0.00312678606133,
+            8.974846974e-05
+          ],
+          "dual_groups": 41,
+          "flux_bounds": [
+            {
+              "lower": {
+                "status": "NUMERICAL",
+                "bound": -0.0,
+                "iterations": 4,
+                "max_scaled_source_violation": 0.0,
+                "max_scaled_foreground_violation": 0.0,
+                "delta_lens": 0.0,
+                "sky_allowance": 0.0,
+                "noise_allowance": 0.0,
+                "nonzero_detector_weights": 0,
+                "certified_floor": 0
+              },
+              "upper": {
+                "status": "NO_FINITE_UPPER_DUAL",
+                "proof": "color_proofs/COSJ095920+015851_F277W.certificate.json",
+                "touch_native_cells": 49,
+                "conditional_primal_upper": "UNBOUNDED_IF_FEASIBLE"
+              }
+            },
+            {
+              "lower": {
+                "status": "NUMERICAL",
+                "bound": -0.0,
+                "iterations": 4,
+                "max_scaled_source_violation": 0.0,
+                "max_scaled_foreground_violation": 0.0,
+                "delta_lens": 0.0,
+                "sky_allowance": 0.0,
+                "noise_allowance": 0.0,
+                "nonzero_detector_weights": 0,
+                "certified_floor": 0
+              },
+              "upper": {
+                "status": "NO_FINITE_UPPER_DUAL",
+                "proof": "color_proofs/COSJ095920+015851_F277W.certificate.json",
+                "touch_native_cells": 49,
+                "conditional_primal_upper": "UNBOUNDED_IF_FEASIBLE"
+              }
+            }
+          ],
+          "raw_sha256": {
+            "data.fits": "c9cd626bdc524ca0c8eba996c86daf8a8edbc8685b8ac8cda0635ffea012c606",
+            "noise_map.fits": "ec5e031760eedbd3f127449ccb79dcbf2c828c4a0480f44274a8178c7191f911",
+            "mask_extra_galaxies.fits": "76cb415fc597e6749f9404712691ad870c7252c5b74bf1485d91a1e0b744a928",
+            "psf_71x71.fits": "811748d3f5db420e80b5659d688f1f352b1e44fcf168f39df165c0439adb2ba3",
+            "psf.fits": "ba41325a859d07a74b6215f17a2c633051542bcdbe238ca9e2cf054cc9ca16d4",
+            "result/sie_model.results": "e2d1931299a6ae356129dcd9a851bd237879a1ddab24fb8378907db3b6388617"
+          }
+        }
+      },
+      "available_four_flux_ratios": [],
+      "status": "UNCONSTRAINED",
+      "certified_positive": false,
+      "delta_m_min_mag": null,
+      "p_for_holm": 1.0,
+      "reason": "Both signed native PSFs admit a strictly positive invisible image on the full padded field. Neither aperture has a finite upper dual.",
+      "holm_adjusted_p": 1.0,
+      "holm_threshold": 0.0071428571428571435
+    },
+    {
+      "lens": "COSJ095921+020638",
+      "snr": [
+        21.3474737890347,
+        16.387391031454243
+      ],
+      "positions": 4,
+      "apertures": [
+        {
+          "center_cell": [
+            37,
+            -29
+          ],
+          "half_cells": 12
+        },
+        {
+          "center_cell": [
+            -43,
+            19
+          ],
+          "half_cells": 12
+        }
+      ],
+      "bands": {
+        "F150W": {
+          "pixel_arcsec": 0.03,
+          "shape": [
+            419,
+            419
+          ],
+          "PSF_side": 73,
+          "PSF_negative_pixels": 306,
+          "PSF_signed_centroid_offset_yx": [
+            -0.024860098107666317,
+            0.10801108272805493
+          ],
+          "noise_zeros": 0,
+          "stamps": 2828,
+          "sky_center": -0.00043964709737338126,
+          "sky_halfwidth": 0.02453985825401152,
+          "covariance_lag_0_1": 0.0001855519841499242,
+          "variance_center": 0.0006607466205351571,
+          "valid_pixels": 149725,
+          "q_pix": 5.522638921778468,
+          "q_group": 3.659037236424517,
+          "active_pixels": 497,
+          "padded_native_pixels": 19321,
+          "registration_yx": [
+            0.00324898964255,
+            0.00504730344837
+          ],
+          "dual_groups": 79,
+          "flux_bounds": [
+            {
+              "lower": {
+                "status": "NUMERICAL",
+                "bound": -0.0,
+                "iterations": 10,
+                "max_scaled_source_violation": 0.0,
+                "max_scaled_foreground_violation": 0.0,
+                "delta_lens": 0.0,
+                "sky_allowance": 0.0,
+                "noise_allowance": 0.0,
+                "nonzero_detector_weights": 0,
+                "certified_floor": 0
+              },
+              "upper": {
+                "status": "NO_FINITE_UPPER_DUAL",
+                "proof": "color_proofs/COSJ095921+020638_F150W.certificate.json",
+                "touch_native_cells": 169,
+                "conditional_primal_upper": "UNBOUNDED_IF_FEASIBLE"
+              }
+            },
+            {
+              "lower": {
+                "status": "NUMERICAL",
+                "bound": -0.0,
+                "iterations": 4,
+                "max_scaled_source_violation": 0.0,
+                "max_scaled_foreground_violation": 0.0,
+                "delta_lens": 0.0,
+                "sky_allowance": 0.0,
+                "noise_allowance": 0.0,
+                "nonzero_detector_weights": 0,
+                "certified_floor": 0
+              },
+              "upper": {
+                "status": "NO_FINITE_UPPER_DUAL",
+                "proof": "color_proofs/COSJ095921+020638_F150W.certificate.json",
+                "touch_native_cells": 169,
+                "conditional_primal_upper": "UNBOUNDED_IF_FEASIBLE"
+              }
+            }
+          ],
+          "raw_sha256": {
+            "data.fits": "c2141bd47809237c21058feeda1f032ff72537736753804cf223e043e25c2f30",
+            "noise_map.fits": "5d0cc8d42244801136ca15fae5f523b6b22a4764394ca69ddf00c3e6c9c3fd2f",
+            "mask_extra_galaxies.fits": "cb54bb1d54be98a3c9bbed17c0e1ed030b22942d419cf9f9fe275537f6ae8b25",
+            "psf_71x71.fits": "48258ed48262cd0b1db9c9e94264d22c2057b62d188ee6cf8b86ef98ab0a8a5c",
+            "psf.fits": "50d103aadae395daba7a7866e08364355c774829c418340b8a4079b8250e26b7",
+            "result/sie_model.results": "7b2cfe38b2c501e2941cd2d0cb71293465e292b951aec00502ba1fd3d32550f0"
+          }
+        },
+        "F277W": {
+          "pixel_arcsec": 0.06,
+          "shape": [
+            209,
+            209
+          ],
+          "PSF_side": 71,
+          "PSF_negative_pixels": 552,
+          "PSF_signed_centroid_offset_yx": [
+            0.09594035386489708,
+            0.04090948779445114
+          ],
+          "noise_zeros": 0,
+          "stamps": 649,
+          "sky_center": 0.0016700534953270106,
+          "sky_halfwidth": 0.011702154367205002,
+          "covariance_lag_0_1": 2.6675111326541272e-05,
+          "variance_center": 7.957762081815928e-05,
+          "valid_pixels": 37238,
+          "q_pix": 5.272918168073511,
+          "q_group": 3.500081300562723,
+          "active_pixels": 206,
+          "padded_native_pixels": 11025,
+          "registration_yx": [
+            -0.00221512477073,
+            -0.02695553316808
+          ],
+          "dual_groups": 43,
+          "flux_bounds": [
+            {
+              "lower": {
+                "status": "NUMERICAL",
+                "bound": -0.0,
+                "iterations": 4,
+                "max_scaled_source_violation": 0.0,
+                "max_scaled_foreground_violation": 0.0,
+                "delta_lens": 0.0,
+                "sky_allowance": 0.0,
+                "noise_allowance": 0.0,
+                "nonzero_detector_weights": 0,
+                "certified_floor": 0
+              },
+              "upper": {
+                "status": "NO_FINITE_UPPER_DUAL",
+                "proof": "color_proofs/COSJ095921+020638_F277W.certificate.json",
+                "touch_native_cells": 56,
+                "conditional_primal_upper": "UNBOUNDED_IF_FEASIBLE"
+              }
+            },
+            {
+              "lower": {
+                "status": "NUMERICAL",
+                "bound": -0.0,
+                "iterations": 4,
+                "max_scaled_source_violation": 0.0,
+                "max_scaled_foreground_violation": 0.0,
+                "delta_lens": 0.0,
+                "sky_allowance": 0.0,
+                "noise_allowance": 0.0,
+                "nonzero_detector_weights": 0,
+                "certified_floor": 0
+              },
+              "upper": {
+                "status": "NO_FINITE_UPPER_DUAL",
+                "proof": "color_proofs/COSJ095921+020638_F277W.certificate.json",
+                "touch_native_cells": 56,
+                "conditional_primal_upper": "UNBOUNDED_IF_FEASIBLE"
+              }
+            }
+          ],
+          "raw_sha256": {
+            "data.fits": "c8e2677a86179aac0d5f99486eeb51b9da513e9737301680bc84c4b00883f5dd",
+            "noise_map.fits": "86689eacbbfbfb447af7111fbca0ae9bd77ee757f26113dc1ea61d873ac82e97",
+            "mask_extra_galaxies.fits": "1833d18e7014189744b54ae97990c7922035821bc38162e7a06d882e5662caf9",
+            "psf_71x71.fits": "2c9df512efe832f04bb406759407c9809fe3e1a7db8aa064cf1ea2c3966c7e6d",
+            "psf.fits": "51822d26d762647fa9de04220c42567af59a4dfdd01b166b3fe9fb5dded2e4cc",
+            "result/sie_model.results": "d348feecfd42ef675f40a6e9a8fa745fc6e9d4f344672f11f1003058abc98c6d"
+          }
+        }
+      },
+      "available_four_flux_ratios": [],
+      "status": "UNCONSTRAINED",
+      "certified_positive": false,
+      "delta_m_min_mag": null,
+      "p_for_holm": 1.0,
+      "reason": "Both signed native PSFs admit a strictly positive invisible image on the full padded field. Neither aperture has a finite upper dual.",
+      "holm_adjusted_p": 1.0,
+      "holm_threshold": 0.008333333333333333
+    },
+    {
+      "lens": "COSJ095953+023319",
+      "snr": [
+        18.339598312899238,
+        42.675848464405696
+      ],
+      "positions": 3,
+      "apertures": [
+        {
+          "center_cell": [
+            96,
+            84
+          ],
+          "half_cells": 12
+        },
+        {
+          "center_cell": [
+            -4,
+            -32
+          ],
+          "half_cells": 12
+        }
+      ],
+      "bands": {
+        "F150W": {
+          "pixel_arcsec": 0.03,
+          "shape": [
+            419,
+            419
+          ],
+          "PSF_side": 73,
+          "PSF_negative_pixels": 222,
+          "PSF_signed_centroid_offset_yx": [
+            0.09298705935494667,
+            0.012231598510588526
+          ],
+          "noise_zeros": 0,
+          "stamps": 2696,
+          "sky_center": -0.00028946195729076865,
+          "sky_halfwidth": 0.03144695066584656,
+          "covariance_lag_0_1": 0.00023564005362966713,
+          "variance_center": 0.0008432281109892367,
+          "valid_pixels": 148283,
+          "q_pix": 5.520938876459943,
+          "q_group": 3.659037236424517,
+          "active_pixels": 497,
+          "padded_native_pixels": 24948,
+          "registration_yx": [
+            0.02612857306813,
+            -0.0238833411474
+          ],
+          "dual_groups": 79,
+          "flux_bounds": [
+            {
+              "lower": {
+                "status": "NUMERICAL",
+                "bound": -0.0,
+                "iterations": 4,
+                "max_scaled_source_violation": 0.0,
+                "max_scaled_foreground_violation": 0.0,
+                "delta_lens": 0.0,
+                "sky_allowance": 0.0,
+                "noise_allowance": 0.0,
+                "nonzero_detector_weights": 0,
+                "certified_floor": 0
+              },
+              "upper": {
+                "status": "NO_FINITE_UPPER_DUAL",
+                "proof": "color_proofs/COSJ095953+023319_F150W.certificate.json",
+                "touch_native_cells": 196,
+                "conditional_primal_upper": "UNBOUNDED_IF_FEASIBLE"
+              }
+            },
+            {
+              "lower": {
+                "status": "NUMERICAL",
+                "bound": -0.0,
+                "iterations": 3,
+                "max_scaled_source_violation": 0.0,
+                "max_scaled_foreground_violation": 0.0,
+                "delta_lens": 0.0,
+                "sky_allowance": 0.0,
+                "noise_allowance": 0.0,
+                "nonzero_detector_weights": 0,
+                "certified_floor": 0
+              },
+              "upper": {
+                "status": "NO_FINITE_UPPER_DUAL",
+                "proof": "color_proofs/COSJ095953+023319_F150W.certificate.json",
+                "touch_native_cells": 196,
+                "conditional_primal_upper": "UNBOUNDED_IF_FEASIBLE"
+              }
+            }
+          ],
+          "raw_sha256": {
+            "data.fits": "d81674c05286278fd806ebe0c9a18885466388612f9294eef92f970e891adcae",
+            "noise_map.fits": "772bd156631a767349f02ad6e918a914e1bfc871f172062a78531578636791b7",
+            "mask_extra_galaxies.fits": "b489d1f71137c2974d9c89c70a238c4562ef83ef7171352425a08550a8b44de1",
+            "psf_71x71.fits": "0db09f7ac8f416999926485cd3b1050a8079c67036119507a9f5c8c125ed31cf",
+            "psf.fits": "2acc3144f709f01b11783efbca72d01e565faf21b44c67971626cabcb531e669",
+            "result/sie_model.results": "d8586458e91ba0d9efac65a2682f94049ea3e5ddb34503272f2d2bded0b2b118"
+          }
+        },
+        "F277W": {
+          "pixel_arcsec": 0.06,
+          "shape": [
+            209,
+            209
+          ],
+          "PSF_side": 71,
+          "PSF_negative_pixels": 335,
+          "PSF_signed_centroid_offset_yx": [
+            0.03184604773963429,
+            0.04288591554858101
+          ],
+          "noise_zeros": 0,
+          "stamps": 603,
+          "sky_center": 0.007472476190887391,
+          "sky_halfwidth": 0.020864505229239178,
+          "covariance_lag_0_1": 6.06598365039696e-05,
+          "variance_center": 0.00010301850072108372,
+          "valid_pixels": 36877,
+          "q_pix": 5.271130707143399,
+          "q_group": 3.523721092701342,
+          "active_pixels": 206,
+          "padded_native_pixels": 13108,
+          "registration_yx": [
+            0.0,
+            0.0
+          ],
+          "dual_groups": 47,
+          "flux_bounds": [
+            {
+              "lower": {
+                "status": "NUMERICAL",
+                "bound": -0.0,
+                "iterations": 6,
+                "max_scaled_source_violation": 0.0,
+                "max_scaled_foreground_violation": 0.0,
+                "delta_lens": 0.0,
+                "sky_allowance": 0.0,
+                "noise_allowance": 0.0,
+                "nonzero_detector_weights": 0,
+                "certified_floor": 0
+              },
+              "upper": {
+                "status": "NO_FINITE_UPPER_DUAL",
+                "proof": "color_proofs/COSJ095953+023319_F277W.certificate.json",
+                "touch_native_cells": 49,
+                "conditional_primal_upper": "UNBOUNDED_IF_FEASIBLE"
+              }
+            },
+            {
+              "lower": {
+                "status": "NUMERICAL",
+                "bound": -0.0,
+                "iterations": 5,
+                "max_scaled_source_violation": 0.0,
+                "max_scaled_foreground_violation": 0.0,
+                "delta_lens": 0.0,
+                "sky_allowance": 0.0,
+                "noise_allowance": 0.0,
+                "nonzero_detector_weights": 0,
+                "certified_floor": 0
+              },
+              "upper": {
+                "status": "NO_FINITE_UPPER_DUAL",
+                "proof": "color_proofs/COSJ095953+023319_F277W.certificate.json",
+                "touch_native_cells": 49,
+                "conditional_primal_upper": "UNBOUNDED_IF_FEASIBLE"
+              }
+            }
+          ],
+          "raw_sha256": {
+            "data.fits": "6d9245389bccfcbe30ff35eedb2de2066a1a575dd1099b97e85441ff8ff9f536",
+            "noise_map.fits": "ffd09226d5e86d389a6bbe80ead85a94c83ba6aa21e31e8fa9d93ca6bd101ee9",
+            "mask_extra_galaxies.fits": "c3e770add4f3a10384905cf663482f87ac07b96f9b8b7642f2978fee265a41a4",
+            "psf_71x71.fits": "d1e848d11f08bea447125130cc852564a2ba6db8e2f726568aac8e88dbc5f49c",
+            "psf.fits": "9307c941a0b396963b9089371823d73f8dcdbdca62865e8268cfb06fc233591e",
+            "result/sie_model.results": "af316ff96c71574624e107e5d8f3c76604b3d96dfb4627769aa5509157d72662"
+          }
+        }
+      },
+      "available_four_flux_ratios": [],
+      "status": "UNCONSTRAINED",
+      "certified_positive": false,
+      "delta_m_min_mag": null,
+      "p_for_holm": 1.0,
+      "reason": "Both signed native PSFs admit a strictly positive invisible image on the full padded field. Neither aperture has a finite upper dual.",
+      "holm_adjusted_p": 1.0,
+      "holm_threshold": 0.01
+    },
+    {
+      "lens": "COSJ100018+022138",
+      "snr": [
+        20.16381292832901,
+        30.048341194156293
+      ],
+      "positions": 4,
+      "apertures": [
+        {
+          "center_cell": [
+            -21,
+            1
+          ],
+          "half_cells": 12
+        },
+        {
+          "center_cell": [
+            31,
+            -1
+          ],
+          "half_cells": 12
+        }
+      ],
+      "bands": {
+        "F150W": {
+          "pixel_arcsec": 0.03,
+          "shape": [
+            419,
+            419
+          ],
+          "PSF_side": 75,
+          "PSF_negative_pixels": 311,
+          "PSF_signed_centroid_offset_yx": [
+            0.11402160162144526,
+            0.001517748630462279
+          ],
+          "noise_zeros": 0,
+          "stamps": 2845,
+          "sky_center": -0.0013983672950416803,
+          "sky_halfwidth": 0.021141097804762636,
+          "covariance_lag_0_1": 0.00012545571341640092,
+          "variance_center": 0.00043307768651718606,
+          "valid_pixels": 148939,
+          "q_pix": 5.521714369057804,
+          "q_group": 3.6315810664891113,
+          "active_pixels": 489,
+          "padded_native_pixels": 19881,
+          "registration_yx": [
+            0.00480574933758,
+            0.00344422996463
+          ],
+          "dual_groups": 71,
+          "flux_bounds": [
+            {
+              "lower": {
+                "status": "NUMERICAL",
+                "bound": -0.0,
+                "iterations": 6,
+                "max_scaled_source_violation": 0.0,
+                "max_scaled_foreground_violation": 0.0,
+                "delta_lens": 0.0,
+                "sky_allowance": 0.0,
+                "noise_allowance": 0.0,
+                "nonzero_detector_weights": 0,
+                "certified_floor": 0
+              },
+              "upper": {
+                "status": "NO_FINITE_UPPER_DUAL",
+                "proof": "color_proofs/COSJ100018+022138_F150W.certificate.json",
+                "touch_native_cells": 169,
+                "conditional_primal_upper": "UNBOUNDED_IF_FEASIBLE"
+              }
+            },
+            {
+              "lower": {
+                "status": "NUMERICAL",
+                "bound": -0.0,
+                "iterations": 10,
+                "max_scaled_source_violation": 0.0,
+                "max_scaled_foreground_violation": 0.0,
+                "delta_lens": 0.0,
+                "sky_allowance": 0.0,
+                "noise_allowance": 0.0,
+                "nonzero_detector_weights": 0,
+                "certified_floor": 0
+              },
+              "upper": {
+                "status": "NO_FINITE_UPPER_DUAL",
+                "proof": "color_proofs/COSJ100018+022138_F150W.certificate.json",
+                "touch_native_cells": 169,
+                "conditional_primal_upper": "UNBOUNDED_IF_FEASIBLE"
+              }
+            }
+          ],
+          "raw_sha256": {
+            "data.fits": "08504aea29ace0877ef737a3893f9df6bc592beea2c879a4238062bae60d37e7",
+            "noise_map.fits": "5b2110df14fdacd8f2c5a0a0098cd60e70801410e02b172b980936710b5b686c",
+            "mask_extra_galaxies.fits": "0e579fe1afa6e4ff50efcbeb5dc9a43287653f237bb6703493301b027a5adafd",
+            "psf_71x71.fits": "498a4f67b4a287ecfc8b2c08443898b95f4ef0a4d154cd1c95ab54f46dc9f272",
+            "psf.fits": "a732e9c761f195f52783c37ac631955995b52ea1c8deb1fb843c09ba518b1c24",
+            "result/sie_model.results": "3fc342bb03e96dc1db78869b3005824ea06ca7b225d1fb949ec7fdbdb5d7c53a"
+          }
+        },
+        "F277W": {
+          "pixel_arcsec": 0.06,
+          "shape": [
+            209,
+            209
+          ],
+          "PSF_side": 71,
+          "PSF_negative_pixels": 349,
+          "PSF_signed_centroid_offset_yx": [
+            0.00784391612876334,
+            0.031073187871356822
+          ],
+          "noise_zeros": 0,
+          "stamps": 676,
+          "sky_center": -0.001282306142966263,
+          "sky_halfwidth": 0.0067462224505326,
+          "covariance_lag_0_1": 1.3639858640245333e-05,
+          "variance_center": 3.4856671200958406e-05,
+          "valid_pixels": 37033,
+          "q_pix": 5.271905335202049,
+          "q_group": 3.473968877087528,
+          "active_pixels": 197,
+          "padded_native_pixels": 11025,
+          "registration_yx": [
+            -0.0320002439118,
+            -0.01593327260276
+          ],
+          "dual_groups": 39,
+          "flux_bounds": [
+            {
+              "lower": {
+                "status": "NUMERICAL",
+                "bound": -0.0,
+                "iterations": 5,
+                "max_scaled_source_violation": 0.0,
+                "max_scaled_foreground_violation": 0.0,
+                "delta_lens": 0.0,
+                "sky_allowance": 0.0,
+                "noise_allowance": 0.0,
+                "nonzero_detector_weights": 0,
+                "certified_floor": 0
+              },
+              "upper": {
+                "status": "NO_FINITE_UPPER_DUAL",
+                "proof": "color_proofs/COSJ100018+022138_F277W.certificate.json",
+                "touch_native_cells": 56,
+                "conditional_primal_upper": "UNBOUNDED_IF_FEASIBLE"
+              }
+            },
+            {
+              "lower": {
+                "status": "NUMERICAL",
+                "bound": -0.0,
+                "iterations": 4,
+                "max_scaled_source_violation": 0.0,
+                "max_scaled_foreground_violation": 0.0,
+                "delta_lens": 0.0,
+                "sky_allowance": 0.0,
+                "noise_allowance": 0.0,
+                "nonzero_detector_weights": 0,
+                "certified_floor": 0
+              },
+              "upper": {
+                "status": "NO_FINITE_UPPER_DUAL",
+                "proof": "color_proofs/COSJ100018+022138_F277W.certificate.json",
+                "touch_native_cells": 64,
+                "conditional_primal_upper": "UNBOUNDED_IF_FEASIBLE"
+              }
+            }
+          ],
+          "raw_sha256": {
+            "data.fits": "9633efb1b40df349972b8a6b1036a2b9630a732d726aff272eb809685505ea6c",
+            "noise_map.fits": "183a6efe134b63b0999957f2d57cfb617faef1fc7f3bf37b61aed3f4231d333b",
+            "mask_extra_galaxies.fits": "7e20b820561b5af57818dcd2c67f2f2c12ae91c2e74df6b24c2d8510152e467e",
+            "psf_71x71.fits": "8e91eafecf4a8b2967ef7c9588b7e721f7f75bde653b94bb679432cecc9e8c59",
+            "psf.fits": "bae18482fbf3eae99cdc5eac84da41a4d556cf644c42b5b170d07b9843c0a721",
+            "result/sie_model.results": "b98fad83274230c7a260df71a948a22a0955835614d1b1f9bcaeb63167684ff9"
+          }
+        }
+      },
+      "available_four_flux_ratios": [],
+      "status": "UNCONSTRAINED",
+      "certified_positive": false,
+      "delta_m_min_mag": null,
+      "p_for_holm": 1.0,
+      "reason": "Both signed native PSFs admit a strictly positive invisible image on the full padded field. Neither aperture has a finite upper dual.",
+      "holm_adjusted_p": 1.0,
+      "holm_threshold": 0.0125
+    },
+    {
+      "lens": "COSJ100025+015245",
+      "snr": [
+        11.81893097064308,
+        28.581954922973942
+      ],
+      "positions": 3,
+      "apertures": [
+        {
+          "center_cell": [
+            -24,
+            8
+          ],
+          "half_cells": 12
+        },
+        {
+          "center_cell": [
+            16,
+            -32
+          ],
+          "half_cells": 12
+        }
+      ],
+      "bands": {
+        "F150W": {
+          "pixel_arcsec": 0.03,
+          "shape": [
+            419,
+            419
+          ],
+          "PSF_side": 73,
+          "PSF_negative_pixels": 230,
+          "PSF_signed_centroid_offset_yx": [
+            0.009219669423025323,
+            0.07852502766220226
+          ],
+          "noise_zeros": 0,
+          "stamps": 2727,
+          "sky_center": 0.00021974213887006045,
+          "sky_halfwidth": 0.017231455903363065,
+          "covariance_lag_0_1": 7.963658297550108e-05,
+          "variance_center": 0.00030017952779858704,
+          "valid_pixels": 148091,
+          "q_pix": 5.520711234423151,
+          "q_group": 3.627919521071812,
+          "active_pixels": 493,
+          "padded_native_pixels": 19321,
+          "registration_yx": [
+            0.02041675727443,
+            -0.01627254787095
+          ],
+          "dual_groups": 70,
+          "flux_bounds": [
+            {
+              "lower": {
+                "status": "NUMERICAL",
+                "bound": -0.0,
+                "iterations": 5,
+                "max_scaled_source_violation": 0.0,
+                "max_scaled_foreground_violation": 0.0,
+                "delta_lens": 0.0,
+                "sky_allowance": 0.0,
+                "noise_allowance": 0.0,
+                "nonzero_detector_weights": 0,
+                "certified_floor": 0
+              },
+              "upper": {
+                "status": "NO_FINITE_UPPER_DUAL",
+                "proof": "color_proofs/COSJ100025+015245_F150W.certificate.json",
+                "touch_native_cells": 196,
+                "conditional_primal_upper": "UNBOUNDED_IF_FEASIBLE"
+              }
+            },
+            {
+              "lower": {
+                "status": "NUMERICAL",
+                "bound": -0.0,
+                "iterations": 4,
+                "max_scaled_source_violation": 0.0,
+                "max_scaled_foreground_violation": 0.0,
+                "delta_lens": 0.0,
+                "sky_allowance": 0.0,
+                "noise_allowance": 0.0,
+                "nonzero_detector_weights": 0,
+                "certified_floor": 0
+              },
+              "upper": {
+                "status": "NO_FINITE_UPPER_DUAL",
+                "proof": "color_proofs/COSJ100025+015245_F150W.certificate.json",
+                "touch_native_cells": 196,
+                "conditional_primal_upper": "UNBOUNDED_IF_FEASIBLE"
+              }
+            }
+          ],
+          "raw_sha256": {
+            "data.fits": "39d7e62c544b8cf22f3ef93c8b633332c731e29c5d635b24b17b91b991e77507",
+            "noise_map.fits": "b6c87ea39664e7d04fe85dcbe99ad061015b0539b8eb76e518ac7f63f40be117",
+            "mask_extra_galaxies.fits": "e155eb12ebb3c6b4af0271f1ebaf4e3e6c7d9fc88bc794fe987b39aa630df714",
+            "psf_71x71.fits": "34eed514cf922a19beb918e68744948c197c5b0cec2f8ed648481a5320bb2391",
+            "psf.fits": "b177d05e8fc2f77131d9dec3c0317ac71235ac54380c40c538307137f506e7d3",
+            "result/sie_model.results": "b7f03b358af6bafda8f44bc5fd3e4f51659c6d9cdb8d49f4a56a2289b447face"
+          }
+        },
+        "F277W": {
+          "pixel_arcsec": 0.06,
+          "shape": [
+            209,
+            209
+          ],
+          "PSF_side": 73,
+          "PSF_negative_pixels": 348,
+          "PSF_signed_centroid_offset_yx": [
+            0.02727174016861511,
+            0.009108305606083889
+          ],
+          "noise_zeros": 0,
+          "stamps": 615,
+          "sky_center": -3.769738133996725e-05,
+          "sky_halfwidth": 0.0059250235504297,
+          "covariance_lag_0_1": 9.393740098767735e-06,
+          "variance_center": 2.9356864091904696e-05,
+          "valid_pixels": 36794,
+          "q_pix": 5.270717184949339,
+          "q_group": 3.480756404346212,
+          "active_pixels": 199,
+          "padded_native_pixels": 11449,
+          "registration_yx": [
+            0.01126600220319,
+            -0.0112065072486
+          ],
+          "dual_groups": 40,
+          "flux_bounds": [
+            {
+              "lower": {
+                "status": "NUMERICAL",
+                "bound": -0.0,
+                "iterations": 7,
+                "max_scaled_source_violation": 0.0,
+                "max_scaled_foreground_violation": 0.0,
+                "delta_lens": 0.0,
+                "sky_allowance": 0.0,
+                "noise_allowance": 0.0,
+                "nonzero_detector_weights": 0,
+                "certified_floor": 0
+              },
+              "upper": {
+                "status": "NO_FINITE_UPPER_DUAL",
+                "proof": "color_proofs/COSJ100025+015245_F277W.certificate.json",
+                "touch_native_cells": 49,
+                "conditional_primal_upper": "UNBOUNDED_IF_FEASIBLE"
+              }
+            },
+            {
+              "lower": {
+                "status": "NUMERICAL",
+                "bound": -0.0,
+                "iterations": 6,
+                "max_scaled_source_violation": 0.0,
+                "max_scaled_foreground_violation": 0.0,
+                "delta_lens": 0.0,
+                "sky_allowance": 0.0,
+                "noise_allowance": 0.0,
+                "nonzero_detector_weights": 0,
+                "certified_floor": 0
+              },
+              "upper": {
+                "status": "NO_FINITE_UPPER_DUAL",
+                "proof": "color_proofs/COSJ100025+015245_F277W.certificate.json",
+                "touch_native_cells": 49,
+                "conditional_primal_upper": "UNBOUNDED_IF_FEASIBLE"
+              }
+            }
+          ],
+          "raw_sha256": {
+            "data.fits": "a617f296e6d034d6e00c3e9d408a672be862616c699dfd3e149eada3a0093608",
+            "noise_map.fits": "a79fb30c974c24d357b3a82eed0a1a24278ca4342f86c294a88424b5553ec1f6",
+            "mask_extra_galaxies.fits": "4273a35a1f697a4996f4a816a5e3f3ee8c0b3eb2d3e297d724450ec2ec6bc21d",
+            "psf_71x71.fits": "1bc3b2b4e64d4506a3c9a2a5ffa689a33bff582bff2d8e5b76be84dbd83289c1",
+            "psf.fits": "bfb2630066c67c18cbfc1161cd47d2ee839354b49d54db96c67ef3299130de91",
+            "result/sie_model.results": "c22ca4436bb7f1afec551cd8acc8e54bc5af0c58738fb37e368707c4852dddaf"
+          }
+        }
+      },
+      "available_four_flux_ratios": [],
+      "status": "UNCONSTRAINED",
+      "certified_positive": false,
+      "delta_m_min_mag": null,
+      "p_for_holm": 1.0,
+      "reason": "Both signed native PSFs admit a strictly positive invisible image on the full padded field. Neither aperture has a finite upper dual.",
+      "holm_adjusted_p": 1.0,
+      "holm_threshold": 0.016666666666666666
+    },
+    {
+      "lens": "COSJ100028+021928",
+      "snr": [
+        10.62324549824873,
+        43.732419935712834
+      ],
+      "positions": 2,
+      "apertures": [
+        {
+          "center_cell": [
+            24,
+            -12
+          ],
+          "half_cells": 12
+        },
+        {
+          "center_cell": [
+            -60,
+            44
+          ],
+          "half_cells": 12
+        }
+      ],
+      "bands": {
+        "F150W": {
+          "pixel_arcsec": 0.03,
+          "shape": [
+            419,
+            419
+          ],
+          "PSF_side": 75,
+          "PSF_negative_pixels": 284,
+          "PSF_signed_centroid_offset_yx": [
+            0.11258197753641497,
+            -0.02318817017109609
+          ],
+          "noise_zeros": 0,
+          "stamps": 2584,
+          "sky_center": -0.0003523555037099868,
+          "sky_halfwidth": 0.03220114924615373,
+          "covariance_lag_0_1": 0.00025229641643867526,
+          "variance_center": 0.0008772610577489408,
+          "valid_pixels": 143632,
+          "q_pix": 5.515337208642863,
+          "q_group": 3.6654401214127255,
+          "active_pixels": 494,
+          "padded_native_pixels": 20445,
+          "registration_yx": [
+            0.007587554442,
+            -0.03336064887731
+          ],
+          "dual_groups": 81,
+          "flux_bounds": [
+            {
+              "lower": {
+                "status": "NUMERICAL",
+                "bound": -0.0,
+                "iterations": 4,
+                "max_scaled_source_violation": 0.0,
+                "max_scaled_foreground_violation": 0.0,
+                "delta_lens": 0.0,
+                "sky_allowance": 0.0,
+                "noise_allowance": 0.0,
+                "nonzero_detector_weights": 0,
+                "certified_floor": 0
+              },
+              "upper": {
+                "status": "NO_FINITE_UPPER_DUAL",
+                "proof": "color_proofs/COSJ100028+021928_F150W.certificate.json",
+                "touch_native_cells": 182,
+                "conditional_primal_upper": "UNBOUNDED_IF_FEASIBLE"
+              }
+            },
+            {
+              "lower": {
+                "status": "NUMERICAL",
+                "bound": -0.0,
+                "iterations": 5,
+                "max_scaled_source_violation": 0.0,
+                "max_scaled_foreground_violation": 0.0,
+                "delta_lens": 0.0,
+                "sky_allowance": 0.0,
+                "noise_allowance": 0.0,
+                "nonzero_detector_weights": 0,
+                "certified_floor": 0
+              },
+              "upper": {
+                "status": "NO_FINITE_UPPER_DUAL",
+                "proof": "color_proofs/COSJ100028+021928_F150W.certificate.json",
+                "touch_native_cells": 182,
+                "conditional_primal_upper": "UNBOUNDED_IF_FEASIBLE"
+              }
+            }
+          ],
+          "raw_sha256": {
+            "data.fits": "9f52ec92d061d3ee3653f07ea4bbdcdba3e7b642c51e1fda6381b283d7d73cc4",
+            "noise_map.fits": "94941ce8c9b94cf88e540cb62e0aa15916b9fa74c9a4444b21cafe1bf2125389",
+            "mask_extra_galaxies.fits": "32a3c36054a585144f6f5877511c51ab8cadf38a23067c7fcdc5d9cdb3c63d97",
+            "psf_71x71.fits": "20c7108a7529ec21ddd53960fddd27bb7757cfe4b5f203dfe67d9566b63276f1",
+            "psf.fits": "2ae6787aaf4ceaceded28d71610d3b8332b614465ff0f930078d76b26d0f38df",
+            "result/sie_model.results": "6b07346f6abacdfe8e547064435ce945692acdfaf1cded7c926c8d9a3ed8424f"
+          }
+        },
+        "F277W": {
+          "pixel_arcsec": 0.06,
+          "shape": [
+            209,
+            209
+          ],
+          "PSF_side": 71,
+          "PSF_negative_pixels": 362,
+          "PSF_signed_centroid_offset_yx": [
+            0.07232681464240898,
+            0.00934126465444507
+          ],
+          "noise_zeros": 0,
+          "stamps": 551,
+          "sky_center": 0.0020768117159605027,
+          "sky_halfwidth": 0.017228143651867825,
+          "covariance_lag_0_1": 4.037530437668097e-05,
+          "variance_center": 6.996460148173853e-05,
+          "valid_pixels": 35690,
+          "q_pix": 5.265123346618342,
+          "q_group": 3.500081300562723,
+          "active_pixels": 202,
+          "padded_native_pixels": 11235,
+          "registration_yx": [
+            -0.00274508978151,
+            -0.00333742232189
+          ],
+          "dual_groups": 43,
+          "flux_bounds": [
+            {
+              "lower": {
+                "status": "NUMERICAL",
+                "bound": -0.0,
+                "iterations": 5,
+                "max_scaled_source_violation": 0.0,
+                "max_scaled_foreground_violation": 0.0,
+                "delta_lens": 0.0,
+                "sky_allowance": 0.0,
+                "noise_allowance": 0.0,
+                "nonzero_detector_weights": 0,
+                "certified_floor": 0
+              },
+              "upper": {
+                "status": "NO_FINITE_UPPER_DUAL",
+                "proof": "color_proofs/COSJ100028+021928_F277W.certificate.json",
+                "touch_native_cells": 49,
+                "conditional_primal_upper": "UNBOUNDED_IF_FEASIBLE"
+              }
+            },
+            {
+              "lower": {
+                "status": "NUMERICAL",
+                "bound": -0.0,
+                "iterations": 5,
+                "max_scaled_source_violation": 0.0,
+                "max_scaled_foreground_violation": 0.0,
+                "delta_lens": 0.0,
+                "sky_allowance": 0.0,
+                "noise_allowance": 0.0,
+                "nonzero_detector_weights": 0,
+                "certified_floor": 0
+              },
+              "upper": {
+                "status": "NO_FINITE_UPPER_DUAL",
+                "proof": "color_proofs/COSJ100028+021928_F277W.certificate.json",
+                "touch_native_cells": 49,
+                "conditional_primal_upper": "UNBOUNDED_IF_FEASIBLE"
+              }
+            }
+          ],
+          "raw_sha256": {
+            "data.fits": "45c82309a3199b92d70d2758043c411d2a16afff4b0759b10a6ae368ff8bc85b",
+            "noise_map.fits": "3c807aa38ef5cb292c4fe0bf4f56144a44a06540e21f2e4963d093fa6888ecd8",
+            "mask_extra_galaxies.fits": "f729893c9ecc09ac9a26420abf6614eeea307cef1ce6f1741a6b474d5627fcbb",
+            "psf_71x71.fits": "f0b62e854e6b60fdcf99c995fe2fdd5e469a4f04148988eb66f73986f1ba4bf8",
+            "psf.fits": "336cb3c6846cfd9363d7ca7a0cea17a0f252f70aff03e7bcab1022d3c24d511c",
+            "result/sie_model.results": "5c89f051b972a2a02dd0a9e56b67dff1f346eb55c121730a1404192fb3a61a35"
+          }
+        }
+      },
+      "available_four_flux_ratios": [],
+      "status": "UNCONSTRAINED",
+      "certified_positive": false,
+      "delta_m_min_mag": null,
+      "p_for_holm": 1.0,
+      "reason": "Both signed native PSFs admit a strictly positive invisible image on the full padded field. Neither aperture has a finite upper dual.",
+      "holm_adjusted_p": 1.0,
+      "holm_threshold": 0.025
+    },
+    {
+      "lens": "COSJ100119+014849",
+      "snr": [
+        16.660222924173564,
+        85.76556634463275
+      ],
+      "positions": 3,
+      "apertures": [
+        {
+          "center_cell": [
+            -88,
+            -56
+          ],
+          "half_cells": 12
+        },
+        {
+          "center_cell": [
+            84,
+            -64
+          ],
+          "half_cells": 12
+        }
+      ],
+      "bands": {
+        "F150W": {
+          "pixel_arcsec": 0.03,
+          "shape": [
+            419,
+            419
+          ],
+          "PSF_side": 71,
+          "PSF_negative_pixels": 207,
+          "PSF_signed_centroid_offset_yx": [
+            0.0072235237686300025,
+            0.053926446597522215
+          ],
+          "noise_zeros": 30500,
+          "stamps": 2191,
+          "sky_center": -0.0008093477785587311,
+          "sky_halfwidth": 0.028511363709632944,
+          "covariance_lag_0_1": 0.00020548182802637105,
+          "variance_center": 0.0008068850127695428,
+          "valid_pixels": 131025,
+          "q_pix": 5.499159164081695,
+          "q_group": 3.6557709171862065,
+          "active_pixels": 499,
+          "padded_native_pixels": 24453,
+          "registration_yx": [
+            0.01088270334366,
+            0.00578169190615
+          ],
+          "dual_groups": 78,
+          "flux_bounds": [
+            {
+              "lower": {
+                "status": "NUMERICAL",
+                "bound": -0.0,
+                "iterations": 1,
+                "max_scaled_source_violation": 0.0,
+                "max_scaled_foreground_violation": 0.0,
+                "delta_lens": 0.0,
+                "sky_allowance": 0.0,
+                "noise_allowance": 0.0,
+                "nonzero_detector_weights": 0,
+                "certified_floor": 0
+              },
+              "upper": {
+                "status": "NO_FINITE_UPPER_DUAL",
+                "proof": "color_proofs/COSJ100119+014849_F150W.certificate.json",
+                "touch_native_cells": 169,
+                "conditional_primal_upper": "UNBOUNDED_IF_FEASIBLE"
+              }
+            },
+            {
+              "lower": {
+                "status": "NUMERICAL",
+                "bound": -0.0,
+                "iterations": 1,
+                "max_scaled_source_violation": 0.0,
+                "max_scaled_foreground_violation": 0.0,
+                "delta_lens": 0.0,
+                "sky_allowance": 0.0,
+                "noise_allowance": 0.0,
+                "nonzero_detector_weights": 0,
+                "certified_floor": 0
+              },
+              "upper": {
+                "status": "NO_FINITE_UPPER_DUAL",
+                "proof": "color_proofs/COSJ100119+014849_F150W.certificate.json",
+                "touch_native_cells": 169,
+                "conditional_primal_upper": "UNBOUNDED_IF_FEASIBLE"
+              }
+            }
+          ],
+          "raw_sha256": {
+            "data.fits": "c9fdba9f2f48da44f04f149e9cea42a1f412a40ef87c30a9e0acb52e110ba641",
+            "noise_map.fits": "d1d2963398bc469cf6577ae08413a5e7421c8e9e12620a405a36a3fe0e80e75d",
+            "mask_extra_galaxies.fits": "ef2c1ab0c5bb8115c6add959d19e4bcd52f90e6af571c36ebde5670ce7be0b9f",
+            "psf_71x71.fits": "fd8b95323fc5b1da7e0e1f5e76fe9bb05032eea8c4c8503e58775393a523f0df",
+            "psf.fits": "d2090c667f7948dc3e2273e14a43b2631f3264c0859cc40bda53b8e7ca856ab5",
+            "result/sie_model.results": "511ac79c99c83ae699ef2c57e1a7cc03432b5a43fe1bfe24a6bb4de725ecb2fc"
+          }
+        },
+        "F277W": {
+          "pixel_arcsec": 0.06,
+          "shape": [
+            209,
+            209
+          ],
+          "PSF_side": 73,
+          "PSF_negative_pixels": 434,
+          "PSF_signed_centroid_offset_yx": [
+            0.0413408794914929,
+            0.009172914025178613
+          ],
+          "noise_zeros": 7801,
+          "stamps": 460,
+          "sky_center": -0.0005253390839789063,
+          "sky_halfwidth": 0.009950053056891905,
+          "covariance_lag_0_1": 1.9808383009677987e-05,
+          "variance_center": 6.549308064234098e-05,
+          "valid_pixels": 32418,
+          "q_pix": 5.247430383624376,
+          "q_group": 3.55042111315417,
+          "active_pixels": 211,
+          "padded_native_pixels": 13640,
+          "registration_yx": [
+            0.0,
+            0.0
+          ],
+          "dual_groups": 52,
+          "flux_bounds": [
+            {
+              "lower": {
+                "status": "NUMERICAL",
+                "bound": -0.0,
+                "iterations": 2,
+                "max_scaled_source_violation": 0.0,
+                "max_scaled_foreground_violation": 0.0,
+                "delta_lens": 0.0,
+                "sky_allowance": 0.0,
+                "noise_allowance": 0.0,
+                "nonzero_detector_weights": 0,
+                "certified_floor": 0
+              },
+              "upper": {
+                "status": "NO_FINITE_UPPER_DUAL",
+                "proof": "color_proofs/COSJ100119+014849_F277W.certificate.json",
+                "touch_native_cells": 49,
+                "conditional_primal_upper": "UNBOUNDED_IF_FEASIBLE"
+              }
+            },
+            {
+              "lower": {
+                "status": "NUMERICAL",
+                "bound": -0.0,
+                "iterations": 2,
+                "max_scaled_source_violation": 0.0,
+                "max_scaled_foreground_violation": 0.0,
+                "delta_lens": 0.0,
+                "sky_allowance": 0.0,
+                "noise_allowance": 0.0,
+                "nonzero_detector_weights": 0,
+                "certified_floor": 0
+              },
+              "upper": {
+                "status": "NO_FINITE_UPPER_DUAL",
+                "proof": "color_proofs/COSJ100119+014849_F277W.certificate.json",
+                "touch_native_cells": 49,
+                "conditional_primal_upper": "UNBOUNDED_IF_FEASIBLE"
+              }
+            }
+          ],
+          "raw_sha256": {
+            "data.fits": "35f43ec1c45f2d91a33cbd9d40986f8588d1ca9759876ec50732319cc729fd4f",
+            "noise_map.fits": "fca110c78154633c273c0c3461657fcb4d5ca985f5015250ae9773cf8ec68d93",
+            "mask_extra_galaxies.fits": "1b839eb62c8944f05dd5b4c2a47b5cfb73fcdedf7a949ebc98c19bb48990d277",
+            "psf_71x71.fits": "75858649f4002b3f28c6d2e5600d39a1749383aace95c2b58549e69be20b41c5",
+            "psf.fits": "38520502cd4959cebc11bff683001bd85d4a5e1e4db5d7557926d29804e83e97",
+            "result/sie_model.results": "ab88c93649fe5a2096c516fa6c45829ea6d12d0186789e0546abd85ffd4d6928"
+          }
+        }
+      },
+      "available_four_flux_ratios": [],
+      "status": "UNCONSTRAINED",
+      "certified_positive": false,
+      "delta_m_min_mag": null,
+      "p_for_holm": 1.0,
+      "reason": "Both signed native PSFs admit a strictly positive invisible image on the full padded field. Neither aperture has a finite upper dual.",
+      "holm_adjusted_p": 1.0,
+      "holm_threshold": 0.05
+    }
+  ]
+}

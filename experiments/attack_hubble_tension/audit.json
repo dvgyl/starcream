@@ -1,0 +1,10 @@
+{
+  "verified_component_rows": 168,
+  "largest_sum_roundoff": 4.547473508864641e-13,
+  "input_files_verified": 11,
+  "artifacts_verified": 69,
+  "verified_certificate_pairs": 5,
+  "python_mutations_rejected": 35,
+  "javascript_negative_cases_rejected": 40,
+  "directory_bytes_before_audit": 11849615
+}

@@ -1,0 +1,42 @@
+{
+  "nsm_chiral_scaled.npz": {
+    "url": "https://raw.githubusercontent.com/asemposki/neutron-rich-bmm/fbc19ac09dfe4e79c79160594f129c5aeb21ba25/data/NSM_data/chiral_nsm_n3lo.npz",
+    "sha256": "9d753ff095029e562b555e8f7a9a3eac8078bdad7cae924b6f47ae69339e5393",
+    "bytes": 728192
+  },
+  "nsm_free_pressure.npz": {
+    "url": "https://raw.githubusercontent.com/asemposki/neutron-rich-bmm/fbc19ac09dfe4e79c79160594f129c5aeb21ba25/data/NSM_data/pqcd_fg_data_NSM.npz",
+    "sha256": "0be0c7af0fc6e53e798fa1a6575e85203f5738617547c0606580e52a9e84f932",
+    "bytes": 15162
+  },
+  "eft_low.dat": {
+    "url": "https://raw.githubusercontent.com/nuclear-multimessenger-astronomy/jester/0159aa68fd77e025131c5ba44557768cb35969e2/jesterTOV/inference/data/chiEFT/2402.04172/low.dat",
+    "sha256": "99a394e2a3bb45ed534063436b18926459d342679394918546e9708d182add01",
+    "bytes": 84180
+  },
+  "eft_high.dat": {
+    "url": "https://raw.githubusercontent.com/nuclear-multimessenger-astronomy/jester/0159aa68fd77e025131c5ba44557768cb35969e2/jesterTOV/inference/data/chiEFT/2402.04172/high.dat",
+    "sha256": "d1ff4a28f85969faa2f9d69a6359eff4303220b49b93def750278080c9380a49",
+    "bytes": 84079
+  },
+  "toast.h5": {
+    "url": "https://git.ligo.org/api/v4/projects/francisco.hernandez%2Ftoast/repository/files/toast%2Finterpolation_points%2FGW170817.h5/raw?ref=75bcce663b914e4d410df85345000c9d4310c864",
+    "sha256": "1109587e386b831b6219e43a4184d6eabf4b498ffae5d571f57c4a13b75f7470",
+    "bytes": 618536
+  },
+  "gw170817.npz": {
+    "url": "https://raw.githubusercontent.com/nuclear-multimessenger-astronomy/jester/0159aa68fd77e025131c5ba44557768cb35969e2/jesterTOV/inference/data/gw170817/gw170817_low_spin_posterior.npz",
+    "sha256": "49424393e43d491b79ea3b958cdac3eeedaea928fcf8db7c58d2843fcd16ed66",
+    "bytes": 128299
+  },
+  "j0740.npz": {
+    "url": "https://raw.githubusercontent.com/nuclear-multimessenger-astronomy/jester/0159aa68fd77e025131c5ba44557768cb35969e2/jesterTOV/inference/flows/models/nicer/j0740/salmi/samples.npz",
+    "sha256": "e8b76bbc7961f4d3f4a601b2cf9ac27d739e84241e63e29025f297c0d75286c7",
+    "bytes": 803806
+  },
+  "j0030.npz": {
+    "url": "https://raw.githubusercontent.com/nuclear-multimessenger-astronomy/jester/0159aa68fd77e025131c5ba44557768cb35969e2/jesterTOV/inference/flows/models/nicer/j0030/riley/samples.npz",
+    "sha256": "34a14c56ee952684b59d72d64201d573e097b0599c693fc2e21e05e33b27f4b3",
+    "bytes": 276634
+  }
+}

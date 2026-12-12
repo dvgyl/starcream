@@ -1,0 +1,123 @@
+{
+  "reference_kernel_sha256": "b05c0af76b455fbdf85909a1f89c41f423f54ce73ae0bf2f42a2174505b07c99",
+  "reference_passes": 26,
+  "negative_tests": [
+    "JSON float",
+    "underscore",
+    "negative zero",
+    "trailing whitespace",
+    "string cone flag",
+    "negative unit",
+    "inflated claim",
+    "nonzero sky response",
+    "altered peak domain",
+    "raw PSF digest",
+    "unexposed PSF direction"
+  ],
+  "warm_kernel": [
+    {
+      "claim": "red_5_4.certificate.json",
+      "warm_kernel_median_ms": 0.766042
+    },
+    {
+      "claim": "red_5_5.certificate.json",
+      "warm_kernel_median_ms": 0.759166
+    },
+    {
+      "claim": "red_5_6.certificate.json",
+      "warm_kernel_median_ms": 0.758042
+    },
+    {
+      "claim": "red_7_4.certificate.json",
+      "warm_kernel_median_ms": 0.75925
+    },
+    {
+      "claim": "red_7_5.certificate.json",
+      "warm_kernel_median_ms": 0.758292
+    },
+    {
+      "claim": "red_7_6.certificate.json",
+      "warm_kernel_median_ms": 0.7589579999999999
+    },
+    {
+      "claim": "red_9_4.certificate.json",
+      "warm_kernel_median_ms": 0.757667
+    },
+    {
+      "claim": "red_9_5.certificate.json",
+      "warm_kernel_median_ms": 0.758667
+    },
+    {
+      "claim": "emerald.certificate.json",
+      "warm_kernel_median_ms": 69.69616599999999
+    },
+    {
+      "claim": "emerald_west.certificate.json",
+      "warm_kernel_median_ms": 93.84962499999999
+    },
+    {
+      "claim": "emerald_center.certificate.json",
+      "warm_kernel_median_ms": 66.50358299999999
+    },
+    {
+      "claim": "peak.certificate.json",
+      "warm_kernel_median_ms": 0.0765
+    },
+    {
+      "claim": "color_proofs/COSJ095920+015851_F150W.certificate.json",
+      "warm_kernel_median_ms": 0.037917
+    },
+    {
+      "claim": "color_proofs/COSJ095920+015851_F277W.certificate.json",
+      "warm_kernel_median_ms": 0.03675
+    },
+    {
+      "claim": "color_proofs/COSJ095921+020638_F150W.certificate.json",
+      "warm_kernel_median_ms": 0.0365
+    },
+    {
+      "claim": "color_proofs/COSJ095921+020638_F277W.certificate.json",
+      "warm_kernel_median_ms": 0.036042
+    },
+    {
+      "claim": "color_proofs/COSJ095953+023319_F150W.certificate.json",
+      "warm_kernel_median_ms": 0.036333
+    },
+    {
+      "claim": "color_proofs/COSJ095953+023319_F277W.certificate.json",
+      "warm_kernel_median_ms": 0.036458
+    },
+    {
+      "claim": "color_proofs/COSJ100018+022138_F150W.certificate.json",
+      "warm_kernel_median_ms": 0.011833
+    },
+    {
+      "claim": "color_proofs/COSJ100018+022138_F277W.certificate.json",
+      "warm_kernel_median_ms": 0.011958
+    },
+    {
+      "claim": "color_proofs/COSJ100025+015245_F150W.certificate.json",
+      "warm_kernel_median_ms": 0.01175
+    },
+    {
+      "claim": "color_proofs/COSJ100025+015245_F277W.certificate.json",
+      "warm_kernel_median_ms": 0.01175
+    },
+    {
+      "claim": "color_proofs/COSJ100028+021928_F150W.certificate.json",
+      "warm_kernel_median_ms": 0.011791999999999999
+    },
+    {
+      "claim": "color_proofs/COSJ100028+021928_F277W.certificate.json",
+      "warm_kernel_median_ms": 0.013542
+    },
+    {
+      "claim": "color_proofs/COSJ100119+014849_F150W.certificate.json",
+      "warm_kernel_median_ms": 0.011791999999999999
+    },
+    {
+      "claim": "color_proofs/COSJ100119+014849_F277W.certificate.json",
+      "warm_kernel_median_ms": 0.011667
+    }
+  ]
+}

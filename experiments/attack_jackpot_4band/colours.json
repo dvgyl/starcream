@@ -1,0 +1,222 @@
+{
+  "rest_bands": {
+    "F336W": {
+      "solar_uJy_at_distance": 1.4566860213736596e-10,
+      "mean_shape_red": 0.3523272800601322,
+      "example_flat_total_uJy": 1.0326109495180973,
+      "example_red_total_uJy": 0.3643710907698217,
+      "Lsun_bounds": {
+        "free_upper_micro": 10144412619.500397,
+        "host_upper_micro": 7583763240.443284
+      }
+    },
+    "F438W": {
+      "solar_uJy_at_distance": 9.622963189149252e-10,
+      "mean_shape_red": 0.5158376733561663,
+      "example_flat_total_uJy": 1.0326109495180973,
+      "example_red_total_uJy": 0.5334708560429227,
+      "Lsun_bounds": {
+        "free_upper_micro": 3512450971.835242,
+        "host_upper_micro": 2336469745.1100135
+      }
+    },
+    "F814W": {
+      "solar_uJy_at_distance": 4.9653271566641006e-09,
+      "mean_shape_red": 1.3063684137380416,
+      "example_flat_total_uJy": 1.0326109495180973,
+      "example_red_total_uJy": 1.3510247738401973,
+      "Lsun_bounds": {
+        "free_upper_micro": 2715721462.3361287,
+        "host_upper_micro": 1462160694.9647965
+      }
+    },
+    "F160W": {
+      "solar_uJy_at_distance": 5.135758620668078e-09,
+      "mean_shape_red": 3.4546876374385067,
+      "example_flat_total_uJy": 1.0326109495180973,
+      "example_red_total_uJy": 3.572781257550218,
+      "Lsun_bounds": {
+        "free_upper_micro": 4396640639.668167,
+        "host_upper_micro": 1949623343.7294977
+      }
+    },
+    "V": {
+      "solar_uJy_at_distance": 4.130443798072389e-09,
+      "mean_shape_red": 0.9984793426815795
+    }
+  },
+  "ring_colours": {
+    "circular": {
+      "inner": [
+        0.2193039605041574,
+        1.1973536659352353,
+        0.14518911615762126
+      ],
+      "outer": [
+        0.599610175339713,
+        -1.3338315913303518,
+        0.42831708186051026
+      ],
+      "inner_uJy": [
+        5.820520687259161,
+        7.123335857558224,
+        21.45976133844583,
+        24.530168655467904
+      ],
+      "outer_uJy": [
+        0.4622092556773275,
+        0.8029392870602532,
+        0.23504448825200808,
+        0.3487200387477398
+      ]
+    },
+    "elliptical": {
+      "inner": [
+        0.22299812711406414,
+        1.24176518996892,
+        0.14593910493929213
+      ],
+      "outer": [
+        0.5895722630698242,
+        -0.6702677821147994,
+        1.0942255693845109
+      ],
+      "inner_uJy": [
+        5.806801966397376,
+        7.130767329957323,
+        22.379085836631468,
+        25.598704320424535
+      ],
+      "outer_uJy": [
+        0.46949859827686646,
+        0.808096461752899,
+        0.4358691106678748,
+        1.1941154572756463
+      ]
+    },
+    "m34": {
+      "inner": [
+        0.22586204674228216,
+        1.235172004373252,
+        0.17554882283162687
+      ],
+      "outer": [
+        0.5783223986530245,
+        -0.2638057966201439,
+        0.7918643087813254
+      ],
+      "inner_uJy": [
+        5.787643017111467,
+        7.126012086163022,
+        22.228766115702456,
+        26.129727793566826
+      ],
+      "outer_uJy": [
+        0.48367381292490197,
+        0.823913338711735,
+        0.6461884858684251,
+        1.340000433221598
+      ]
+    },
+    "m134": {
+      "inner": [
+        0.2275038243944003,
+        1.2517044645369804,
+        0.14671869252931308
+      ],
+      "outer": [
+        0.4077351432965891,
+        -0.6286156546840151,
+        null
+      ],
+      "inner_uJy": [
+        5.779731770317632,
+        7.127040284969409,
+        22.573089287615772,
+        25.839165073913207
+      ],
+      "outer_uJy": [
+        0.48414536927183655,
+        0.7048064009322517,
+        0.3950240867731279,
+        -0.15778169110664286
+      ]
+    }
+  },
+  "empirical_unmixing": {
+    "circular": {
+      "target_uJy": [
+        0.03942674984442404,
+        0.13320577801626665,
+        1.3172424168190722,
+        1.852830502235316
+      ],
+      "templates": 8,
+      "arc_residual_l2_uJy": 0.39645836107296073,
+      "arc_red_residual_l2_uJy": 0.39440329499443144,
+      "f814_red_amplitude_uJy": 0.10107291394919192
+    },
+    "elliptical": {
+      "target_uJy": [
+        0.0411730951075551,
+        0.1422550755541689,
+        1.3837785985266597,
+        2.031996635104326
+      ],
+      "templates": 8,
+      "arc_residual_l2_uJy": 0.37914975022115893,
+      "arc_red_residual_l2_uJy": 0.37914975022115893,
+      "f814_red_amplitude_uJy": 0.0
+    },
+    "m34": {
+      "target_uJy": [
+        0.04743570069452576,
+        0.1867235922708054,
+        1.3690202375464888,
+        2.3362844395507802
+      ],
+      "templates": 7,
+      "arc_residual_l2_uJy": 0.30038053291945666,
+      "arc_red_residual_l2_uJy": 0.30038053291945666,
+      "f814_red_amplitude_uJy": 0.0
+    },
+    "m134": {
+      "target_uJy": [
+        0.04096838114803959,
+        0.2616833339688343,
+        1.784989387758489,
+        3.040547513989631
+      ],
+      "templates": 7,
+      "arc_residual_l2_uJy": 0.6567713312479381,
+      "arc_red_residual_l2_uJy": 0.5039134730295128,
+      "f814_red_amplitude_uJy": 0.6219067558649779
+    }
+  },
+  "inputs": {
+    "sun.fits": {
+      "url": "https://archive.stsci.edu/hlsps/reference-atlases/cdbs/calspec/sun_reference_stis_002.fits",
+      "sha256": "a50b70a5c6515322cee14a3fe8060d9e4d7260912ae8d3e85b7fa88302130ab3"
+    },
+    "F336W.xml": {
+      "url": "https://svo2.cab.inta-csic.es/theory/fps/fps.php?ID=HST/WFC3_UVIS2.F336W",
+      "sha256": "a04020978baac2b85e63546755f079ad63e0455a2b4a7136f319933ac95f40bd"
+    },
+    "F438W.xml": {
+      "url": "https://svo2.cab.inta-csic.es/theory/fps/fps.php?ID=HST/WFC3_UVIS2.F438W",
+      "sha256": "f245b9dc25ac6040c57d54e6f34840aaeb86287dfe0660f05c212d2734be7035"
+    },
+    "F814W.xml": {
+      "url": "https://svo2.cab.inta-csic.es/theory/fps/fps.php?ID=HST/ACS_WFC.F814W",
+      "sha256": "5a789ba1f5ec31cc6039a28b28a4d632c9dc91ba57210f53d95293f236434ba9"
+    },
+    "F160W.xml": {
+      "url": "https://svo2.cab.inta-csic.es/theory/fps/fps.php?ID=HST/WFC3_IR.F160W",
+      "sha256": "d328be0def87dc15c3c088c5f7bf40e66a65c04b13215da7ce08190f022f1551"
+    },
+    "V.xml": {
+      "url": "https://svo2.cab.inta-csic.es/theory/fps/fps.php?ID=Generic/Bessell.V",
+      "sha256": "2d589dbb08c19da66589b0ad97b934bac7b171eafc774d6c6d8af90393974954"
+    }
+  }
+}

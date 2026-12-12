@@ -1,0 +1,706 @@
+{
+  "Klow_X1_endpoint": {
+    "digest": "b8556d0ba779d1bccaf21972c92d2ada0300b866165ef43f8b8fdb7cb9cc7341",
+    "python": {
+      "ok": true,
+      "kind": "infeasible",
+      "domain": "phase-boundary/Klow_X1_endpoint",
+      "model_sha256": "b8556d0ba779d1bccaf21972c92d2ada0300b866165ef43f8b8fdb7cb9cc7341",
+      "claim": null,
+      "claim_float": null,
+      "margin": "17289831272978322824782144067409025591197181437641892079909498563043",
+      "variance": null,
+      "admission_status": "ALGEBRA_ONLY",
+      "admitter": null,
+      "dimensions": {
+        "n_vars": 1,
+        "m_data": 1,
+        "k_constraints": 0
+      }
+    },
+    "javascript": {
+      "ok": true,
+      "kind": "infeasible",
+      "domain": "phase-boundary/Klow_X1_endpoint",
+      "model_sha256": "b8556d0ba779d1bccaf21972c92d2ada0300b866165ef43f8b8fdb7cb9cc7341",
+      "claim": null,
+      "claim_float": null,
+      "margin": "17289831272978322824782144067409025591197181437641892079909498563043",
+      "variance": null
+    },
+    "tamper_mutations_rejected": 2,
+    "tamper_output": [
+      "PASS (rejected)    negated_infeasible_witness       -> Dual cone violation (slack < 0) at variable 0",
+      "  PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans",
+      "Tamper suite: 2/2 adversarial mutations rejected."
+    ]
+  },
+  "crust_witness": {
+    "digest": "fede87fad430c01956ed12ced92751c7d9a91dbd60217ac8748dde01288b5e95",
+    "python": {
+      "ok": true,
+      "kind": "feasible",
+      "domain": "phase-boundary/crust_witness",
+      "model_sha256": "fede87fad430c01956ed12ced92751c7d9a91dbd60217ac8748dde01288b5e95",
+      "claim": null,
+      "claim_float": null,
+      "margin": null,
+      "variance": null,
+      "admission_status": "ALGEBRA_ONLY",
+      "admitter": null,
+      "dimensions": {
+        "n_vars": 2,
+        "m_data": 2,
+        "k_constraints": 2
+      }
+    },
+    "javascript": {
+      "ok": true,
+      "kind": "feasible",
+      "domain": "phase-boundary/crust_witness",
+      "model_sha256": "fede87fad430c01956ed12ced92751c7d9a91dbd60217ac8748dde01288b5e95",
+      "claim": null,
+      "claim_float": null,
+      "margin": null,
+      "variance": null
+    },
+    "tamper_mutations_rejected": 1,
+    "tamper_output": [
+      "PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans",
+      "Tamper suite: 1/1 adversarial mutations rejected."
+    ]
+  },
+  "drischler_high201": {
+    "digest": "430d5a084de55f4d2ad335a025301fefe189622e5f10c04aebdbee2d400805e3",
+    "python": {
+      "ok": true,
+      "kind": "feasible",
+      "domain": "phase-boundary/drischler_high201",
+      "model_sha256": "430d5a084de55f4d2ad335a025301fefe189622e5f10c04aebdbee2d400805e3",
+      "claim": null,
+      "claim_float": null,
+      "margin": null,
+      "variance": null,
+      "admission_status": "ALGEBRA_ONLY",
+      "admitter": null,
+      "dimensions": {
+        "n_vars": 2,
+        "m_data": 2,
+        "k_constraints": 2
+      }
+    },
+    "javascript": {
+      "ok": true,
+      "kind": "feasible",
+      "domain": "phase-boundary/drischler_high201",
+      "model_sha256": "430d5a084de55f4d2ad335a025301fefe189622e5f10c04aebdbee2d400805e3",
+      "claim": null,
+      "claim_float": null,
+      "margin": null,
+      "variance": null
+    },
+    "tamper_mutations_rejected": 1,
+    "tamper_output": [
+      "PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans",
+      "Tamper suite: 1/1 adversarial mutations rejected."
+    ]
+  },
+  "eft_mass201": {
+    "digest": "ba32b2cec6e16cc9b7a3cda091f254a46ab30f4230e630f1c39fbfb60d64655f",
+    "python": {
+      "ok": true,
+      "kind": "feasible",
+      "domain": "phase-boundary/eft_mass201",
+      "model_sha256": "ba32b2cec6e16cc9b7a3cda091f254a46ab30f4230e630f1c39fbfb60d64655f",
+      "claim": null,
+      "claim_float": null,
+      "margin": null,
+      "variance": null,
+      "admission_status": "ALGEBRA_ONLY",
+      "admitter": null,
+      "dimensions": {
+        "n_vars": 2,
+        "m_data": 2,
+        "k_constraints": 2
+      }
+    },
+    "javascript": {
+      "ok": true,
+      "kind": "feasible",
+      "domain": "phase-boundary/eft_mass201",
+      "model_sha256": "ba32b2cec6e16cc9b7a3cda091f254a46ab30f4230e630f1c39fbfb60d64655f",
+      "claim": null,
+      "claim_float": null,
+      "margin": null,
+      "variance": null
+    },
+    "tamper_mutations_rejected": 1,
+    "tamper_output": [
+      "PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans",
+      "Tamper suite: 1/1 adversarial mutations rejected."
+    ]
+  },
+  "eft_mass208": {
+    "digest": "19a6ca5514a1f95243fa4e8858fffa18e7a6e8c4de3102276cd87722d04e3728",
+    "python": {
+      "ok": true,
+      "kind": "feasible",
+      "domain": "phase-boundary/eft_mass208",
+      "model_sha256": "19a6ca5514a1f95243fa4e8858fffa18e7a6e8c4de3102276cd87722d04e3728",
+      "claim": null,
+      "claim_float": null,
+      "margin": null,
+      "variance": null,
+      "admission_status": "ALGEBRA_ONLY",
+      "admitter": null,
+      "dimensions": {
+        "n_vars": 2,
+        "m_data": 2,
+        "k_constraints": 2
+      }
+    },
+    "javascript": {
+      "ok": true,
+      "kind": "feasible",
+      "domain": "phase-boundary/eft_mass208",
+      "model_sha256": "19a6ca5514a1f95243fa4e8858fffa18e7a6e8c4de3102276cd87722d04e3728",
+      "claim": null,
+      "claim_float": null,
+      "margin": null,
+      "variance": null
+    },
+    "tamper_mutations_rejected": 1,
+    "tamper_output": [
+      "PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans",
+      "Tamper suite: 1/1 adversarial mutations rejected."
+    ]
+  },
+  "hebeler_mass208": {
+    "digest": "04811a6794baefd732bff7d725b22e3a1e950d2d01c3d506b9a403b09824f389",
+    "python": {
+      "ok": true,
+      "kind": "feasible",
+      "domain": "phase-boundary/hebeler_mass208",
+      "model_sha256": "04811a6794baefd732bff7d725b22e3a1e950d2d01c3d506b9a403b09824f389",
+      "claim": null,
+      "claim_float": null,
+      "margin": null,
+      "variance": null,
+      "admission_status": "ALGEBRA_ONLY",
+      "admitter": null,
+      "dimensions": {
+        "n_vars": 2,
+        "m_data": 2,
+        "k_constraints": 2
+      }
+    },
+    "javascript": {
+      "ok": true,
+      "kind": "feasible",
+      "domain": "phase-boundary/hebeler_mass208",
+      "model_sha256": "04811a6794baefd732bff7d725b22e3a1e950d2d01c3d506b9a403b09824f389",
+      "claim": null,
+      "claim_float": null,
+      "margin": null,
+      "variance": null
+    },
+    "tamper_mutations_rejected": 1,
+    "tamper_output": [
+      "PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans",
+      "Tamper suite: 1/1 adversarial mutations rejected."
+    ]
+  },
+  "mass_upper": {
+    "digest": "b1dd4d0d05ef66ac5662e2ad9c0bcfd2fe49759994abd7666978a55c946d4133",
+    "python": {
+      "ok": true,
+      "kind": "feasible",
+      "domain": "phase-boundary/mass_upper",
+      "model_sha256": "b1dd4d0d05ef66ac5662e2ad9c0bcfd2fe49759994abd7666978a55c946d4133",
+      "claim": null,
+      "claim_float": null,
+      "margin": null,
+      "variance": null,
+      "admission_status": "ALGEBRA_ONLY",
+      "admitter": null,
+      "dimensions": {
+        "n_vars": 18,
+        "m_data": 18,
+        "k_constraints": 18
+      }
+    },
+    "javascript": {
+      "ok": true,
+      "kind": "feasible",
+      "domain": "phase-boundary/mass_upper",
+      "model_sha256": "b1dd4d0d05ef66ac5662e2ad9c0bcfd2fe49759994abd7666978a55c946d4133",
+      "claim": null,
+      "claim_float": null,
+      "margin": null,
+      "variance": null
+    },
+    "tamper_mutations_rejected": 1,
+    "tamper_output": [
+      "PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans",
+      "Tamper suite: 1/1 adversarial mutations rejected."
+    ]
+  },
+  "poly_band208": {
+    "digest": "740bf2cf55c7f1e4d8d04e4920c0261c7fb809ed1619701f7d31cbf7588dc431",
+    "python": {
+      "ok": true,
+      "kind": "feasible",
+      "domain": "phase-boundary/poly_band208",
+      "model_sha256": "740bf2cf55c7f1e4d8d04e4920c0261c7fb809ed1619701f7d31cbf7588dc431",
+      "claim": null,
+      "claim_float": null,
+      "margin": null,
+      "variance": null,
+      "admission_status": "ALGEBRA_ONLY",
+      "admitter": null,
+      "dimensions": {
+        "n_vars": 2,
+        "m_data": 2,
+        "k_constraints": 2
+      }
+    },
+    "javascript": {
+      "ok": true,
+      "kind": "feasible",
+      "domain": "phase-boundary/poly_band208",
+      "model_sha256": "740bf2cf55c7f1e4d8d04e4920c0261c7fb809ed1619701f7d31cbf7588dc431",
+      "claim": null,
+      "claim_float": null,
+      "margin": null,
+      "variance": null
+    },
+    "tamper_mutations_rejected": 1,
+    "tamper_output": [
+      "PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans",
+      "Tamper suite: 1/1 adversarial mutations rejected."
+    ]
+  },
+  "poly_mid201": {
+    "digest": "4bc63ade8b5668c4bc0a0f0c0bc6835f0e27fc61dff48ea70febb84f690d0e02",
+    "python": {
+      "ok": true,
+      "kind": "feasible",
+      "domain": "phase-boundary/poly_mid201",
+      "model_sha256": "4bc63ade8b5668c4bc0a0f0c0bc6835f0e27fc61dff48ea70febb84f690d0e02",
+      "claim": null,
+      "claim_float": null,
+      "margin": null,
+      "variance": null,
+      "admission_status": "ALGEBRA_ONLY",
+      "admitter": null,
+      "dimensions": {
+        "n_vars": 2,
+        "m_data": 2,
+        "k_constraints": 2
+      }
+    },
+    "javascript": {
+      "ok": true,
+      "kind": "feasible",
+      "domain": "phase-boundary/poly_mid201",
+      "model_sha256": "4bc63ade8b5668c4bc0a0f0c0bc6835f0e27fc61dff48ea70febb84f690d0e02",
+      "claim": null,
+      "claim_float": null,
+      "margin": null,
+      "variance": null
+    },
+    "tamper_mutations_rejected": 1,
+    "tamper_output": [
+      "PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans",
+      "Tamper suite: 1/1 adversarial mutations rejected."
+    ]
+  },
+  "poly_soft201": {
+    "digest": "d7875f3b2b97c0ff268c3c3e6688e359e4b662441f13ee03df79d162fa417f63",
+    "python": {
+      "ok": true,
+      "kind": "feasible",
+      "domain": "phase-boundary/poly_soft201",
+      "model_sha256": "d7875f3b2b97c0ff268c3c3e6688e359e4b662441f13ee03df79d162fa417f63",
+      "claim": null,
+      "claim_float": null,
+      "margin": null,
+      "variance": null,
+      "admission_status": "ALGEBRA_ONLY",
+      "admitter": null,
+      "dimensions": {
+        "n_vars": 2,
+        "m_data": 2,
+        "k_constraints": 2
+      }
+    },
+    "javascript": {
+      "ok": true,
+      "kind": "feasible",
+      "domain": "phase-boundary/poly_soft201",
+      "model_sha256": "d7875f3b2b97c0ff268c3c3e6688e359e4b662441f13ee03df79d162fa417f63",
+      "claim": null,
+      "claim_float": null,
+      "margin": null,
+      "variance": null
+    },
+    "tamper_mutations_rejected": 1,
+    "tamper_output": [
+      "PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans",
+      "Tamper suite: 1/1 adversarial mutations rejected."
+    ]
+  },
+  "poly_soft208": {
+    "digest": "ac7b3c595e2688fd6a0d26c88ef82358b1dc707db3a65c95c4eb1d7f8faf8cbd",
+    "python": {
+      "ok": true,
+      "kind": "feasible",
+      "domain": "phase-boundary/poly_soft208",
+      "model_sha256": "ac7b3c595e2688fd6a0d26c88ef82358b1dc707db3a65c95c4eb1d7f8faf8cbd",
+      "claim": null,
+      "claim_float": null,
+      "margin": null,
+      "variance": null,
+      "admission_status": "ALGEBRA_ONLY",
+      "admitter": null,
+      "dimensions": {
+        "n_vars": 2,
+        "m_data": 2,
+        "k_constraints": 2
+      }
+    },
+    "javascript": {
+      "ok": true,
+      "kind": "feasible",
+      "domain": "phase-boundary/poly_soft208",
+      "model_sha256": "ac7b3c595e2688fd6a0d26c88ef82358b1dc707db3a65c95c4eb1d7f8faf8cbd",
+      "claim": null,
+      "claim_float": null,
+      "margin": null,
+      "variance": null
+    },
+    "tamper_mutations_rejected": 1,
+    "tamper_output": [
+      "PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans",
+      "Tamper suite: 1/1 adversarial mutations rejected."
+    ]
+  },
+  "poly_stiff_edge": {
+    "digest": "2640dc25c01e70ea9aad8e40d22a910425a300b45c4044a4cfb7ebfe9d729ecd",
+    "python": {
+      "ok": true,
+      "kind": "feasible",
+      "domain": "phase-boundary/poly_stiff_edge",
+      "model_sha256": "2640dc25c01e70ea9aad8e40d22a910425a300b45c4044a4cfb7ebfe9d729ecd",
+      "claim": null,
+      "claim_float": null,
+      "margin": null,
+      "variance": null,
+      "admission_status": "ALGEBRA_ONLY",
+      "admitter": null,
+      "dimensions": {
+        "n_vars": 2,
+        "m_data": 2,
+        "k_constraints": 2
+      }
+    },
+    "javascript": {
+      "ok": true,
+      "kind": "feasible",
+      "domain": "phase-boundary/poly_stiff_edge",
+      "model_sha256": "2640dc25c01e70ea9aad8e40d22a910425a300b45c4044a4cfb7ebfe9d729ecd",
+      "claim": null,
+      "claim_float": null,
+      "margin": null,
+      "variance": null
+    },
+    "tamper_mutations_rejected": 1,
+    "tamper_output": [
+      "PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans",
+      "Tamper suite: 1/1 adversarial mutations rejected."
+    ]
+  },
+  "released_crust208": {
+    "digest": "cca7edd88ce6bbca8a0aa071b9083f6adceed7b44a1aa034df8740903503fee5",
+    "python": {
+      "ok": true,
+      "kind": "feasible",
+      "domain": "phase-boundary/released_crust208",
+      "model_sha256": "cca7edd88ce6bbca8a0aa071b9083f6adceed7b44a1aa034df8740903503fee5",
+      "claim": null,
+      "claim_float": null,
+      "margin": null,
+      "variance": null,
+      "admission_status": "ALGEBRA_ONLY",
+      "admitter": null,
+      "dimensions": {
+        "n_vars": 2,
+        "m_data": 2,
+        "k_constraints": 2
+      }
+    },
+    "javascript": {
+      "ok": true,
+      "kind": "feasible",
+      "domain": "phase-boundary/released_crust208",
+      "model_sha256": "cca7edd88ce6bbca8a0aa071b9083f6adceed7b44a1aa034df8740903503fee5",
+      "claim": null,
+      "claim_float": null,
+      "margin": null,
+      "variance": null
+    },
+    "tamper_mutations_rejected": 1,
+    "tamper_output": [
+      "PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans",
+      "Tamper suite: 1/1 adversarial mutations rejected."
+    ]
+  },
+  "soft_X1_endpoint": {
+    "digest": "c82c9c4d6dfb5da5ce1fc9164193e5f77eff6d131b6a3f65bb3844c16fcf8f6a",
+    "python": {
+      "ok": true,
+      "kind": "infeasible",
+      "domain": "phase-boundary/soft_X1_endpoint",
+      "model_sha256": "c82c9c4d6dfb5da5ce1fc9164193e5f77eff6d131b6a3f65bb3844c16fcf8f6a",
+      "claim": null,
+      "claim_float": null,
+      "margin": "1799878559492306163",
+      "variance": null,
+      "admission_status": "ALGEBRA_ONLY",
+      "admitter": null,
+      "dimensions": {
+        "n_vars": 1,
+        "m_data": 1,
+        "k_constraints": 0
+      }
+    },
+    "javascript": {
+      "ok": true,
+      "kind": "infeasible",
+      "domain": "phase-boundary/soft_X1_endpoint",
+      "model_sha256": "c82c9c4d6dfb5da5ce1fc9164193e5f77eff6d131b6a3f65bb3844c16fcf8f6a",
+      "claim": null,
+      "claim_float": null,
+      "margin": "1799878559492306163",
+      "variance": null
+    },
+    "tamper_mutations_rejected": 2,
+    "tamper_output": [
+      "PASS (rejected)    negated_infeasible_witness       -> Dual cone violation (slack < 0) at variable 0",
+      "  PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans",
+      "Tamper suite: 2/2 adversarial mutations rejected."
+    ]
+  },
+  "soft_X2_endpoint": {
+    "digest": "7ed3425abf6183eff2c5462abebd76d4b7bcb20f6053f6735d2e012c6a03e4e4",
+    "python": {
+      "ok": true,
+      "kind": "infeasible",
+      "domain": "phase-boundary/soft_X2_endpoint",
+      "model_sha256": "7ed3425abf6183eff2c5462abebd76d4b7bcb20f6053f6735d2e012c6a03e4e4",
+      "claim": null,
+      "claim_float": null,
+      "margin": "1433792891745418703",
+      "variance": null,
+      "admission_status": "ALGEBRA_ONLY",
+      "admitter": null,
+      "dimensions": {
+        "n_vars": 1,
+        "m_data": 1,
+        "k_constraints": 0
+      }
+    },
+    "javascript": {
+      "ok": true,
+      "kind": "infeasible",
+      "domain": "phase-boundary/soft_X2_endpoint",
+      "model_sha256": "7ed3425abf6183eff2c5462abebd76d4b7bcb20f6053f6735d2e012c6a03e4e4",
+      "claim": null,
+      "claim_float": null,
+      "margin": "1433792891745418703",
+      "variance": null
+    },
+    "tamper_mutations_rejected": 2,
+    "tamper_output": [
+      "PASS (rejected)    negated_infeasible_witness       -> Dual cone violation (slack < 0) at variable 0",
+      "  PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans",
+      "Tamper suite: 2/2 adversarial mutations rejected."
+    ]
+  },
+  "stiff_knot": {
+    "digest": "03e932ecf8adfeb92c60bee72e3358061278786c009fddd26008422a5c0dbae5",
+    "python": {
+      "ok": true,
+      "kind": "feasible",
+      "domain": "phase-boundary/stiff_knot",
+      "model_sha256": "03e932ecf8adfeb92c60bee72e3358061278786c009fddd26008422a5c0dbae5",
+      "claim": null,
+      "claim_float": null,
+      "margin": null,
+      "variance": null,
+      "admission_status": "ALGEBRA_ONLY",
+      "admitter": null,
+      "dimensions": {
+        "n_vars": 2,
+        "m_data": 2,
+        "k_constraints": 2
+      }
+    },
+    "javascript": {
+      "ok": true,
+      "kind": "feasible",
+      "domain": "phase-boundary/stiff_knot",
+      "model_sha256": "03e932ecf8adfeb92c60bee72e3358061278786c009fddd26008422a5c0dbae5",
+      "claim": null,
+      "claim_float": null,
+      "margin": null,
+      "variance": null
+    },
+    "tamper_mutations_rejected": 1,
+    "tamper_output": [
+      "PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans",
+      "Tamper suite: 1/1 adversarial mutations rejected."
+    ]
+  },
+  "stiff_secant": {
+    "digest": "ed4fb8cab7da6fdb273ea32a715b2bfd33bf3b091b4671f3f0b565dc72d51291",
+    "python": {
+      "ok": true,
+      "kind": "infeasible",
+      "domain": "phase-boundary/stiff_secant",
+      "model_sha256": "ed4fb8cab7da6fdb273ea32a715b2bfd33bf3b091b4671f3f0b565dc72d51291",
+      "claim": null,
+      "claim_float": null,
+      "margin": "157",
+      "variance": null,
+      "admission_status": "ALGEBRA_ONLY",
+      "admitter": null,
+      "dimensions": {
+        "n_vars": 1,
+        "m_data": 1,
+        "k_constraints": 0
+      }
+    },
+    "javascript": {
+      "ok": true,
+      "kind": "infeasible",
+      "domain": "phase-boundary/stiff_secant",
+      "model_sha256": "ed4fb8cab7da6fdb273ea32a715b2bfd33bf3b091b4671f3f0b565dc72d51291",
+      "claim": null,
+      "claim_float": null,
+      "margin": "157",
+      "variance": null
+    },
+    "tamper_mutations_rejected": 2,
+    "tamper_output": [
+      "PASS (rejected)    negated_infeasible_witness       -> Dual cone violation (slack < 0) at variable 0",
+      "  PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans",
+      "Tamper suite: 2/2 adversarial mutations rejected."
+    ]
+  },
+  "subcap201": {
+    "digest": "1f5af6cb9eae626011a3b7f11596756670e43e10038e9d237c64131a8d7e5c3d",
+    "python": {
+      "ok": true,
+      "kind": "feasible",
+      "domain": "phase-boundary/subcap201",
+      "model_sha256": "1f5af6cb9eae626011a3b7f11596756670e43e10038e9d237c64131a8d7e5c3d",
+      "claim": null,
+      "claim_float": null,
+      "margin": null,
+      "variance": null,
+      "admission_status": "ALGEBRA_ONLY",
+      "admitter": null,
+      "dimensions": {
+        "n_vars": 2,
+        "m_data": 2,
+        "k_constraints": 2
+      }
+    },
+    "javascript": {
+      "ok": true,
+      "kind": "feasible",
+      "domain": "phase-boundary/subcap201",
+      "model_sha256": "1f5af6cb9eae626011a3b7f11596756670e43e10038e9d237c64131a8d7e5c3d",
+      "claim": null,
+      "claim_float": null,
+      "margin": null,
+      "variance": null
+    },
+    "tamper_mutations_rejected": 1,
+    "tamper_output": [
+      "PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans",
+      "Tamper suite: 1/1 adversarial mutations rejected."
+    ]
+  },
+  "subcap208": {
+    "digest": "0a795898c8b419aad4a35ba2f04d186ed1e7ae0438a497529ca4fc29bd009338",
+    "python": {
+      "ok": true,
+      "kind": "feasible",
+      "domain": "phase-boundary/subcap208",
+      "model_sha256": "0a795898c8b419aad4a35ba2f04d186ed1e7ae0438a497529ca4fc29bd009338",
+      "claim": null,
+      "claim_float": null,
+      "margin": null,
+      "variance": null,
+      "admission_status": "ALGEBRA_ONLY",
+      "admitter": null,
+      "dimensions": {
+        "n_vars": 2,
+        "m_data": 2,
+        "k_constraints": 2
+      }
+    },
+    "javascript": {
+      "ok": true,
+      "kind": "feasible",
+      "domain": "phase-boundary/subcap208",
+      "model_sha256": "0a795898c8b419aad4a35ba2f04d186ed1e7ae0438a497529ca4fc29bd009338",
+      "claim": null,
+      "claim_float": null,
+      "margin": null,
+      "variance": null
+    },
+    "tamper_mutations_rejected": 1,
+    "tamper_output": [
+      "PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans",
+      "Tamper suite: 1/1 adversarial mutations rejected."
+    ]
+  },
+  "thermodynamic_roots": {
+    "digest": "229e3fa2f005d97ea14c12b134fc9485b26284bd97449b339fd4c60b046c2c2d",
+    "python": {
+      "ok": true,
+      "kind": "feasible",
+      "domain": "phase-boundary/thermodynamic_roots",
+      "model_sha256": "229e3fa2f005d97ea14c12b134fc9485b26284bd97449b339fd4c60b046c2c2d",
+      "claim": null,
+      "claim_float": null,
+      "margin": null,
+      "variance": null,
+      "admission_status": "ALGEBRA_ONLY",
+      "admitter": null,
+      "dimensions": {
+        "n_vars": 15,
+        "m_data": 15,
+        "k_constraints": 15
+      }
+    },
+    "javascript": {
+      "ok": true,
+      "kind": "feasible",
+      "domain": "phase-boundary/thermodynamic_roots",
+      "model_sha256": "229e3fa2f005d97ea14c12b134fc9485b26284bd97449b339fd4c60b046c2c2d",
+      "claim": null,
+      "claim_float": null,
+      "margin": null,
+      "variance": null
+    },
+    "tamper_mutations_rejected": 1,
+    "tamper_output": [
+      "PASS (rejected)    string_boolean_nonnegative       -> nonnegative entries must be strict JSON booleans",
+      "Tamper suite: 1/1 adversarial mutations rejected."
+    ]
+  }
+}

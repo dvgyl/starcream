@@ -1,0 +1,9 @@
+alpha=0.5: grid best 1.8071 at [ 1.5  3.5  0.  40. ]
+alpha=0.8: grid best 1.6296 at [ 1.5  3.5  0.  70. ]
+alpha=1.2: grid best 1.4735 at [ 1.5  3.5  0.  85. ]
+alpha=1/2: sup found 1.82237 (M_max=2.2781, Lambda_1.4=911.4) theta=[1.50000e+00 4.50000e+00 1.03000e-02 1.44276e+01 0.00000e+00 6.61000e-01
+ 1.84780e+00 0.00000e+00]
+alpha=4/5: sup found 1.62968 (M_max=1.9945, Lambda_1.4=456.0) theta=[ 1.5     4.5     0.     69.0878  0.      0.4036  2.5657  0.    ]
+alpha=6/5: sup found 1.49634 (M_max=1.7905, Lambda_1.4=245.1) theta=[1.500000e+00 4.500000e+00 0.000000e+00 1.213159e+02 8.400000e-03
+ 0.000000e+00 0.000000e+00 4.273100e+00]
+/Users/devg/.venvs/astro/bin/python3 -u envelope_search.py  6102.22s user 20.17s system 312% cpu 32:36.29 total

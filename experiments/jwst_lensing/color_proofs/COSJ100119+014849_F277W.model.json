@@ -1,0 +1,65 @@
+{
+  "kind": "lifted-linear-v1",
+  "error_set": "box",
+  "primal_exact": true,
+  "data_unit_denominator": "82591616425231869922602552030048288768",
+  "A": [
+    [
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "1"
+    ]
+  ],
+  "B": [
+    [
+      "-1",
+      "0"
+    ],
+    [
+      "0",
+      "-1"
+    ]
+  ],
+  "g": [
+    "-1",
+    "-1"
+  ],
+  "d": [
+    "81924171533312431186750228392660979068",
+    "9829382921297824909975764504"
+  ],
+  "v": [
+    "0",
+    "0"
+  ],
+  "radii": [
+    "0",
+    "0"
+  ],
+  "epsilon": "0",
+  "nonnegative": [
+    true,
+    true
+  ],
+  "physical": {
+    "type": "psf_positive_root_bracket",
+    "lens": "COSJ100119+014849",
+    "band": "F277W",
+    "direction": [
+      "4",
+      "-1"
+    ],
+    "vertex_yx": [
+      "71",
+      "22"
+    ],
+    "degree": "154",
+    "right_endpoint": "8339622054",
+    "raw_psf_sha256": "75858649f4002b3f28c6d2e5600d39a1749383aace95c2b58549e69be20b41c5",
+    "detector_side": "209",
+    "common_cells_per_native_axis": "4"
+  }
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "family": "LCDM",
+    "branch": "NO",
+    "foreground_cap_200": {
+      "Alens": 1.1088362404266383,
+      "chi2": 30.595205014320488,
+      "amplitude": 105.06013222776225
+    },
+    "reference": "LCDM|Dovekie|fixed|prior054",
+    "bins": 38,
+    "Alens": 1.1251059857930654,
+    "delta1_interval": [
+      0.9378131512748097,
+      1.3146071641359873
+    ],
+    "chi2": 30.80340550814741,
+    "physical_minus_free": 0.4444690717879709,
+    "foreground_and_cal": [
+      49.99999999999999,
+      3.7097532197740337,
+      0.47601149610613763
+    ],
+    "interpolation_chi2": 5.965386958875476e-16
+  },
+  {
+    "family": "LCDM",
+    "branch": "IO",
+    "foreground_cap_200": {
+      "Alens": 1.1212907469725115,
+      "chi2": 30.765420668300326,
+      "amplitude": 103.34950306927914
+    },
+    "reference": "LCDM|Dovekie|fixed|prior054",
+    "bins": 38,
+    "Alens": 1.1375878296055828,
+    "delta1_interval": [
+      0.9484077470751536,
+      1.3290090415797917
+    ],
+    "chi2": 30.973324965642476,
+    "physical_minus_free": 0.5272648552948525,
+    "foreground_and_cal": [
+      49.99999999999999,
+      3.7705206517639764,
+      0.7175163073729378
+    ],
+    "interpolation_chi2": 5.527037896825451e-16
+  },
+  {
+    "family": "crossing",
+    "branch": "IO",
+    "foreground_cap_200": {
+      "Alens": 1.0947457544774541,
+      "chi2": 31.02014122140784,
+      "amplitude": 104.33797721560622
+    },
+    "reference": "crossing|Dovekie|fixed|prior054",
+    "bins": 38,
+    "Alens": 1.110626517295931,
+    "delta1_interval": [
+      0.9258287024108051,
+      1.297600836071681
+    ],
+    "chi2": 31.229390357973315,
+    "physical_minus_free": 0.3567025002879589,
+    "foreground_and_cal": [
+      49.999999999999964,
+      3.7249732795536046,
+      0.14564827219302862
+    ],
+    "interpolation_chi2": 6.634421762362466e-16
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "K0p5": {
+    "K": 0.5,
+    "relaxed_mesh_chi2": 1485.404206514458,
+    "continuum_support_gap": 0.0015365003883713868,
+    "n_knots": 84,
+    "expected_lower": 1485.4026700140698
+  },
+  "K1p0": {
+    "K": 1.0,
+    "relaxed_mesh_chi2": 1445.9041153356152,
+    "continuum_support_gap": 0.7263428913502423,
+    "n_knots": 206,
+    "expected_lower": 1445.177772444265
+  },
+  "K2p0": {
+    "K": 2.0,
+    "relaxed_mesh_chi2": 1411.896519580858,
+    "continuum_support_gap": 0.7454994665707666,
+    "n_knots": 278,
+    "expected_lower": 1411.1510201142873
+  },
+  "K5p0": {
+    "K": 5.0,
+    "relaxed_mesh_chi2": 1359.97567816172,
+    "continuum_support_gap": 3.9088474145605403,
+    "n_knots": 334,
+    "expected_lower": 1356.0668307471594
+  },
+  "K10p0": {
+    "K": 10.0,
+    "relaxed_mesh_chi2": 1321.3450112857433,
+    "continuum_support_gap": 9.326388522711692,
+    "n_knots": 402,
+    "expected_lower": 1312.0186227630315
+  },
+  "K25p0": {
+    "K": 25.0,
+    "relaxed_mesh_chi2": 1283.8911431996744,
+    "continuum_support_gap": 28.156436797355163,
+    "n_knots": 436,
+    "expected_lower": 1255.7347064023193
+  },
+  "K100p0": {
+    "K": 100.0,
+    "relaxed_mesh_chi2": 1244.1506362281905,
+    "continuum_support_gap": 118.55915974527596,
+    "n_knots": 453,
+    "expected_lower": 1125.5914764829145
+  }
+}

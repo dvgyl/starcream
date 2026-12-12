@@ -1,0 +1,65 @@
+{
+  "raw_sha256": {
+    "info.json": "7ce741e39ed4a2ca50307ad2d20acc212b98582e27526f404d523c5ddb152934",
+    "positions.json": "bf7b3c6b3faf0896dc1eb7da57df3e6c22e21359c77ed99e32e315ee7b8c4bb2",
+    "F115W/result/sie_model.results": "a1096e5f07058f3fe0f34af6ef1d92ba8c518c79f144d36ecf4cf9cd51f755f4",
+    "F277W/result/sie_model.results": "b98fad83274230c7a260df71a948a22a0955835614d1b1f9bcaeb63167684ff9",
+    "F277W/data.fits": "9633efb1b40df349972b8a6b1036a2b9630a732d726aff272eb809685505ea6c",
+    "F277W/noise_map.fits": "183a6efe134b63b0999957f2d57cfb617faef1fc7f3bf37b61aed3f4231d333b",
+    "F277W/mask_extra_galaxies.fits": "7e20b820561b5af57818dcd2c67f2f2c12ae91c2e74df6b24c2d8510152e467e",
+    "F277W/psf_71x71.fits": "8e91eafecf4a8b2967ef7c9588b7e721f7f75bde653b94bb679432cecc9e8c59",
+    "F277W/psf.fits": "bae18482fbf3eae99cdc5eac84da41a4d556cf644c42b5b170d07b9843c0a721",
+    "F277W/result/lens_light.fits": "0a764edddb5bdb89b693aa4579d775e03a025d0dda238ccd0b5b462439557d49"
+  },
+  "bank_sha256": "6ef265ecb43372cecdccb6cd5ee3aa88fad86c4b194302ea4be4a53986530c59",
+  "claims": [
+    {
+      "model": "red_5_4.model.json",
+      "certificate": "red_5_4.certificate.json"
+    },
+    {
+      "model": "red_5_5.model.json",
+      "certificate": "red_5_5.certificate.json"
+    },
+    {
+      "model": "red_5_6.model.json",
+      "certificate": "red_5_6.certificate.json"
+    },
+    {
+      "model": "red_7_4.model.json",
+      "certificate": "red_7_4.certificate.json"
+    },
+    {
+      "model": "red_7_5.model.json",
+      "certificate": "red_7_5.certificate.json"
+    },
+    {
+      "model": "red_7_6.model.json",
+      "certificate": "red_7_6.certificate.json"
+    },
+    {
+      "model": "red_9_4.model.json",
+      "certificate": "red_9_4.certificate.json"
+    },
+    {
+      "model": "red_9_5.model.json",
+      "certificate": "red_9_5.certificate.json"
+    },
+    {
+      "model": "emerald.model.json",
+      "certificate": "emerald.certificate.json"
+    },
+    {
+      "model": "emerald_west.model.json",
+      "certificate": "emerald_west.certificate.json"
+    },
+    {
+      "model": "emerald_center.model.json",
+      "certificate": "emerald_center.certificate.json"
+    },
+    {
+      "model": "peak.model.json",
+      "certificate": "peak.certificate.json"
+    }
+  ]
+}

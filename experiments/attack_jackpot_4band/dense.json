@@ -1,0 +1,82 @@
+[
+  {
+    "lens": "COSJ095920+015851",
+    "band": "F150W",
+    "ratio": [
+      1,
+      4
+    ],
+    "sky_micro": 2998,
+    "sha256": "3521fa7a2d46d84658bbdaa8542fc03b1fd015496a33e9cca155a2ee038b21a0"
+  },
+  {
+    "lens": "COSJ095920+015851",
+    "band": "F277W",
+    "ratio": [
+      1,
+      4
+    ],
+    "sky_micro": 5935,
+    "sha256": "46a94ed4528ee1c448a9b040b471d50ff0cbd1e8bfdc4b92aba7061cc38af953"
+  },
+  {
+    "lens": "COSJ100018+022138",
+    "band": "F150W",
+    "ratio": [
+      1,
+      1
+    ],
+    "sky_micro": -1237,
+    "sha256": "3f1a7df2ffba67d68ccc55941065ef9889f6bc32d1ff7c939a23b08bc0ddf273"
+  },
+  {
+    "lens": "COSJ100018+022138",
+    "band": "F277W",
+    "ratio": [
+      1,
+      1
+    ],
+    "sky_micro": -1463,
+    "sha256": "fa5092b9529c349f18d6241affe6dc3941c2d7a637492490801d5740430d2344"
+  },
+  {
+    "lens": "COSJ100025+015245",
+    "band": "F150W",
+    "ratio": [
+      1,
+      1
+    ],
+    "sky_micro": 843,
+    "sha256": "b5963d9efade6eb1129482dd08c53a91d6c86e8aa7d31b654686c3368901dbc4"
+  },
+  {
+    "lens": "COSJ100025+015245",
+    "band": "F277W",
+    "ratio": [
+      1,
+      1
+    ],
+    "sky_micro": 830,
+    "sha256": "1f7e779bc92fd2d299c8308cf5ceb872b282c1e4b157312fc59945b79074c94b"
+  },
+  {
+    "lens": "COSJ100119+014849",
+    "band": "F150W",
+    "ratio": [
+      1,
+      1
+    ],
+    "sky_micro": 236,
+    "sha256": "caf41b7056be905dda91038e56d5d1ba77b796c032e08147e3b45d3577a2cdea"
+  },
+  {
+    "lens": "COSJ100119+014849",
+    "band": "F277W",
+    "ratio": [
+      1,
+      1
+    ],
+    "sky_micro": 191,
+    "sha256": "5ae049b37b4dce271dcb00cabf600f9c69a5d24389434cfa2e71d555a6282a5b"
+  }
+]

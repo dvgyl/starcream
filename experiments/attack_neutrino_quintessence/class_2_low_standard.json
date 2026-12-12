@@ -1,0 +1,11 @@
+{
+  "model": "2",
+  "mode": "low",
+  "amplitude": "standard",
+  "As": 2.127124029945481e-09,
+  "low": [
+    1.2584474607746012e+26,
+    -5.632342946648884e+17
+  ],
+  "output_header": "# 1:l     2:TT                     3:EE                     4:TE                     5:BB                     6:phiphi                 7:TPhi                   8:Ephi               "
+}

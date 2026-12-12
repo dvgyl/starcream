@@ -1,0 +1,75 @@
+{
+  "verified": [
+    {
+      "claim": "color_proofs/COSJ095920+015851_F150W.certificate.json",
+      "kernel_ms": 0.03899994771927595,
+      "admission_s": 0.01171204203274101
+    },
+    {
+      "claim": "color_proofs/COSJ095920+015851_F277W.certificate.json",
+      "kernel_ms": 0.03533298149704933,
+      "admission_s": 0.010488749947398901
+    },
+    {
+      "claim": "color_proofs/COSJ095921+020638_F150W.certificate.json",
+      "kernel_ms": 0.02787495031952858,
+      "admission_s": 0.014592958032153547
+    },
+    {
+      "claim": "color_proofs/COSJ095921+020638_F277W.certificate.json",
+      "kernel_ms": 0.028291018679738045,
+      "admission_s": 0.008957417099736631
+    },
+    {
+      "claim": "color_proofs/COSJ095953+023319_F150W.certificate.json",
+      "kernel_ms": 0.0338749960064888,
+      "admission_s": 0.01342887501232326
+    },
+    {
+      "claim": "color_proofs/COSJ095953+023319_F277W.certificate.json",
+      "kernel_ms": 0.06841693539172411,
+      "admission_s": 0.01410200004465878
+    },
+    {
+      "claim": "color_proofs/COSJ100018+022138_F150W.certificate.json",
+      "kernel_ms": 0.02604199107736349,
+      "admission_s": 0.014981333981268108
+    },
+    {
+      "claim": "color_proofs/COSJ100018+022138_F277W.certificate.json",
+      "kernel_ms": 0.02604199107736349,
+      "admission_s": 0.009147791075520217
+    },
+    {
+      "claim": "color_proofs/COSJ100025+015245_F150W.certificate.json",
+      "kernel_ms": 0.027292058803141117,
+      "admission_s": 0.011098708026111126
+    },
+    {
+      "claim": "color_proofs/COSJ100025+015245_F277W.certificate.json",
+      "kernel_ms": 0.026458059437572956,
+      "admission_s": 0.009574832976795733
+    },
+    {
+      "claim": "color_proofs/COSJ100028+021928_F150W.certificate.json",
+      "kernel_ms": 0.03770901821553707,
+      "admission_s": 0.013653625035658479
+    },
+    {
+      "claim": "color_proofs/COSJ100028+021928_F277W.certificate.json",
+      "kernel_ms": 0.030416063964366913,
+      "admission_s": 0.014126250054687262
+    },
+    {
+      "claim": "color_proofs/COSJ100119+014849_F150W.certificate.json",
+      "kernel_ms": 0.028666923753917217,
+      "admission_s": 0.01106812502257526
+    },
+    {
+      "claim": "color_proofs/COSJ100119+014849_F277W.certificate.json",
+      "kernel_ms": 0.03070791717618704,
+      "admission_s": 0.015924207982607186
+    }
+  ],
+  "end_to_end_s": 0.1736722500063479
+}

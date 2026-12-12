@@ -1,0 +1,10 @@
+scalar DES 73.0 4000 local False 73.0 2258.4954 point 194 gain 0.0
+scalar Union 73.0 4000 local False 73.0 652.8891 point 328 gain 0.02
+Neff_YHe_CPL DES 73.0 4000 local False 73.0 2262.9114 point 333 gain 0.059
+Neff_YHe_CPL Union 73.0 4000 local False 73.0 660.1014 point 205 gain 0.0
+fluid_EDE_CPL DES 73.0 4000 local False 73.0 2302.4141 point 341 gain 0.267
+fluid_EDE_CPL Union 73.0 4000 local False 73.0 685.2232 point 348 gain 0.704
+Neff_CPL DES 73.0 4000 local False 73.0 2278.3699 point 355 gain 0.092
+Neff_CPL Union 73.0 4000 local False 73.0 671.4723 point 362 gain 0.502
+fluid_EDE_canonical DES 73.0 4000 local False 73.0 2286.7496 point 85 gain 0.0
+fluid_EDE_canonical Union 73.0 4000 local False 73.0 680.9526 point 87 gain 0.0

@@ -1,0 +1,58 @@
+{
+ "rows": [
+  {
+   "alpha_num": 1,
+   "alpha_den": 2,
+   "g_found": "1.822366796509084",
+   "theta": [
+    "1.5",
+    "4.5",
+    "0.010254082203432657",
+    "14.427628410694737",
+    "0.0",
+    "0.6609635001036658",
+    "1.8478244271422604",
+    "0.0"
+   ],
+   "Mmax": 2.2780763486527476,
+   "L14": 911.4191042873272,
+   "search": "grid(36 one-jump EOS) + Nelder-Mead x3 starts x170 evals in 8-D staircase space; DE(seed 1, 2016 evals, alpha=0.6) as one start; invalid configurations (surface not reached, Lambda<=0) rejected"
+  },
+  {
+   "alpha_num": 4,
+   "alpha_den": 5,
+   "g_found": "1.6296841507444015",
+   "theta": [
+    "1.5",
+    "4.5",
+    "0.0",
+    "69.08778455094583",
+    "0.0",
+    "0.4036272353593203",
+    "2.565651724146795",
+    "0.0"
+   ],
+   "Mmax": 1.9944774250275896,
+   "L14": 455.991592853985,
+   "search": "grid(36 one-jump EOS) + Nelder-Mead x3 starts x170 evals in 8-D staircase space; DE(seed 1, 2016 evals, alpha=0.6) as one start; invalid configurations (surface not reached, Lambda<=0) rejected"
+  },
+  {
+   "alpha_num": 6,
+   "alpha_den": 5,
+   "g_found": "1.496335899806783",
+   "theta": [
+    "1.5",
+    "4.5",
+    "0.0",
+    "121.3158954098212",
+    "0.00839069444653634",
+    "0.0",
+    "0.0",
+    "4.273069381734719"
+   ],
+   "Mmax": 1.7904733449339927,
+   "L14": 245.11453760600813,
+   "search": "grid(36 one-jump EOS) + Nelder-Mead x3 starts x170 evals in 8-D staircase space; DE(seed 1, 2016 evals, alpha=0.6) as one start; invalid configurations (surface not reached, Lambda<=0) rejected"
+  }
+ ]
+}

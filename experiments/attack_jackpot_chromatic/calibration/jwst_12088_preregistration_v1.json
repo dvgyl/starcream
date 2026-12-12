@@ -1,0 +1,366 @@
+{
+  "anchor_F814W_uJy": 0.65,
+  "anchor_grid_F814W_uJy": [
+    0.45,
+    0.85
+  ],
+  "bands": {
+    "F070W": {
+      "dark_stellar_uJy": 0.0,
+      "luminous_grid_uJy": [
+        0.350276,
+        0.72697
+      ],
+      "luminous_reference_uJy": [
+        0.505954,
+        0.555918
+      ]
+    },
+    "F115W": {
+      "dark_stellar_uJy": 0.0,
+      "luminous_grid_uJy": [
+        0.63342,
+        1.520881
+      ],
+      "luminous_reference_uJy": [
+        0.914941,
+        1.163027
+      ]
+    },
+    "F150W": {
+      "dark_stellar_uJy": 0.0,
+      "luminous_grid_uJy": [
+        0.707855,
+        1.862179
+      ],
+      "luminous_reference_uJy": [
+        1.022458,
+        1.424019
+      ]
+    },
+    "F200W": {
+      "dark_stellar_uJy": 0.0,
+      "luminous_grid_uJy": [
+        0.770589,
+        2.234368
+      ],
+      "luminous_reference_uJy": [
+        1.113072,
+        1.708634
+      ]
+    },
+    "F277W": {
+      "dark_stellar_uJy": 0.0,
+      "luminous_grid_uJy": [
+        0.538629,
+        1.644612
+      ],
+      "luminous_reference_uJy": [
+        0.778019,
+        1.257644
+      ]
+    },
+    "F356W": {
+      "dark_stellar_uJy": 0.0,
+      "luminous_grid_uJy": [
+        0.35714,
+        1.117607
+      ],
+      "luminous_reference_uJy": [
+        0.51587,
+        0.85464
+      ]
+    },
+    "F444W": {
+      "dark_stellar_uJy": 0.0,
+      "luminous_grid_uJy": [
+        0.288743,
+        0.903073
+      ],
+      "luminous_reference_uJy": [
+        0.417073,
+        0.690585
+      ]
+    }
+  },
+  "dark": "The benchmark assumes zero stellar light from the perturber in every band. A zero spectrum has no defined colour. A partly luminous subhalo is a separate possibility.",
+  "decision": {
+    "background": "Repeat with a two-source, shared-mass fit and with counter-arc colour subtraction. Include PSF, relative astrometry and foreground variation. Estimate a full six-band covariance from exposure splits and noise simulations with drizzled covariance, calibrated with same-radius controls.",
+    "detection": "Reject the zero-light benchmark only for a global one-sided p <= 0.01 in both pipelines, with positive flux at >=3 standard errors in at least two scheduled filters including one long channel. Calibrate the search statistic on at least 10000 null scenes and report the binomial interval. Include the centroid search in every null trial.",
+    "interpretation": "A detection consistent with the grid supports the stellar component. It does not measure the dark-matter cross section. A signal outside both benchmarks, insufficient depth or method disagreement remains a separate outcome.",
+    "luminous_test": "Use the six listed age and extinction spectra and their convex mixtures in F814W-normalized flux. Profile a common F814W amplitude in [0.45,0.85] uJy and all allowed morphologies. Reject this grid only if its intersection with the simultaneous 99 percent flux region is empty in both pipelines. Calibrate this region with injected spectra, the full covariance and the same search.",
+    "power": "An exclusion also requires >=90 percent recovery at the faint edge for every template in injections across control sectors. Report failure of either power or calibration as inconclusive. Publish the flux vector, covariance, masks, completeness, both pipeline results and centroid.",
+    "primary": "Use the six scheduled filters. Fit a common positive elliptical satellite with free centroid within 0.20 arcsec of the marker, half-light radius 0.15 to 0.30 arcsec, Sersic index 0.5 to 2, axis ratio 0.6 to 1. Measure signed forced fluxes for the null test. Repeat the full centroid and profile search on null simulations."
+  },
+  "freeze_date_UTC": "2026-12-10",
+  "luminous": "Two quiescent SWIRE/GRASIL elliptical templates at z=0.222, from ages 2 and 5 Gyr. Apply extra attenuation A(lambda)=Av*(lambda/5500 Angstrom)^(-0.7) at rest. Normalize within the marker aperture. The 0.45 to 0.85 uJy F814W range is a chosen tolerance around a figure-based comparison, not a measured confidence interval.",
+  "measurand": "Satellite-only fnu in a 0.34 arcsec marker aperture. Use native JWST PSFs in the image fits. Render the fitted satellite at the reference ACS F814W PSF for aperture photometry in every filter. Assume no internal stellar colour gradient.",
+  "models": [
+    {
+      "AB_colour_mag": {
+        "F070W-F115W": 0.540955,
+        "F115W-F200W": 0.212826,
+        "F150W-F200W": 0.092195,
+        "F200W-F277W": -0.388833,
+        "F277W-F356W": -0.446126,
+        "F356W-F444W": -0.23082
+      },
+      "age_Gyr": 2,
+      "extra_Av_mag": 0.0,
+      "flux_uJy_at_pivot": {
+        "F070W": 0.555918,
+        "F115W": 0.9149407,
+        "F150W": 1.0224576,
+        "F200W": 1.1130723,
+        "F277W": 0.7780193,
+        "F356W": 0.5158696,
+        "F444W": 0.4170727
+      },
+      "ratio_to_F814W": {
+        "F070W": 0.8552584990495176,
+        "F115W": 1.407601019460409,
+        "F150W": 1.57301166341801,
+        "F160W": 1.5824139445866068,
+        "F200W": 1.7124189914817458,
+        "F277W": 1.1969527181403123,
+        "F336W": 0.041697654102697546,
+        "F356W": 0.7936454874621611,
+        "F438W": 0.15762895896048873,
+        "F444W": 0.6416502553365714,
+        "F814W": 1.0
+      }
+    },
+    {
+      "AB_colour_mag": {
+        "F070W-F115W": 0.597286,
+        "F115W-F200W": 0.255953,
+        "F150W-F200W": 0.112577,
+        "F200W-F277W": -0.370219,
+        "F277W-F356W": -0.433368,
+        "F356W-F444W": -0.222379
+      },
+      "age_Gyr": 2,
+      "extra_Av_mag": 0.2,
+      "flux_uJy_at_pivot": {
+        "F070W": 0.5473913,
+        "F115W": 0.9488822,
+        "F150W": 1.082836,
+        "F200W": 1.2011398,
+        "F277W": 0.8540943,
+        "F356W": 0.5730054,
+        "F444W": 0.4668818
+      },
+      "ratio_to_F814W": {
+        "F070W": 0.842140415939889,
+        "F115W": 1.459818783564937,
+        "F150W": 1.6659014827290284,
+        "F160W": 1.6789785237358978,
+        "F200W": 1.8479073161425388,
+        "F277W": 1.313991172048218,
+        "F336W": 0.0364676901676621,
+        "F356W": 0.8815467204273262,
+        "F438W": 0.14448920000090992,
+        "F444W": 0.7182797339346079,
+        "F814W": 1.0
+      }
+    },
+    {
+      "AB_colour_mag": {
+        "F070W-F115W": 0.653579,
+        "F115W-F200W": 0.299058,
+        "F150W-F200W": 0.132952,
+        "F200W-F277W": -0.351611,
+        "F277W-F356W": -0.420614,
+        "F356W-F444W": -0.21394
+      },
+      "age_Gyr": 2,
+      "extra_Av_mag": 0.4,
+      "flux_uJy_at_pivot": {
+        "F070W": 0.5389867,
+        "F115W": 0.9840331,
+        "F150W": 1.1467064,
+        "F200W": 1.2960836,
+        "F277W": 0.937537,
+        "F356W": 0.6364184,
+        "F444W": 0.5225969
+      },
+      "ratio_to_F814W": {
+        "F070W": 0.8292103090071399,
+        "F115W": 1.5138970906671265,
+        "F150W": 1.7641636226713613,
+        "F160W": 1.781306215814027,
+        "F200W": 1.9939748014842889,
+        "F277W": 1.4423646695020855,
+        "F336W": 0.03189395204242115,
+        "F356W": 0.9791053052854696,
+        "F438W": 0.13244168669025194,
+        "F444W": 0.8039952313811435,
+        "F814W": 1.0
+      }
+    },
+    {
+      "AB_colour_mag": {
+        "F070W-F115W": 0.791491,
+        "F115W-F200W": 0.33159,
+        "F150W-F200W": 0.157036,
+        "F200W-F277W": -0.369751,
+        "F277W-F356W": -0.445026,
+        "F356W-F444W": -0.248228
+      },
+      "age_Gyr": 5,
+      "extra_Av_mag": 0.0,
+      "flux_uJy_at_pivot": {
+        "F070W": 0.5218489,
+        "F115W": 1.081786,
+        "F150W": 1.2704657,
+        "F200W": 1.4681737,
+        "F277W": 1.0444245,
+        "F356W": 0.6932133,
+        "F444W": 0.5515383
+      },
+      "ratio_to_F814W": {
+        "F070W": 0.8028445192864285,
+        "F115W": 1.6642860934718773,
+        "F150W": 1.9545625691815833,
+        "F160W": 1.973069986485854,
+        "F200W": 2.258728717714831,
+        "F277W": 1.6068069738320194,
+        "F336W": 0.024384791710921328,
+        "F356W": 1.0664819262439194,
+        "F438W": 0.11787328677598688,
+        "F444W": 0.8485205133801873,
+        "F814W": 1.0
+      }
+    },
+    {
+      "AB_colour_mag": {
+        "F070W-F115W": 0.847612,
+        "F115W-F200W": 0.37463,
+        "F150W-F200W": 0.177438,
+        "F200W-F277W": -0.351237,
+        "F277W-F356W": -0.432228,
+        "F356W-F444W": -0.239821
+      },
+      "age_Gyr": 5,
+      "extra_Av_mag": 0.2,
+      "flux_uJy_at_pivot": {
+        "F070W": 0.5138449,
+        "F115W": 1.1217,
+        "F150W": 1.3450965,
+        "F200W": 1.5839038,
+        "F277W": 1.1461304,
+        "F356W": 0.7697375,
+        "F444W": 0.6171836
+      },
+      "ratio_to_F814W": {
+        "F070W": 0.7905306683771275,
+        "F115W": 1.7256923698334938,
+        "F150W": 2.069379212316049,
+        "F160W": 2.092835999078459,
+        "F200W": 2.43677503962822,
+        "F277W": 1.7632774976890553,
+        "F336W": 0.0213340879737183,
+        "F356W": 1.1842116038309314,
+        "F438W": 0.10801511030422276,
+        "F444W": 0.9495132714407843,
+        "F814W": 1.0
+      }
+    },
+    {
+      "AB_colour_mag": {
+        "F070W-F115W": 0.903696,
+        "F115W-F200W": 0.417649,
+        "F150W-F200W": 0.197833,
+        "F200W-F277W": -0.332728,
+        "F277W-F356W": -0.419436,
+        "F356W-F444W": -0.231415
+      },
+      "age_Gyr": 5,
+      "extra_Av_mag": 0.4,
+      "flux_uJy_at_pivot": {
+        "F070W": 0.5059543,
+        "F115W": 1.1630267,
+        "F150W": 1.4240191,
+        "F200W": 1.7086344,
+        "F277W": 1.2576443,
+        "F356W": 0.8546404,
+        "F444W": 0.6905854
+      },
+      "ratio_to_F814W": {
+        "F070W": 0.7783912857099873,
+        "F115W": 1.7892718052058125,
+        "F150W": 2.190798545580604,
+        "F160W": 2.219708755663182,
+        "F200W": 2.6286682930925593,
+        "F277W": 1.934837334631969,
+        "F336W": 0.018665147526279586,
+        "F356W": 1.3148314453203345,
+        "F438W": 0.09897891161465708,
+        "F444W": 1.0624390598551106,
+        "F814W": 1.0
+      }
+    }
+  ],
+  "program": {
+    "PI": "Qiuhan He",
+    "extra_forecast_only": "F150W",
+    "id": 12088,
+    "module": "B",
+    "observed_pairs_s": [
+      [
+        "F070W",
+        "F444W",
+        5862.276
+      ],
+      [
+        "F115W",
+        "F356W",
+        3306.925
+      ],
+      [
+        "F200W",
+        "F277W",
+        2029.25
+      ]
+    ],
+    "plan_url": "https://www.stsci.edu/jwst/phase2-public/12088.pdf",
+    "plan_window": [
+      "2027-11-18",
+      "2027-12-16"
+    ],
+    "status": "Flight Ready",
+    "visit_url": "https://www.stsci.edu/jwst-program-info/visits/?program=12088"
+  },
+  "reference_sha256": {
+    "12088.pdf": "8b85c5abc41b6deafd74b626073b740e517eef77fc25780a14528a6f8e09f635",
+    "Ell2_template_norm.sed": "a8f278c7a4a8689507dc203c1947fe11f2c27877a58cf41d3d0a3fecab4caa0e",
+    "Ell5_template_norm.sed": "f984b8d9cd9d679fc2043dfa084662904792ca7ddf81f24403b9f234635984d3",
+    "F070W.xml": "b3c533562f1dab897a4254dfa0163eec4886a1169fe4f019c5e9db176941e47e",
+    "F115W.xml": "8b20845e7ad4f91063b867bdf4a85d68d37e85beb84c2f3fd3b6ec3d76c20575",
+    "F150W.xml": "0bdcfd2a9520091b1bab7c0ef0e406852a37f52cab718d74d478064556306637",
+    "F160W.xml": "d328be0def87dc15c3c088c5f7bf40e66a65c04b13215da7ce08190f022f1551",
+    "F200W.xml": "ad13a8ec3957cf31ff8b3fed14e97473de48aabd25828e94ace4f30b123fb418",
+    "F277W.xml": "503870e4b115e9ad534dabb09b40b5d98b1f2834447aac4afb3e209a4d5056f8",
+    "F336W.xml": "a04020978baac2b85e63546755f079ad63e0455a2b4a7136f319933ac95f40bd",
+    "F356W.xml": "9f1cd99657822fa5adbecc87ead7e81b8d628eb6f0eb4ce309c6a9e8a1a32734",
+    "F438W.xml": "f245b9dc25ac6040c57d54e6f34840aaeb86287dfe0660f05c212d2734be7035",
+    "F444W.xml": "390eca18429a9258d8442b2e8f0ca94edbea461e61c72d5df1ce5087997a3d6b",
+    "F814W.xml": "5a789ba1f5ec31cc6039a28b28a4d632c9dc91ba57210f53d95293f236434ba9",
+    "visit.xml": "02e3439197ebdbb2965bb53bf48ecd4fc129cc36941579548549ac14dd353d8f"
+  },
+  "schema": "JackpotJWSTPreregistration/v1",
+  "source_urls": {
+    "filter_service": "https://svo2.cab.inta-csic.es/theory/fps/",
+    "luminous_comparison": "https://arxiv.org/html/2506.07978v1#S4.SS3",
+    "spectra": "https://www.iasf-milano.inaf.it/~polletta/templates/swire_templates.html"
+  },
+  "synthetic_photometry": "Photon-counting mean of fnu with weight T(lambda) d(lambda)/lambda. Use the full tabulated throughput. Grid envelopes describe model choices, not all stellar populations or an instrument sensitivity.",
+  "target": {
+    "PA_deg_east_of_north": 33.566068571382644,
+    "aperture_radius_arcsec": 0.34,
+    "dec_deg": 10.114952,
+    "ra_deg": 146.736367,
+    "radius_from_lens_arcsec": 1.172315402731451,
+    "redshift": 0.222
+  }
+}

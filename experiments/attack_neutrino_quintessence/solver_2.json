@@ -1,0 +1,38 @@
+[
+  {
+    "matter_power": "HMCode 2016",
+    "amplitude": "standard",
+    "arguments": [
+      "early.py",
+      "2"
+    ],
+    "status": "solver error",
+    "returncode": 1,
+    "diagnostic": "camb.baseconfig.CAMBError: Error in Fortran called from calc_transfer:\nHMCode INTEGRATE, Integration timed out"
+  },
+  {
+    "matter_power": "linear",
+    "amplitude": "standard",
+    "arguments": [
+      "early.py",
+      "2",
+      "--linear"
+    ],
+    "status": "solver error",
+    "returncode": 1,
+    "diagnostic": "camb.baseconfig.CAMBError: Error in Fortran called from calc_transfer:\nYou need to normalize realistically to use lensing. See https://cosmocoffee.info/viewtopic.php?t=94"
+  },
+  {
+    "matter_power": "HMCode 2016",
+    "amplitude": "fit",
+    "arguments": [
+      "early.py",
+      "2",
+      "--amplitude",
+      "fit"
+    ],
+    "status": "solver error",
+    "returncode": 1,
+    "diagnostic": "camb.baseconfig.CAMBError: Error in Fortran called from calc_transfer:\nHMCode INTEGRATE, Integration timed out"
+  }
+]

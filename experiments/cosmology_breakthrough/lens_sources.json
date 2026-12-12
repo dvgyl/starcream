@@ -1,0 +1,222 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/Lbalkenhol/candl_data/c4eb8fbc5b0eb259ba487494b3cff918eac5c47a/candl_data/ACT_DR6_Lens_v1/windows/kk_window_functions.txt",
+    "bytes": 824999,
+    "sha256": "79abddc88d3bbcd4b1e9dd2479f830b4140535b55bd50f8fe76691ecfa849384"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Lbalkenhol/candl_data/c4eb8fbc5b0eb259ba487494b3cff918eac5c47a/candl_data/ACT_DR6_Lens_v1/lens_delta_windows_phicmb/window_0.txt",
+    "bytes": 450036,
+    "sha256": "b5637015471ab27bf6e7952a08c558939768a704b0e576e69fe3095e5019b9e1"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Lbalkenhol/candl_data/c4eb8fbc5b0eb259ba487494b3cff918eac5c47a/candl_data/ACT_DR6_Lens_v1/lens_delta_windows_phicmb/window_1.txt",
+    "bytes": 450036,
+    "sha256": "a13ec652b5eded8e9e5c02305adcaed60cf9766f3d3f29060e03ec1cb7c4ad3c"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Lbalkenhol/candl_data/c4eb8fbc5b0eb259ba487494b3cff918eac5c47a/candl_data/ACT_DR6_Lens_v1/lens_delta_windows_phicmb/window_2.txt",
+    "bytes": 450036,
+    "sha256": "51767cbf17480f845aea6f2c8c64d316786afe6321281c811084c679ae9a98ea"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Lbalkenhol/candl_data/c4eb8fbc5b0eb259ba487494b3cff918eac5c47a/candl_data/ACT_DR6_Lens_v1/lens_delta_windows_phicmb/window_3.txt",
+    "bytes": 450035,
+    "sha256": "7d414dcfe56e80f384fc964aa3c5486caea6b3ae54ef40696214c44915d33a58"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Lbalkenhol/candl_data/c4eb8fbc5b0eb259ba487494b3cff918eac5c47a/candl_data/ACT_DR6_Lens_v1/lens_delta_windows_phicmb/window_4.txt",
+    "bytes": 450036,
+    "sha256": "a0b1f1b915ef48a28ec52039b83a610840bf7722ae22f49ff44afc31ecddaaab"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Lbalkenhol/candl_data/c4eb8fbc5b0eb259ba487494b3cff918eac5c47a/candl_data/ACT_DR6_Lens_v1/lens_delta_windows_phicmb/window_5.txt",
+    "bytes": 450035,
+    "sha256": "fff798904220c7098cf671ef5d6d35da8b2367e4816775638196d48d6116d447"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Lbalkenhol/candl_data/c4eb8fbc5b0eb259ba487494b3cff918eac5c47a/candl_data/ACT_DR6_Lens_v1/lens_delta_windows_phicmb/window_6.txt",
+    "bytes": 450034,
+    "sha256": "fc79695242f0b083d7f07b588c3f397d267e0f89429ec31129a8202e48661a56"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Lbalkenhol/candl_data/c4eb8fbc5b0eb259ba487494b3cff918eac5c47a/candl_data/ACT_DR6_Lens_v1/lens_delta_windows_phicmb/window_7.txt",
+    "bytes": 450032,
+    "sha256": "aa2f9c7323cad973e267fbef9cbac950f8e6d3f7fd404a96dfa22796ffd397e7"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Lbalkenhol/candl_data/c4eb8fbc5b0eb259ba487494b3cff918eac5c47a/candl_data/ACT_DR6_Lens_v1/lens_delta_windows_phicmb/window_8.txt",
+    "bytes": 450032,
+    "sha256": "00206178595aa4db2b7a0968cb1837b2b902fa3dec8614dd65e411e160986e8f"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Lbalkenhol/candl_data/c4eb8fbc5b0eb259ba487494b3cff918eac5c47a/candl_data/ACT_DR6_Lens_v1/lens_delta_windows_phicmb/window_9.txt",
+    "bytes": 450031,
+    "sha256": "e0927588dd278edc012ceee6e46dbba64734dd868c1408a53cf9043a625a00b2"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Lbalkenhol/candl_data/c4eb8fbc5b0eb259ba487494b3cff918eac5c47a/candl_data/ACT_DR6_Lens_v1/fAL.txt",
+    "bytes": 75000,
+    "sha256": "151e9a3293e9eb0e1ec53a21d977339247d5385e33374e969914725a273e86f7"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Lbalkenhol/candl_data/c4eb8fbc5b0eb259ba487494b3cff918eac5c47a/candl_data/ACT_DR6_Lens_v1/fiducial_Cl_kk.txt",
+    "bytes": 75000,
+    "sha256": "8dacf19205d13404b7a1542a5181896c24bd3f7a9b8ddda6641f46c1bfd0872d"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Lbalkenhol/candl_data/c4eb8fbc5b0eb259ba487494b3cff918eac5c47a/candl_data/ACT_DR6_Lens_v1/dAL_dC_TT.fits",
+    "bytes": 13129920,
+    "sha256": "17189f7e189f4e2937c8fd62023a7c5768875e12e1b163af24c3f19385f99c92"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Lbalkenhol/candl_data/c4eb8fbc5b0eb259ba487494b3cff918eac5c47a/candl_data/ACT_DR6_Lens_v1/dAL_dC_TE.fits",
+    "bytes": 14509440,
+    "sha256": "a8b161ba572cc48929c01cf414c59ad3116045850c7d66f0dafd28166d86bf7b"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Lbalkenhol/candl_data/c4eb8fbc5b0eb259ba487494b3cff918eac5c47a/candl_data/ACT_DR6_Lens_v1/dAL_dC_EE.fits",
+    "bytes": 12326400,
+    "sha256": "bd91cd336672205500f369895010a3c46761e3ed18053b00c3481223811fcce0"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Lbalkenhol/candl_data/c4eb8fbc5b0eb259ba487494b3cff918eac5c47a/candl_data/ACT_DR6_Lens_v1/dAL_dC_BB.fits",
+    "bytes": 273600,
+    "sha256": "8df8b07cef1f66327334046a182011f4e2e89fc34dfa0591cc16fe7d9ab9016b"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Lbalkenhol/candl_data/c4eb8fbc5b0eb259ba487494b3cff918eac5c47a/candl_data/ACT_DR6_Lens_v1/fiducial_correction.txt",
+    "bytes": 250,
+    "sha256": "91282d7a218d29cda3b250770535fe59d51a5c693ad9e1413fe0cfdfe105181f"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Lbalkenhol/candl_data/c4eb8fbc5b0eb259ba487494b3cff918eac5c47a/candl_data/ACT_DR6_Lens_v1/norm_corr_fiducial_correction.txt",
+    "bytes": 250,
+    "sha256": "b56fac2e031ae918fa591c3f9ef5decf3daf8dc0b6d989311a13e46f377854b3"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/carronj/planck_PR4_lensing/e08f1dc256f0c442662a708eb22e2cb488408fee/planckpr4lensing/data_pr4/pp_consext8_npipe_smicaed_TiPi_jTP_pre30T_kfilt_rdn0cov_PS1_window/window1.dat",
+    "bytes": 627,
+    "sha256": "5e27206e7d336b2ff2a38501d12260c62d9d705f8ff403cef9237ea4d6c7fb3b"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/carronj/planck_PR4_lensing/e08f1dc256f0c442662a708eb22e2cb488408fee/planckpr4lensing/data_pr4/pp_consext8_npipe_smicaed_TiPi_jTP_pre30T_kfilt_rdn0cov_PS1_lens_delta_window/window1.dat",
+    "bytes": 147886,
+    "sha256": "a1eeece703f8f948ea5b9fcf9660ab1d7f9da443822c7dba49872fb1a019c513"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/carronj/planck_PR4_lensing/e08f1dc256f0c442662a708eb22e2cb488408fee/planckpr4lensing/data_pr4/pp_consext8_npipe_smicaed_TiPi_jTP_pre30T_kfilt_rdn0cov_PS1_window/window2.dat",
+    "bytes": 836,
+    "sha256": "e22cb4e63d63088b2a984da6ab6bd1df973fe4ed9bb138a63450279cfa9e719e"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/carronj/planck_PR4_lensing/e08f1dc256f0c442662a708eb22e2cb488408fee/planckpr4lensing/data_pr4/pp_consext8_npipe_smicaed_TiPi_jTP_pre30T_kfilt_rdn0cov_PS1_lens_delta_window/window2.dat",
+    "bytes": 147992,
+    "sha256": "a399746a1f3208b23e420d5c2dd8d775e4b10b53f56b1ecbe6f4b18e83419659"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/carronj/planck_PR4_lensing/e08f1dc256f0c442662a708eb22e2cb488408fee/planckpr4lensing/data_pr4/pp_consext8_npipe_smicaed_TiPi_jTP_pre30T_kfilt_rdn0cov_PS1_window/window3.dat",
+    "bytes": 855,
+    "sha256": "b7b55672fa67cf36df47e62852a655cf587bfb75ee64bd9df201c88b71f410e1"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/carronj/planck_PR4_lensing/e08f1dc256f0c442662a708eb22e2cb488408fee/planckpr4lensing/data_pr4/pp_consext8_npipe_smicaed_TiPi_jTP_pre30T_kfilt_rdn0cov_PS1_lens_delta_window/window3.dat",
+    "bytes": 148062,
+    "sha256": "1164b4611da265394454ce055baa19acc818a768b5701015108a7adefce8cb92"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/carronj/planck_PR4_lensing/e08f1dc256f0c442662a708eb22e2cb488408fee/planckpr4lensing/data_pr4/pp_consext8_npipe_smicaed_TiPi_jTP_pre30T_kfilt_rdn0cov_PS1_window/window4.dat",
+    "bytes": 855,
+    "sha256": "9b86d2b3d46ab96da338608b3a48f5b09e88b1a9bd56f92105bfe99cdccd001e"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/carronj/planck_PR4_lensing/e08f1dc256f0c442662a708eb22e2cb488408fee/planckpr4lensing/data_pr4/pp_consext8_npipe_smicaed_TiPi_jTP_pre30T_kfilt_rdn0cov_PS1_lens_delta_window/window4.dat",
+    "bytes": 148013,
+    "sha256": "5a2174239111c0fe0e91b887cd857fbcdd55410fa4e7ee3b03ccad29cea92385"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/carronj/planck_PR4_lensing/e08f1dc256f0c442662a708eb22e2cb488408fee/planckpr4lensing/data_pr4/pp_consext8_npipe_smicaed_TiPi_jTP_pre30T_kfilt_rdn0cov_PS1_window/window5.dat",
+    "bytes": 855,
+    "sha256": "2ce9fc4011f96e7b4705f2d9ce043cbb57ece9c654c5021b12b386c6887fec0e"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/carronj/planck_PR4_lensing/e08f1dc256f0c442662a708eb22e2cb488408fee/planckpr4lensing/data_pr4/pp_consext8_npipe_smicaed_TiPi_jTP_pre30T_kfilt_rdn0cov_PS1_lens_delta_window/window5.dat",
+    "bytes": 147872,
+    "sha256": "b5602073d48366962a4404418146795b5a9fd37038d055d851b74f58da966130"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/carronj/planck_PR4_lensing/e08f1dc256f0c442662a708eb22e2cb488408fee/planckpr4lensing/data_pr4/pp_consext8_npipe_smicaed_TiPi_jTP_pre30T_kfilt_rdn0cov_PS1_window/window6.dat",
+    "bytes": 855,
+    "sha256": "f604cb6ec5c4bc56236c5f4a6dea15de96ebfa8ce5af4a5c58e6b19b88708f18"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/carronj/planck_PR4_lensing/e08f1dc256f0c442662a708eb22e2cb488408fee/planckpr4lensing/data_pr4/pp_consext8_npipe_smicaed_TiPi_jTP_pre30T_kfilt_rdn0cov_PS1_lens_delta_window/window6.dat",
+    "bytes": 147486,
+    "sha256": "6a7d1fbdc53a5d932a825b711fb01f0b6a8d560870e49a63b53544131f03ee47"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/carronj/planck_PR4_lensing/e08f1dc256f0c442662a708eb22e2cb488408fee/planckpr4lensing/data_pr4/pp_consext8_npipe_smicaed_TiPi_jTP_pre30T_kfilt_rdn0cov_PS1_window/window7.dat",
+    "bytes": 855,
+    "sha256": "2c3ce56a1d3e1609dfad1ed9d4588792407312064d007b68d11cd30bf1ff281d"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/carronj/planck_PR4_lensing/e08f1dc256f0c442662a708eb22e2cb488408fee/planckpr4lensing/data_pr4/pp_consext8_npipe_smicaed_TiPi_jTP_pre30T_kfilt_rdn0cov_PS1_lens_delta_window/window7.dat",
+    "bytes": 147174,
+    "sha256": "7a842be42b3ad324bb9ac82ae0dec206926cc7ac60ad6a05cbff8015670956da"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/carronj/planck_PR4_lensing/e08f1dc256f0c442662a708eb22e2cb488408fee/planckpr4lensing/data_pr4/pp_consext8_npipe_smicaed_TiPi_jTP_pre30T_kfilt_rdn0cov_PS1_window/window8.dat",
+    "bytes": 855,
+    "sha256": "9a133818ae57cee9bbe3072cd212ac892ea373cf8f72968868da7c3a1795c79d"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/carronj/planck_PR4_lensing/e08f1dc256f0c442662a708eb22e2cb488408fee/planckpr4lensing/data_pr4/pp_consext8_npipe_smicaed_TiPi_jTP_pre30T_kfilt_rdn0cov_PS1_lens_delta_window/window8.dat",
+    "bytes": 147242,
+    "sha256": "c3aa3591beb1d074947065c087ec30600d36f622b6958cb60f7a7c7d222c97f1"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/carronj/planck_PR4_lensing/e08f1dc256f0c442662a708eb22e2cb488408fee/planckpr4lensing/data_pr4/pp_consext8_npipe_smicaed_TiPi_jTP_pre30T_kfilt_rdn0cov_PS1_window/window9.dat",
+    "bytes": 874,
+    "sha256": "0e75c66ed1cfa4b8a5e1cf760751836a546c4bfdf51896a35588c6af43885224"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/carronj/planck_PR4_lensing/e08f1dc256f0c442662a708eb22e2cb488408fee/planckpr4lensing/data_pr4/pp_consext8_npipe_smicaed_TiPi_jTP_pre30T_kfilt_rdn0cov_PS1_lens_delta_window/window9.dat",
+    "bytes": 147238,
+    "sha256": "c8053ba80161d63d562d605b92932adfaeb04147ed1c5e3684fdaee15144ec48"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/carronj/planck_PR4_lensing/e08f1dc256f0c442662a708eb22e2cb488408fee/planckpr4lensing/data_pr4/pp_consext8_npipe_smicaed_TiPi_jTP_pre30T_kfilt_rdn0cov_PS1_lensing_fiducial_correction.dat",
+    "bytes": 211,
+    "sha256": "5d420a5b5b389f85b75cdb965afbd4b1d3e667f2b311dec667c6f5f2222e0939"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/qujia7/spt_act_likelihood/cfd88b8ebe24e969d407637fd2ac20a31220ac29/act_dr6_spt_lenslike/data/v1.2/clkk_bandpowers_act.txt",
+    "bytes": 624,
+    "sha256": "7660d216c48aa639dd374a6284b927a2821427fca8e98a3a7845da47c16806ae"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/qujia7/spt_act_likelihood/cfd88b8ebe24e969d407637fd2ac20a31220ac29/act_dr6_spt_lenslike/data/v1.2/clkk_bandpowers_planck.txt",
+    "bytes": 278,
+    "sha256": "4bed1f5593d59faec4889d5e87f08eb5ae6ee30e50ea36a75a3efba6b91d3a61"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Lbalkenhol/candl_data/c4eb8fbc5b0eb259ba487494b3cff918eac5c47a/candl_data/ACT_DR6_Lens_v1/ACT_DR6_kk_bdp.txt",
+    "bytes": 250,
+    "sha256": "bea11e0bfde65f3a25ffb594398e6c9a8d5762e59aede408fba4a735d624e2e3"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/carronj/planck_PR4_lensing/e08f1dc256f0c442662a708eb22e2cb488408fee/planckpr4lensing/data_pr4/pp_consext8_npipe_smicaed_TiPi_jTP_pre30T_kfilt_rdn0cov_PS1_bandpowers.dat",
+    "bytes": 590,
+    "sha256": "712ffa482d98436dd46ab2f76782a11490c177a738d3ac89670a7700394d52ed"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/qujia7/spt_act_likelihood/cfd88b8ebe24e969d407637fd2ac20a31220ac29/act_dr6_spt_lenslike/data/v1.2/covmat_actplanck.txt",
+    "bytes": 18447,
+    "sha256": "60b0b9b1c92a379cc071e05bca13bff173361dbee4a90aa5559c0c1adc19e0b5"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Lbalkenhol/candl_data/c4eb8fbc5b0eb259ba487494b3cff918eac5c47a/candl_data/ACT_DR6_Lens_v1/ACT_DR6_kk_cov_lens_and_CMB.txt",
+    "bytes": 2522,
+    "sha256": "e5958ece5c1b69a8ae99f3e32d1488e2943bd09f66576da7c1afe28d0ec4b928"
+  }
+]

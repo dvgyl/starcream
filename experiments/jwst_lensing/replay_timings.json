@@ -1,0 +1,65 @@
+{
+  "verified": [
+    {
+      "claim": "red_5_4.certificate.json",
+      "kernel_ms": 0.7566669955849648,
+      "admission_s": 1.9451270829886198
+    },
+    {
+      "claim": "red_5_5.certificate.json",
+      "kernel_ms": 2.1037079859524965,
+      "admission_s": 0.5215633750194684
+    },
+    {
+      "claim": "red_5_6.certificate.json",
+      "kernel_ms": 0.7444169605150819,
+      "admission_s": 0.4522140830522403
+    },
+    {
+      "claim": "red_7_4.certificate.json",
+      "kernel_ms": 1.3789579970762134,
+      "admission_s": 0.507138584041968
+    },
+    {
+      "claim": "red_7_5.certificate.json",
+      "kernel_ms": 0.7444589864462614,
+      "admission_s": 0.46281833306420594
+    },
+    {
+      "claim": "red_7_6.certificate.json",
+      "kernel_ms": 0.7547920104116201,
+      "admission_s": 0.5139968750299886
+    },
+    {
+      "claim": "red_9_4.certificate.json",
+      "kernel_ms": 0.7454170845448971,
+      "admission_s": 0.4715245420811698
+    },
+    {
+      "claim": "red_9_5.certificate.json",
+      "kernel_ms": 0.7512919837608933,
+      "admission_s": 0.4606612919596955
+    },
+    {
+      "claim": "emerald.certificate.json",
+      "kernel_ms": 50.035165972076356,
+      "admission_s": 2.3153858330333605
+    },
+    {
+      "claim": "emerald_west.certificate.json",
+      "kernel_ms": 56.757999933324754,
+      "admission_s": 2.134943458950147
+    },
+    {
+      "claim": "emerald_center.certificate.json",
+      "kernel_ms": 79.76470899302512,
+      "admission_s": 2.140729417093098
+    },
+    {
+      "claim": "peak.certificate.json",
+      "kernel_ms": 0.03704207483679056,
+      "admission_s": 0.025543584022670984
+    }
+  ],
+  "end_to_end_s": 14.369684917037375
+}

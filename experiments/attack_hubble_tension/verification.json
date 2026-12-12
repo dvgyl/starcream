@@ -1,0 +1,197 @@
+{
+  "sn": {
+    "python": {
+      "ok": true,
+      "kind": "lower",
+      "domain": "flat-distance-order-sn",
+      "model_sha256": "5dd3797a69a25cc2b68ecbdf63f7e437c7c24da4b00f5730058c9b58096d41da",
+      "claim": [
+        "1161573728",
+        "1"
+      ],
+      "claim_float": 1161573728.0,
+      "margin": "1161573728",
+      "variance": null,
+      "admission_status": "ALGEBRA_ONLY",
+      "admitter": null,
+      "dimensions": {
+        "n_vars": 4,
+        "m_data": 1,
+        "k_constraints": 2
+      }
+    },
+    "javascript": {
+      "ok": true,
+      "kind": "lower",
+      "domain": "flat-distance-order-sn",
+      "model_sha256": "5dd3797a69a25cc2b68ecbdf63f7e437c7c24da4b00f5730058c9b58096d41da",
+      "claim": [
+        "1161573728",
+        "1"
+      ],
+      "claim_float": 1161573728,
+      "margin": "1161573728",
+      "variance": null,
+      "negative_tests_rejected": 8,
+      "negative_tests_total": 8
+    },
+    "tamper": "Tamper suite: 7/7 adversarial mutations rejected.",
+    "raw_data_admitter": "passed"
+  },
+  "free": {
+    "python": {
+      "ok": true,
+      "kind": "lower",
+      "domain": "flat-distance-order-free",
+      "model_sha256": "f22133f97ca9b562e2edfebefb3a89c5c545bab5b85ec3ea4391e410ba744b76",
+      "claim": [
+        "1167422608",
+        "1"
+      ],
+      "claim_float": 1167422608.0,
+      "margin": "1167422608",
+      "variance": null,
+      "admission_status": "ALGEBRA_ONLY",
+      "admitter": null,
+      "dimensions": {
+        "n_vars": 4,
+        "m_data": 1,
+        "k_constraints": 2
+      }
+    },
+    "javascript": {
+      "ok": true,
+      "kind": "lower",
+      "domain": "flat-distance-order-free",
+      "model_sha256": "f22133f97ca9b562e2edfebefb3a89c5c545bab5b85ec3ea4391e410ba744b76",
+      "claim": [
+        "1167422608",
+        "1"
+      ],
+      "claim_float": 1167422608,
+      "margin": "1167422608",
+      "variance": null,
+      "negative_tests_rejected": 8,
+      "negative_tests_total": 8
+    },
+    "tamper": "Tamper suite: 7/7 adversarial mutations rejected.",
+    "raw_data_admitter": "passed"
+  },
+  "fixed": {
+    "python": {
+      "ok": true,
+      "kind": "lower",
+      "domain": "flat-distance-order-fixed",
+      "model_sha256": "58cb756e87007ebb15d947cfa65899da4e60f3e8bc3ef5059f14161c66e28af5",
+      "claim": [
+        "1182133535",
+        "1"
+      ],
+      "claim_float": 1182133535.0,
+      "margin": "1182133535",
+      "variance": null,
+      "admission_status": "ALGEBRA_ONLY",
+      "admitter": null,
+      "dimensions": {
+        "n_vars": 4,
+        "m_data": 1,
+        "k_constraints": 2
+      }
+    },
+    "javascript": {
+      "ok": true,
+      "kind": "lower",
+      "domain": "flat-distance-order-fixed",
+      "model_sha256": "58cb756e87007ebb15d947cfa65899da4e60f3e8bc3ef5059f14161c66e28af5",
+      "claim": [
+        "1182133535",
+        "1"
+      ],
+      "claim_float": 1182133535,
+      "margin": "1182133535",
+      "variance": null,
+      "negative_tests_rejected": 8,
+      "negative_tests_total": 8
+    },
+    "tamper": "Tamper suite: 7/7 adversarial mutations rejected.",
+    "raw_data_admitter": "passed"
+  },
+  "K0p5": {
+    "python": {
+      "ok": true,
+      "kind": "lower",
+      "domain": "flat-distance-order-K0p5",
+      "model_sha256": "e68343a44f8a9f1de97f69cde4092ab10f4dd7d8b89c8cfbcd5dc2e448d13b99",
+      "claim": [
+        "1485402669",
+        "1"
+      ],
+      "claim_float": 1485402669.0,
+      "margin": "1485402669",
+      "variance": null,
+      "admission_status": "ALGEBRA_ONLY",
+      "admitter": null,
+      "dimensions": {
+        "n_vars": 4,
+        "m_data": 1,
+        "k_constraints": 2
+      }
+    },
+    "javascript": {
+      "ok": true,
+      "kind": "lower",
+      "domain": "flat-distance-order-K0p5",
+      "model_sha256": "e68343a44f8a9f1de97f69cde4092ab10f4dd7d8b89c8cfbcd5dc2e448d13b99",
+      "claim": [
+        "1485402669",
+        "1"
+      ],
+      "claim_float": 1485402669,
+      "margin": "1485402669",
+      "variance": null,
+      "negative_tests_rejected": 8,
+      "negative_tests_total": 8
+    },
+    "tamper": "Tamper suite: 7/7 adversarial mutations rejected.",
+    "raw_data_admitter": "passed"
+  },
+  "K2p0": {
+    "python": {
+      "ok": true,
+      "kind": "lower",
+      "domain": "flat-distance-order-K2p0",
+      "model_sha256": "52ae85da165061089d16d291db22324cabce2c3f30a328da56aff164ad4c712c",
+      "claim": [
+        "1411151019",
+        "1"
+      ],
+      "claim_float": 1411151019.0,
+      "margin": "1411151019",
+      "variance": null,
+      "admission_status": "ALGEBRA_ONLY",
+      "admitter": null,
+      "dimensions": {
+        "n_vars": 4,
+        "m_data": 1,
+        "k_constraints": 2
+      }
+    },
+    "javascript": {
+      "ok": true,
+      "kind": "lower",
+      "domain": "flat-distance-order-K2p0",
+      "model_sha256": "52ae85da165061089d16d291db22324cabce2c3f30a328da56aff164ad4c712c",
+      "claim": [
+        "1411151019",
+        "1"
+      ],
+      "claim_float": 1411151019,
+      "margin": "1411151019",
+      "variance": null,
+      "negative_tests_rejected": 8,
+      "negative_tests_total": 8
+    },
+    "tamper": "Tamper suite: 7/7 adversarial mutations rejected.",
+    "raw_data_admitter": "passed"
+  }
+}

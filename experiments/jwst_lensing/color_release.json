@@ -1,0 +1,60 @@
+{
+  "claims": [
+    {
+      "model": "color_proofs/COSJ095920+015851_F150W.model.json",
+      "certificate": "color_proofs/COSJ095920+015851_F150W.certificate.json"
+    },
+    {
+      "model": "color_proofs/COSJ095920+015851_F277W.model.json",
+      "certificate": "color_proofs/COSJ095920+015851_F277W.certificate.json"
+    },
+    {
+      "model": "color_proofs/COSJ095921+020638_F150W.model.json",
+      "certificate": "color_proofs/COSJ095921+020638_F150W.certificate.json"
+    },
+    {
+      "model": "color_proofs/COSJ095921+020638_F277W.model.json",
+      "certificate": "color_proofs/COSJ095921+020638_F277W.certificate.json"
+    },
+    {
+      "model": "color_proofs/COSJ095953+023319_F150W.model.json",
+      "certificate": "color_proofs/COSJ095953+023319_F150W.certificate.json"
+    },
+    {
+      "model": "color_proofs/COSJ095953+023319_F277W.model.json",
+      "certificate": "color_proofs/COSJ095953+023319_F277W.certificate.json"
+    },
+    {
+      "model": "color_proofs/COSJ100018+022138_F150W.model.json",
+      "certificate": "color_proofs/COSJ100018+022138_F150W.certificate.json"
+    },
+    {
+      "model": "color_proofs/COSJ100018+022138_F277W.model.json",
+      "certificate": "color_proofs/COSJ100018+022138_F277W.certificate.json"
+    },
+    {
+      "model": "color_proofs/COSJ100025+015245_F150W.model.json",
+      "certificate": "color_proofs/COSJ100025+015245_F150W.certificate.json"
+    },
+    {
+      "model": "color_proofs/COSJ100025+015245_F277W.model.json",
+      "certificate": "color_proofs/COSJ100025+015245_F277W.certificate.json"
+    },
+    {
+      "model": "color_proofs/COSJ100028+021928_F150W.model.json",
+      "certificate": "color_proofs/COSJ100028+021928_F150W.certificate.json"
+    },
+    {
+      "model": "color_proofs/COSJ100028+021928_F277W.model.json",
+      "certificate": "color_proofs/COSJ100028+021928_F277W.certificate.json"
+    },
+    {
+      "model": "color_proofs/COSJ100119+014849_F150W.model.json",
+      "certificate": "color_proofs/COSJ100119+014849_F150W.certificate.json"
+    },
+    {
+      "model": "color_proofs/COSJ100119+014849_F277W.model.json",
+      "certificate": "color_proofs/COSJ100119+014849_F277W.certificate.json"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+ "kind": "lifted-linear-v1",
+ "error_set": "ellipsoid",
+ "primal_exact": false,
+ "epsilon": "0",
+ "v": [
+  "0",
+  "0",
+  "0"
+ ],
+ "d": [
+  "2080",
+  "2010",
+  "190"
+ ],
+ "A": [
+  [
+   "1",
+   "0",
+   "0"
+  ],
+  [
+   "0",
+   "1",
+   "0"
+  ],
+  [
+   "0",
+   "0",
+   "1"
+  ]
+ ],
+ "C": [
+  [
+   "4900",
+   "0",
+   "0"
+  ],
+  [
+   "0",
+   "1600",
+   "0"
+  ],
+  [
+   "0",
+   "0",
+   "56644"
+  ]
+ ],
+ "B": [
+  [
+   "2",
+   "0",
+   "-1"
+  ],
+  [
+   "0",
+   "2",
+   "-1"
+  ],
+  [
+   "5",
+   "0",
+   "-4"
+  ],
+  [
+   "0",
+   "5",
+   "-4"
+  ],
+  [
+   "5",
+   "0",
+   "-6"
+  ],
+  [
+   "0",
+   "5",
+   "-6"
+  ]
+ ],
+ "g": [
+  "3665",
+  "3665",
+  "8199",
+  "8199",
+  "7532",
+  "7532"
+ ],
+ "nonnegative": [
+  false,
+  false,
+  false
+ ],
+ "domain": "neutron-star-eos/conformal-sound-speed",
+ "hypothesis": "chiral-EFT-anchored EOS up to n_t = 1.1 n_sat (P_t in [1.5, 4.5] MeV/fm^3, SLy crust, one outer-core polytrope), then any EOS with 0 <= dP/deps <= 1/3 (first-order phase transitions allowed); non-rotating stars (TOV); GR",
+ "observables": [
+  "1000*M_J0740 [Msun]",
+  "1000*M_J0348 [Msun]",
+  "Lambda_1.4 (GW170817)"
+ ],
+ "sources": [
+  "PSR J0740+6620 mass 2.08 +/- 0.07 Msun (68%), Fonseca et al. 2021, ApJL 915, L12",
+  "PSR J0348+0432 mass 2.01 +/- 0.04 Msun (68%), Antoniadis et al. 2013, Science 340, 1233232",
+  "GW170817 Lambda_1.4 = 190 +390/-120 (90%), Abbott et al. 2018, PRL 121, 161101; sigma = upper 90% half-width / 1.645 = 237.1, rounded up to 238 (only the upper side enters the bound)"
+ ],
+ "envelope": {
+  "pad_msun": "1/100",
+  "status": "numerical global search (differential evolution over 3-step staircase EOS + anchor); NOT a continuous-domain proof of the supremum",
+  "rows": [
+   {
+    "alpha_num": 1,
+    "alpha_den": 2,
+    "g_found": "1.822366796509084",
+    "theta": [
+     "1.5",
+     "4.5",
+     "0.010254082203432657",
+     "14.427628410694737",
+     "0.0",
+     "0.6609635001036658",
+     "1.8478244271422604",
+     "0.0"
+    ],
+    "Mmax": 2.2780763486527476,
+    "L14": 911.4191042873272,
+    "search": "grid(36 one-jump EOS) + Nelder-Mead x3 starts x170 evals in 8-D staircase space; DE(seed 1, 2016 evals, alpha=0.6) as one start; invalid configurations (surface not reached, Lambda<=0) rejected"
+   },
+   {
+    "alpha_num": 4,
+    "alpha_den": 5,
+    "g_found": "1.6296841507444015",
+    "theta": [
+     "1.5",
+     "4.5",
+     "0.0",
+     "69.08778455094583",
+     "0.0",
+     "0.4036272353593203",
+     "2.565651724146795",
+     "0.0"
+    ],
+    "Mmax": 1.9944774250275896,
+    "L14": 455.991592853985,
+    "search": "grid(36 one-jump EOS) + Nelder-Mead x3 starts x170 evals in 8-D staircase space; DE(seed 1, 2016 evals, alpha=0.6) as one start; invalid configurations (surface not reached, Lambda<=0) rejected"
+   },
+   {
+    "alpha_num": 6,
+    "alpha_den": 5,
+    "g_found": "1.496335899806783",
+    "theta": [
+     "1.5",
+     "4.5",
+     "0.0",
+     "121.3158954098212",
+     "0.00839069444653634",
+     "0.0",
+     "0.0",
+     "4.273069381734719"
+    ],
+    "Mmax": 1.7904733449339927,
+    "L14": 245.11453760600813,
+    "search": "grid(36 one-jump EOS) + Nelder-Mead x3 starts x170 evals in 8-D staircase space; DE(seed 1, 2016 evals, alpha=0.6) as one start; invalid configurations (surface not reached, Lambda<=0) rejected"
+   }
+  ]
+ }
+}

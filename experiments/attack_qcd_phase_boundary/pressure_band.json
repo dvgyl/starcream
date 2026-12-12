@@ -1,0 +1,15 @@
+{
+  "case": "poly_band208",
+  "definition": "Hebeler soft through 1.1; pointwise lower and upper pressure bands above 1.1. Both are linear in n between the published band knots.",
+  "input": "inputs/eft_{low,high}.dat",
+  "checked_full_cells": 388,
+  "first_upper_exit_nsat": [
+    "11142146261949443/7036874417766400",
+    "2785536565487361/1759218604441600"
+  ],
+  "decimal_outer": [
+    1.58339421744,
+    1.583394217441
+  ],
+  "scope": "Exit of this EOS. Other EOSs can leave the band at different densities."
+}

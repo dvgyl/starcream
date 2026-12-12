@@ -1,0 +1,536 @@
+LCDM Pshape None 4000 local False 68.2855 2029.4054 point 4 gain 0.0
+LCDM DES None 4000 local False 68.2537 2258.686 point 2 gain 0.0
+LCDM Union None 4000 local False 68.322 654.3125 point 3 gain 0.0
+LCDM Pcal None 4000 local False 68.6946 2108.0878 point 1 gain 0.0
+CPL Pshape None 4000 local False 67.5905 2019.9505 point 159 gain 0.068
+CPL DES None 4000 local False 67.4728 2245.8877 point 171 gain 0.163
+CPL Union None 4000 local False 66.8105 642.1633 point 175 gain 0.166
+CPL Pcal None 4000 local False 68.9419 2096.001 point 177 gain 7.052
+canonical_CPL Pshape None 4000 local False 67.7402 2028.4235 point 11 gain 0.0
+canonical_CPL DES None 4000 local False 67.6259 2256.8345 point 182 gain 0.0
+canonical_CPL Union None 4000 local False 67.7909 653.9722 point 10 gain 0.0
+canonical_CPL Pcal None 4000 local False 68.6946 2108.0878 point 1 gain 0.0
+scalar Pcal 73.0 4000 local False 73.0 2078.5355 point 194 gain 0.035
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+Traceback (most recent call last):
+  File "/Users/devg/Documents/Starcream/experiments/attack_hubble_tension/polish.py", line 101, in <module>
+    optimize(p.parse_args())
+  File "/Users/devg/Documents/Starcream/experiments/attack_hubble_tension/polish.py", line 50, in optimize
+    jac=sc.jacobian(xs[iref],mode,zc,free,accuracy=4)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/devg/Documents/Starcream/experiments/attack_hubble_tension/sky_audit.py", line 156, in jacobian
+    s,_=eval_point(q,mode,zc,accuracy)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/devg/Documents/Starcream/experiments/attack_hubble_tension/sky_audit.py", line 144, in eval_point
+    return live(tuple(x),mode,zc,accuracy)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/devg/Documents/Starcream/experiments/attack_hubble_tension/sky_audit.py", line 111, in live
+    b=camb.get_results(p)
+      ^^^^^^^^^^^^^^^^^^^
+  File "/Users/devg/.t3/userdata/providers/antigravity/7be9b928ae8cba283f02640839db79b9ad29c4740201527659e873129d9e1991/antigravity-acp/brain/e64b29d4-e89a-477f-b5c2-feaf89489d6b/scratch/astra_v14/deps/camb/camb.py", line 59, in get_results
+    res.calc_power_spectra(params)
+  File "/Users/devg/.t3/userdata/providers/antigravity/7be9b928ae8cba283f02640839db79b9ad29c4740201527659e873129d9e1991/antigravity-acp/brain/e64b29d4-e89a-477f-b5c2-feaf89489d6b/scratch/astra_v14/deps/camb/results.py", line 379, in calc_power_spectra
+    self.calc_transfers(params, only_transfers=False)
+  File "/Users/devg/.t3/userdata/providers/antigravity/7be9b928ae8cba283f02640839db79b9ad29c4740201527659e873129d9e1991/antigravity-acp/brain/e64b29d4-e89a-477f-b5c2-feaf89489d6b/scratch/astra_v14/deps/camb/results.py", line 361, in calc_transfers
+    config.check_global_error("calc_transfer")
+  File "/Users/devg/.t3/userdata/providers/antigravity/7be9b928ae8cba283f02640839db79b9ad29c4740201527659e873129d9e1991/antigravity-acp/brain/e64b29d4-e89a-477f-b5c2-feaf89489d6b/scratch/astra_v14/deps/camb/_config.py", line 69, in check_global_error
+    raise CAMBError(reference + f"{err}")
+camb.baseconfig.CAMBError: Error in Fortran called from calc_transfer:
+TEarlyQuintessence ERROR finding solution for fde, zc
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+ calc_zc_fde: NO PEAK
+axion Pcal 73.0 4000 local False 73.0 2094.3234 point 197 gain 0.013
+axion Pcal None 4000 local False 72.0 2089.0778 point 147 gain 0.0
+Neff_YHe_CPL Pcal 73.0 4000 local False 73.0 2084.4754 point 205 gain 0.1
+Neff_YHe_CPL Pcal None 4000 local False 71.2978 2081.7536 point 214 gain 0.217
+Neff_CPL Pcal 73.0 4000 local False 73.0 2098.3017 point 222 gain 0.022
+Neff_CPL Pcal None 4000 local False 70.4606 2087.6998 point 24 gain 0.0
+fluid_EDE_CPL Pcal 73.0 4000 local False 73.0 2118.6432 point 230 gain 0.363
+fluid_EDE_CPL Pcal None 4000 local False 69.8584 2093.8023 point 20 gain 0.0
+fluid_EDE_canonical Pcal 73.0 4000 local False 73.0 2106.6821 point 85 gain 0.0
+fluid_EDE_canonical Pcal None 4000 local False 70.8388 2096.8627 point 245 gain 2.24
+LCDM Pshape None 4000 local True 68.6229 2048.8602 point 246 gain 0.078
+LCDM DES None 4000 local True 68.5874 2278.4347 point 247 gain 0.02
+LCDM Union None 4000 local True 68.6628 673.4418 point 248 gain 0.02
+CPL Pshape None 4000 local True 68.8094 2040.3654 point 252 gain 0.558
+CPL DES None 4000 local True 68.7086 2268.4583 point 258 gain 0.11
+CPL Union None 4000 local True 68.8797 664.7469 point 265 gain 0.096
+canonical_CPL Pshape None 4000 local True 68.6229 2048.8602 point 246 gain 0.0
+canonical_CPL DES None 4000 local True 68.5874 2278.4347 point 247 gain 0.0
+canonical_CPL Union None 4000 local True 68.6628 673.4418 point 248 gain 0.0
+scalar Pcal None 4000 local False 72.4078 2078.023 point 272 gain 0.374

@@ -1,0 +1,38 @@
+{
+  "Pcal": {
+    "scalar_point": 194,
+    "reference_point": 1,
+    "delta_chi2": -30.145328716136646,
+    "scalar_SN": 1456.9108717912545,
+    "reference_SN": 1483.152157463745,
+    "scalar_ell_ge1200": 203.25135290471079,
+    "reference_ell_ge1200": 206.51952602527942
+  },
+  "Pshape": {
+    "scalar_point": 194,
+    "reference_point": 4,
+    "delta_chi2": -1.3837417310428464,
+    "scalar_SN": 1407.0267010455009,
+    "reference_SN": 1405.5421480801983,
+    "scalar_ell_ge1200": 203.25135290471079,
+    "reference_ell_ge1200": 205.00249206471003
+  },
+  "DES": {
+    "scalar_point": 194,
+    "reference_point": 2,
+    "delta_chi2": -0.8216698594783338,
+    "scalar_SN": 1636.8707561494468,
+    "reference_SN": 1634.7315684364803,
+    "scalar_ell_ge1200": 203.25135290471079,
+    "reference_ell_ge1200": 204.8992087369583
+  },
+  "Union": {
+    "scalar_point": 194,
+    "reference_point": 3,
+    "delta_chi2": -1.9536441214694094,
+    "scalar_SN": 31.362047877575343,
+    "reference_SN": 30.52316266143916,
+    "scalar_ell_ge1200": 203.25135290471079,
+    "reference_ell_ge1200": 205.12566210957925
+  }
+}

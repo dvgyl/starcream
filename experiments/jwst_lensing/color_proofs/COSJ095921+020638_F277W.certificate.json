@@ -1,0 +1,10 @@
+{
+  "schema": "StarcreamCertificate/v1",
+  "kind": "feasible",
+  "model_sha256": "112ef41aef2b505b616d86dd9ac755df4274e86cae00d8314800725cacba2e88",
+  "x": [
+    "7859793957174089394138765381681333071907",
+    "19597758025406153315965175887"
+  ],
+  "x_denominator": "1"
+}

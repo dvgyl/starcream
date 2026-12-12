@@ -1,0 +1,12 @@
+{
+  "model": "5",
+  "mode": "low_dense",
+  "amplitude": "standard",
+  "As": 2.127124029945481e-09,
+  "low": [
+    1.5048427955317858e+29,
+    1.5877263305166774e+18
+  ],
+  "output_header": "# 1:l     2:TT                     3:EE                     4:TE                     5:BB                     6:phiphi                 7:TPhi                   8:Ephi               ",
+  "rdrag_CLASS_Mpc": 15.044258
+}

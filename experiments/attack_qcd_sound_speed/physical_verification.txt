@@ -1,0 +1,7 @@
+endpoint_floor physically verified in 0.389 ms | model_sha256=d371063b915b9d51cd3fc51188ee29b3e92d6710af022b437df9ba8d981509b6
+conformal_bridge physically verified in 1.359 ms | model_sha256=d4bce4e0659638b4102d76a026f0eb60aeed53797591fe1a086ce4048808120c
+mass_envelope physically verified in 3982.043 ms | model_sha256=5668845c7687c31a2ea3b70587a5cc241318f541017d48d13a615d007e0b4a9f
+mass_only physically verified in 15888.906 ms | model_sha256=61bae7f66fa88de1ff6b41c1c42c0f4c4a8013f3f721369159114bb4772963c0
+conformal_stars physically verified in 225087.958 ms | model_sha256=5790ccd165274008c28afe05e0df7bd1099bd6d423ee0f5ae7a1fdb28c5f803b
+conformal_marginals physically verified in 108336.132 ms | model_sha256=86918a3f0b195ad7c90575aad69dca220442cd37b1e821407eaab1984b63a00d
+trace_stars physically verified in 204749.874 ms | model_sha256=af5c52fb218ccc423d577136e0bb71583ec362930b752cc0b3b22e74e526e540

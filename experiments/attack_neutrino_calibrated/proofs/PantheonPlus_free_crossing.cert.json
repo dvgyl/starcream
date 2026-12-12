@@ -1,0 +1,15 @@
+{
+  "schema": "StarcreamCertificate/v1",
+  "kind": "distance",
+  "model_sha256": "798f176032d90ed33a7a433807bf65a2e5247bbfebbc23b5ca532b48f4993751",
+  "w": [
+    "1"
+  ],
+  "multipliers": [
+    "1"
+  ],
+  "claim": [
+    "18542609",
+    "10000000"
+  ]
+}

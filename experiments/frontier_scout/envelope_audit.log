@@ -1,0 +1,4 @@
+alpha=1/2: 226 valid samples, max 1.79559 vs g_found 1.82237
+alpha=4/5: 226 valid samples, max 1.61032 vs g_found 1.62968
+alpha=6/5: 226 valid samples, max 1.48841 vs g_found 1.49634
+/Users/devg/.venvs/astro/bin/python3 envelope_audit.py  884.65s user 4.06s system 594% cpu 2:29.42 total

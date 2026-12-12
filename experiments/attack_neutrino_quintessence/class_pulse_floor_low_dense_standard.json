@@ -1,0 +1,12 @@
+{
+  "model": "pulse_floor",
+  "mode": "low_dense",
+  "amplitude": "standard",
+  "As": 2.127124029945481e-09,
+  "low": [
+    55.793109143563726,
+    10.00239248961401
+  ],
+  "output_header": "# 1:l     2:TT                     3:EE                     4:TE                     5:BB                     6:phiphi                 7:TPhi                   8:Ephi               ",
+  "rdrag_CLASS_Mpc": 146.559104
+}
