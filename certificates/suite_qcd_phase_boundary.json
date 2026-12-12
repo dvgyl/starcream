@@ -1,0 +1,46 @@
+{
+  "schema": "StarcreamSuite/v1",
+  "description": "Dense-QCD conformal sound-speed universal thermodynamic contradictions and critical-density brackets (Attack 4).",
+  "certificates": [
+    {
+      "id": "qcd_phase_thermodynamic_roots",
+      "domain": "qcd/phase-boundary/thermodynamic_roots",
+      "model": "qcd_phase_boundary/thermodynamic_roots.model.json",
+      "certificate": "qcd_phase_boundary/thermodynamic_roots.certificate.json",
+      "admitter": "qcd_phase_thermo",
+      "data_dir": "qcd_phase_boundary"
+    },
+    {
+      "id": "qcd_phase_soft_X2_endpoint",
+      "domain": "qcd/phase-boundary/soft_X2_endpoint",
+      "model": "qcd_phase_boundary/soft_X2_endpoint.model.json",
+      "certificate": "qcd_phase_boundary/soft_X2_endpoint.certificate.json",
+      "admitter": "qcd_phase_thermo",
+      "data_dir": "qcd_phase_boundary"
+    },
+    {
+      "id": "qcd_phase_soft_X1_endpoint",
+      "domain": "qcd/phase-boundary/soft_X1_endpoint",
+      "model": "qcd_phase_boundary/soft_X1_endpoint.model.json",
+      "certificate": "qcd_phase_boundary/soft_X1_endpoint.certificate.json",
+      "admitter": "qcd_phase_thermo",
+      "data_dir": "qcd_phase_boundary"
+    },
+    {
+      "id": "qcd_phase_Klow_X1_endpoint",
+      "domain": "qcd/phase-boundary/Klow_X1_endpoint",
+      "model": "qcd_phase_boundary/Klow_X1_endpoint.model.json",
+      "certificate": "qcd_phase_boundary/Klow_X1_endpoint.certificate.json",
+      "admitter": "qcd_phase_thermo",
+      "data_dir": "qcd_phase_boundary"
+    },
+    {
+      "id": "qcd_phase_stiff_secant",
+      "domain": "qcd/phase-boundary/stiff_secant",
+      "model": "qcd_phase_boundary/stiff_secant.model.json",
+      "certificate": "qcd_phase_boundary/stiff_secant.certificate.json",
+      "admitter": "qcd_phase_thermo",
+      "data_dir": "qcd_phase_boundary"
+    }
+  ]
+}

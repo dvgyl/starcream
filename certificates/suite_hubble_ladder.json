@@ -1,0 +1,46 @@
+{
+  "schema": "StarcreamSuite/v1",
+  "description": "Model-independent DESI DR2 + Pantheon+SH0ES inverse-distance-ladder bounds (Attack 1).",
+  "certificates": [
+    {
+      "id": "hubble_ladder_sn",
+      "domain": "cosmology/flat-distance-order-sn",
+      "model": "hubble_ladder/sn_model.json",
+      "certificate": "hubble_ladder/sn_certificate.json",
+      "admitter": "desi_pantheon_ladder",
+      "data_dir": "../datasets/cosmology"
+    },
+    {
+      "id": "hubble_ladder_free",
+      "domain": "cosmology/flat-distance-order-free",
+      "model": "hubble_ladder/free_model.json",
+      "certificate": "hubble_ladder/free_certificate.json",
+      "admitter": "desi_pantheon_ladder",
+      "data_dir": "../datasets/cosmology"
+    },
+    {
+      "id": "hubble_ladder_fixed",
+      "domain": "cosmology/flat-distance-order-fixed",
+      "model": "hubble_ladder/fixed_model.json",
+      "certificate": "hubble_ladder/fixed_certificate.json",
+      "admitter": "desi_pantheon_ladder",
+      "data_dir": "../datasets/cosmology"
+    },
+    {
+      "id": "hubble_ladder_K0p5",
+      "domain": "cosmology/flat-distance-order-K0p5",
+      "model": "hubble_ladder/K0p5_model.json",
+      "certificate": "hubble_ladder/K0p5_certificate.json",
+      "admitter": "desi_pantheon_ladder",
+      "data_dir": "../datasets/cosmology"
+    },
+    {
+      "id": "hubble_ladder_K2p0",
+      "domain": "cosmology/flat-distance-order-K2p0",
+      "model": "hubble_ladder/K2p0_model.json",
+      "certificate": "hubble_ladder/K2p0_certificate.json",
+      "admitter": "desi_pantheon_ladder",
+      "data_dir": "../datasets/cosmology"
+    }
+  ]
+}

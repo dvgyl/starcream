@@ -1,0 +1,286 @@
+{
+  "schema": "StarcreamSuite/v1",
+  "description": "Coupled 4-band HST chromatic lensing bounds for SDSS J0946+1006 (Attack 3, SHA-256 hardened).",
+  "certificates": [
+    {
+      "id": "jackpot_chromatic_colour_matched_F160W_lower",
+      "domain": "lensing/jackpot-chromatic/colour_matched_F160W_lower",
+      "model": "jackpot_chromatic/certs/colour_matched_F160W_lower.model.json",
+      "certificate": "jackpot_chromatic/certs/colour_matched_F160W_lower.certificate.json",
+      "admitter": "jackpot_chromatic_4band",
+      "data_dir": "../datasets/jackpot/multiband"
+    },
+    {
+      "id": "jackpot_chromatic_colour_matched_F160W_upper",
+      "domain": "lensing/jackpot-chromatic/colour_matched_F160W_upper",
+      "model": "jackpot_chromatic/certs/colour_matched_F160W_upper.model.json",
+      "certificate": "jackpot_chromatic/certs/colour_matched_F160W_upper.certificate.json",
+      "admitter": "jackpot_chromatic_4band",
+      "data_dir": "../datasets/jackpot/multiband"
+    },
+    {
+      "id": "jackpot_chromatic_colour_matched_F814W_lower",
+      "domain": "lensing/jackpot-chromatic/colour_matched_F814W_lower",
+      "model": "jackpot_chromatic/certs/colour_matched_F814W_lower.model.json",
+      "certificate": "jackpot_chromatic/certs/colour_matched_F814W_lower.certificate.json",
+      "admitter": "jackpot_chromatic_4band",
+      "data_dir": "../datasets/jackpot/multiband"
+    },
+    {
+      "id": "jackpot_chromatic_colour_matched_F814W_upper",
+      "domain": "lensing/jackpot-chromatic/colour_matched_F814W_upper",
+      "model": "jackpot_chromatic/certs/colour_matched_F814W_upper.model.json",
+      "certificate": "jackpot_chromatic/certs/colour_matched_F814W_upper.certificate.json",
+      "admitter": "jackpot_chromatic_4band",
+      "data_dir": "../datasets/jackpot/multiband"
+    },
+    {
+      "id": "jackpot_chromatic_colour_native_F160W_lower",
+      "domain": "lensing/jackpot-chromatic/colour_native_F160W_lower",
+      "model": "jackpot_chromatic/certs/colour_native_F160W_lower.model.json",
+      "certificate": "jackpot_chromatic/certs/colour_native_F160W_lower.certificate.json",
+      "admitter": "jackpot_chromatic_4band",
+      "data_dir": "../datasets/jackpot/multiband"
+    },
+    {
+      "id": "jackpot_chromatic_colour_native_F160W_upper",
+      "domain": "lensing/jackpot-chromatic/colour_native_F160W_upper",
+      "model": "jackpot_chromatic/certs/colour_native_F160W_upper.model.json",
+      "certificate": "jackpot_chromatic/certs/colour_native_F160W_upper.certificate.json",
+      "admitter": "jackpot_chromatic_4band",
+      "data_dir": "../datasets/jackpot/multiband"
+    },
+    {
+      "id": "jackpot_chromatic_colour_native_F814W_lower",
+      "domain": "lensing/jackpot-chromatic/colour_native_F814W_lower",
+      "model": "jackpot_chromatic/certs/colour_native_F814W_lower.model.json",
+      "certificate": "jackpot_chromatic/certs/colour_native_F814W_lower.certificate.json",
+      "admitter": "jackpot_chromatic_4band",
+      "data_dir": "../datasets/jackpot/multiband"
+    },
+    {
+      "id": "jackpot_chromatic_colour_native_F814W_upper",
+      "domain": "lensing/jackpot-chromatic/colour_native_F814W_upper",
+      "model": "jackpot_chromatic/certs/colour_native_F814W_upper.model.json",
+      "certificate": "jackpot_chromatic/certs/colour_native_F814W_upper.certificate.json",
+      "admitter": "jackpot_chromatic_4band",
+      "data_dir": "../datasets/jackpot/multiband"
+    },
+    {
+      "id": "jackpot_chromatic_coupled_matched_F160W_lower",
+      "domain": "lensing/jackpot-chromatic/coupled_matched_F160W_lower",
+      "model": "jackpot_chromatic/certs/coupled_matched_F160W_lower.model.json",
+      "certificate": "jackpot_chromatic/certs/coupled_matched_F160W_lower.certificate.json",
+      "admitter": "jackpot_chromatic_4band",
+      "data_dir": "../datasets/jackpot/multiband"
+    },
+    {
+      "id": "jackpot_chromatic_coupled_matched_F160W_upper",
+      "domain": "lensing/jackpot-chromatic/coupled_matched_F160W_upper",
+      "model": "jackpot_chromatic/certs/coupled_matched_F160W_upper.model.json",
+      "certificate": "jackpot_chromatic/certs/coupled_matched_F160W_upper.certificate.json",
+      "admitter": "jackpot_chromatic_4band",
+      "data_dir": "../datasets/jackpot/multiband"
+    },
+    {
+      "id": "jackpot_chromatic_coupled_matched_F814W_lower",
+      "domain": "lensing/jackpot-chromatic/coupled_matched_F814W_lower",
+      "model": "jackpot_chromatic/certs/coupled_matched_F814W_lower.model.json",
+      "certificate": "jackpot_chromatic/certs/coupled_matched_F814W_lower.certificate.json",
+      "admitter": "jackpot_chromatic_4band",
+      "data_dir": "../datasets/jackpot/multiband"
+    },
+    {
+      "id": "jackpot_chromatic_coupled_matched_F814W_upper",
+      "domain": "lensing/jackpot-chromatic/coupled_matched_F814W_upper",
+      "model": "jackpot_chromatic/certs/coupled_matched_F814W_upper.model.json",
+      "certificate": "jackpot_chromatic/certs/coupled_matched_F814W_upper.certificate.json",
+      "admitter": "jackpot_chromatic_4band",
+      "data_dir": "../datasets/jackpot/multiband"
+    },
+    {
+      "id": "jackpot_chromatic_coupled_native_F160W_lower",
+      "domain": "lensing/jackpot-chromatic/coupled_native_F160W_lower",
+      "model": "jackpot_chromatic/certs/coupled_native_F160W_lower.model.json",
+      "certificate": "jackpot_chromatic/certs/coupled_native_F160W_lower.certificate.json",
+      "admitter": "jackpot_chromatic_4band",
+      "data_dir": "../datasets/jackpot/multiband"
+    },
+    {
+      "id": "jackpot_chromatic_coupled_native_F160W_upper",
+      "domain": "lensing/jackpot-chromatic/coupled_native_F160W_upper",
+      "model": "jackpot_chromatic/certs/coupled_native_F160W_upper.model.json",
+      "certificate": "jackpot_chromatic/certs/coupled_native_F160W_upper.certificate.json",
+      "admitter": "jackpot_chromatic_4band",
+      "data_dir": "../datasets/jackpot/multiband"
+    },
+    {
+      "id": "jackpot_chromatic_coupled_native_F814W_lower",
+      "domain": "lensing/jackpot-chromatic/coupled_native_F814W_lower",
+      "model": "jackpot_chromatic/certs/coupled_native_F814W_lower.model.json",
+      "certificate": "jackpot_chromatic/certs/coupled_native_F814W_lower.certificate.json",
+      "admitter": "jackpot_chromatic_4band",
+      "data_dir": "../datasets/jackpot/multiband"
+    },
+    {
+      "id": "jackpot_chromatic_coupled_native_F814W_upper",
+      "domain": "lensing/jackpot-chromatic/coupled_native_F814W_upper",
+      "model": "jackpot_chromatic/certs/coupled_native_F814W_upper.model.json",
+      "certificate": "jackpot_chromatic/certs/coupled_native_F814W_upper.certificate.json",
+      "admitter": "jackpot_chromatic_4band",
+      "data_dir": "../datasets/jackpot/multiband"
+    },
+    {
+      "id": "jackpot_chromatic_coupled_scene_dark",
+      "domain": "lensing/jackpot-chromatic/coupled_scene_dark",
+      "model": "jackpot_chromatic/certs/coupled_scene_dark.model.json",
+      "certificate": "jackpot_chromatic/certs/coupled_scene_dark.certificate.json",
+      "admitter": "jackpot_chromatic_4band",
+      "data_dir": "../datasets/jackpot/multiband"
+    },
+    {
+      "id": "jackpot_chromatic_coupled_scene_red0",
+      "domain": "lensing/jackpot-chromatic/coupled_scene_red0",
+      "model": "jackpot_chromatic/certs/coupled_scene_red0.model.json",
+      "certificate": "jackpot_chromatic/certs/coupled_scene_red0.certificate.json",
+      "admitter": "jackpot_chromatic_4band",
+      "data_dir": "../datasets/jackpot/multiband"
+    },
+    {
+      "id": "jackpot_chromatic_coupled_scene_red5",
+      "domain": "lensing/jackpot-chromatic/coupled_scene_red5",
+      "model": "jackpot_chromatic/certs/coupled_scene_red5.model.json",
+      "certificate": "jackpot_chromatic/certs/coupled_scene_red5.certificate.json",
+      "admitter": "jackpot_chromatic_4band",
+      "data_dir": "../datasets/jackpot/multiband"
+    },
+    {
+      "id": "jackpot_chromatic_foreground_matched_F160W_lower",
+      "domain": "lensing/jackpot-chromatic/foreground_matched_F160W_lower",
+      "model": "jackpot_chromatic/certs/foreground_matched_F160W_lower.model.json",
+      "certificate": "jackpot_chromatic/certs/foreground_matched_F160W_lower.certificate.json",
+      "admitter": "jackpot_chromatic_4band",
+      "data_dir": "../datasets/jackpot/multiband"
+    },
+    {
+      "id": "jackpot_chromatic_foreground_matched_F160W_upper",
+      "domain": "lensing/jackpot-chromatic/foreground_matched_F160W_upper",
+      "model": "jackpot_chromatic/certs/foreground_matched_F160W_upper.model.json",
+      "certificate": "jackpot_chromatic/certs/foreground_matched_F160W_upper.certificate.json",
+      "admitter": "jackpot_chromatic_4band",
+      "data_dir": "../datasets/jackpot/multiband"
+    },
+    {
+      "id": "jackpot_chromatic_foreground_matched_F814W_lower",
+      "domain": "lensing/jackpot-chromatic/foreground_matched_F814W_lower",
+      "model": "jackpot_chromatic/certs/foreground_matched_F814W_lower.model.json",
+      "certificate": "jackpot_chromatic/certs/foreground_matched_F814W_lower.certificate.json",
+      "admitter": "jackpot_chromatic_4band",
+      "data_dir": "../datasets/jackpot/multiband"
+    },
+    {
+      "id": "jackpot_chromatic_foreground_matched_F814W_upper",
+      "domain": "lensing/jackpot-chromatic/foreground_matched_F814W_upper",
+      "model": "jackpot_chromatic/certs/foreground_matched_F814W_upper.model.json",
+      "certificate": "jackpot_chromatic/certs/foreground_matched_F814W_upper.certificate.json",
+      "admitter": "jackpot_chromatic_4band",
+      "data_dir": "../datasets/jackpot/multiband"
+    },
+    {
+      "id": "jackpot_chromatic_foreground_native_F160W_lower",
+      "domain": "lensing/jackpot-chromatic/foreground_native_F160W_lower",
+      "model": "jackpot_chromatic/certs/foreground_native_F160W_lower.model.json",
+      "certificate": "jackpot_chromatic/certs/foreground_native_F160W_lower.certificate.json",
+      "admitter": "jackpot_chromatic_4band",
+      "data_dir": "../datasets/jackpot/multiband"
+    },
+    {
+      "id": "jackpot_chromatic_foreground_native_F160W_upper",
+      "domain": "lensing/jackpot-chromatic/foreground_native_F160W_upper",
+      "model": "jackpot_chromatic/certs/foreground_native_F160W_upper.model.json",
+      "certificate": "jackpot_chromatic/certs/foreground_native_F160W_upper.certificate.json",
+      "admitter": "jackpot_chromatic_4band",
+      "data_dir": "../datasets/jackpot/multiband"
+    },
+    {
+      "id": "jackpot_chromatic_foreground_native_F814W_lower",
+      "domain": "lensing/jackpot-chromatic/foreground_native_F814W_lower",
+      "model": "jackpot_chromatic/certs/foreground_native_F814W_lower.model.json",
+      "certificate": "jackpot_chromatic/certs/foreground_native_F814W_lower.certificate.json",
+      "admitter": "jackpot_chromatic_4band",
+      "data_dir": "../datasets/jackpot/multiband"
+    },
+    {
+      "id": "jackpot_chromatic_foreground_native_F814W_upper",
+      "domain": "lensing/jackpot-chromatic/foreground_native_F814W_upper",
+      "model": "jackpot_chromatic/certs/foreground_native_F814W_upper.model.json",
+      "certificate": "jackpot_chromatic/certs/foreground_native_F814W_upper.certificate.json",
+      "admitter": "jackpot_chromatic_4band",
+      "data_dir": "../datasets/jackpot/multiband"
+    },
+    {
+      "id": "jackpot_chromatic_forward_matched_F160W_lower",
+      "domain": "lensing/jackpot-chromatic/forward_matched_F160W_lower",
+      "model": "jackpot_chromatic/certs/forward_matched_F160W_lower.model.json",
+      "certificate": "jackpot_chromatic/certs/forward_matched_F160W_lower.certificate.json",
+      "admitter": "jackpot_chromatic_4band",
+      "data_dir": "../datasets/jackpot/multiband"
+    },
+    {
+      "id": "jackpot_chromatic_forward_matched_F160W_upper",
+      "domain": "lensing/jackpot-chromatic/forward_matched_F160W_upper",
+      "model": "jackpot_chromatic/certs/forward_matched_F160W_upper.model.json",
+      "certificate": "jackpot_chromatic/certs/forward_matched_F160W_upper.certificate.json",
+      "admitter": "jackpot_chromatic_4band",
+      "data_dir": "../datasets/jackpot/multiband"
+    },
+    {
+      "id": "jackpot_chromatic_forward_matched_F814W_lower",
+      "domain": "lensing/jackpot-chromatic/forward_matched_F814W_lower",
+      "model": "jackpot_chromatic/certs/forward_matched_F814W_lower.model.json",
+      "certificate": "jackpot_chromatic/certs/forward_matched_F814W_lower.certificate.json",
+      "admitter": "jackpot_chromatic_4band",
+      "data_dir": "../datasets/jackpot/multiband"
+    },
+    {
+      "id": "jackpot_chromatic_forward_matched_F814W_upper",
+      "domain": "lensing/jackpot-chromatic/forward_matched_F814W_upper",
+      "model": "jackpot_chromatic/certs/forward_matched_F814W_upper.model.json",
+      "certificate": "jackpot_chromatic/certs/forward_matched_F814W_upper.certificate.json",
+      "admitter": "jackpot_chromatic_4band",
+      "data_dir": "../datasets/jackpot/multiband"
+    },
+    {
+      "id": "jackpot_chromatic_forward_native_F160W_lower",
+      "domain": "lensing/jackpot-chromatic/forward_native_F160W_lower",
+      "model": "jackpot_chromatic/certs/forward_native_F160W_lower.model.json",
+      "certificate": "jackpot_chromatic/certs/forward_native_F160W_lower.certificate.json",
+      "admitter": "jackpot_chromatic_4band",
+      "data_dir": "../datasets/jackpot/multiband"
+    },
+    {
+      "id": "jackpot_chromatic_forward_native_F160W_upper",
+      "domain": "lensing/jackpot-chromatic/forward_native_F160W_upper",
+      "model": "jackpot_chromatic/certs/forward_native_F160W_upper.model.json",
+      "certificate": "jackpot_chromatic/certs/forward_native_F160W_upper.certificate.json",
+      "admitter": "jackpot_chromatic_4band",
+      "data_dir": "../datasets/jackpot/multiband"
+    },
+    {
+      "id": "jackpot_chromatic_forward_native_F814W_lower",
+      "domain": "lensing/jackpot-chromatic/forward_native_F814W_lower",
+      "model": "jackpot_chromatic/certs/forward_native_F814W_lower.model.json",
+      "certificate": "jackpot_chromatic/certs/forward_native_F814W_lower.certificate.json",
+      "admitter": "jackpot_chromatic_4band",
+      "data_dir": "../datasets/jackpot/multiband"
+    },
+    {
+      "id": "jackpot_chromatic_forward_native_F814W_upper",
+      "domain": "lensing/jackpot-chromatic/forward_native_F814W_upper",
+      "model": "jackpot_chromatic/certs/forward_native_F814W_upper.model.json",
+      "certificate": "jackpot_chromatic/certs/forward_native_F814W_upper.certificate.json",
+      "admitter": "jackpot_chromatic_4band",
+      "data_dir": "../datasets/jackpot/multiband"
+    }
+  ]
+}

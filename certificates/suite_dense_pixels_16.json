@@ -1,0 +1,134 @@
+{
+  "schema": "StarcreamSuite/v1",
+  "description": "All 16 physically admitted full-pixel JWST M25 equal-colour witnesses (741,817 distinct unmasked pixels checked via exact integer 2D convolution).",
+  "certificates": [
+    {
+      "id": "COSJ095920+015851_F150W_pixels_signed",
+      "domain": "COSJ095920+015851_F150W_pixels_signed",
+      "model": "jackpot_and_psf_cure/certificates/COSJ095920+015851_F150W_pixels_signed.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/COSJ095920+015851_F150W_pixels_signed.certificate.json",
+      "admitter": "jwst_dense_pixels",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "COSJ095920+015851_F150W_pixels_optical",
+      "domain": "COSJ095920+015851_F150W_pixels_optical",
+      "model": "jackpot_and_psf_cure/certificates/COSJ095920+015851_F150W_pixels_optical.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/COSJ095920+015851_F150W_pixels_optical.certificate.json",
+      "admitter": "jwst_dense_pixels",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "COSJ095920+015851_F277W_pixels_signed",
+      "domain": "COSJ095920+015851_F277W_pixels_signed",
+      "model": "jackpot_and_psf_cure/certificates/COSJ095920+015851_F277W_pixels_signed.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/COSJ095920+015851_F277W_pixels_signed.certificate.json",
+      "admitter": "jwst_dense_pixels",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "COSJ095920+015851_F277W_pixels_optical",
+      "domain": "COSJ095920+015851_F277W_pixels_optical",
+      "model": "jackpot_and_psf_cure/certificates/COSJ095920+015851_F277W_pixels_optical.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/COSJ095920+015851_F277W_pixels_optical.certificate.json",
+      "admitter": "jwst_dense_pixels",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "COSJ100018+022138_F150W_pixels_signed",
+      "domain": "COSJ100018+022138_F150W_pixels_signed",
+      "model": "jackpot_and_psf_cure/certificates/COSJ100018+022138_F150W_pixels_signed.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/COSJ100018+022138_F150W_pixels_signed.certificate.json",
+      "admitter": "jwst_dense_pixels",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "COSJ100018+022138_F150W_pixels_optical",
+      "domain": "COSJ100018+022138_F150W_pixels_optical",
+      "model": "jackpot_and_psf_cure/certificates/COSJ100018+022138_F150W_pixels_optical.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/COSJ100018+022138_F150W_pixels_optical.certificate.json",
+      "admitter": "jwst_dense_pixels",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "COSJ100018+022138_F277W_pixels_signed",
+      "domain": "COSJ100018+022138_F277W_pixels_signed",
+      "model": "jackpot_and_psf_cure/certificates/COSJ100018+022138_F277W_pixels_signed.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/COSJ100018+022138_F277W_pixels_signed.certificate.json",
+      "admitter": "jwst_dense_pixels",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "COSJ100018+022138_F277W_pixels_optical",
+      "domain": "COSJ100018+022138_F277W_pixels_optical",
+      "model": "jackpot_and_psf_cure/certificates/COSJ100018+022138_F277W_pixels_optical.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/COSJ100018+022138_F277W_pixels_optical.certificate.json",
+      "admitter": "jwst_dense_pixels",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "COSJ100025+015245_F150W_pixels_signed",
+      "domain": "COSJ100025+015245_F150W_pixels_signed",
+      "model": "jackpot_and_psf_cure/certificates/COSJ100025+015245_F150W_pixels_signed.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/COSJ100025+015245_F150W_pixels_signed.certificate.json",
+      "admitter": "jwst_dense_pixels",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "COSJ100025+015245_F150W_pixels_optical",
+      "domain": "COSJ100025+015245_F150W_pixels_optical",
+      "model": "jackpot_and_psf_cure/certificates/COSJ100025+015245_F150W_pixels_optical.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/COSJ100025+015245_F150W_pixels_optical.certificate.json",
+      "admitter": "jwst_dense_pixels",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "COSJ100025+015245_F277W_pixels_signed",
+      "domain": "COSJ100025+015245_F277W_pixels_signed",
+      "model": "jackpot_and_psf_cure/certificates/COSJ100025+015245_F277W_pixels_signed.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/COSJ100025+015245_F277W_pixels_signed.certificate.json",
+      "admitter": "jwst_dense_pixels",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "COSJ100025+015245_F277W_pixels_optical",
+      "domain": "COSJ100025+015245_F277W_pixels_optical",
+      "model": "jackpot_and_psf_cure/certificates/COSJ100025+015245_F277W_pixels_optical.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/COSJ100025+015245_F277W_pixels_optical.certificate.json",
+      "admitter": "jwst_dense_pixels",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "COSJ100119+014849_F150W_pixels_signed",
+      "domain": "COSJ100119+014849_F150W_pixels_signed",
+      "model": "jackpot_and_psf_cure/certificates/COSJ100119+014849_F150W_pixels_signed.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/COSJ100119+014849_F150W_pixels_signed.certificate.json",
+      "admitter": "jwst_dense_pixels",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "COSJ100119+014849_F150W_pixels_optical",
+      "domain": "COSJ100119+014849_F150W_pixels_optical",
+      "model": "jackpot_and_psf_cure/certificates/COSJ100119+014849_F150W_pixels_optical.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/COSJ100119+014849_F150W_pixels_optical.certificate.json",
+      "admitter": "jwst_dense_pixels",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "COSJ100119+014849_F277W_pixels_signed",
+      "domain": "COSJ100119+014849_F277W_pixels_signed",
+      "model": "jackpot_and_psf_cure/certificates/COSJ100119+014849_F277W_pixels_signed.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/COSJ100119+014849_F277W_pixels_signed.certificate.json",
+      "admitter": "jwst_dense_pixels",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "COSJ100119+014849_F277W_pixels_optical",
+      "domain": "COSJ100119+014849_F277W_pixels_optical",
+      "model": "jackpot_and_psf_cure/certificates/COSJ100119+014849_F277W_pixels_optical.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/COSJ100119+014849_F277W_pixels_optical.certificate.json",
+      "admitter": "jwst_dense_pixels",
+      "data_dir": "../datasets/cowls"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"A":[["300"]],"B":[],"d":["-157"],"domain":"phase-boundary/stiff_secant","epsilon":"0","error_set":"box","g":[],"kind":"lifted-linear-v1","nonnegative":[true],"physical":{"high":[["2039","100"],["1246","5"]],"low":[["143","10"],["465","2"]],"scope":"all continuations of the fixed stiff segment","test":"Delta epsilon / 3 minus Delta P","units":"MeV/fm^3"},"radii":["0"],"v":["0"]}

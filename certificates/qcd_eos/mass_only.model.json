@@ -1,0 +1,1 @@
+{"A":[["1"]],"B":[],"d":["160"],"domain":"qcd/mass_only","epsilon":"0","error_set":"box","g":[],"kind":"lifted-linear-v1","nonnegative":[true],"physical":{"branch":"stiff","cap":["13","50"],"crust_sha256":"a4ea73e7cecb8855ee8f90dea043de28b1c3dcf26977d4a2bc81d95f3927f693","jump":["0","1"],"mass_floor":["208667061","100000000"]},"primal_exact":true,"radii":["0"],"v":["0"]}

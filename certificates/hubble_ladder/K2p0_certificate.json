@@ -1,0 +1,16 @@
+{
+  "schema": "StarcreamCertificate/v1",
+  "kind": "lower",
+  "model_sha256": "52ae85da165061089d16d291db22324cabce2c3f30a328da56aff164ad4c712c",
+  "claim": [
+    "1411151019",
+    "1"
+  ],
+  "w": [
+    "-1"
+  ],
+  "multipliers": [
+    "1",
+    "1"
+  ]
+}

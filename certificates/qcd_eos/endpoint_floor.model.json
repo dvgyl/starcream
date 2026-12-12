@@ -1,0 +1,1 @@
+{"A":[["1","-1"]],"B":[],"d":["1"],"domain":"qcd/endpoint_floor","epsilon":"0","error_set":"box","g":[],"kind":"lifted-linear-v1","nonnegative":[false,true],"physical":{"cap":["299","1000"],"high_X":["1","2","4"],"low":["soft","stiff"],"quantity":"absolute endpoint pressure mismatch","unit":"MeV/fm^3"},"radii":["0"],"v":["1","0"]}

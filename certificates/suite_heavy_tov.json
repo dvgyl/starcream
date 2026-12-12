@@ -1,0 +1,38 @@
+{
+  "schema": "StarcreamSuite/v1",
+  "description": "Full zero-dependency 2^-256 validated interval TOV + Love + radial-stability ODE proofs (takes ~9 min on M1).",
+  "certificates": [
+    {
+      "id": "qcd_mass_only",
+      "domain": "qcd/mass_only",
+      "model": "qcd_eos/mass_only.model.json",
+      "certificate": "qcd_eos/mass_only.certificate.json",
+      "admitter": "qcd_stellar_tov",
+      "data_dir": "qcd_eos"
+    },
+    {
+      "id": "qcd_conformal_stars",
+      "domain": "qcd/conformal_stars",
+      "model": "qcd_eos/conformal_stars.model.json",
+      "certificate": "qcd_eos/conformal_stars.certificate.json",
+      "admitter": "qcd_stellar_tov",
+      "data_dir": "qcd_eos"
+    },
+    {
+      "id": "qcd_conformal_marginals",
+      "domain": "qcd/conformal_marginals",
+      "model": "qcd_eos/conformal_marginals.model.json",
+      "certificate": "qcd_eos/conformal_marginals.certificate.json",
+      "admitter": "qcd_stellar_tov",
+      "data_dir": "qcd_eos"
+    },
+    {
+      "id": "qcd_trace_stars",
+      "domain": "qcd/trace_stars",
+      "model": "qcd_eos/trace_stars.model.json",
+      "certificate": "qcd_eos/trace_stars.certificate.json",
+      "admitter": "qcd_stellar_tov",
+      "data_dir": "qcd_eos"
+    }
+  ]
+}

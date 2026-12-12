@@ -1,0 +1,518 @@
+{
+  "schema": "StarcreamSuite/v1",
+  "description": "Physically admitted StarcreamCertificate/v1 proofs verified end-to-end across astrophysics domains.",
+  "certificates": [
+    {
+      "id": "desi_dr2_shape",
+      "domain": "cosmology/desi-dr2-shape",
+      "model": "../pre-hackathon-research/desi_continuous_proof/model.json",
+      "certificate": "../pre-hackathon-research/desi_continuous_proof/certificate.json",
+      "admitter": "desi_dr2_shape",
+      "data_dir": "../datasets/cosmology"
+    },
+    {
+      "id": "desi_dr2_high_h",
+      "domain": "cosmology/desi-dr2-high-h0",
+      "model": "../pre-hackathon-research/desi_continuous_proof/high_h_model.json",
+      "certificate": "../pre-hackathon-research/desi_continuous_proof/high_h_certificate.json",
+      "admitter": "desi_dr2_high_h",
+      "data_dir": "../datasets/cosmology"
+    },
+    {
+      "id": "desi_dr2_canonical_100",
+      "domain": "cosmology/canonical-0.100",
+      "model": "cosmology_arb/canonical_100_model.json",
+      "certificate": "cosmology_arb/canonical_100_certificate.json",
+      "admitter": "desi_dr2_canonical_joint",
+      "data_dir": "../datasets/cosmology"
+    },
+    {
+      "id": "desi_dr2_canonical_060",
+      "domain": "cosmology/canonical-0.060",
+      "model": "cosmology_arb/canonical_060_model.json",
+      "certificate": "cosmology_arb/canonical_060_certificate.json",
+      "admitter": "desi_dr2_canonical_joint",
+      "data_dir": "../datasets/cosmology"
+    },
+    {
+      "id": "desi_dr2_high_h_arb",
+      "domain": "cosmology/desi-dr2-high-h0-arb",
+      "model": "cosmology_arb/high_h_model.json",
+      "certificate": "cosmology_arb/high_h_certificate.json",
+      "admitter": "desi_dr2_high_h_arb",
+      "data_dir": "../datasets/cosmology"
+    },
+    {
+      "id": "camb_affine_io_tau060",
+      "domain": "cosmology/affine-IO-tau-0.060",
+      "model": "cosmology_cmb/response_model.json",
+      "certificate": "cosmology_cmb/response_certificate.json",
+      "admitter": "camb_affine_neutrino_response",
+      "data_dir": "../datasets/cosmology"
+    },
+    {
+      "id": "planck_plik_peak400_contrast",
+      "domain": "cosmology/planck-plik-L>=400P",
+      "model": "cosmology_cmb/peak400_model.json",
+      "certificate": "cosmology_cmb/peak400_certificate.json",
+      "admitter": "planck_plik_contrast",
+      "data_dir": "../datasets/cosmology"
+    },
+    {
+      "id": "planck_plik_peak_contrast",
+      "domain": "cosmology/planck-plik-L>=P",
+      "model": "cosmology_cmb/peak_model.json",
+      "certificate": "cosmology_cmb/peak_certificate.json",
+      "admitter": "planck_plik_contrast",
+      "data_dir": "../datasets/cosmology"
+    },
+    {
+      "id": "jwst_cosj100018_red_5_4",
+      "domain": "jwst/COSJ100018/red_5_4",
+      "model": "jwst_lensing/red_5_4.model.json",
+      "certificate": "jwst_lensing/red_5_4.certificate.json",
+      "admitter": "jwst_cosj100018_f277w",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "jwst_cosj100018_red_5_5",
+      "domain": "jwst/COSJ100018/red_5_5",
+      "model": "jwst_lensing/red_5_5.model.json",
+      "certificate": "jwst_lensing/red_5_5.certificate.json",
+      "admitter": "jwst_cosj100018_f277w",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "jwst_cosj100018_red_5_6",
+      "domain": "jwst/COSJ100018/red_5_6",
+      "model": "jwst_lensing/red_5_6.model.json",
+      "certificate": "jwst_lensing/red_5_6.certificate.json",
+      "admitter": "jwst_cosj100018_f277w",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "jwst_cosj100018_red_7_4",
+      "domain": "jwst/COSJ100018/red_7_4",
+      "model": "jwst_lensing/red_7_4.model.json",
+      "certificate": "jwst_lensing/red_7_4.certificate.json",
+      "admitter": "jwst_cosj100018_f277w",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "jwst_cosj100018_red_7_5",
+      "domain": "jwst/COSJ100018/red_7_5",
+      "model": "jwst_lensing/red_7_5.model.json",
+      "certificate": "jwst_lensing/red_7_5.certificate.json",
+      "admitter": "jwst_cosj100018_f277w",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "jwst_cosj100018_red_7_6",
+      "domain": "jwst/COSJ100018/red_7_6",
+      "model": "jwst_lensing/red_7_6.model.json",
+      "certificate": "jwst_lensing/red_7_6.certificate.json",
+      "admitter": "jwst_cosj100018_f277w",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "jwst_cosj100018_red_9_4",
+      "domain": "jwst/COSJ100018/red_9_4",
+      "model": "jwst_lensing/red_9_4.model.json",
+      "certificate": "jwst_lensing/red_9_4.certificate.json",
+      "admitter": "jwst_cosj100018_f277w",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "jwst_cosj100018_red_9_5",
+      "domain": "jwst/COSJ100018/red_9_5",
+      "model": "jwst_lensing/red_9_5.model.json",
+      "certificate": "jwst_lensing/red_9_5.certificate.json",
+      "admitter": "jwst_cosj100018_f277w",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "jwst_cosj100018_emerald",
+      "domain": "jwst/COSJ100018/emerald",
+      "model": "jwst_lensing/emerald.model.json",
+      "certificate": "jwst_lensing/emerald.certificate.json",
+      "admitter": "jwst_cosj100018_f277w",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "jwst_cosj100018_emerald_west",
+      "domain": "jwst/COSJ100018/emerald_west",
+      "model": "jwst_lensing/emerald_west.model.json",
+      "certificate": "jwst_lensing/emerald_west.certificate.json",
+      "admitter": "jwst_cosj100018_f277w",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "jwst_cosj100018_emerald_center",
+      "domain": "jwst/COSJ100018/emerald_center",
+      "model": "jwst_lensing/emerald_center.model.json",
+      "certificate": "jwst_lensing/emerald_center.certificate.json",
+      "admitter": "jwst_cosj100018_f277w",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "jwst_cosj100018_peak",
+      "domain": "jwst/COSJ100018/peak",
+      "model": "jwst_lensing/peak.model.json",
+      "certificate": "jwst_lensing/peak.certificate.json",
+      "admitter": "jwst_cosj100018_f277w",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "jwst_psf_COSJ095920+015851_F150W",
+      "domain": "jwst/psf-nullspace/COSJ095920+015851_F150W",
+      "model": "jwst_lensing/color_proofs/COSJ095920+015851_F150W.model.json",
+      "certificate": "jwst_lensing/color_proofs/COSJ095920+015851_F150W.certificate.json",
+      "admitter": "jwst_psf_nullspace",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "jwst_psf_COSJ095920+015851_F277W",
+      "domain": "jwst/psf-nullspace/COSJ095920+015851_F277W",
+      "model": "jwst_lensing/color_proofs/COSJ095920+015851_F277W.model.json",
+      "certificate": "jwst_lensing/color_proofs/COSJ095920+015851_F277W.certificate.json",
+      "admitter": "jwst_psf_nullspace",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "jwst_psf_COSJ095921+020638_F150W",
+      "domain": "jwst/psf-nullspace/COSJ095921+020638_F150W",
+      "model": "jwst_lensing/color_proofs/COSJ095921+020638_F150W.model.json",
+      "certificate": "jwst_lensing/color_proofs/COSJ095921+020638_F150W.certificate.json",
+      "admitter": "jwst_psf_nullspace",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "jwst_psf_COSJ095921+020638_F277W",
+      "domain": "jwst/psf-nullspace/COSJ095921+020638_F277W",
+      "model": "jwst_lensing/color_proofs/COSJ095921+020638_F277W.model.json",
+      "certificate": "jwst_lensing/color_proofs/COSJ095921+020638_F277W.certificate.json",
+      "admitter": "jwst_psf_nullspace",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "jwst_psf_COSJ095953+023319_F150W",
+      "domain": "jwst/psf-nullspace/COSJ095953+023319_F150W",
+      "model": "jwst_lensing/color_proofs/COSJ095953+023319_F150W.model.json",
+      "certificate": "jwst_lensing/color_proofs/COSJ095953+023319_F150W.certificate.json",
+      "admitter": "jwst_psf_nullspace",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "jwst_psf_COSJ095953+023319_F277W",
+      "domain": "jwst/psf-nullspace/COSJ095953+023319_F277W",
+      "model": "jwst_lensing/color_proofs/COSJ095953+023319_F277W.model.json",
+      "certificate": "jwst_lensing/color_proofs/COSJ095953+023319_F277W.certificate.json",
+      "admitter": "jwst_psf_nullspace",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "jwst_psf_COSJ100018+022138_F150W",
+      "domain": "jwst/psf-nullspace/COSJ100018+022138_F150W",
+      "model": "jwst_lensing/color_proofs/COSJ100018+022138_F150W.model.json",
+      "certificate": "jwst_lensing/color_proofs/COSJ100018+022138_F150W.certificate.json",
+      "admitter": "jwst_psf_nullspace",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "jwst_psf_COSJ100018+022138_F277W",
+      "domain": "jwst/psf-nullspace/COSJ100018+022138_F277W",
+      "model": "jwst_lensing/color_proofs/COSJ100018+022138_F277W.model.json",
+      "certificate": "jwst_lensing/color_proofs/COSJ100018+022138_F277W.certificate.json",
+      "admitter": "jwst_psf_nullspace",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "jwst_psf_COSJ100025+015245_F150W",
+      "domain": "jwst/psf-nullspace/COSJ100025+015245_F150W",
+      "model": "jwst_lensing/color_proofs/COSJ100025+015245_F150W.model.json",
+      "certificate": "jwst_lensing/color_proofs/COSJ100025+015245_F150W.certificate.json",
+      "admitter": "jwst_psf_nullspace",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "jwst_psf_COSJ100025+015245_F277W",
+      "domain": "jwst/psf-nullspace/COSJ100025+015245_F277W",
+      "model": "jwst_lensing/color_proofs/COSJ100025+015245_F277W.model.json",
+      "certificate": "jwst_lensing/color_proofs/COSJ100025+015245_F277W.certificate.json",
+      "admitter": "jwst_psf_nullspace",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "jwst_psf_COSJ100028+021928_F150W",
+      "domain": "jwst/psf-nullspace/COSJ100028+021928_F150W",
+      "model": "jwst_lensing/color_proofs/COSJ100028+021928_F150W.model.json",
+      "certificate": "jwst_lensing/color_proofs/COSJ100028+021928_F150W.certificate.json",
+      "admitter": "jwst_psf_nullspace",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "jwst_psf_COSJ100028+021928_F277W",
+      "domain": "jwst/psf-nullspace/COSJ100028+021928_F277W",
+      "model": "jwst_lensing/color_proofs/COSJ100028+021928_F277W.model.json",
+      "certificate": "jwst_lensing/color_proofs/COSJ100028+021928_F277W.certificate.json",
+      "admitter": "jwst_psf_nullspace",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "jwst_psf_COSJ100119+014849_F150W",
+      "domain": "jwst/psf-nullspace/COSJ100119+014849_F150W",
+      "model": "jwst_lensing/color_proofs/COSJ100119+014849_F150W.model.json",
+      "certificate": "jwst_lensing/color_proofs/COSJ100119+014849_F150W.certificate.json",
+      "admitter": "jwst_psf_nullspace",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "jwst_psf_COSJ100119+014849_F277W",
+      "domain": "jwst/psf-nullspace/COSJ100119+014849_F277W",
+      "model": "jwst_lensing/color_proofs/COSJ100119+014849_F277W.model.json",
+      "certificate": "jwst_lensing/color_proofs/COSJ100119+014849_F277W.certificate.json",
+      "admitter": "jwst_psf_nullspace",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "qcd_endpoint_floor",
+      "domain": "qcd/endpoint_floor",
+      "model": "qcd_eos/endpoint_floor.model.json",
+      "certificate": "qcd_eos/endpoint_floor.certificate.json",
+      "admitter": "qcd_fast",
+      "data_dir": "qcd_eos"
+    },
+    {
+      "id": "qcd_conformal_bridge",
+      "domain": "qcd/conformal_bridge",
+      "model": "qcd_eos/conformal_bridge.model.json",
+      "certificate": "qcd_eos/conformal_bridge.certificate.json",
+      "admitter": "qcd_fast",
+      "data_dir": "qcd_eos"
+    },
+    {
+      "id": "qcd_mass_envelope",
+      "domain": "qcd/mass_envelope",
+      "model": "qcd_eos/mass_envelope.model.json",
+      "certificate": "qcd_eos/mass_envelope.certificate.json",
+      "admitter": "qcd_fast",
+      "data_dir": "qcd_eos"
+    },
+    {
+      "id": "jackpot_F336W_free_upper",
+      "domain": "jackpot/F336W/free_upper",
+      "model": "jackpot_and_psf_cure/certificates/jackpot_F336W_free_upper.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/jackpot_F336W_free_upper.certificate.json",
+      "admitter": "jackpot_hst_4band",
+      "data_dir": "../datasets/jackpot"
+    },
+    {
+      "id": "jackpot_F336W_host_union_upper",
+      "domain": "jackpot/F336W/host_union_upper",
+      "model": "jackpot_and_psf_cure/certificates/jackpot_F336W_host_union_upper.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/jackpot_F336W_host_union_upper.certificate.json",
+      "admitter": "jackpot_hst_4band",
+      "data_dir": "../datasets/jackpot"
+    },
+    {
+      "id": "jackpot_F336W_host_union_dark_feasible",
+      "domain": "jackpot/F336W/host_union_dark_feasible",
+      "model": "jackpot_and_psf_cure/certificates/jackpot_F336W_host_union_dark_feasible.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/jackpot_F336W_host_union_dark_feasible.certificate.json",
+      "admitter": "jackpot_hst_4band",
+      "data_dir": "../datasets/jackpot"
+    },
+    {
+      "id": "jackpot_F336W_host_union_red_feasible",
+      "domain": "jackpot/F336W/host_union_red_feasible",
+      "model": "jackpot_and_psf_cure/certificates/jackpot_F336W_host_union_red_feasible.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/jackpot_F336W_host_union_red_feasible.certificate.json",
+      "admitter": "jackpot_hst_4band",
+      "data_dir": "../datasets/jackpot"
+    },
+    {
+      "id": "jackpot_F438W_free_upper",
+      "domain": "jackpot/F438W/free_upper",
+      "model": "jackpot_and_psf_cure/certificates/jackpot_F438W_free_upper.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/jackpot_F438W_free_upper.certificate.json",
+      "admitter": "jackpot_hst_4band",
+      "data_dir": "../datasets/jackpot"
+    },
+    {
+      "id": "jackpot_F438W_host_union_upper",
+      "domain": "jackpot/F438W/host_union_upper",
+      "model": "jackpot_and_psf_cure/certificates/jackpot_F438W_host_union_upper.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/jackpot_F438W_host_union_upper.certificate.json",
+      "admitter": "jackpot_hst_4band",
+      "data_dir": "../datasets/jackpot"
+    },
+    {
+      "id": "jackpot_F438W_host_union_dark_feasible",
+      "domain": "jackpot/F438W/host_union_dark_feasible",
+      "model": "jackpot_and_psf_cure/certificates/jackpot_F438W_host_union_dark_feasible.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/jackpot_F438W_host_union_dark_feasible.certificate.json",
+      "admitter": "jackpot_hst_4band",
+      "data_dir": "../datasets/jackpot"
+    },
+    {
+      "id": "jackpot_F438W_host_union_red_feasible",
+      "domain": "jackpot/F438W/host_union_red_feasible",
+      "model": "jackpot_and_psf_cure/certificates/jackpot_F438W_host_union_red_feasible.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/jackpot_F438W_host_union_red_feasible.certificate.json",
+      "admitter": "jackpot_hst_4band",
+      "data_dir": "../datasets/jackpot"
+    },
+    {
+      "id": "jackpot_F814W_free_upper",
+      "domain": "jackpot/F814W/free_upper",
+      "model": "jackpot_and_psf_cure/certificates/jackpot_F814W_free_upper.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/jackpot_F814W_free_upper.certificate.json",
+      "admitter": "jackpot_hst_4band",
+      "data_dir": "../datasets/jackpot"
+    },
+    {
+      "id": "jackpot_F814W_host_union_upper",
+      "domain": "jackpot/F814W/host_union_upper",
+      "model": "jackpot_and_psf_cure/certificates/jackpot_F814W_host_union_upper.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/jackpot_F814W_host_union_upper.certificate.json",
+      "admitter": "jackpot_hst_4band",
+      "data_dir": "../datasets/jackpot"
+    },
+    {
+      "id": "jackpot_F814W_host_union_dark_feasible",
+      "domain": "jackpot/F814W/host_union_dark_feasible",
+      "model": "jackpot_and_psf_cure/certificates/jackpot_F814W_host_union_dark_feasible.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/jackpot_F814W_host_union_dark_feasible.certificate.json",
+      "admitter": "jackpot_hst_4band",
+      "data_dir": "../datasets/jackpot"
+    },
+    {
+      "id": "jackpot_F814W_host_union_red_feasible",
+      "domain": "jackpot/F814W/host_union_red_feasible",
+      "model": "jackpot_and_psf_cure/certificates/jackpot_F814W_host_union_red_feasible.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/jackpot_F814W_host_union_red_feasible.certificate.json",
+      "admitter": "jackpot_hst_4band",
+      "data_dir": "../datasets/jackpot"
+    },
+    {
+      "id": "jackpot_F160W_free_upper",
+      "domain": "jackpot/F160W/free_upper",
+      "model": "jackpot_and_psf_cure/certificates/jackpot_F160W_free_upper.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/jackpot_F160W_free_upper.certificate.json",
+      "admitter": "jackpot_hst_4band",
+      "data_dir": "../datasets/jackpot"
+    },
+    {
+      "id": "jackpot_F160W_host_union_upper",
+      "domain": "jackpot/F160W/host_union_upper",
+      "model": "jackpot_and_psf_cure/certificates/jackpot_F160W_host_union_upper.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/jackpot_F160W_host_union_upper.certificate.json",
+      "admitter": "jackpot_hst_4band",
+      "data_dir": "../datasets/jackpot"
+    },
+    {
+      "id": "jackpot_F160W_host_union_dark_feasible",
+      "domain": "jackpot/F160W/host_union_dark_feasible",
+      "model": "jackpot_and_psf_cure/certificates/jackpot_F160W_host_union_dark_feasible.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/jackpot_F160W_host_union_dark_feasible.certificate.json",
+      "admitter": "jackpot_hst_4band",
+      "data_dir": "../datasets/jackpot"
+    },
+    {
+      "id": "jackpot_F160W_host_union_red_feasible",
+      "domain": "jackpot/F160W/host_union_red_feasible",
+      "model": "jackpot_and_psf_cure/certificates/jackpot_F160W_host_union_red_feasible.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/jackpot_F160W_host_union_red_feasible.certificate.json",
+      "admitter": "jackpot_hst_4band",
+      "data_dir": "../datasets/jackpot"
+    },
+    {
+      "id": "m25_cure_COSJ095953+023319_F277W_A_lower",
+      "domain": "jwst/finite-field/COSJ095953+023319_F277W_A_lower",
+      "model": "jackpot_and_psf_cure/certificates/COSJ095953+023319_F277W_A_lower.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/COSJ095953+023319_F277W_A_lower.certificate.json",
+      "admitter": "jwst_finite_field",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "m25_cure_COSJ095953+023319_F277W_A_upper",
+      "domain": "jwst/finite-field/COSJ095953+023319_F277W_A_upper",
+      "model": "jackpot_and_psf_cure/certificates/COSJ095953+023319_F277W_A_upper.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/COSJ095953+023319_F277W_A_upper.certificate.json",
+      "admitter": "jwst_finite_field",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "m25_cure_COSJ095953+023319_F277W_equal_signed",
+      "domain": "jwst/finite-field/COSJ095953+023319_F277W_equal_signed",
+      "model": "jackpot_and_psf_cure/certificates/COSJ095953+023319_F277W_equal_signed.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/COSJ095953+023319_F277W_equal_signed.certificate.json",
+      "admitter": "jwst_finite_field",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "m25_cure_COSJ100018+022138_F150W_field_upper",
+      "domain": "jwst/finite-field/COSJ100018+022138_F150W_field_upper",
+      "model": "jackpot_and_psf_cure/certificates/COSJ100018+022138_F150W_field_upper.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/COSJ100018+022138_F150W_field_upper.certificate.json",
+      "admitter": "jwst_finite_field",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "m25_cure_COSJ100018+022138_F277W_field_upper",
+      "domain": "jwst/finite-field/COSJ100018+022138_F277W_field_upper",
+      "model": "jackpot_and_psf_cure/certificates/COSJ100018+022138_F277W_field_upper.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/COSJ100018+022138_F277W_field_upper.certificate.json",
+      "admitter": "jwst_finite_field",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "m25_cure_COSJ100018+022138_F150W_A_upper",
+      "domain": "jwst/finite-field/COSJ100018+022138_F150W_A_upper",
+      "model": "jackpot_and_psf_cure/certificates/COSJ100018+022138_F150W_A_upper.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/COSJ100018+022138_F150W_A_upper.certificate.json",
+      "admitter": "jwst_finite_field",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "m25_cure_COSJ100018+022138_F277W_A_upper",
+      "domain": "jwst/finite-field/COSJ100018+022138_F277W_A_upper",
+      "model": "jackpot_and_psf_cure/certificates/COSJ100018+022138_F277W_A_upper.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/COSJ100018+022138_F277W_A_upper.certificate.json",
+      "admitter": "jwst_finite_field",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "m25_cure_COSJ100018+022138_F150W_equal_signed",
+      "domain": "jwst/finite-field/COSJ100018+022138_F150W_equal_signed",
+      "model": "jackpot_and_psf_cure/certificates/COSJ100018+022138_F150W_equal_signed.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/COSJ100018+022138_F150W_equal_signed.certificate.json",
+      "admitter": "jwst_finite_field",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "m25_cure_COSJ100018+022138_F277W_equal_signed",
+      "domain": "jwst/finite-field/COSJ100018+022138_F277W_equal_signed",
+      "model": "jackpot_and_psf_cure/certificates/COSJ100018+022138_F277W_equal_signed.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/COSJ100018+022138_F277W_equal_signed.certificate.json",
+      "admitter": "jwst_finite_field",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "m25_cure_COSJ100119+014849_F150W_field_upper",
+      "domain": "jwst/finite-field/COSJ100119+014849_F150W_field_upper",
+      "model": "jackpot_and_psf_cure/certificates/COSJ100119+014849_F150W_field_upper.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/COSJ100119+014849_F150W_field_upper.certificate.json",
+      "admitter": "jwst_finite_field",
+      "data_dir": "../datasets/cowls"
+    },
+    {
+      "id": "m25_cure_COSJ100119+014849_F277W_field_upper",
+      "domain": "jwst/finite-field/COSJ100119+014849_F277W_field_upper",
+      "model": "jackpot_and_psf_cure/certificates/COSJ100119+014849_F277W_field_upper.model.json",
+      "certificate": "jackpot_and_psf_cure/certificates/COSJ100119+014849_F277W_field_upper.certificate.json",
+      "admitter": "jwst_finite_field",
+      "data_dir": "../datasets/cowls"
+    }
+  ]
+}
