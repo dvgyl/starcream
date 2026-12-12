@@ -1,0 +1,791 @@
+{
+ "pairs": {
+  "DMX3.0|pdf2D_M2M1|M2": {
+   "unmatched_float": 0.03941089564440979,
+   "equals_audit_exactly": true,
+   "hall_sources": 281,
+   "hall_destinations": 283,
+   "first_source": 218,
+   "last_source": 498
+  },
+  "DMX3.0|pdf2D_M2M1|M1": {
+   "unmatched_float": 0.036250014050425126,
+   "equals_audit_exactly": true,
+   "hall_sources": 229,
+   "hall_destinations": 231,
+   "first_source": 229,
+   "last_source": 457
+  },
+  "DMX3.0|pdf2D_M2COSI|M2": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "DMX3.0|pdf2D_M2COSI|COSI": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "DMX3.0|pdf2D_M1COSI|M1": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "DMX3.0|pdf2D_M1COSI|COSI": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "DMX3.0|pdf2D_DISTM1|DIST": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "DMX3.0|pdf2D_DISTM1|M1": {
+   "unmatched_float": 0.0003477116844459664,
+   "equals_audit_exactly": true,
+   "hall_sources": 141,
+   "hall_destinations": 147,
+   "first_source": 41,
+   "last_source": 468
+  },
+  "DMX3.0|pdf2D_DISTM2|DIST": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "DMX3.0|pdf2D_DISTM2|M2": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "DMX3.0|pdf2D_DISTCOSI|DIST": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "DMX3.0|pdf2D_DISTCOSI|COSI": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "DMX6.5|pdf2D_M2M1|M2": {
+   "unmatched_float": 0.05612448525799699,
+   "equals_audit_exactly": true,
+   "hall_sources": 276,
+   "hall_destinations": 278,
+   "first_source": 223,
+   "last_source": 498
+  },
+  "DMX6.5|pdf2D_M2M1|M1": {
+   "unmatched_float": 0.05158646368305857,
+   "equals_audit_exactly": true,
+   "hall_sources": 229,
+   "hall_destinations": 231,
+   "first_source": 229,
+   "last_source": 457
+  },
+  "DMX6.5|pdf2D_M2COSI|M2": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "DMX6.5|pdf2D_M2COSI|COSI": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "DMX6.5|pdf2D_M1COSI|M1": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "DMX6.5|pdf2D_M1COSI|COSI": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "DMX6.5|pdf2D_DISTM1|DIST": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "DMX6.5|pdf2D_DISTM1|M1": {
+   "unmatched_float": 0.0004437233900255759,
+   "equals_audit_exactly": true,
+   "hall_sources": 140,
+   "hall_destinations": 146,
+   "first_source": 41,
+   "last_source": 468
+  },
+  "DMX6.5|pdf2D_DISTM2|DIST": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "DMX6.5|pdf2D_DISTM2|M2": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "DMX6.5|pdf2D_DISTCOSI|DIST": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "DMX6.5|pdf2D_DISTCOSI|COSI": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "DMXhybrid|pdf2D_M2M1|M2": {
+   "unmatched_float": 0.04113991262981394,
+   "equals_audit_exactly": true,
+   "hall_sources": 261,
+   "hall_destinations": 263,
+   "first_source": 238,
+   "last_source": 498
+  },
+  "DMXhybrid|pdf2D_M2M1|M1": {
+   "unmatched_float": 0.03818348973996717,
+   "equals_audit_exactly": true,
+   "hall_sources": 213,
+   "hall_destinations": 215,
+   "first_source": 245,
+   "last_source": 457
+  },
+  "DMXhybrid|pdf2D_M2COSI|M2": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "DMXhybrid|pdf2D_M2COSI|COSI": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "DMXhybrid|pdf2D_M1COSI|M1": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "DMXhybrid|pdf2D_M1COSI|COSI": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "DMXhybrid|pdf2D_DISTM1|DIST": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "DMXhybrid|pdf2D_DISTM1|M1": {
+   "unmatched_float": 0.00022718305186433268,
+   "equals_audit_exactly": true,
+   "hall_sources": 116,
+   "hall_destinations": 120,
+   "first_source": 41,
+   "last_source": 468
+  },
+  "DMXhybrid|pdf2D_DISTM2|DIST": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "DMXhybrid|pdf2D_DISTM2|M2": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "DMXhybrid|pdf2D_DISTCOSI|DIST": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "DMXhybrid|pdf2D_DISTCOSI|COSI": {
+   "unmatched_float": 2.1123454203727292e-10,
+   "equals_audit_exactly": true,
+   "hall_sources": 10,
+   "hall_destinations": 11,
+   "first_source": 490,
+   "last_source": 499
+  },
+  "ModelAveraged|pdf2D_M2M1|M2": {
+   "unmatched_float": 0.04519735107588139,
+   "equals_audit_exactly": true,
+   "hall_sources": 276,
+   "hall_destinations": 278,
+   "first_source": 223,
+   "last_source": 498
+  },
+  "ModelAveraged|pdf2D_M2M1|M1": {
+   "unmatched_float": 0.04162385951911274,
+   "equals_audit_exactly": true,
+   "hall_sources": 225,
+   "hall_destinations": 227,
+   "first_source": 233,
+   "last_source": 457
+  },
+  "ModelAveraged|pdf2D_M2COSI|M2": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "ModelAveraged|pdf2D_M2COSI|COSI": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "ModelAveraged|pdf2D_M1COSI|M1": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "ModelAveraged|pdf2D_M1COSI|COSI": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "ModelAveraged|pdf2D_DISTM1|DIST": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "ModelAveraged|pdf2D_DISTM1|M1": {
+   "unmatched_float": 0.0003390011257512928,
+   "equals_audit_exactly": true,
+   "hall_sources": 117,
+   "hall_destinations": 121,
+   "first_source": 41,
+   "last_source": 468
+  },
+  "ModelAveraged|pdf2D_DISTM2|DIST": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "ModelAveraged|pdf2D_DISTM2|M2": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "ModelAveraged|pdf2D_DISTCOSI|DIST": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "ModelAveraged|pdf2D_DISTCOSI|COSI": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "noGLS.DMX3.0|pdf2D_M2M1|M2": {
+   "unmatched_float": 0.033531221742674595,
+   "equals_audit_exactly": true,
+   "hall_sources": 261,
+   "hall_destinations": 263,
+   "first_source": 238,
+   "last_source": 498
+  },
+  "noGLS.DMX3.0|pdf2D_M2M1|M1": {
+   "unmatched_float": 0.031089339948160138,
+   "equals_audit_exactly": true,
+   "hall_sources": 213,
+   "hall_destinations": 215,
+   "first_source": 245,
+   "last_source": 457
+  },
+  "noGLS.DMX3.0|pdf2D_M2COSI|M2": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "noGLS.DMX3.0|pdf2D_M2COSI|COSI": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "noGLS.DMX3.0|pdf2D_M1COSI|M1": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "noGLS.DMX3.0|pdf2D_M1COSI|COSI": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "noGLS.DMX3.0|pdf2D_DISTM1|DIST": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "noGLS.DMX3.0|pdf2D_DISTM1|M1": {
+   "unmatched_float": 0.00016345317437828612,
+   "equals_audit_exactly": true,
+   "hall_sources": 116,
+   "hall_destinations": 120,
+   "first_source": 41,
+   "last_source": 468
+  },
+  "noGLS.DMX3.0|pdf2D_DISTM2|DIST": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "noGLS.DMX3.0|pdf2D_DISTM2|M2": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "noGLS.DMX3.0|pdf2D_DISTCOSI|DIST": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "noGLS.DMX3.0|pdf2D_DISTCOSI|COSI": {
+   "unmatched_float": 7.607709472298101e-09,
+   "equals_audit_exactly": true,
+   "hall_sources": 10,
+   "hall_destinations": 11,
+   "first_source": 490,
+   "last_source": 499
+  },
+  "noGLS.DMX6.5|pdf2D_M2M1|M2": {
+   "unmatched_float": 0.046396715091402106,
+   "equals_audit_exactly": true,
+   "hall_sources": 261,
+   "hall_destinations": 263,
+   "first_source": 238,
+   "last_source": 498
+  },
+  "noGLS.DMX6.5|pdf2D_M2M1|M1": {
+   "unmatched_float": 0.04332307038030346,
+   "equals_audit_exactly": true,
+   "hall_sources": 213,
+   "hall_destinations": 215,
+   "first_source": 245,
+   "last_source": 457
+  },
+  "noGLS.DMX6.5|pdf2D_M2COSI|M2": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "noGLS.DMX6.5|pdf2D_M2COSI|COSI": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "noGLS.DMX6.5|pdf2D_M1COSI|M1": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "noGLS.DMX6.5|pdf2D_M1COSI|COSI": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "noGLS.DMX6.5|pdf2D_DISTM1|DIST": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "noGLS.DMX6.5|pdf2D_DISTM1|M1": {
+   "unmatched_float": 0.0001646318716310601,
+   "equals_audit_exactly": true,
+   "hall_sources": 116,
+   "hall_destinations": 120,
+   "first_source": 41,
+   "last_source": 468
+  },
+  "noGLS.DMX6.5|pdf2D_DISTM2|DIST": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "noGLS.DMX6.5|pdf2D_DISTM2|M2": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "noGLS.DMX6.5|pdf2D_DISTCOSI|DIST": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "noGLS.DMX6.5|pdf2D_DISTCOSI|COSI": {
+   "unmatched_float": 6.226499227846608e-10,
+   "equals_audit_exactly": true,
+   "hall_sources": 10,
+   "hall_destinations": 11,
+   "first_source": 490,
+   "last_source": 499
+  },
+  "noGLS.DMXhybrid|pdf2D_M2M1|M2": {
+   "unmatched_float": 0.032017825445991105,
+   "equals_audit_exactly": true,
+   "hall_sources": 261,
+   "hall_destinations": 263,
+   "first_source": 238,
+   "last_source": 498
+  },
+  "noGLS.DMXhybrid|pdf2D_M2M1|M1": {
+   "unmatched_float": 0.030128111587321454,
+   "equals_audit_exactly": true,
+   "hall_sources": 213,
+   "hall_destinations": 215,
+   "first_source": 245,
+   "last_source": 457
+  },
+  "noGLS.DMXhybrid|pdf2D_M2COSI|M2": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "noGLS.DMXhybrid|pdf2D_M2COSI|COSI": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "noGLS.DMXhybrid|pdf2D_M1COSI|M1": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "noGLS.DMXhybrid|pdf2D_M1COSI|COSI": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "noGLS.DMXhybrid|pdf2D_DISTM1|DIST": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "noGLS.DMXhybrid|pdf2D_DISTM1|M1": {
+   "unmatched_float": 0.00014067799656604558,
+   "equals_audit_exactly": true,
+   "hall_sources": 116,
+   "hall_destinations": 120,
+   "first_source": 41,
+   "last_source": 468
+  },
+  "noGLS.DMXhybrid|pdf2D_DISTM2|DIST": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "noGLS.DMXhybrid|pdf2D_DISTM2|M2": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "noGLS.DMXhybrid|pdf2D_DISTCOSI|DIST": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "noGLS.DMXhybrid|pdf2D_DISTCOSI|COSI": {
+   "unmatched_float": 1.7749277091277382e-07,
+   "equals_audit_exactly": true,
+   "hall_sources": 30,
+   "hall_destinations": 31,
+   "first_source": 470,
+   "last_source": 499
+  },
+  "noGLS.ModelAveraged|pdf2D_M2M1|M2": {
+   "unmatched_float": 0.037315254093355975,
+   "equals_audit_exactly": true,
+   "hall_sources": 261,
+   "hall_destinations": 263,
+   "first_source": 238,
+   "last_source": 498
+  },
+  "noGLS.ModelAveraged|pdf2D_M2M1|M1": {
+   "unmatched_float": 0.03484684063859505,
+   "equals_audit_exactly": true,
+   "hall_sources": 213,
+   "hall_destinations": 215,
+   "first_source": 245,
+   "last_source": 457
+  },
+  "noGLS.ModelAveraged|pdf2D_M2COSI|M2": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "noGLS.ModelAveraged|pdf2D_M2COSI|COSI": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "noGLS.ModelAveraged|pdf2D_M1COSI|M1": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "noGLS.ModelAveraged|pdf2D_M1COSI|COSI": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "noGLS.ModelAveraged|pdf2D_DISTM1|DIST": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "noGLS.ModelAveraged|pdf2D_DISTM1|M1": {
+   "unmatched_float": 0.00015625434752513024,
+   "equals_audit_exactly": true,
+   "hall_sources": 116,
+   "hall_destinations": 120,
+   "first_source": 41,
+   "last_source": 468
+  },
+  "noGLS.ModelAveraged|pdf2D_DISTM2|DIST": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "noGLS.ModelAveraged|pdf2D_DISTM2|M2": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "noGLS.ModelAveraged|pdf2D_DISTCOSI|DIST": {
+   "unmatched_float": 0.0,
+   "equals_audit_exactly": true,
+   "hall_sources": 0,
+   "hall_destinations": 0,
+   "first_source": null,
+   "last_source": null
+  },
+  "noGLS.ModelAveraged|pdf2D_DISTCOSI|COSI": {
+   "unmatched_float": 4.285813317904512e-08,
+   "equals_audit_exactly": true,
+   "hall_sources": 20,
+   "hall_destinations": 21,
+   "first_source": 480,
+   "last_source": 499
+  }
+ },
+ "replay_tv": {
+  "DMX3.0": 7.423956208779203e-14,
+  "DMX6.5": 7.960320865703777e-14,
+  "DMXhybrid": 7.426890685116509e-14,
+  "noGLS.DMX3.0": 7.259871322779373e-14,
+  "noGLS.DMX6.5": 7.645764887840449e-14,
+  "noGLS.DMXhybrid": 7.185421756413181e-14
+ },
+ "reader_buffers_match": {
+  "DMX3.0": true,
+  "DMX6.5": true,
+  "DMXhybrid": true,
+  "ModelAveraged": true,
+  "noGLS.DMX3.0": true,
+  "noGLS.DMX6.5": true,
+  "noGLS.DMXhybrid": true,
+  "noGLS.ModelAveraged": true
+ },
+ "exact_mismatches": 0
+}

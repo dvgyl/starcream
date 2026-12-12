@@ -1,0 +1,186 @@
+{
+ "GLS": {
+  "models": {
+   "DMX3.0": {
+    "m2m1_replay_tv": 7.424112651737781e-14,
+    "m2m1_replay_mask_equal": true,
+    "m2m1_occupied_cells": 1476,
+    "m2m1_removed_share_of_pre_deletion_grid": 0.10982710001649783,
+    "m1cosi_replay_tv": 1.5483478806295764e-13,
+    "m1cosi_replay_mask_equal": true,
+    "closed_cell": {
+     "released": {
+      "M1": 0.036250014050425126,
+      "M2": 0.03941089564440979
+     },
+     "replay_drop": {
+      "M1": 0.036250014050429276,
+      "M2": 0.039410895644415016
+     },
+     "replay_keep_all_bins": {
+      "M1": 0.005368462127893155,
+      "M2": 0.006043431648050867
+     },
+     "mass_conserving_nearest_node": {
+      "M1": 0.0,
+      "M2": 0.0
+     }
+    },
+    "m1cosi_cosi_axis_tv": 0.00014324182816808766,
+    "m1cosi_cosi_axis_closed_cell": 0.0
+   },
+   "DMX6.5": {
+    "m2m1_replay_tv": 7.960904936223671e-14,
+    "m2m1_replay_mask_equal": true,
+    "m2m1_occupied_cells": 1476,
+    "m2m1_removed_share_of_pre_deletion_grid": 0.18245544774602462,
+    "m1cosi_replay_tv": 1.566995023012056e-13,
+    "m1cosi_replay_mask_equal": true,
+    "closed_cell": {
+     "released": {
+      "M1": 0.05158646368305857,
+      "M2": 0.05612448525799699
+     },
+     "replay_drop": {
+      "M1": 0.05158646368306585,
+      "M2": 0.056124485258004723
+     },
+     "replay_keep_all_bins": {
+      "M1": 0.011395251157188846,
+      "M2": 0.012307845732910692
+     },
+     "mass_conserving_nearest_node": {
+      "M1": 0.0,
+      "M2": 0.0
+     }
+    },
+    "m1cosi_cosi_axis_tv": 0.00015614286763398276,
+    "m1cosi_cosi_axis_closed_cell": 0.0
+   },
+   "DMXhybrid": {
+    "m2m1_replay_tv": 7.426750422311346e-14,
+    "m2m1_replay_mask_equal": true,
+    "m2m1_occupied_cells": 1476,
+    "m2m1_removed_share_of_pre_deletion_grid": 0.10316347896182287,
+    "m1cosi_replay_tv": 1.6244198974784135e-13,
+    "m1cosi_replay_mask_equal": true,
+    "closed_cell": {
+     "released": {
+      "M1": 0.03818348973996717,
+      "M2": 0.04113991262981394
+     },
+     "replay_drop": {
+      "M1": 0.03818348973997216,
+      "M2": 0.04113991262981758
+     },
+     "replay_keep_all_bins": {
+      "M1": 0.00514309966910368,
+      "M2": 0.005858418082321233
+     },
+     "mass_conserving_nearest_node": {
+      "M1": 0.0,
+      "M2": 0.0
+     }
+    },
+    "m1cosi_cosi_axis_tv": 0.00013763294054999826,
+    "m1cosi_cosi_axis_closed_cell": 0.0
+   }
+  },
+  "average_equals_sum_of_unit_integral_replays_tv": 7.581628731861856e-14,
+  "average_max_rel_dev_cells_above_1e-9_of_peak": 9.916629983730552e-06,
+  "average_mask_equal": true,
+  "average_sum_over_499sq": 74.99999999999153
+ },
+ "noGLS": {
+  "models": {
+   "noGLS.DMX3.0": {
+    "m2m1_replay_tv": 7.26044745351018e-14,
+    "m2m1_replay_mask_equal": true,
+    "m2m1_occupied_cells": 1476,
+    "m2m1_removed_share_of_pre_deletion_grid": 0.07666040133922594,
+    "m1cosi_replay_tv": 1.6703782809934637e-13,
+    "m1cosi_replay_mask_equal": true,
+    "closed_cell": {
+     "released": {
+      "M1": 0.031089339948160138,
+      "M2": 0.033531221742674595
+     },
+     "replay_drop": {
+      "M1": 0.03108933994816414,
+      "M2": 0.03353122174267728
+     },
+     "replay_keep_all_bins": {
+      "M1": 0.002829201467797471,
+      "M2": 0.00335990046702559
+     },
+     "mass_conserving_nearest_node": {
+      "M1": 0.0,
+      "M2": 0.0
+     }
+    },
+    "m1cosi_cosi_axis_tv": 0.0001323013205815061,
+    "m1cosi_cosi_axis_closed_cell": 0.0
+   },
+   "noGLS.DMX6.5": {
+    "m2m1_replay_tv": 7.645743455747721e-14,
+    "m2m1_replay_mask_equal": true,
+    "m2m1_occupied_cells": 1476,
+    "m2m1_removed_share_of_pre_deletion_grid": 0.11423565157923903,
+    "m1cosi_replay_tv": 1.7103842507662563e-13,
+    "m1cosi_replay_mask_equal": true,
+    "closed_cell": {
+     "released": {
+      "M1": 0.04332307038030346,
+      "M2": 0.046396715091402106
+     },
+     "replay_drop": {
+      "M1": 0.043323070380309706,
+      "M2": 0.046396715091406894
+     },
+     "replay_keep_all_bins": {
+      "M1": 0.005186376885661515,
+      "M2": 0.005875001891778025
+     },
+     "mass_conserving_nearest_node": {
+      "M1": 0.0,
+      "M2": 0.0
+     }
+    },
+    "m1cosi_cosi_axis_tv": 0.00015018510837869266,
+    "m1cosi_cosi_axis_closed_cell": 0.0
+   },
+   "noGLS.DMXhybrid": {
+    "m2m1_replay_tv": 7.184798588522907e-14,
+    "m2m1_replay_mask_equal": true,
+    "m2m1_occupied_cells": 1476,
+    "m2m1_removed_share_of_pre_deletion_grid": 0.06715804953053907,
+    "m1cosi_replay_tv": 1.7484104734183154e-13,
+    "m1cosi_replay_mask_equal": true,
+    "closed_cell": {
+     "released": {
+      "M1": 0.030128111587321454,
+      "M2": 0.032017825445991105
+     },
+     "replay_drop": {
+      "M1": 0.030128111587325587,
+      "M2": 0.03201782544599403
+     },
+     "replay_keep_all_bins": {
+      "M1": 0.002407778239770686,
+      "M2": 0.0028788508654637324
+     },
+     "mass_conserving_nearest_node": {
+      "M1": 0.0,
+      "M2": 0.0
+     }
+    },
+    "m1cosi_cosi_axis_tv": 0.0001309647361285941,
+    "m1cosi_cosi_axis_closed_cell": 0.0
+   }
+  },
+  "average_equals_sum_of_unit_integral_replays_tv": 7.344593417287798e-14,
+  "average_max_rel_dev_cells_above_1e-9_of_peak": 1.0581812006638103e-06,
+  "average_mask_equal": true,
+  "average_sum_over_499sq": 74.99999999999153
+ }
+}

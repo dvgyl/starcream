@@ -1,0 +1,385 @@
+{
+ "22163155": {
+  "name": "J1614-2230 (Mauviard et al. 2026)",
+  "samples": {
+   "n": 497735,
+   "nonfinite": 0,
+   "mass_range": [
+    1.8736220587673045,
+    2.0037045936507547
+   ],
+   "radius_range": [
+    8.429487878055573,
+    15.998701388460494
+   ],
+   "quantiles_M": [
+    1.912375611846373,
+    1.9248076680157895,
+    1.9372964055865722,
+    1.9494997367181004,
+    1.961714626759783
+   ],
+   "quantiles_R": [
+    8.761765969228469,
+    9.19458573355141,
+    10.05502044396999,
+    11.303629732329222,
+    13.322701164951917
+   ]
+  },
+  "contours": {
+   "0.68": {
+    "points": 531,
+    "finite": true,
+    "closed": true,
+    "max_step_over_median": 2.210560131350486,
+    "area_km_Msun": 0.08604617080800381
+   },
+   "0.95": {
+    "points": 985,
+    "finite": true,
+    "closed": true,
+    "max_step_over_median": 1.8555009851461557,
+    "area_km_Msun": 0.25659391551744193
+   },
+   "0.99": {
+    "points": 1359,
+    "finite": true,
+    "closed": true,
+    "max_step_over_median": 1.821132048624056,
+    "area_km_Msun": 0.4995641379246081
+   },
+   "nesting_fraction_of_inner_vertices_inside_outer": {
+    "0.68_in_0.95": 1.0,
+    "0.95_in_0.99": 1.0
+   }
+  },
+  "coverage_equal_weight": {
+   "0.68": {
+    "nominal": 0.68,
+    "fraction_inside": 0.6827026429726661,
+    "difference": 0.0027026429726660917
+   },
+   "0.95": {
+    "nominal": 0.95,
+    "fraction_inside": 0.9556129265573046,
+    "difference": 0.005612926557304609
+   },
+   "0.99": {
+    "nominal": 0.99,
+    "fraction_inside": 0.9971310034456086,
+    "difference": 0.007131003445608575
+   }
+  }
+ },
+ "23041300": {
+  "name": "J0437-4715 (Stammler et al. 2026)",
+  "samples": {
+   "n": 144112,
+   "nonfinite": 0,
+   "mass_range": [
+    1.2689873363973942,
+    1.5186826424215774
+   ],
+   "radius_range": [
+    9.800286081628425,
+    12.932193782258564
+   ],
+   "quantiles_M": [
+    1.3186665139613385,
+    1.3430018575937939,
+    1.3770187656520039,
+    1.4147212666814075,
+    1.453389895673783
+   ],
+   "quantiles_R": [
+    10.604282145417796,
+    10.957030603862135,
+    11.344275972162317,
+    11.740505374930864,
+    12.12478113756109
+   ]
+  },
+  "contours": {
+   "0.683": {
+    "points": 1091,
+    "finite": true,
+    "closed": true,
+    "max_step_over_median": 3.044673043544669,
+    "area_km_Msun": 0.09623256478153053
+   },
+   "0.954": {
+    "points": 1729,
+    "finite": true,
+    "closed": true,
+    "max_step_over_median": 2.8932793065219373,
+    "area_km_Msun": 0.23806377536675427
+   },
+   "0.997": {
+    "points": 2265,
+    "finite": true,
+    "closed": true,
+    "max_step_over_median": 2.886140791989554,
+    "area_km_Msun": 0.4155029720677703
+   },
+   "nesting_fraction_of_inner_vertices_inside_outer": {
+    "0.683_in_0.954": 1.0,
+    "0.954_in_0.997": 1.0
+   }
+  },
+  "coverage_equal_weight": {
+   "0.683": {
+    "nominal": 0.683,
+    "fraction_inside": 0.6801307316531586,
+    "difference": -0.002869268346841425
+   },
+   "0.954": {
+    "nominal": 0.954,
+    "fraction_inside": 0.9545492394804042,
+    "difference": 0.0005492394804041956
+   },
+   "0.997": {
+    "nominal": 0.997,
+    "fraction_inside": 0.9972313200843789,
+    "difference": 0.00023132008437887208
+   }
+  }
+ },
+ "17380576": {
+  "name": "J0614-3329 X-PSI (2025)",
+  "samples": {
+   "n": 200947,
+   "nonfinite": 0,
+   "mass_range": [
+    1.156758298250453,
+    1.7250167611091438
+   ],
+   "radius_range": [
+    6.893308532216615,
+    14.795394388029932
+   ],
+   "quantiles_M": [
+    1.3163784726713559,
+    1.3799495347219441,
+    1.4447254486457926,
+    1.5078425234354291,
+    1.568874055188814
+   ],
+   "quantiles_R": [
+    8.719270571605042,
+    9.433471362014977,
+    10.292402262938378,
+    11.294800856104542,
+    12.342857176247241
+   ]
+  },
+  "contours": {
+   "0.68": {
+    "points": 579,
+    "finite": true,
+    "closed": true,
+    "max_step_over_median": 2.307106212668986,
+    "area_km_Msun": 0.3946089907849455
+   },
+   "0.95": {
+    "points": 937,
+    "finite": true,
+    "closed": true,
+    "max_step_over_median": 2.290534336116999,
+    "area_km_Msun": 1.039862386218374
+   },
+   "0.99": {
+    "points": 1257,
+    "finite": true,
+    "closed": true,
+    "max_step_over_median": 2.248423237288234,
+    "area_km_Msun": 1.9006756396138371
+   },
+   "nesting_fraction_of_inner_vertices_inside_outer": {
+    "0.68_in_0.95": 1.0,
+    "0.95_in_0.99": 1.0
+   }
+  },
+  "coverage_equal_weight": {
+   "0.68": {
+    "nominal": 0.68,
+    "fraction_inside": 0.6826476633142072,
+    "difference": 0.0026476633142071826
+   },
+   "0.95": {
+    "nominal": 0.95,
+    "fraction_inside": 0.9539928438842082,
+    "difference": 0.003992843884208286
+   },
+   "0.99": {
+    "nominal": 0.99,
+    "fraction_inside": 0.9970639024220317,
+    "difference": 0.007063902422031698
+   }
+  }
+ },
+ "10519473": {
+  "name": "J0740+6620 (Salmi et al. 2024)",
+  "samples": {
+   "n": 379669,
+   "nonfinite": 0,
+   "mass_range": [
+    1.7870373494003764,
+    2.3811819353084047
+   ],
+   "radius_range": [
+    9.568794601874693,
+    15.999869322622578
+   ],
+   "quantiles_M": [
+    1.938963839669812,
+    2.004486766787342,
+    2.072787565429533,
+    2.1417026430988013,
+    2.207490045500042
+   ],
+   "quantiles_R": [
+    10.956336566892356,
+    11.606566092807602,
+    12.48812730513,
+    13.759246376339398,
+    15.173763596116462
+   ]
+  },
+  "contours": {
+   "0.683": {
+    "points": 635,
+    "finite": true,
+    "closed": true,
+    "max_step_over_median": 2.127531131191971,
+    "area_km_Msun": 0.4861391642698436
+   },
+   "0.954": {
+    "points": 1019,
+    "finite": true,
+    "closed": true,
+    "max_step_over_median": 2.0066893309795564,
+    "area_km_Msun": 1.2750077522705396
+   },
+   "0.997": {
+    "points": 1271,
+    "finite": true,
+    "closed": true,
+    "max_step_over_median": 2.3418792435787714,
+    "area_km_Msun": 2.1526087237361935
+   },
+   "nesting_fraction_of_inner_vertices_inside_outer": {
+    "0.683_in_0.954": 1.0,
+    "0.954_in_0.997": 1.0
+   }
+  },
+  "coverage_equal_weight": {
+   "0.683": {
+    "nominal": 0.683,
+    "fraction_inside": 0.6826630565044816,
+    "difference": -0.00033694349551849356
+   },
+   "0.954": {
+    "nominal": 0.954,
+    "fraction_inside": 0.9538413723532867,
+    "difference": -0.0001586276467132608
+   },
+   "0.997": {
+    "nominal": 0.997,
+    "fraction_inside": 0.9974056349083017,
+    "difference": 0.0004056349083016997
+   }
+  },
+  "weighted": {
+   "n": 1137394,
+   "weight_sum": 0.9999999996409743,
+   "negative_weights": 0,
+   "effective_sample_size": 330841.99397315376,
+   "quantiles_M": [
+    1.9388309378210218,
+    2.004367448518205,
+    2.0727116335236273,
+    2.141714612423673,
+    2.2074441613634423
+   ],
+   "quantiles_R": [
+    10.956582541966057,
+    11.606578277334659,
+    12.488316394267562,
+    13.757775631166252,
+    15.174130490876403
+   ],
+   "ks_vs_equal_weight_M": 0.000546134107973717,
+   "ks_vs_equal_weight_R": 0.0004465977375758823,
+   "ks_95pct_reference": 0.0032297751375962914
+  },
+  "coverage_weighted": {
+   "0.683": {
+    "nominal": 0.683,
+    "fraction_inside": 0.6823559079246918,
+    "difference": -0.0006440920753082446
+   },
+   "0.954": {
+    "nominal": 0.954,
+    "fraction_inside": 0.9537783860764537,
+    "difference": -0.00022161392354624887
+   },
+   "0.997": {
+    "nominal": 0.997,
+    "fraction_inside": 0.9973473218057458,
+    "difference": 0.00034732180574581495
+   }
+  }
+ },
+ "22131748": {
+  "name": "J0614-3329 Illinois-Maryland (2026), contours only",
+  "contours": {
+   "0.68": {
+    "points": 75,
+    "finite": true,
+    "closed": true,
+    "max_step_over_median": 2.026345509960677,
+    "area_km_Msun": 0.7963503586341858
+   },
+   "0.95": {
+    "points": 125,
+    "finite": true,
+    "closed": true,
+    "max_step_over_median": 2.046718758751567,
+    "area_km_Msun": 2.131120064865854
+   },
+   "nesting_fraction_of_inner_vertices_inside_outer": {
+    "0.68_in_0.95": 1.0
+   }
+  }
+ },
+ "3473466": {
+  "name": "J0030+0451 Illinois-Maryland (Miller et al. 2019), 2-spot samples only",
+  "samples": {
+   "n": 400000,
+   "nonfinite": 0,
+   "mass_range": [
+    1.0000743363423605,
+    2.3737724028699785
+   ],
+   "radius_range": [
+    9.285398780236127,
+    19.717598248610546
+   ],
+   "quantiles_M": [
+    1.1467608445992898,
+    1.2830013914129064,
+    1.4424949892843735,
+    1.6174553034865,
+    1.794556030806719
+   ],
+   "quantiles_R": [
+    11.079546092916857,
+    12.122155060399665,
+    13.27076403709465,
+    14.571007334128577,
+    15.92076466988513
+   ]
+  }
+ }
+}

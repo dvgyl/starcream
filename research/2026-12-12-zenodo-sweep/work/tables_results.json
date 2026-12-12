@@ -1,0 +1,359 @@
+{
+ "5555376": {
+  "all_miller_cs2rho_quantiles.csv": {
+   "quantile_rows": 101,
+   "quantile_levels_increasing": true,
+   "columns": 100,
+   "nonfinite": 0,
+   "decreasing_steps": 0,
+   "largest_decrease": 0.0
+  },
+  "no_j0740_cs2rho_quantiles.csv": {
+   "quantile_rows": 101,
+   "quantile_levels_increasing": true,
+   "columns": 100,
+   "nonfinite": 0,
+   "decreasing_steps": 0,
+   "largest_decrease": 0.0
+  },
+  "prior_cs2rho_quantiles.csv": {
+   "quantile_rows": 101,
+   "quantile_levels_increasing": true,
+   "columns": 100,
+   "nonfinite": 0,
+   "decreasing_steps": 0,
+   "largest_decrease": 0.0
+  },
+  "psr_cs2rho_quantiles.csv": {
+   "quantile_rows": 101,
+   "quantile_levels_increasing": true,
+   "columns": 100,
+   "nonfinite": 0,
+   "decreasing_steps": 0,
+   "largest_decrease": 0.0
+  },
+  "psrgw_cs2rho_quantiles.csv": {
+   "quantile_rows": 101,
+   "quantile_levels_increasing": true,
+   "columns": 100,
+   "nonfinite": 0,
+   "decreasing_steps": 0,
+   "largest_decrease": 0.0
+  },
+  "all_miller_mr_quantiles.csv": {
+   "quantile_rows": 101,
+   "quantile_levels_increasing": true,
+   "columns": 100,
+   "nonfinite": 0,
+   "decreasing_steps": 0,
+   "largest_decrease": 0.0
+  },
+  "no_j0740_mr_quantiles.csv": {
+   "quantile_rows": 101,
+   "quantile_levels_increasing": true,
+   "columns": 100,
+   "nonfinite": 0,
+   "decreasing_steps": 0,
+   "largest_decrease": 0.0
+  },
+  "prior_mr_quantiles.csv": {
+   "quantile_rows": 101,
+   "quantile_levels_increasing": true,
+   "columns": 100,
+   "nonfinite": 0,
+   "decreasing_steps": 0,
+   "largest_decrease": 0.0
+  },
+  "psr_mr_quantiles.csv": {
+   "quantile_rows": 101,
+   "quantile_levels_increasing": true,
+   "columns": 100,
+   "nonfinite": 0,
+   "decreasing_steps": 0,
+   "largest_decrease": 0.0
+  },
+  "psrgw_mr_quantiles.csv": {
+   "quantile_rows": 101,
+   "quantile_levels_increasing": true,
+   "columns": 100,
+   "nonfinite": 0,
+   "decreasing_steps": 0,
+   "largest_decrease": 0.0
+  },
+  "all_miller_prho_quantiles.csv": {
+   "quantile_rows": 101,
+   "quantile_levels_increasing": true,
+   "columns": 100,
+   "nonfinite": 0,
+   "decreasing_steps": 0,
+   "largest_decrease": 0.0
+  },
+  "no_j0740_prho_quantiles.csv": {
+   "quantile_rows": 101,
+   "quantile_levels_increasing": true,
+   "columns": 100,
+   "nonfinite": 0,
+   "decreasing_steps": 0,
+   "largest_decrease": 0.0
+  },
+  "prior_prho_quantiles.csv": {
+   "quantile_rows": 101,
+   "quantile_levels_increasing": true,
+   "columns": 100,
+   "nonfinite": 0,
+   "decreasing_steps": 0,
+   "largest_decrease": 0.0
+  },
+  "psr_prho_quantiles.csv": {
+   "quantile_rows": 101,
+   "quantile_levels_increasing": true,
+   "columns": 100,
+   "nonfinite": 0,
+   "decreasing_steps": 0,
+   "largest_decrease": 0.0
+  },
+  "psrgw_prho_quantiles.csv": {
+   "quantile_rows": 101,
+   "quantile_levels_increasing": true,
+   "columns": 100,
+   "nonfinite": 0,
+   "decreasing_steps": 0,
+   "largest_decrease": 0.0
+  }
+ },
+ "18996933": {
+  "fig2_PSR J0030+0451.txt": {
+   "rows": 100,
+   "rows_with_missing_values": 0,
+   "rows_with_decreasing_quantiles": 0
+  },
+  "fig2_PSR J0437-4715.txt": {
+   "rows": 100,
+   "rows_with_missing_values": 0,
+   "rows_with_decreasing_quantiles": 0
+  },
+  "fig2_PSR J0614-3329.txt": {
+   "rows": 100,
+   "rows_with_missing_values": 0,
+   "rows_with_decreasing_quantiles": 0
+  },
+  "fig2_four NSs.txt": {
+   "rows": 100,
+   "rows_with_missing_values": 7,
+   "rows_with_decreasing_quantiles": 0
+  },
+  "fig6_MR.txt": {
+   "rows": 100,
+   "rows_with_missing_values": 18,
+   "rows_with_decreasing_quantiles": 0
+  },
+  "fig7_(a)_EOS.txt": {
+   "rows": 500,
+   "rows_with_missing_values": 0,
+   "rows_with_decreasing_quantiles": 0
+  },
+  "fig7_(b)_cs2.txt": {
+   "rows": 500,
+   "rows_with_missing_values": 0,
+   "rows_with_decreasing_quantiles": 0
+  },
+  "fig7_(c)_Delta.txt": {
+   "rows": 500,
+   "rows_with_missing_values": 0,
+   "rows_with_decreasing_quantiles": 0
+  }
+ },
+ "21844115": {
+  "30f_fs{cp}_ceffyl": {
+   "shape": [
+    1,
+    30,
+    10000
+   ],
+   "grid": [
+    -9.0,
+    -4.0,
+    10000
+   ],
+   "nonfinite": 0,
+   "integral_min": 0.999987324469487,
+   "integral_max": 1.0000248037259691,
+   "bins_with_left_edge_at_least_half_peak": 18,
+   "max_right_edge_over_peak": 1.5414511677284833e-15
+  },
+  "30f_fs{hd+mp+dp+cp}_ceffyl_hd-only": {
+   "shape": [
+    1,
+    30,
+    10000
+   ],
+   "grid": [
+    -9.0,
+    -4.0,
+    10000
+   ],
+   "nonfinite": 0,
+   "integral_min": 0.999995241578009,
+   "integral_max": 1.0000061208740256,
+   "bins_with_left_edge_at_least_half_peak": 24,
+   "max_right_edge_over_peak": 1.1463854389790977e-15
+  },
+  "30f_fs{hd}_ceffyl ": {
+   "shape": [
+    1,
+    30,
+    10000
+   ],
+   "grid": [
+    -9.0,
+    -4.0,
+    10000
+   ],
+   "nonfinite": 0,
+   "integral_min": 0.9999959442105378,
+   "integral_max": 1.0000218467852668,
+   "bins_with_left_edge_at_least_half_peak": 17,
+   "max_right_edge_over_peak": 1.2487052927689394e-15
+  }
+ },
+ "10519423": {
+  "ng12p5_ceffyl": {
+   "shape": [
+    1,
+    30,
+    10000
+   ],
+   "grid": [
+    -15.2,
+    -1.0,
+    10000
+   ],
+   "nonfinite": 0,
+   "integral_min": 0.9994848215459503,
+   "integral_max": 1.002314129781799,
+   "bins_with_left_edge_at_least_half_peak": 18,
+   "max_right_edge_over_peak": 3.648513688665762e-15
+  },
+  "ng12p5_ceffyl (nested copy)": {
+   "shape": [
+    1,
+    30,
+    10000
+   ],
+   "grid": [
+    -15.2,
+    -1.0,
+    10000
+   ],
+   "nonfinite": 0,
+   "integral_min": 0.9994848215459503,
+   "integral_max": 1.002314129781799,
+   "bins_with_left_edge_at_least_half_peak": 18,
+   "max_right_edge_over_peak": 3.648513688665762e-15
+  },
+  "copies_identical": true
+ },
+ "11254021": {
+  "setB-peakcut_m1m2-semianalyticvt": {
+   "hyper_samples": 3816,
+   "mass_grid": [
+    0.5,
+    3.490000000000003,
+    300
+   ],
+   "max_mmax_sample": 3.147535129264104,
+   "grid_covers_all_mmax": true,
+   "integral_population_mean": 1.0,
+   "integral_ppd_mean": 1.0,
+   "nonfinite": 0,
+   "negative": 0,
+   "quantiles_ordered": true,
+   "rebuilt_mean_max_abs_diff_over_peak": 0.002512477807639351
+  },
+  "setG-power_m1m2-semianalyticvt": {
+   "hyper_samples": 4200,
+   "mass_grid": [
+    0.5,
+    3.490000000000003,
+    300
+   ],
+   "max_mmax_sample": 2.9063170181029205,
+   "grid_covers_all_mmax": true,
+   "integral_population_mean": 0.9999999999999999,
+   "integral_ppd_mean": 0.9999999999999999,
+   "nonfinite": 0,
+   "negative": 0,
+   "quantiles_ordered": true,
+   "rebuilt_mean_max_abs_diff_over_peak": 0.013899071680418453
+  },
+  "setB-power_m1m2-semianalyticvt": {
+   "hyper_samples": 3969,
+   "mass_grid": [
+    0.5,
+    3.490000000000003,
+    300
+   ],
+   "max_mmax_sample": 3.146076396044487,
+   "grid_covers_all_mmax": true,
+   "integral_population_mean": 1.0000000000000002,
+   "integral_ppd_mean": 1.0,
+   "nonfinite": 0,
+   "negative": 0,
+   "quantiles_ordered": true,
+   "rebuilt_mean_max_abs_diff_over_peak": 0.01066011119633221
+  },
+  "setA-power_m1m2-semianalyticvt": {
+   "hyper_samples": 3969,
+   "mass_grid": [
+    0.5,
+    3.490000000000003,
+    300
+   ],
+   "max_mmax_sample": 2.937050128700043,
+   "grid_covers_all_mmax": true,
+   "integral_population_mean": 1.0,
+   "integral_ppd_mean": 0.9999999999999999,
+   "nonfinite": 0,
+   "negative": 0,
+   "quantiles_ordered": true,
+   "rebuilt_mean_max_abs_diff_over_peak": 0.004796014566775713
+  },
+  "setA-peakcut_m1m2-semianalyticvt": {
+   "hyper_samples": 4104,
+   "mass_grid": [
+    0.5,
+    3.490000000000003,
+    300
+   ],
+   "max_mmax_sample": 2.790589259674378,
+   "grid_covers_all_mmax": true,
+   "integral_population_mean": 0.9999999999999999,
+   "integral_ppd_mean": 1.0,
+   "nonfinite": 0,
+   "negative": 0,
+   "quantiles_ordered": true,
+   "rebuilt_mean_max_abs_diff_over_peak": 0.002900992413669614
+  },
+  "setG-peakcut_m1m2-semianalyticvt": {
+   "hyper_samples": 4248,
+   "mass_grid": [
+    0.5,
+    3.490000000000003,
+    300
+   ],
+   "max_mmax_sample": 2.8786226213799706,
+   "grid_covers_all_mmax": true,
+   "integral_population_mean": 1.0000000000000002,
+   "integral_ppd_mean": 1.0,
+   "nonfinite": 0,
+   "negative": 0,
+   "quantiles_ordered": true,
+   "rebuilt_mean_max_abs_diff_over_peak": 0.01361975308923241
+  },
+  "AdaptiveKDE:Mchirp_pe100samples_per_event_standard_b": {
+   "rows": 1000,
+   "nonfinite": 0,
+   "p5_le_p50_le_p95": true
+  }
+ }
+}

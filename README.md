@@ -13,7 +13,7 @@
 
 ## Dec 12, 2026 Research Updates
 
-The two studies below were produced by GPT 6.3 Astra and independently verified from scratch by Claude Opus 5.5 using separate codebases. These audits are computational cross-checks rather than external peer review; all results are conditional on the stated assumptions and carry no statistical significance level.
+The first two studies below were produced by GPT 6.3 Astra and independently verified from scratch by Claude Opus 5.5 using separate codebases. These audits are computational cross-checks rather than external peer review; all results are conditional on the stated assumptions and carry no statistical significance level.
 
 ### PSR J0740+6620 timing tables and chiral-EFT conformal brackets
 
@@ -47,6 +47,37 @@ The study bounds the best fit of every flat-space dark-energy history from a can
 - **CPL comparator scope.** The comparator throughout is the two-parameter `CPL (w0–wa)` family, not arbitrary phantom-crossing histories. An unrestricted crossing history reaches `χ² = 1395.58` on Pantheon+ (`16.6` below the canonical lower bound). On Pantheon+, the certified interval lower bound is `−0.447`, so the sign against an uncertified global CPL minimum stays open even though two independent multi-start searches found no CPL fit below `1412.635896`.
 - **Extremal-history caveat.** The optimal canonical witnesses are near-instant switches (width `2 × 10⁻⁶` in `ln(1+z)` where the potential drops to `~10⁻¹¹` of its plateau) with switch edges aligned on DESI effective redshifts (`z = 0.510` in three of four cases, `z = 0.295` for Pantheon+). They represent mathematical extremal limits of the compressed distance likelihood rather than physically smooth slow-roll scalar-field models.
 - **Additional scope notes.** All `χ²` differences are raw unpenalized values rather than statistical `σ` significances. Bounds apply to the stated background-distance surrogate with `Σm_ν` at `0.06 eV` and trilinear CAMB ruler interpolation (effect `≤ 0.0026` in χ²). The three supernova catalogues share supernovae and cannot be combined, and `checker.html` verifies only the nuisance-bound stage.
+
+### Smooth potentials: how much of the canonical gain survives
+
+Folder: [`research/2026-12-12-cosmology-quintessence/smoothness_audit/`](research/2026-12-12-cosmology-quintessence/smoothness_audit/). Read [`SMOOTH_REPORT.md`](research/2026-12-12-cosmology-quintessence/smoothness_audit/SMOOTH_REPORT.md).
+
+The extremal canonical histories above switch within `2 × 10⁻⁶` in `ln(1+z)`, which requires potential slopes near `|d ln V/dφ| ≈ 3 × 10⁵ M_Pl⁻¹`. This follow-up study by Claude Opus 5.5 refits the same likelihood with Klein–Gordon fields whose slope is capped at `λ = |d ln V/dφ| ≤ 1, 2, 3, 5, 10, 50` (reduced Planck units). Every χ² is a `scipy.integrate.quad` replay of the fitted field.
+
+| Data | Δχ² vs ΛCDM at `λ ≤ 2` | Share of extremal gain | Δχ² vs CPL at `λ ≤ 1` / `λ ≤ 2` | Extremal Δχ² vs CPL |
+|---|---:|---:|---:|---:|
+| + Pantheon+ | `−4.88` | 68% | `+2.78` / `+2.01` | `−0.32` |
+| + DES-Dovekie | `−7.23` | 81% | `+3.85` / `+2.76` | `+1.11` |
+| + Union3.1 | `−5.55` | 74% | `+4.87` / `+3.46` | `+1.54` |
+
+- **Most of the gain over ΛCDM survives smoothing.** With an O(1) slope cap, `λ ≤ 2`, a canonical field keeps 68–81% of the extremal improvement over ΛCDM. At `λ ≤ 5` the share rises to 77–89%.
+- **The Pantheon+ advantage over CPL does not survive.** The extremal history beats the best CPL fit found by `0.32`. The best smooth field is worse than CPL by `2.01` at `λ ≤ 2` and by `2.78` at `λ ≤ 1`. A cap on the switch width alone also loses to CPL at every tested width.
+- **The data prefer a late-thawing field.** It stays frozen at `w ≈ −1` until `z ≈ 0.5–0.7`, then rolls at the slope cap to `w₀ ≈ −0.73` to `−0.85`. Sub-bin switches are needed to beat CPL, not to beat ΛCDM.
+- **A single exponential potential gains less.** Its best slopes are `λ = 0.64–0.70`, and its improvement over ΛCDM is `2.96`, `4.41` and `2.34` for the three catalogues.
+- **Scope.** The Δχ² values carry no penalty for the up to 76 slope parameters of the knot models. Rows at `λ ≥ 10` used warm starts only, so they are upper bounds on the constrained minimum. The likelihood surrogate is the same as in the parent study.
+
+### Cross-release audit of public posterior grids on Zenodo
+
+Folder: [`research/2026-12-12-zenodo-sweep/`](research/2026-12-12-zenodo-sweep/). Read [`SWEEP_REPORT.md`](research/2026-12-12-zenodo-sweep/SWEEP_REPORT.md).
+
+The sweep asks whether the J0740+6620 table defect occurs in other public releases. It screened 21 Zenodo records from pulsar timing, NICER pulse-profile modelling, dense-matter inference, pulsar-timing-array spectra and gravitational-wave populations. It audited 12 of them with exact-integer closed-cell transport and with the format checks that each release allows.
+
+- **All eight Fonseca et al. (2021) archives show the defect.** This includes the four `noGLS` archives, which were not audited before. On the pulsar-mass axis, `3.01%–5.16%` of the `pdf2D_M2M1` weight cannot be matched to `pdf_M1`.
+- **The companion-mass axis gives a Jacobian-free test.** The regridding does not transform the `M2` axis, so a mass-conserving procedure gives exactly zero there. The released planes leave `3.20%–5.61%` of their weight unmatched against `pdf_M2`.
+- **One rule explains both axes in every archive.** The two-step regridding reproduces all six per-model `pdf2D_M2M1` planes to TV `≤ 7.97 × 10⁻¹⁴` and the two model-averaged planes to TV `< 7.6 × 10⁻¹⁴`.
+- **The other 11 audited releases pass every applicable check.** They distribute posterior samples, contours, quantile tables, 1D kernel-density-estimate (KDE) grids or population curves. None of them ships the paired 1D and 2D grids in which this defect can arise. The J0740+6620 case is therefore a single instance because the format is rare, and the sweep cannot exclude the defect in formats it did not see.
+
+Each unmatched-weight value is an exact rational number with a Hall-cut certificate. A second script confirms each value with a different maximum-flow algorithm.
 
 This repository does not store the raw inputs. Each folder's `PROVENANCE.md` gives the download URLs and SHA-256 values, and lists the copied files that differ from the source manifest (`SHA256SUMS.source`) because private paths were removed.
 
@@ -185,7 +216,7 @@ Independent external audits ([`experiments/OPUS_AUDIT_COSMO.md`](experiments/OPU
 - `datasets/` — Not in this repository. Download the public inputs from the sources in Section 6.
 - `tests/` — Core verification, Opus Round-1 & Round-2 adversarial audit regressions, and Python/JS parity tests.
 - `experiments/` — Reproducible research scripts, figures, technical reports, and independent audit reports (`OPUS_AUDIT_COSMO.md`, `OPUS_AUDIT_QCD_JACKPOT.md`).
-- `research/` — Dated research dossiers with source scripts, compact JSON records, SHA-256 manifests and independent Opus audits (`2026-12-12-pulsar-qcd/`, `2026-12-12-cosmology-quintessence/`).
+- `research/` — Dated research dossiers with source scripts, compact JSON records, SHA-256 manifests and independent Opus audits (`2026-12-12-pulsar-qcd/`, `2026-12-12-cosmology-quintessence/` with its `smoothness_audit/`, `2026-12-12-zenodo-sweep/`).
 - `specs/` & `STARCREAM_MASTER_PLAN.md` — Locked mathematical specifications and architecture decisions.
 
 ---
