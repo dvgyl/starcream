@@ -1,0 +1,20 @@
+[
+  {
+    "order": 12,
+    "near_refinement": 4,
+    "steps": 946,
+    "density_relative": 4.696363778219478e-21,
+    "velocity_absolute": 4.30065632475207e-20,
+    "time_absolute": 1.0278741117557288e-18,
+    "minimum_potential": 0.29433064021244776
+  },
+  {
+    "order": 16,
+    "near_refinement": 8,
+    "steps": 966,
+    "density_relative": 7.767852328549675e-29,
+    "velocity_absolute": 3.253580945285584e-26,
+    "time_absolute": 3.2386349650675595e-26,
+    "minimum_potential": 0.29433064021244776
+  }
+]

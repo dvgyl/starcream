@@ -1,0 +1,2 @@
+Dovekie2 {'order': 12, 'near_refinement': 4, 'steps': 915, 'density_relative': 6.531290711712502e-13, 'velocity_absolute': 1.3235242078114226e-12, 'time_absolute': 2.460108932359421e-11, 'minimum_potential': 0.27352252483529405} seconds 6.4881298542022705
+Dovekie2 {'order': 16, 'near_refinement': 8, 'steps': 971, 'density_relative': 1.5368548285473524e-17, 'velocity_absolute': 3.1143378227362863e-17, 'time_absolute': 5.788796103306137e-16, 'minimum_potential': 0.27352252483529405} seconds 24.36891484260559

@@ -1,0 +1,9 @@
+Plik-lite data, low-T errors and windows match. Maximum covariance difference 5.551115123125783e-17
+The 19 lensing data values, their covariance and the Hartlap factor match.
+The nine PR4 NPIPE responses, offsets and band powers match.
+Maximum ACT coefficient differences [3.75051313e-18 4.08781557e-17 2.07793303e-17 1.29246971e-26
+ 3.46944695e-18]
+ACT reconstruction with PR4 windows lens score change in units of 1e-10 117785 118597
+ACT v1.2 including its own Planck approximation lens score change in units of 1e-10 -4792443442 -3857287896
+ACT archive SHA-256 bbcde3bcacd7c9a97138c4873c8a1217635a18504d15c4f86b1fba39d3601085
+The ACT release reconstruction matches the archived comparison arrays.

@@ -1,0 +1,41 @@
+SHA-256 231 files passed.
+DIGEST TESTS {'Changed byte': 231, 'Missing final byte': 114}
+TREE AND WITNESS TESTS BAO passed.
+TREE AND WITNESS TESTS Pantheon passed.
+TREE AND WITNESS TESTS Dovekie passed.
+TREE AND WITNESS TESTS Union passed.
+MATHEMATICAL TESTS passed.
+Changed byte 231
+Missing final byte 114
+Invalid JSON 5
+Boolean for integer 1
+Nonfinite extrema 6
+Full Gram row 2
+Nonzero tail sample 8
+Negative coefficient 8
+Mass outside the box 8
+Vanishing speed floor 8
+Smaller upper endpoint 8
+False slope cap 4
+CPL outside the box 4
+Reversed kinetic interval 4
+Invalid root or missing branches 16
+Missing leaf 4
+Trailing leaf 4
+Raised CPL target 4
+Invalid tangent coefficient 4
+Unproved tangent 4
+Changed lower proof 3
+Changed storage polynomial 1
+Missing storage panel 1
+Invalid high-redshift support 1
+Field gain outside range 2
+Invalid spectrum 2
+Distance changed 2
+Temperature changed 2
+Lensing changed 2
+Wrong absolute calibration 1
+Wrong foreground 1
+Wrong fixed calibration 1
+Foreground outside prior 1
+PASS 467 checks in 33 groups.

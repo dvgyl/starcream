@@ -66,6 +66,25 @@ The extremal canonical histories above switch within `2 × 10⁻⁶` in `ln(1+z)
 - **A single exponential potential gains less.** Its best slopes are `λ = 0.64–0.70`, and its improvement over ΛCDM is `2.96`, `4.41` and `2.34` for the three catalogues.
 - **Scope.** The Δχ² values carry no penalty for the up to 76 slope parameters of the knot models. Rows at `λ ≥ 10` used warm starts only, so they are upper bounds on the constrained minimum. The likelihood surrogate is the same as in the parent study.
 
+### Slope-capped quintessence: a certified theorem
+
+Folder: [`research/2026-12-12-cosmo-theorem/`](research/2026-12-12-cosmo-theorem/). Read [`THEOREM_REPORT.md`](research/2026-12-12-cosmo-theorem/THEOREM_REPORT.md), [`PROOF.md`](research/2026-12-12-cosmo-theorem/PROOF.md), [`STATUS.md`](research/2026-12-12-cosmo-theorem/STATUS.md) and [`OPUS_AUDIT.md`](research/2026-12-12-cosmo-theorem/OPUS_AUDIT.md).
+
+This study turns the smooth-potential result above into a theorem. It proves global χ² bounds, with outward-rounded interval arithmetic, for every positive canonical Klein–Gordon potential with `|d ln V/dφ| ≤ λ` (reduced Planck units, `λ = 1, 2`), and for the complete `CPL (w0–wa)` box. The likelihood is the distance surrogate of the parent study: DESI DR2 BAO, the Lemos–Lewis early-CMB Gaussian and one supernova catalogue at a time. Claude Opus 5.5 audited each milestone with independent code.
+
+| Data | Certified gap to the best CPL fit, `λ ≤ 2` / `λ ≤ 1` | Certified CPL χ² interval |
+|---|---:|---:|
+| BAO + CMB | `≥ 5.882094` / `≥ 5.975777` | `[6.826699, 6.988025]` |
+| + Pantheon+ | `≥ 1.864994` / `≥ 2.646034` | `[1412.471918, 1412.636037]` |
+| + DES-Dovekie | `≥ 2.568691` / `≥ 3.726076` | `[1638.744317, 1638.908201]` |
+| + Union3.1 | `≥ 3.363557` / `≥ 4.717707` | `[35.154988, 35.316141]` |
+
+- **M1: slope-capped canonical bounds (Opus: SOLID WITH CAVEATS).** The proof admits any measurable slope inside the cap, including reversals of the field direction. It assumes no potential family and no number of episodes. Each capped χ² interval has a width of `0.064–0.185`, at least ten times smaller than the smallest gap. The audit ran 106 adversarial searches over the relaxed control problem, and none went below a certified lower bound. The class limits the scalar density only at recombination (`X/B ≤ 10⁻⁷` at `z*`), and the fixed ruler table assumes standard physics before recombination.
+- **M2: global CPL minimum (Opus: SOLID).** Interval trees with 44,368 nodes cover `w0 ∈ [−3, 1]`, `wa ∈ [−8, 4]`, every non-negative present dark-energy density and the full nuisance box. The audit's own parser confirmed that all four trees are complete partitions, and its global search found no CPL fit below a certified lower bound. On Pantheon+ this settles the sign left open in the parent study. The uncapped canonical witness has `χ² ≤ 1412.312120` and beats every CPL model in the box by at least `0.159798`, while both slope caps reverse the sign. This two-sided reversal holds for the point-redshift distance likelihood. The uncapped witness uses sub-bin kinetic episodes, and one of them ends exactly at the BGS effective redshift `z = 0.295`.
+- **M3: Planck spectral likelihoods (Opus: SOLID WITH CAVEATS).** With the full Planck 2018 (PR3) likelihood evaluated through `clipy`, the uncapped Pantheon+ example scores `+3.668` above its fitted CPL comparator (certified `[3.668063, 3.668628]`). With Plik-lite and the joint ACT DR6 and Planck PR4 lensing response, the same comparison gives `−1.351` (`[−1.351302, −1.350740]`). The audit reproduced both gaps from public data with its own code. These are scores at fixed predictions, not global minima. Only the CPL comparator had its dark-energy shape refitted under each CMB likelihood. The canonical field shapes were held fixed from the distance likelihood, and the uncapped pulses were chosen with BAO and supernova data alone. M3 therefore does not establish which model class fits Full PR3 better, and the sign change between the two CMB likelihoods is a property of these particular examples. A separate background-only bound limits the change in the BAO and early-CMB χ² from early scalar energy to `≤ 0.006396`, on condition that `X/B ≤ 10⁻⁷` holds throughout the early integrals. Every witness in the study meets this condition.
+
+The checker `verify_theorem.py` recomputes all 12 global intervals, 44,368 CPL tree nodes and 84 spectral evaluations, and `tamper_tests.py` passes 467 corruption checks. The 60 MB Planck 2018 likelihood archive, the `clipy` wheel and a 7.5 MB proposal file are not stored here. [`PROVENANCE.md`](research/2026-12-12-cosmo-theorem/PROVENANCE.md) gives their URLs, SHA-256 values and the steps to restore the original package layout.
+
 ### Cross-release audit of public posterior grids on Zenodo
 
 Folder: [`research/2026-12-12-zenodo-sweep/`](research/2026-12-12-zenodo-sweep/). Read [`SWEEP_REPORT.md`](research/2026-12-12-zenodo-sweep/SWEEP_REPORT.md).

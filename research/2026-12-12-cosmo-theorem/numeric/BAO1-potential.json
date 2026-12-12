@@ -1,0 +1,12 @@
+{
+  "density_max_relative": 2.5579538487363607e-13,
+  "coordinate_max_absolute": 1.0371703496048212e-12,
+  "minimum_potential": 0.291401584239871,
+  "minimum_velocity": 6.518930590233071e-12,
+  "fixed_chi2": 13.03433398975372,
+  "parts": [
+    9.914629619526615,
+    3.1197043702271054,
+    0.0
+  ]
+}
