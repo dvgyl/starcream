@@ -1,0 +1,162 @@
+{
+ "checker_sha256": "7425a8db87ccc9a108ccd3a0bef9295c90ad5c8fdbc3211239de5dbd3951ea2f",
+ "files": {
+  "experiments/attack_qcd_phase_boundary/poly_band208.model.json": "740bf2cf55c7f1e4d8d04e4920c0261c7fb809ed1619701f7d31cbf7588dc431",
+  "experiments/attack_qcd_phase_boundary/poly_band208.certificate.json": "3577f55857c6f54df6e57a798bbe6e53d116e8827eed8711ea1437e119254032",
+  "starcream/qcd/hebeler.csv": "a4ea73e7cecb8855ee8f90dea043de28b1c3dcf26977d4a2bc81d95f3927f693",
+  "experiments/attack_qcd_phase_boundary/inputs/eft_low.dat": "99a394e2a3bb45ed534063436b18926459d342679394918546e9708d182add01",
+  "experiments/attack_qcd_phase_boundary/inputs/eft_high.dat": "d1ff4a28f85969faa2f9d69a6359eff4303220b49b93def750278080c9380a49",
+  "experiments/attack_qcd_phase_boundary/pressure_band.json": "c1a5c405aac7d89999e02adba1b5d90b783b3eefbce6fa7791772369d4c632a4",
+  "experiments/attack_qcd_phase_boundary/poly_band208.heavy.interval.json": "8a66e08aaa4c1b12aaed73f0d9450fac8a8d1e524420069cbb125c119370d90e",
+  "experiments/attack_qcd_phase_boundary/poly_band208.left.interval.json": "52f4379f05c7e129172c300cb398a896e660d8a9e36d701820e6678655dc4d17",
+  "experiments/attack_qcd_phase_boundary/poly_band208.right.interval.json": "6a7566a0cf9b6c7b9e5619afa5cb3dbccaa47ddc78f44e761f12c0c7079be305",
+  "experiments/attack_qcd_phase_boundary/poly_band208.family.interval.json": "539a505e452291c1972e9673a700fdc9e5d3a41ff323474fb6a6abb8d8d6e09d"
+ },
+ "scope": "Recomputed pressure containment, endpoint matching, crust inequalities and saved interval tests. No new stellar integration.",
+ "full_cells": 388,
+ "partial_cells": 1,
+ "density_exit": [
+  "1.583394217440",
+  "1.583394217441"
+ ],
+ "polytrope_end_pressure": [
+  "3.321078237632",
+  "3.321078237633"
+ ],
+ "polytrope_end_energy": [
+  "224.211189202537",
+  "224.211189202538"
+ ],
+ "switch_pressure": [
+  "693.424877488484",
+  "693.424877488485"
+ ],
+ "comparison": [
+  {
+   "density": "1.595",
+   "pressure": [
+    "10.206944475201",
+    "10.206944475202"
+   ],
+   "upper_band": [
+    "9.794792361714",
+    "9.794792361715"
+   ],
+   "single_limit": null
+  },
+  {
+   "density": "1.61",
+   "pressure": [
+    "11.007805620445",
+    "11.007805620446"
+   ],
+   "upper_band": [
+    "10.064988114368",
+    "10.064988114369"
+   ],
+   "single_limit": "10.1"
+  },
+  {
+   "density": "1.65",
+   "pressure": [
+    "13.155572176519",
+    "13.155572176520"
+   ],
+   "upper_band": [
+    "10.809116329497",
+    "10.809116329498"
+   ],
+   "single_limit": "11.5"
+  }
+ ],
+ "archived": {
+  "heavy": {
+   "central_pressure_dyadic": [
+    "269.000000000000",
+    "269.000000000000"
+   ],
+   "mass": [
+    "2.080259076597",
+    "2.080259076598"
+   ],
+   "radius": [
+    "11.959366338133",
+    "11.959366338134"
+   ],
+   "tidal": [
+    "23.268923416405",
+    "23.268923416406"
+   ],
+   "radial_surface": [
+    "1.893323718987",
+    "1.893323718988"
+   ]
+  },
+  "left": {
+   "central_pressure_dyadic": [
+    "47.934299586999",
+    "47.934299587001"
+   ],
+   "mass": [
+    "1.399999999936",
+    "1.399999999937"
+   ],
+   "radius": [
+    "12.545439324734",
+    "12.545439324735"
+   ],
+   "tidal": [
+    "579.935799120657",
+    "579.935799120662"
+   ],
+   "radial_surface": [
+    "4.068587392597",
+    "4.068587392598"
+   ]
+  },
+  "right": {
+   "central_pressure_dyadic": [
+    "47.934299595999",
+    "47.934299596001"
+   ],
+   "mass": [
+    "1.400000000074",
+    "1.400000000075"
+   ],
+   "radius": [
+    "12.545439324855",
+    "12.545439324856"
+   ],
+   "tidal": [
+    "579.935798816115",
+    "579.935798816121"
+   ],
+   "radial_surface": [
+    "4.068587392058",
+    "4.068587392059"
+   ]
+  },
+  "family": {
+   "central_pressure_dyadic": [
+    "47.934299586999",
+    "47.934299596001"
+   ],
+   "mass": [
+    "1.399999996286",
+    "1.400000003724"
+   ],
+   "radius": [
+    "12.545439307647",
+    "12.545439341943"
+   ],
+   "tidal": [
+    "579.921485516584",
+    "579.950113126493"
+   ],
+   "radial_surface": [
+    "4.068587383129",
+    "4.068587401526"
+   ]
+  }
+ }
+}

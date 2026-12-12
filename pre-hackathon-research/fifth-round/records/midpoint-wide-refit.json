@@ -1,0 +1,2719 @@
+{
+  "scope": "Uniform midpoint source grids. Exact decimal geometry and core radius interval as in the linked area record. The source samples use real functions. Both stored foreground enclosures are inputs. A failed endpoint test leaves feasibility open.",
+  "inputs_sha256": {
+    "midpoint_area.py": "25a04e64381a18a98889178641a37c1fa416f3df68921cf649212395a3e5f26c",
+    "midpoint_area.cpp": "680a3a06312f1cb133f8e726217e7ada4ea460a0eac2c9c8aaaf26afc7f49c83",
+    "continuous_area.cpp": "c6a78a1b4f155e92fbd83e13fe6d78642e3a96454a9121a277ad8c18e2e865ba",
+    "area-wide-refit.json": "24a687e17203598deae0c3dfa1934a3f160babe739733be80cdbe18ed52b08b7",
+    "lensing-extended-aperture.json": "6233610ab0dd2dcec926f951b5f806c9e32eae29307877ff8078ed79ce550463",
+    "trial1.json": "43a54b0ceb5cbb7b78f5bc6d1a0a7b4f6daa252b061114240d76d833c35ef33d",
+    "psf_71x71.fits": "8e91eafecf4a8b2967ef7c9588b7e721f7f75bde653b94bb679432cecc9e8c59"
+  },
+  "centre_micro": [
+    1200000,
+    -178000
+  ],
+  "core_radius_arcsec": [
+    "0",
+    "0.0001"
+  ],
+  "max_half_width_micro": [
+    250,
+    500
+  ],
+  "foreground_order": [
+    "25 samples, exact and binary64",
+    "uniform detector area"
+  ],
+  "N": 30,
+  "systematic": {
+    "numerator": 735525411,
+    "denominator": 812354960,
+    "upper_ppm": 905424
+  },
+  "amplitude_sum": 319999999000,
+  "sky": -150000000,
+  "weight_denominator": 10000000000,
+  "visited": [
+    29241,
+    2348,
+    4956,
+    11824,
+    34380,
+    114432,
+    415756,
+    1585176
+  ],
+  "pruned": [
+    28654,
+    1109,
+    2000,
+    3229,
+    5772,
+    10493,
+    19462,
+    0
+  ],
+  "levels": [
+    {
+      "side": 2,
+      "source_integer_rows_sha256": "4d2e3356b03597f254f3952a5aaa8100e37aa3f9142acff1483e9a55cd216b73",
+      "tests": [
+        {
+          "half_width_micro": [
+            0,
+            0
+          ],
+          "foreground": [
+            {
+              "worst_row": 183,
+              "largest_statistical": {
+                "numerator": 186323137325149249601673,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905418
+              },
+              "minimum_row": 183,
+              "minimum_slack": 99655193328407173114711040,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 183,
+              "largest_statistical": {
+                "numerator": 186323334140433624601673,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905419
+              },
+              "minimum_row": 183,
+              "minimum_slack": 99654185634151173114711040,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            5,
+            10
+          ],
+          "foreground": [
+            {
+              "worst_row": 183,
+              "largest_statistical": {
+                "numerator": 11645199748641788427253,
+                "denominator": 12861690142006485975040,
+                "upper_ppm": 905418
+              },
+              "minimum_row": 183,
+              "minimum_slack": 99654893024436023114711040,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 183,
+              "largest_statistical": {
+                "numerator": 11645212049597061864753,
+                "denominator": 12861690142006485975040,
+                "upper_ppm": 905419
+              },
+              "minimum_row": 183,
+              "minimum_slack": 99653885330180023114711040,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            10,
+            10
+          ],
+          "foreground": [
+            {
+              "worst_row": 183,
+              "largest_statistical": {
+                "numerator": 186323224300869073820423,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905418
+              },
+              "minimum_row": 183,
+              "minimum_slack": 99654748012721673114711040,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 183,
+              "largest_statistical": {
+                "numerator": 186323421116153448820423,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905419
+              },
+              "minimum_row": 183,
+              "minimum_slack": 99653740318465673114711040,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            20,
+            40
+          ],
+          "foreground": [
+            {
+              "worst_row": 183,
+              "largest_statistical": {
+                "numerator": 186323373732797999601673,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905419
+              },
+              "minimum_row": 183,
+              "minimum_slack": 99653982921245573114711040,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 183,
+              "largest_statistical": {
+                "numerator": 186323570548082374601673,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905420
+              },
+              "minimum_row": 183,
+              "minimum_slack": 99652975226989573114711040,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            40,
+            40
+          ],
+          "foreground": [
+            {
+              "worst_row": 183,
+              "largest_statistical": {
+                "numerator": 186323488242662921476673,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905419
+              },
+              "minimum_row": 183,
+              "minimum_slack": 99653396630737173114711040,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 183,
+              "largest_statistical": {
+                "numerator": 186323685057947296476673,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905420
+              },
+              "minimum_row": 183,
+              "minimum_slack": 99652388936481173114711040,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            50,
+            100
+          ],
+          "foreground": [
+            {
+              "worst_row": 183,
+              "largest_statistical": {
+                "numerator": 186323737320127569914173,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905421
+              },
+              "minimum_row": 183,
+              "minimum_slack": 99652121354118173114711040,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 183,
+              "largest_statistical": {
+                "numerator": 186323934135411944914173,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905422
+              },
+              "minimum_row": 183,
+              "minimum_slack": 99651113659862173114711040,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            100,
+            100
+          ],
+          "foreground": [
+            {
+              "worst_row": 183,
+              "largest_statistical": {
+                "numerator": 186324029692105304289173,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905422
+              },
+              "minimum_row": 183,
+              "minimum_slack": 99650624409592173114711040,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 183,
+              "largest_statistical": {
+                "numerator": 186324226507389679289173,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905423
+              },
+              "minimum_row": 183,
+              "minimum_slack": 99649616715336173114711040,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            140,
+            140
+          ],
+          "foreground": [
+            {
+              "worst_row": 183,
+              "largest_statistical": {
+                "numerator": 186324400707181476164173,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905424
+              },
+              "minimum_row": 183,
+              "minimum_slack": 99648724812402173114711040,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 183,
+              "largest_statistical": {
+                "numerator": 186324597522465851164173,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905425
+              },
+              "minimum_row": 183,
+              "minimum_slack": 99647717118146173114711040,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            150,
+            200
+          ],
+          "foreground": [
+            {
+              "worst_row": 183,
+              "largest_statistical": {
+                "numerator": 186324668256448858976673,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905425
+              },
+              "minimum_row": 183,
+              "minimum_slack": 99647354960153173114711040,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 183,
+              "largest_statistical": {
+                "numerator": 186324865071733233976673,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905426
+              },
+              "minimum_row": 183,
+              "minimum_slack": 99646347265897173114711040,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            200,
+            300
+          ],
+          "foreground": [
+            {
+              "worst_row": 183,
+              "largest_statistical": {
+                "numerator": 186325336740313898039173,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905428
+              },
+              "minimum_row": 183,
+              "minimum_slack": 99643932322764173114711040,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 6683,
+              "largest_statistical": {
+                "numerator": 247217787604389879351697,
+                "denominator": 272872583508421205032960,
+                "upper_ppm": 905983
+              },
+              "minimum_row": 183,
+              "minimum_slack": 99642924628508173114711040,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            250,
+            500
+          ],
+          "foreground": [
+            {
+              "worst_row": 2252,
+              "largest_statistical": {
+                "numerator": 471449198024444053032417,
+                "denominator": 514467605680259439001600,
+                "upper_ppm": 916383
+              },
+              "minimum_row": 2252,
+              "minimum_slack": 88101698879109910464886784,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 2252,
+              "largest_statistical": {
+                "numerator": 235724718291876093899021,
+                "denominator": 257233802840129719500800,
+                "upper_ppm": 916384
+              },
+              "minimum_row": 2252,
+              "minimum_slack": 88101210309646850464886784,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "side": 4,
+      "source_integer_rows_sha256": "ef963aa774069ad26d0b7260505c96997447585d4d0067fb3a3a8d877af2139f",
+      "tests": [
+        {
+          "half_width_micro": [
+            0,
+            0
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 93158112374813898754421,
+                "denominator": 102893521136051887800320,
+                "upper_ppm": 905384
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99690585715077007830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 6662,
+              "largest_statistical": {
+                "numerator": 90721908200186413307309,
+                "denominator": 100200057810510042628096,
+                "upper_ppm": 905408
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99683619272530447830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            5,
+            10
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186316293434243197899467,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905384
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99690234049846157830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 6662,
+              "largest_statistical": {
+                "numerator": 362887830406998397369861,
+                "denominator": 400800231242040170512384,
+                "upper_ppm": 905409
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99683267607299597830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            10,
+            10
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 46579080936631329260023,
+                "denominator": 51446760568025943900160,
+                "upper_ppm": 905385
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99690078850961707830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 6662,
+              "largest_statistical": {
+                "numerator": 181443968275253090286493,
+                "denominator": 200400115621020085256192,
+                "upper_ppm": 905409
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99683112408415147830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            20,
+            40
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 93158250714415207348171,
+                "denominator": 102893521136051887800320,
+                "upper_ppm": 905386
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99689169117559607830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 6662,
+              "largest_statistical": {
+                "numerator": 45361053338386863880217,
+                "denominator": 50100028905255021314048,
+                "upper_ppm": 905410
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99682202675013047830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            40,
+            40
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 93158311959115187816921,
+                "denominator": 102893521136051887800320,
+                "upper_ppm": 905386
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99688541971831807830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 6662,
+              "largest_statistical": {
+                "numerator": 90722213909478385963559,
+                "denominator": 100200057810510042628096,
+                "upper_ppm": 905411
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99681575529285247830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            50,
+            100
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 5822403942229356831331,
+                "denominator": 6430845071003242987520,
+                "upper_ppm": 905388
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99686994538313507830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 6662,
+              "largest_statistical": {
+                "numerator": 181444817486655102005243,
+                "denominator": 200400115621020085256192,
+                "upper_ppm": 905413
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99680028095766947830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            100,
+            100
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 93158619288098371410671,
+                "denominator": 102893521136051887800320,
+                "upper_ppm": 905389
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99685394923044007830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 6662,
+              "largest_statistical": {
+                "numerator": 45361341135536785755217,
+                "denominator": 50100028905255021314048,
+                "upper_ppm": 905416
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99678428480497447830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            140,
+            140
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 93158829475774660473171,
+                "denominator": 102893521136051887800320,
+                "upper_ppm": 905391
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99683242601238807830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 6662,
+              "largest_statistical": {
+                "numerator": 22680750260977128229171,
+                "denominator": 25050014452627510657024,
+                "upper_ppm": 905419
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99676276158692247830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            150,
+            200
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 46579495300839395666273,
+                "denominator": 51446760568025943900160,
+                "upper_ppm": 905393
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99681592671980507830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 6662,
+              "largest_statistical": {
+                "numerator": 25920915580585480531999,
+                "denominator": 28628587945860012179456,
+                "upper_ppm": 905421
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99674626229433947830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            200,
+            300
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 93159378088101008129421,
+                "denominator": 102893521136051887800320,
+                "upper_ppm": 905396
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99677624811017007830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 6662,
+              "largest_statistical": {
+                "numerator": 90723741298600964088559,
+                "denominator": 100200057810510042628096,
+                "upper_ppm": 905427
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99670658368470447830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            250,
+            500
+          ],
+          "foreground": [
+            {
+              "worst_row": 2252,
+              "largest_statistical": {
+                "numerator": 116540058494541879957323,
+                "denominator": 128616901420064859750400,
+                "upper_ppm": 906103
+              },
+              "minimum_row": 2252,
+              "minimum_slack": 98933497245884250464886784,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 2252,
+              "largest_statistical": {
+                "numerator": 466160472537475654594917,
+                "denominator": 514467605680259439001600,
+                "upper_ppm": 906103
+              },
+              "minimum_row": 2252,
+              "minimum_slack": 98933008676421190464886784,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "side": 8,
+      "source_integer_rows_sha256": "9c16564bb08d762e6a8eb27cc34f20b3e0c7d9706bcb9b398fc851b07ac96a96",
+      "tests": [
+        {
+          "half_width_micro": [
+            0,
+            0
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186321866153735139305717,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905412
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99661701726047417830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186323226787045014305717,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905418
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99654735283500857830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            5,
+            10
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 23290240297693526934699,
+                "denominator": 25723380284012971950080,
+                "upper_ppm": 905412
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99661413839644467830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 23290410376857261309699,
+                "denominator": 25723380284012971950080,
+                "upper_ppm": 905418
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99654447397097907830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            10,
+            10
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186321944731310842430717,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905412
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99661299408859817830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186323305364620717430717,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905419
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99654332966313257830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            20,
+            40
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186322093009474358055717,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905413
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99660540224662617830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186323453642784233055717,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905419
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99653573782116057830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            40,
+            40
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186322183654641076805717,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905413
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99660076121409017830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186323544287950951805717,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905420
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99653109678862457830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            50,
+            100
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186322443015517756493217,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905414
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99658748193720417830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186323803648827631493217,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905421
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99651781751173857830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            100,
+            100
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186322675859015608055717,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905416
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99657556035011417830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186324036492325483055717,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905422
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99650589592464857830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            140,
+            140
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186323014630609045555717,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905417
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99655821524453017830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186324375263918920555717,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905424
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99648855081906457830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            150,
+            200
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186323294046774787743217,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905419
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99654390913684417830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186324654680084662743217,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905425
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99647424471137857830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            200,
+            300
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186323944642649201805717,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905422
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99651059862807417830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186325305275959076805717,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905428
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99644093420260857830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            250,
+            500
+          ],
+          "foreground": [
+            {
+              "worst_row": 2252,
+              "largest_statistical": {
+                "numerator": 233980771541170937649021,
+                "denominator": 257233802840129719500800,
+                "upper_ppm": 909604
+              },
+              "minimum_row": 2252,
+              "minimum_slack": 95244416200535170464886784,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 2252,
+              "largest_statistical": {
+                "numerator": 467961781641650010063667,
+                "denominator": 514467605680259439001600,
+                "upper_ppm": 909604
+              },
+              "minimum_row": 2252,
+              "minimum_slack": 95243927631072110464886784,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "side": 16,
+      "source_integer_rows_sha256": "cacd135000b6b040e243b79edb3fbdeff179fc39e44b05bc606aedffae7aadd3",
+      "tests": [
+        {
+          "half_width_micro": [
+            0,
+            0
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 23290222158569355059699,
+                "denominator": 25723380284012971950080,
+                "upper_ppm": 905411
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99662156818170547830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 23290392237733089434699,
+                "denominator": 25723380284012971950080,
+                "upper_ppm": 905418
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99655190375623987830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            5,
+            10
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186321838778521158836967,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905411
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99661841887142997830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186323199411831033836967,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905418
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99654875444596437830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            10,
+            10
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 2911279096026575876603,
+                "denominator": 3215422535501621493760,
+                "upper_ppm": 905412
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99661722247182947830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 1455650177961021336739,
+                "denominator": 1607711267750810746880,
+                "upper_ppm": 905418
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99654755804636387830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            20,
+            40
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 1455640822317111180489,
+                "denominator": 1607711267750810746880,
+                "upper_ppm": 905412
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99660887119429347830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 2911302904529689157853,
+                "denominator": 3215422535501621493760,
+                "upper_ppm": 905419
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99653920676882787830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            40,
+            40
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 23290264996739433184699,
+                "denominator": 25723380284012971950080,
+                "upper_ppm": 905413
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99660402166724147830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 23290435075903167559699,
+                "denominator": 25723380284012971950080,
+                "upper_ppm": 905419
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99653435724177587830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            50,
+            100
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 23290300872436737872199,
+                "denominator": 25723380284012971950080,
+                "upper_ppm": 905414
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99658932698162547830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 23290470951600472247199,
+                "denominator": 25723380284012971950080,
+                "upper_ppm": 905421
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99651966255615987830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            100,
+            100
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 23290331251979901934699,
+                "denominator": 25723380284012971950080,
+                "upper_ppm": 905415
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99657688352074547830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 23290501331143636309699,
+                "denominator": 25723380284012971950080,
+                "upper_ppm": 905422
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99650721909527987830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            140,
+            140
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 23290376754130448809699,
+                "denominator": 25723380284012971950080,
+                "upper_ppm": 905417
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99655824583988147830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 23290546833294183184699,
+                "denominator": 25723380284012971950080,
+                "upper_ppm": 905424
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99648858141441587830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            150,
+            200
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 11645207570735532022037,
+                "denominator": 12861690142006485975040,
+                "upper_ppm": 905419
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99654252238516547830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 11645292610317399209537,
+                "denominator": 12861690142006485975040,
+                "upper_ppm": 905425
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99647285795969987830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            200,
+            300
+          ],
+          "foreground": [
+            {
+              "worst_row": 2783,
+              "largest_statistical": {
+                "numerator": 466545526827632399768249,
+                "denominator": 514467605680259439001600,
+                "upper_ppm": 906852
+              },
+              "minimum_row": 2783,
+              "minimum_slack": 98144417490180176349902848,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 2783,
+              "largest_statistical": {
+                "numerator": 466546041719724450549499,
+                "denominator": 514467605680259439001600,
+                "upper_ppm": 906853
+              },
+              "minimum_row": 2783,
+              "minimum_slack": 98143362991175656349902848,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            250,
+            500
+          ],
+          "foreground": [
+            {
+              "worst_row": 2252,
+              "largest_statistical": {
+                "numerator": 468446041848328135063667,
+                "denominator": 514467605680259439001600,
+                "upper_ppm": 910546
+              },
+              "minimum_row": 2252,
+              "minimum_slack": 94252162727795310464886784,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 2252,
+              "largest_statistical": {
+                "numerator": 117111570101909067457323,
+                "denominator": 128616901420064859750400,
+                "upper_ppm": 910546
+              },
+              "minimum_row": 2252,
+              "minimum_slack": 94251674158332250464886784,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "side": 32,
+      "source_integer_rows_sha256": "3dc209bb8f9707dfce8a19593d3eb149224ff1e6d1b278e4a57ef144e689b752",
+      "tests": [
+        {
+          "half_width_micro": [
+            0,
+            0
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186321852911580174461967,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905412
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99661769525880837830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186323213544890049461967,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905418
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99654803083334277830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            5,
+            10
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 11645119594502574990787,
+                "denominator": 12861690142006485975040,
+                "upper_ppm": 905412
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99661459251520387830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 11645204634084442178287,
+                "denominator": 12861690142006485975040,
+                "upper_ppm": 905418
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99654492808973827830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            10,
+            10
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186321937019414901024467,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905412
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99661338893767037830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186323297652724776024467,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905419
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99654372451220477830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            20,
+            40
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186322097259890486961967,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905413
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99660518462532037830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186323457893200361961967,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905419
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99653552019985477830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            40,
+            40
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186322192535404236961967,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905413
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99660030651901637830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186323553168714111961967,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905420
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99653064209355077830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            50,
+            100
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186322473514687010399467,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905415
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99658592037973837830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186323834147996885399467,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905421
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99651625595427277830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            100,
+            100
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186322717933566111961967,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905416
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99657340613312837830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186324078566875986961967,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905422
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99650374170766277830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            140,
+            140
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186323078840624549461967,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905417
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99655492769173637830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186324439473934424461967,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905424
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99648526326627077830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            150,
+            200
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186323379896526463524467,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905419
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99653951362955837830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186324740529836338524467,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905426
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99646984920409277830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            200,
+            300
+          ],
+          "foreground": [
+            {
+              "worst_row": 2783,
+              "largest_statistical": {
+                "numerator": 465856891860387634143249,
+                "denominator": 514467605680259439001600,
+                "upper_ppm": 905513
+              },
+              "minimum_row": 2783,
+              "minimum_slack": 99554741903097456349902848,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 2783,
+              "largest_statistical": {
+                "numerator": 465857406752479684924499,
+                "denominator": 514467605680259439001600,
+                "upper_ppm": 905514
+              },
+              "minimum_row": 2783,
+              "minimum_slack": 99553687404092936349902848,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            250,
+            500
+          ],
+          "foreground": [
+            {
+              "worst_row": 2252,
+              "largest_statistical": {
+                "numerator": 468407156449650381157417,
+                "denominator": 514467605680259439001600,
+                "upper_ppm": 910470
+              },
+              "minimum_row": 2252,
+              "minimum_slack": 94331800024287350464886784,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 2252,
+              "largest_statistical": {
+                "numerator": 234203697504479257961521,
+                "denominator": 257233802840129719500800,
+                "upper_ppm": 910471
+              },
+              "minimum_row": 2252,
+              "minimum_slack": 94331311454824290464886784,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "side": 64,
+      "source_integer_rows_sha256": "002ec3d6e01c48b8fc566327ebb8dd1837026a4203cdd4791b1d828316a5344e",
+      "tests": [
+        {
+          "half_width_micro": [
+            0,
+            0
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186321883721611943993217,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905412
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99661611778518177830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186323244354921818993217,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905418
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99654645335971617830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            5,
+            10
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 93160972337086738598171,
+                "denominator": 102893521136051887800320,
+                "upper_ppm": 905412
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99661299701403127830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 93161652653741676098171,
+                "denominator": 102893521136051887800320,
+                "upper_ppm": 905419
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99654333258856567830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            10,
+            10
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186321968215053350243217,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905412
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99661179172098177830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186323328848363225243217,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905419
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99654212729551617830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            20,
+            40
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186322129478442061180717,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905413
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99660353503547977830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186323490111751936180717,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905419
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99653387061001417830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            40,
+            40
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186322224888040850243217,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905413
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99659865006402177830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186323585521350725243217,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905420
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99652898563855617830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            50,
+            100
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186322507846607158836967,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905415
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99658416258542677830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186323868479917033836967,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905421
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99651449815996117830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            100,
+            100
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186322752601000615868217,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905416
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99657163116048177830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186324113234310490868217,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905422
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99650196673501617830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            140,
+            140
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186323115051851397118217,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905418
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99655307367692177830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186324475685161272118217,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905424
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99648340925145617830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            150,
+            200
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186323418088222393211967,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905419
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99653755821472677830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186324778721532268211967,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905426
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99646789378926117830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            200,
+            300
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186324116018510576805717,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905423
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99650182418397177830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 186325476651820451805717,
+                "denominator": 205787042272103775600640,
+                "upper_ppm": 905429
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99643215975850617830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            250,
+            500
+          ],
+          "foreground": [
+            {
+              "worst_row": 2252,
+              "largest_statistical": {
+                "numerator": 117101316723718266676073,
+                "denominator": 128616901420064859750400,
+                "upper_ppm": 910467
+              },
+              "minimum_row": 2252,
+              "minimum_slack": 94335669832471290464886784,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 2252,
+              "largest_statistical": {
+                "numerator": 468405505454181201469917,
+                "denominator": 514467605680259439001600,
+                "upper_ppm": 910467
+              },
+              "minimum_row": 2252,
+              "minimum_slack": 94335181263008230464886784,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "side": 128,
+      "source_integer_rows_sha256": "afecb5ea6cad5931836406633cefefe61e1a6d2e4bb8e6fafb2c07aa3ee4bc4c",
+      "tests": [
+        {
+          "half_width_micro": [
+            0,
+            0
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 23290236100321480059699,
+                "denominator": 25723380284012971950080,
+                "upper_ppm": 905412
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99661585764003507830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 23290406179485214434699,
+                "denominator": 25723380284012971950080,
+                "upper_ppm": 905418
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99654619321456947830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            5,
+            10
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 46580487412781993322523,
+                "denominator": 51446760568025943900160,
+                "upper_ppm": 905412
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99661274219396107830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 46580827571109462072523,
+                "denominator": 51446760568025943900160,
+                "upper_ppm": 905419
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99654307776849547830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            10,
+            10
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 93160986511680070629421,
+                "denominator": 102893521136051887800320,
+                "upper_ppm": 905412
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99661154553567407830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 93161666828335008129421,
+                "denominator": 102893521136051887800320,
+                "upper_ppm": 905419
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99654188111020847830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            20,
+            40
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 23290266767940562090949,
+                "denominator": 25723380284012971950080,
+                "upper_ppm": 905413
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99660329618325907830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 23290436847104296465949,
+                "denominator": 25723380284012971950080,
+                "upper_ppm": 905419
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99653363175779347830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            40,
+            40
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 2911284826229029001603,
+                "denominator": 3215422535501621493760,
+                "upper_ppm": 905413
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99659844574443107830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 1455653043062247899239,
+                "denominator": 1607711267750810746880,
+                "upper_ppm": 905420
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99652878131896547830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            50,
+            100
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 2911289248259282907853,
+                "denominator": 3215422535501621493760,
+                "upper_ppm": 905415
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99658395563569507830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 363913813519343713091,
+                "denominator": 401927816937702686720,
+                "upper_ppm": 905421
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99651429121022947830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            100,
+            100
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 46580688739362735510023,
+                "denominator": 51446760568025943900160,
+                "upper_ppm": 905416
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99657151051022507830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 46581028897690204260023,
+                "denominator": 51446760568025943900160,
+                "upper_ppm": 905423
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99650184608475947830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            140,
+            140
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 46580779079938926916273,
+                "denominator": 51446760568025943900160,
+                "upper_ppm": 905418
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99655300876022107830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 46581119238266395666273,
+                "denominator": 51446760568025943900160,
+                "upper_ppm": 905424
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99648334433475547830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            150,
+            200
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 46580854852242813635023,
+                "denominator": 51446760568025943900160,
+                "upper_ppm": 905419
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99653749059238507830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 46581195010570282385023,
+                "denominator": 51446760568025943900160,
+                "upper_ppm": 905426
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99646782616691947830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            200,
+            300
+          ],
+          "foreground": [
+            {
+              "worst_row": 171,
+              "largest_statistical": {
+                "numerator": 46581029076490079260023,
+                "denominator": 51446760568025943900160,
+                "upper_ppm": 905423
+              },
+              "minimum_row": 171,
+              "minimum_slack": 99650180946654507830005760,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 34,
+              "largest_statistical": {
+                "numerator": 232909185066601684645903,
+                "denominator": 257233802840129719500800,
+                "upper_ppm": 905438
+              },
+              "minimum_row": 34,
+              "minimum_slack": 99633634400370830765658112,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        },
+        {
+          "half_width_micro": [
+            250,
+            500
+          ],
+          "foreground": [
+            {
+              "worst_row": 2252,
+              "largest_statistical": {
+                "numerator": 58550329581241149939599,
+                "denominator": 64308450710032429875200,
+                "upper_ppm": 910461
+              },
+              "minimum_row": 2252,
+              "minimum_slack": 94341056574116330464886784,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            },
+            {
+              "worst_row": 2252,
+              "largest_statistical": {
+                "numerator": 468402875209237334282417,
+                "denominator": 514467605680259439001600,
+                "upper_ppm": 910462
+              },
+              "minimum_row": 2252,
+              "minimum_slack": 94340568004653270464886784,
+              "slack_denominator": 11529215046068469760000000000,
+              "failed_rows": [],
+              "checked": 6688
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

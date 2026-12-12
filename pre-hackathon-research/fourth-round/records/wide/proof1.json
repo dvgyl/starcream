@@ -1,0 +1,385 @@
+{
+  "amplitude_numerator": 319999999000,
+  "checked_counts": {
+    "foreground": 6,
+    "observations": 6688,
+    "source": 13,
+    "systematic_floors": 6680
+  },
+  "engine_input_sha256": "2d97c83e065eaebbc38f1791f556771b84f5179b0e6e4d496420a438aa084b3f",
+  "fixed_centre_millionths": [
+    1200000,
+    -178000
+  ],
+  "hashes": {
+    "datasets/cowls/M25/COSJ100018+022138/F277W/data.fits": "9633efb1b40df349972b8a6b1036a2b9630a732d726aff272eb809685505ea6c",
+    "datasets/cowls/M25/COSJ100018+022138/F277W/mask_extra_galaxies.fits": "7e20b820561b5af57818dcd2c67f2f2c12ae91c2e74df6b24c2d8510152e467e",
+    "datasets/cowls/M25/COSJ100018+022138/F277W/noise_map.fits": "183a6efe134b63b0999957f2d57cfb617faef1fc7f3bf37b61aed3f4231d333b",
+    "datasets/cowls/M25/COSJ100018+022138/F277W/psf_71x71.fits": "8e91eafecf4a8b2967ef7c9588b7e721f7f75bde653b94bb679432cecc9e8c59",
+    "pre-hackathon-research/2026-12-11/lensing-research.json": "e90fbb7d50dc5769e8074258db54202ce30d89949b1c4e63ea242961e7d31f3d",
+    "pre-hackathon-research/second-round/records/lensing-extended-aperture.json": "6233610ab0dd2dcec926f951b5f806c9e32eae29307877ff8078ed79ce550463",
+    "pre-hackathon-research/second-round/records/lensing-joint-refit.json": "cb0b01be87bd4f258c9fc86c80423b7b2734c5c6d0d777099a409926fd5ba2cf",
+    "trial": "43a54b0ceb5cbb7b78f5bc6d1a0a7b4f6daa252b061114240d76d833c35ef33d"
+  },
+  "kernel_norm": "2504247036802137371301626413133/2503739015395108512305611727547",
+  "kernel_signed_sum": "2503739015395108512305611727547/2535301200456458802993406410752",
+  "levels": [
+    {
+      "corner_counts": [
+        365,
+        365,
+        365,
+        365
+      ],
+      "half_widths_millionths": [
+        50,
+        100
+      ],
+      "limb_rows_sha256": "cd1f916ee2eae2800618c8362be73e31f0cdcc5deeb4177557a93a48e5a03ba5",
+      "minimum_native_slack_trillionths": 8643592464,
+      "offset_or_pair": [
+        -10,
+        5
+      ],
+      "open_rows": 0,
+      "proved_corner_violations": [],
+      "rays": 4,
+      "row": 183,
+      "statistical_upper_trillionths": 905418535175
+    },
+    {
+      "corner_counts": [
+        375,
+        375,
+        375,
+        375
+      ],
+      "half_widths_millionths": [
+        250,
+        500
+      ],
+      "limb_rows_sha256": "f57a8392abb7be153086ad58fc9b793bdb5ed02a39f11edc7c10866b689da135",
+      "minimum_native_slack_trillionths": 7794119765,
+      "offset_or_pair": [
+        -13,
+        26
+      ],
+      "open_rows": 0,
+      "proved_corner_violations": [],
+      "rays": 4,
+      "row": 2252,
+      "statistical_upper_trillionths": 914713787410
+    },
+    {
+      "corner_counts": [
+        1449,
+        1449,
+        1449,
+        1449
+      ],
+      "half_widths_millionths": [
+        50,
+        100
+      ],
+      "limb_rows_sha256": "41f62ff965c55a9604982790a4b8dc0e944765521c074cc30e18a89e1923b0a4",
+      "minimum_native_slack_trillionths": 8646628799,
+      "offset_or_pair": [
+        -11,
+        4
+      ],
+      "open_rows": 0,
+      "proved_corner_violations": [],
+      "rays": 16,
+      "row": 171,
+      "statistical_upper_trillionths": 905385310444
+    },
+    {
+      "corner_counts": [
+        1477,
+        1477,
+        1477,
+        1477
+      ],
+      "half_widths_millionths": [
+        250,
+        500
+      ],
+      "limb_rows_sha256": "57bd34654d357b6a7b89cfdd5ef87230d01016fa37af30e370b288cee0fd927f",
+      "minimum_native_slack_trillionths": 8579142760,
+      "offset_or_pair": [
+        -4,
+        -28
+      ],
+      "open_rows": 0,
+      "proved_corner_violations": [],
+      "rays": 16,
+      "row": 2783,
+      "statistical_upper_trillionths": 906123768264
+    },
+    {
+      "corner_counts": [
+        5810,
+        5810,
+        5810,
+        5810
+      ],
+      "half_widths_millionths": [
+        50,
+        100
+      ],
+      "limb_rows_sha256": "7d11b6bd6982b5b20b9fec20f10e6a70782e3c38cfbb6314794eaf5676992d83",
+      "minimum_native_slack_trillionths": 8644125044,
+      "offset_or_pair": [
+        -11,
+        4
+      ],
+      "open_rows": 0,
+      "proved_corner_violations": [],
+      "rays": 64,
+      "row": 171,
+      "statistical_upper_trillionths": 905412707479
+    },
+    {
+      "corner_counts": [
+        5892,
+        5892,
+        5892,
+        5892
+      ],
+      "half_widths_millionths": [
+        250,
+        500
+      ],
+      "limb_rows_sha256": "19c0a3ad9530d329d36dd42ad63824b9ce0e8084cfd0d6339c7e9331536f2439",
+      "minimum_native_slack_trillionths": 8384707540,
+      "offset_or_pair": [
+        -13,
+        26
+      ],
+      "open_rows": 0,
+      "proved_corner_violations": [],
+      "rays": 64,
+      "row": 2252,
+      "statistical_upper_trillionths": 908251352133
+    },
+    {
+      "corner_counts": [
+        23195,
+        23195,
+        23195,
+        23195
+      ],
+      "half_widths_millionths": [
+        50,
+        100
+      ],
+      "limb_rows_sha256": "6850c2a287ba7c8cad3f0fb3d08fcbd2f0be57515e65a690e3801d8106073dde",
+      "minimum_native_slack_trillionths": 8644164316,
+      "offset_or_pair": [
+        -11,
+        4
+      ],
+      "open_rows": 0,
+      "proved_corner_violations": [],
+      "rays": 256,
+      "row": 171,
+      "statistical_upper_trillionths": 905412277745
+    },
+    {
+      "corner_counts": [
+        23612,
+        23612,
+        23612,
+        23612
+      ],
+      "half_widths_millionths": [
+        250,
+        500
+      ],
+      "limb_rows_sha256": "05a43e5b24d54959b33da3cfbb1c30927bc9ffee9be5b61bb04dc8043b594c8f",
+      "minimum_native_slack_trillionths": 8298933920,
+      "offset_or_pair": [
+        -13,
+        26
+      ],
+      "open_rows": 0,
+      "proved_corner_violations": [],
+      "rays": 256,
+      "row": 2252,
+      "statistical_upper_trillionths": 909189919587
+    },
+    {
+      "corner_counts": [
+        92756,
+        92756,
+        92756,
+        92756
+      ],
+      "half_widths_millionths": [
+        50,
+        100
+      ],
+      "limb_rows_sha256": "c78379eb1695d25ffba3b96092d718d9707bd33dd6ce455662b7679e6ee47d6b",
+      "minimum_native_slack_trillionths": 8644134198,
+      "offset_or_pair": [
+        -11,
+        4
+      ],
+      "open_rows": 0,
+      "proved_corner_violations": [],
+      "rays": 1024,
+      "row": 171,
+      "statistical_upper_trillionths": 905412607314
+    },
+    {
+      "corner_counts": [
+        94321,
+        94321,
+        94321,
+        94321
+      ],
+      "half_widths_millionths": [
+        250,
+        500
+      ],
+      "limb_rows_sha256": "5e23185e3e00d49758de069d72fcc5765e934849ee1fb327ad4bc951b51cfca2",
+      "minimum_native_slack_trillionths": 8309921058,
+      "offset_or_pair": [
+        -13,
+        26
+      ],
+      "open_rows": 0,
+      "proved_corner_violations": [],
+      "rays": 1024,
+      "row": 2252,
+      "statistical_upper_trillionths": 909069694165
+    },
+    {
+      "corner_counts": [
+        371014,
+        371014,
+        371014,
+        371014
+      ],
+      "half_widths_millionths": [
+        50,
+        100
+      ],
+      "limb_rows_sha256": "d913f180f1c35629025fd3a0f6fe23d7d9bed6cee27abb46bb5122aa53fdc7f9",
+      "minimum_native_slack_trillionths": 8644120894,
+      "offset_or_pair": [
+        -11,
+        4
+      ],
+      "open_rows": 0,
+      "proved_corner_violations": [],
+      "rays": 4096,
+      "row": 171,
+      "statistical_upper_trillionths": 905412752891
+    },
+    {
+      "corner_counts": [
+        377514,
+        377514,
+        377514,
+        377514
+      ],
+      "half_widths_millionths": [
+        250,
+        500
+      ],
+      "limb_rows_sha256": "cbaf7e3d23452be5f44c409d0ed041ff65ff0ef97d5458114fa6216ba647f92c",
+      "minimum_native_slack_trillionths": 8309775049,
+      "offset_or_pair": [
+        -13,
+        26
+      ],
+      "open_rows": 0,
+      "proved_corner_violations": [],
+      "rays": 4096,
+      "row": 2252,
+      "statistical_upper_trillionths": 909071291847
+    },
+    {
+      "corner_counts": [
+        1484025,
+        1484025,
+        1484025,
+        1484025
+      ],
+      "half_widths_millionths": [
+        50,
+        100
+      ],
+      "limb_rows_sha256": "529cbc590e2f8e8423f37975a95b2b8c51ce39db68968f3f262e15559950f02a",
+      "minimum_native_slack_trillionths": 8644118015,
+      "offset_or_pair": [
+        -11,
+        4
+      ],
+      "open_rows": 0,
+      "proved_corner_violations": [],
+      "rays": 16384,
+      "row": 171,
+      "statistical_upper_trillionths": 905412784392
+    },
+    {
+      "corner_counts": [
+        1509864,
+        1509864,
+        1509864,
+        1509864
+      ],
+      "half_widths_millionths": [
+        250,
+        500
+      ],
+      "limb_rows_sha256": "ba4430e08c11d3ea484f7c213c2ac7f6d176ec085f3f9878f80c4f32d56baa4f",
+      "minimum_native_slack_trillionths": 8309797688,
+      "offset_or_pair": [
+        -13,
+        26
+      ],
+      "open_rows": 0,
+      "proved_corner_violations": [],
+      "rays": 16384,
+      "row": 2252,
+      "statistical_upper_trillionths": 909071044128
+    }
+  ],
+  "order": "Original 140 pixels, 448 additional annulus pixels, 6067 outer pixels, 25 inner pixels, 8 shared differences. Indices start at zero.",
+  "proof_files_sha256": {
+    "wide.cc": "9fd6b93029c76225884d03f3cb710b897c0b0a273e2f27c3cf3101fb1f1962cb",
+    "wide.py": "275fd0ef22d3237d1a650bf3403baba6827b780e992afa6acb27980c591b9f87"
+  },
+  "sample_tolerance": "2^-33 per affine coefficient. 2^-33 per foreground sample in [0,1].",
+  "scene_denominator": 10000000000,
+  "scope": "Pre-event F277W. Fixed scene. The statistical radii are inputs. Each result concerns one closed rectangle and one midpoint rule.",
+  "sky_numerator": -150000000,
+  "summary": [
+    {
+      "minimum_slack_trillionths": 8643592464,
+      "total_open_rows": 0,
+      "widths": [
+        50,
+        100
+      ],
+      "worst_ratio_trillionths": 905418535175,
+      "worst_rays": 4,
+      "worst_row": 183
+    },
+    {
+      "minimum_slack_trillionths": 7794119765,
+      "total_open_rows": 0,
+      "widths": [
+        250,
+        500
+      ],
+      "worst_ratio_trillionths": 914713787410,
+      "worst_rays": 4,
+      "worst_row": 2252
+    }
+  ],
+  "systematic_peak_row": 4574,
+  "systematic_upper_trillionths": 905423672184
+}

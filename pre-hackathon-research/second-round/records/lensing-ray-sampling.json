@@ -1,0 +1,419 @@
+{
+  "scope": "Pre-event exploratory numerical sensitivity calculation for published discrete scenes. Fixed coefficients, sky, foreground, 5 by 5 foreground samples, signed kernel, masks and allowances. Only the number of source rays per detector pixel changes. This does not re-fit a galaxy, certify continuous optics, or test every solution.",
+  "reference_sha256": "e90fbb7d50dc5769e8074258db54202ce30d89949b1c4e63ea242961e7d31f3d",
+  "extended_sha256": "6233610ab0dd2dcec926f951b5f806c9e32eae29307877ff8078ed79ce550463",
+  "method": [
+    "Rows use the relevant detector order, then the eight differences. For each side length n use offsets (i+0.5)/n-0.5 for i=0 through n-1 on each axis. Use binary64 calculations at the centre of each stated lens box.",
+    "Fixed peak is the largest absolute residual divided by its statistical allowance with the original pixel shifts and their shared differences. Reoptimized peak is the minimum of this largest ratio over all shared shifts subject to the original per-pixel systematic limits. Values greater than one fail.",
+    "Let a be data minus predictions, s the systematic limits, and e the residual after applying a shift. Then a-s <= e <= a+s. Join each pixel to a zero-residual node by an edge of length its statistical allowance. Join each differenced pair by an edge of length its difference allowance. At statistical multiplier t the allowed residuals satisfy |e_i-e_j| <= t times each edge length. Let d be shortest path length.",
+    "The smallest multiplier is the largest positive (lower_i-upper_j)/d_ij over ordered pairs, including the zero node. Necessity follows by summing edge inequalities. Sufficiency follows from the assignment e_j=max_i(lower_i-t*d_ij), which stays in each interval and obeys the edge bounds by the triangle inequality. Only contrast endpoints need extra pair checks. All other paths pass through zero. Reconstruct a full shift vector and recheck every row."
+  ],
+  "scenes": [
+    {
+      "name": "wide_N30",
+      "N": 30,
+      "b": 1.2,
+      "gamma1": -0.178,
+      "n_pixels": 6680,
+      "cases": [
+        {
+          "fixed_failing_rows": [],
+          "fixed_peak": 0.9531130066368136,
+          "fixed_peak_row": 106,
+          "reoptimized_peak": 0.8042640375993766,
+          "reoptimized_limiter": [
+            2506
+          ],
+          "rays_per_pixel": 4,
+          "limiter_offsets": [
+            [
+              -9,
+              27
+            ]
+          ]
+        },
+        {
+          "fixed_failing_rows": [
+            34
+          ],
+          "fixed_peak": 1.1856331917646983,
+          "fixed_peak_row": 34,
+          "reoptimized_peak": 1.024853486515986,
+          "reoptimized_limiter": [
+            34
+          ],
+          "rays_per_pixel": 16,
+          "limiter_offsets": [
+            [
+              -6,
+              0
+            ]
+          ]
+        },
+        {
+          "fixed_failing_rows": [
+            34
+          ],
+          "fixed_peak": 1.1865286909754993,
+          "fixed_peak_row": 34,
+          "reoptimized_peak": 1.025748985726787,
+          "reoptimized_limiter": [
+            34
+          ],
+          "rays_per_pixel": 64,
+          "limiter_offsets": [
+            [
+              -6,
+              0
+            ]
+          ]
+        },
+        {
+          "fixed_failing_rows": [
+            34
+          ],
+          "fixed_peak": 1.1880241837449521,
+          "fixed_peak_row": 34,
+          "reoptimized_peak": 1.0272444784962396,
+          "reoptimized_limiter": [
+            34
+          ],
+          "rays_per_pixel": 256,
+          "limiter_offsets": [
+            [
+              -6,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dense_N28",
+      "N": 28,
+      "b": 1.2,
+      "gamma1": -0.178,
+      "n_pixels": 588,
+      "cases": [
+        {
+          "fixed_failing_rows": [],
+          "fixed_peak": 0.839923226763666,
+          "fixed_peak_row": 310,
+          "reoptimized_peak": 0.7665997240129242,
+          "reoptimized_limiter": [
+            170
+          ],
+          "rays_per_pixel": 4,
+          "limiter_offsets": [
+            [
+              -11,
+              3
+            ]
+          ]
+        },
+        {
+          "fixed_failing_rows": [
+            47,
+            309,
+            310,
+            311
+          ],
+          "fixed_peak": 1.135043078829753,
+          "fixed_peak_row": 310,
+          "reoptimized_peak": 0.9239959636297604,
+          "reoptimized_limiter": [
+            311
+          ],
+          "rays_per_pixel": 16,
+          "limiter_offsets": [
+            [
+              -3,
+              1
+            ]
+          ]
+        },
+        {
+          "fixed_failing_rows": [
+            47,
+            290,
+            309,
+            310,
+            311
+          ],
+          "fixed_peak": 1.313626885078975,
+          "fixed_peak_row": 310,
+          "reoptimized_peak": 1.0237913446502975,
+          "reoptimized_limiter": [
+            311
+          ],
+          "rays_per_pixel": 64,
+          "limiter_offsets": [
+            [
+              -3,
+              1
+            ]
+          ]
+        },
+        {
+          "fixed_failing_rows": [
+            47,
+            290,
+            309,
+            310,
+            311
+          ],
+          "fixed_peak": 1.3337858761884958,
+          "fixed_peak_row": 310,
+          "reoptimized_peak": 1.0355991649718976,
+          "reoptimized_limiter": [
+            311
+          ],
+          "rays_per_pixel": 256,
+          "limiter_offsets": [
+            [
+              -3,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dense_N30",
+      "N": 30,
+      "b": 1.2,
+      "gamma1": -0.178,
+      "n_pixels": 588,
+      "cases": [
+        {
+          "fixed_failing_rows": [],
+          "fixed_peak": 0.6499405921856994,
+          "fixed_peak_row": 310,
+          "reoptimized_peak": 0.229524998648145,
+          "reoptimized_limiter": [
+            14
+          ],
+          "rays_per_pixel": 4,
+          "limiter_offsets": [
+            [
+              -10,
+              4
+            ]
+          ]
+        },
+        {
+          "fixed_failing_rows": [
+            34,
+            249,
+            250
+          ],
+          "fixed_peak": 1.247515581810214,
+          "fixed_peak_row": 34,
+          "reoptimized_peak": 0.7041047399454071,
+          "reoptimized_limiter": [
+            34
+          ],
+          "rays_per_pixel": 16,
+          "limiter_offsets": [
+            [
+              -6,
+              0
+            ]
+          ]
+        },
+        {
+          "fixed_failing_rows": [
+            34,
+            249,
+            250
+          ],
+          "fixed_peak": 1.2351207616535465,
+          "fixed_peak_row": 34,
+          "reoptimized_peak": 0.6917099197887396,
+          "reoptimized_limiter": [
+            34
+          ],
+          "rays_per_pixel": 64,
+          "limiter_offsets": [
+            [
+              -6,
+              0
+            ]
+          ]
+        },
+        {
+          "fixed_failing_rows": [
+            34,
+            249,
+            250
+          ],
+          "fixed_peak": 1.2308721551259794,
+          "fixed_peak_row": 34,
+          "reoptimized_peak": 0.6874613132611724,
+          "reoptimized_limiter": [
+            34
+          ],
+          "rays_per_pixel": 256,
+          "limiter_offsets": [
+            [
+              -6,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "near_N24",
+      "N": 24,
+      "b": 0.40356,
+      "gamma1": -0.1778,
+      "n_pixels": 6680,
+      "cases": [
+        {
+          "fixed_failing_rows": [],
+          "fixed_peak": 0.7082963304828157,
+          "fixed_peak_row": 82,
+          "reoptimized_peak": 0.45054972712637487,
+          "reoptimized_limiter": [
+            2425
+          ],
+          "rays_per_pixel": 4,
+          "limiter_offsets": [
+            [
+              -10,
+              10
+            ]
+          ]
+        },
+        {
+          "fixed_failing_rows": [],
+          "fixed_peak": 0.8904744615959237,
+          "fixed_peak_row": 6657,
+          "reoptimized_peak": 0.4776440175498923,
+          "reoptimized_limiter": [
+            68
+          ],
+          "rays_per_pixel": 16,
+          "limiter_offsets": [
+            [
+              0,
+              -6
+            ]
+          ]
+        },
+        {
+          "fixed_failing_rows": [],
+          "fixed_peak": 0.9070176238178966,
+          "fixed_peak_row": 6657,
+          "reoptimized_peak": 0.4863751676063483,
+          "reoptimized_limiter": [
+            68
+          ],
+          "rays_per_pixel": 64,
+          "limiter_offsets": [
+            [
+              0,
+              -6
+            ]
+          ]
+        },
+        {
+          "fixed_failing_rows": [],
+          "fixed_peak": 0.9091106610180224,
+          "fixed_peak_row": 6657,
+          "reoptimized_peak": 0.48877008171111286,
+          "reoptimized_limiter": [
+            68
+          ],
+          "rays_per_pixel": 256,
+          "limiter_offsets": [
+            [
+              0,
+              -6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "free_N28",
+      "N": 28,
+      "b": 1.2,
+      "gamma1": -0.178,
+      "n_pixels": 6680,
+      "cases": [
+        {
+          "fixed_failing_rows": [],
+          "fixed_peak": 0.9234955558849517,
+          "fixed_peak_row": 105,
+          "reoptimized_peak": 0.85599770745295,
+          "reoptimized_limiter": [
+            2441
+          ],
+          "rays_per_pixel": 4,
+          "limiter_offsets": [
+            [
+              -10,
+              26
+            ]
+          ]
+        },
+        {
+          "fixed_failing_rows": [
+            34
+          ],
+          "fixed_peak": 1.090269401155199,
+          "fixed_peak_row": 34,
+          "reoptimized_peak": 1.008355798446098,
+          "reoptimized_limiter": [
+            34
+          ],
+          "rays_per_pixel": 16,
+          "limiter_offsets": [
+            [
+              -6,
+              0
+            ]
+          ]
+        },
+        {
+          "fixed_failing_rows": [
+            34
+          ],
+          "fixed_peak": 1.0882719453044865,
+          "fixed_peak_row": 34,
+          "reoptimized_peak": 1.0063583425953855,
+          "reoptimized_limiter": [
+            34
+          ],
+          "rays_per_pixel": 64,
+          "limiter_offsets": [
+            [
+              -6,
+              0
+            ]
+          ]
+        },
+        {
+          "fixed_failing_rows": [
+            34
+          ],
+          "fixed_peak": 1.0911676756189774,
+          "fixed_peak_row": 34,
+          "reoptimized_peak": 1.0092540729098762,
+          "reoptimized_limiter": [
+            34
+          ],
+          "rays_per_pixel": 256,
+          "limiter_offsets": [
+            [
+              -6,
+              0
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

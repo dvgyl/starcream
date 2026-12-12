@@ -1,0 +1,3482 @@
+{
+  "scope": "Pre-event research. Simultaneous one-sided 95 percent Monte Carlo bounds on the ordering tail ratio in the archived physical sky response. No confidence claim about the neutrino mass ordering or model error.",
+  "source": "experiments/attack_neutrino_calibrated/mc_calibration.json",
+  "sha256": "cb6b649b91d58e749fd0dafce61e3213d1e24f24b6396659417e181dab119bec",
+  "data": "physical_sky_regimes, nulls, right_counts[0]. Use only the first 5000 ordinary Gaussian draws per ordering. Exclude all adaptive grid points and tilted samples. Each cell has separate seeds for the two orderings. Cells may share draws.",
+  "assumptions": "Treat ordinary draws in a cell as independent Bernoulli trials for fixed generating means, fixed fitted response and fixed observed cutoff. Require positive normal-ordering tail probability.",
+  "method": [
+    "The fields are X for inverted, Y for normal and a conservative lower limit times 100000. Each ordering has n=5000 trials.",
+    "For each candidate 0<r<=1, suppose p_IO<=r p_NO. Then the odds ratio is at most r. Conditional on T=X+Y, the probability of X=j is proportional to C(n,j) C(n,T-j) times the odds ratio to power j. Its upper tail increases with the odds ratio.",
+    "At odds r sum the weights for j>=X. Compare this sum times 13440 to the sum of all weights. A strict smaller result excludes that r and every smaller one. Invert this test and round down. Allow 1/(20 times 672) per cell for simultaneous 95 percent coverage by the union bound. No correction over thresholds within a cell is needed because the tests are nested.",
+    "Recheck a reported positive bound by summing integer weights with a common denominator. The original calculation used weights relative to the modal term 2^120. The forward ratio at j is r(n-j)(T-j)/((j+1)(n-T+j+1)). Use the reciprocal on the left. Round each term up for the numerator, down for the denominator. All terms decrease away from the mode."
+  ],
+  "summary": {
+    "free": {
+      "count_above_005": 32,
+      "smallest_lower": 23608,
+      "limiting_cell": "nonphantom|Pantheon+|fixed|free"
+    },
+    "prior054": {
+      "count_above_005": 17,
+      "smallest_lower": 0,
+      "limiting_cell": "canonical|base|fixed|prior054"
+    },
+    "prior058": {
+      "count_above_005": 19,
+      "smallest_lower": 0,
+      "limiting_cell": "canonical|base|fixed|prior058"
+    },
+    "prior060": {
+      "count_above_005": 29,
+      "smallest_lower": 1126,
+      "limiting_cell": "nonphantom|Pantheon+|fixed|prior060"
+    },
+    "0.040": {
+      "count_above_005": 7,
+      "smallest_lower": 0,
+      "limiting_cell": "LCDM|base|fixed|0.040"
+    },
+    "0.045": {
+      "count_above_005": 8,
+      "smallest_lower": 0,
+      "limiting_cell": "LCDM|base|fixed|0.045"
+    },
+    "0.050": {
+      "count_above_005": 11,
+      "smallest_lower": 0,
+      "limiting_cell": "LCDM|base|fixed|0.050"
+    },
+    "0.055": {
+      "count_above_005": 16,
+      "smallest_lower": 0,
+      "limiting_cell": "LCDM|base|fixed|0.055"
+    },
+    "0.060": {
+      "count_above_005": 20,
+      "smallest_lower": 0,
+      "limiting_cell": "canonical|Pantheon+|fixed|0.060"
+    },
+    "0.065": {
+      "count_above_005": 20,
+      "smallest_lower": 0,
+      "limiting_cell": "nonphantom|Dovekie|fixed|0.065"
+    },
+    "0.070": {
+      "count_above_005": 21,
+      "smallest_lower": 221,
+      "limiting_cell": "nonphantom|Pantheon+|fixed|0.070"
+    },
+    "0.075": {
+      "count_above_005": 28,
+      "smallest_lower": 2591,
+      "limiting_cell": "nonphantom|Dovekie|fixed|0.075"
+    },
+    "0.080": {
+      "count_above_005": 32,
+      "smallest_lower": 5645,
+      "limiting_cell": "nonphantom|Pantheon+|fixed|0.080"
+    },
+    "0.085": {
+      "count_above_005": 32,
+      "smallest_lower": 10019,
+      "limiting_cell": "nonphantom|Pantheon+|fixed|0.085"
+    },
+    "0.090": {
+      "count_above_005": 32,
+      "smallest_lower": 13033,
+      "limiting_cell": "nonphantom|Pantheon+|fixed|0.090"
+    },
+    "0.095": {
+      "count_above_005": 32,
+      "smallest_lower": 17973,
+      "limiting_cell": "nonphantom|Pantheon+|fixed|0.095"
+    },
+    "0.100": {
+      "count_above_005": 32,
+      "smallest_lower": 21120,
+      "limiting_cell": "LCDM|base|fixed|0.100"
+    },
+    "0.105": {
+      "count_above_005": 32,
+      "smallest_lower": 24083,
+      "limiting_cell": "canonical|Dovekie|fixed|0.105"
+    },
+    "0.110": {
+      "count_above_005": 32,
+      "smallest_lower": 26158,
+      "limiting_cell": "canonical|base|fixed|0.110"
+    },
+    "0.115": {
+      "count_above_005": 32,
+      "smallest_lower": 27212,
+      "limiting_cell": "nonphantom|Pantheon+|fixed|0.115"
+    },
+    "0.120": {
+      "count_above_005": 32,
+      "smallest_lower": 32109,
+      "limiting_cell": "nonphantom|Pantheon+|fixed|0.120"
+    }
+  },
+  "rows": {
+    "LCDM|base|fixed|0.040": [
+      0,
+      1,
+      0
+    ],
+    "LCDM|base|fixed|0.045": [
+      0,
+      3,
+      0
+    ],
+    "LCDM|base|fixed|0.050": [
+      0,
+      5,
+      0
+    ],
+    "LCDM|base|fixed|0.055": [
+      0,
+      6,
+      0
+    ],
+    "LCDM|base|fixed|0.060": [
+      2,
+      28,
+      41
+    ],
+    "LCDM|base|fixed|0.065": [
+      8,
+      74,
+      1682
+    ],
+    "LCDM|base|fixed|0.070": [
+      18,
+      166,
+      3443
+    ],
+    "LCDM|base|fixed|0.075": [
+      40,
+      313,
+      5920
+    ],
+    "LCDM|base|fixed|0.080": [
+      88,
+      529,
+      9430
+    ],
+    "LCDM|base|fixed|0.085": [
+      189,
+      950,
+      12093
+    ],
+    "LCDM|base|fixed|0.090": [
+      412,
+      1508,
+      16477
+    ],
+    "LCDM|base|fixed|0.095": [
+      730,
+      2146,
+      18814
+    ],
+    "LCDM|base|fixed|0.100": [
+      1232,
+      2836,
+      21120
+    ],
+    "LCDM|base|fixed|0.105": [
+      2095,
+      2892,
+      45030
+    ],
+    "LCDM|base|fixed|0.110": [
+      4824,
+      4853,
+      53417
+    ],
+    "LCDM|base|fixed|0.115": [
+      4362,
+      4332,
+      84024
+    ],
+    "LCDM|base|fixed|0.120": [
+      3451,
+      3385,
+      90212
+    ],
+    "LCDM|base|fixed|free": [
+      352,
+      737,
+      33637
+    ],
+    "LCDM|base|fixed|prior054": [
+      2,
+      22,
+      51
+    ],
+    "LCDM|base|fixed|prior058": [
+      2,
+      38,
+      30
+    ],
+    "LCDM|base|fixed|prior060": [
+      30,
+      176,
+      7084
+    ],
+    "LCDM|base|free|0.040": [
+      5,
+      25,
+      1495
+    ],
+    "LCDM|base|free|0.045": [
+      10,
+      57,
+      3414
+    ],
+    "LCDM|base|free|0.050": [
+      18,
+      115,
+      4943
+    ],
+    "LCDM|base|free|0.055": [
+      45,
+      220,
+      9943
+    ],
+    "LCDM|base|free|0.060": [
+      87,
+      387,
+      12984
+    ],
+    "LCDM|base|free|0.065": [
+      164,
+      651,
+      15880
+    ],
+    "LCDM|base|free|0.070": [
+      283,
+      1004,
+      18120
+    ],
+    "LCDM|base|free|0.075": [
+      502,
+      1445,
+      22073
+    ],
+    "LCDM|base|free|0.080": [
+      786,
+      2009,
+      23055
+    ],
+    "LCDM|base|free|0.085": [
+      1234,
+      2626,
+      25093
+    ],
+    "LCDM|base|free|0.090": [
+      1822,
+      2677,
+      42564
+    ],
+    "LCDM|base|free|0.095": [
+      4676,
+      4733,
+      58611
+    ],
+    "LCDM|base|free|0.100": [
+      4651,
+      4700,
+      62174
+    ],
+    "LCDM|base|free|0.105": [
+      3962,
+      3997,
+      79241
+    ],
+    "LCDM|base|free|0.110": [
+      3278,
+      3290,
+      84254
+    ],
+    "LCDM|base|free|0.115": [
+      1841,
+      1824,
+      86618
+    ],
+    "LCDM|base|free|0.120": [
+      886,
+      881,
+      82411
+    ],
+    "LCDM|base|free|free": [
+      507,
+      964,
+      37634
+    ],
+    "LCDM|base|free|prior054": [
+      59,
+      251,
+      12421
+    ],
+    "LCDM|base|free|prior058": [
+      87,
+      376,
+      13381
+    ],
+    "LCDM|base|free|prior060": [
+      216,
+      632,
+      22669
+    ],
+    "LCDM|Pantheon+|fixed|0.040": [
+      0,
+      2,
+      0
+    ],
+    "LCDM|Pantheon+|fixed|0.045": [
+      0,
+      5,
+      0
+    ],
+    "LCDM|Pantheon+|fixed|0.050": [
+      0,
+      7,
+      0
+    ],
+    "LCDM|Pantheon+|fixed|0.055": [
+      3,
+      16,
+      432
+    ],
+    "LCDM|Pantheon+|fixed|0.060": [
+      7,
+      54,
+      1690
+    ],
+    "LCDM|Pantheon+|fixed|0.065": [
+      13,
+      114,
+      2865
+    ],
+    "LCDM|Pantheon+|fixed|0.070": [
+      30,
+      262,
+      4744
+    ],
+    "LCDM|Pantheon+|fixed|0.075": [
+      78,
+      470,
+      9224
+    ],
+    "LCDM|Pantheon+|fixed|0.080": [
+      187,
+      838,
+      13873
+    ],
+    "LCDM|Pantheon+|fixed|0.085": [
+      382,
+      1354,
+      17504
+    ],
+    "LCDM|Pantheon+|fixed|0.090": [
+      696,
+      1974,
+      20443
+    ],
+    "LCDM|Pantheon+|fixed|0.095": [
+      1140,
+      2664,
+      21875
+    ],
+    "LCDM|Pantheon+|fixed|0.100": [
+      1737,
+      2610,
+      41673
+    ],
+    "LCDM|Pantheon+|fixed|0.105": [
+      4680,
+      4687,
+      71241
+    ],
+    "LCDM|Pantheon+|fixed|0.110": [
+      4181,
+      4198,
+      79257
+    ],
+    "LCDM|Pantheon+|fixed|0.115": [
+      3303,
+      3323,
+      83589
+    ],
+    "LCDM|Pantheon+|fixed|0.120": [
+      2497,
+      2497,
+      85854
+    ],
+    "LCDM|Pantheon+|fixed|free": [
+      511,
+      990,
+      36778
+    ],
+    "LCDM|Pantheon+|fixed|prior054": [
+      2,
+      40,
+      29
+    ],
+    "LCDM|Pantheon+|fixed|prior058": [
+      4,
+      60,
+      339
+    ],
+    "LCDM|Pantheon+|fixed|prior060": [
+      61,
+      270,
+      12042
+    ],
+    "LCDM|Pantheon+|free|0.040": [
+      6,
+      66,
+      964
+    ],
+    "LCDM|Pantheon+|free|0.045": [
+      15,
+      124,
+      3390
+    ],
+    "LCDM|Pantheon+|free|0.050": [
+      34,
+      237,
+      6281
+    ],
+    "LCDM|Pantheon+|free|0.055": [
+      77,
+      404,
+      10663
+    ],
+    "LCDM|Pantheon+|free|0.060": [
+      158,
+      649,
+      15248
+    ],
+    "LCDM|Pantheon+|free|0.065": [
+      279,
+      996,
+      17998
+    ],
+    "LCDM|Pantheon+|free|0.070": [
+      473,
+      1442,
+      20635
+    ],
+    "LCDM|Pantheon+|free|0.075": [
+      775,
+      1961,
+      23578
+    ],
+    "LCDM|Pantheon+|free|0.080": [
+      1179,
+      2519,
+      25706
+    ],
+    "LCDM|Pantheon+|free|0.085": [
+      1707,
+      2553,
+      42463
+    ],
+    "LCDM|Pantheon+|free|0.090": [
+      3305,
+      3479,
+      72379
+    ],
+    "LCDM|Pantheon+|free|0.095": [
+      4447,
+      4463,
+      75675
+    ],
+    "LCDM|Pantheon+|free|0.100": [
+      3607,
+      3540,
+      90189
+    ],
+    "LCDM|Pantheon+|free|0.105": [
+      3189,
+      3161,
+      87435
+    ],
+    "LCDM|Pantheon+|free|0.110": [
+      2019,
+      2019,
+      85603
+    ],
+    "LCDM|Pantheon+|free|0.115": [
+      966,
+      957,
+      83342
+    ],
+    "LCDM|Pantheon+|free|0.120": [
+      4265,
+      4286,
+      77786
+    ],
+    "LCDM|Pantheon+|free|free": [
+      809,
+      1390,
+      41428
+    ],
+    "LCDM|Pantheon+|free|prior054": [
+      92,
+      414,
+      12956
+    ],
+    "LCDM|Pantheon+|free|prior058": [
+      130,
+      587,
+      13518
+    ],
+    "LCDM|Pantheon+|free|prior060": [
+      312,
+      939,
+      22021
+    ],
+    "LCDM|Dovekie|fixed|0.040": [
+      0,
+      1,
+      0
+    ],
+    "LCDM|Dovekie|fixed|0.045": [
+      0,
+      2,
+      0
+    ],
+    "LCDM|Dovekie|fixed|0.050": [
+      0,
+      9,
+      0
+    ],
+    "LCDM|Dovekie|fixed|0.055": [
+      1,
+      24,
+      0
+    ],
+    "LCDM|Dovekie|fixed|0.060": [
+      4,
+      69,
+      296
+    ],
+    "LCDM|Dovekie|fixed|0.065": [
+      12,
+      144,
+      1966
+    ],
+    "LCDM|Dovekie|fixed|0.070": [
+      46,
+      295,
+      7604
+    ],
+    "LCDM|Dovekie|fixed|0.075": [
+      113,
+      545,
+      12392
+    ],
+    "LCDM|Dovekie|fixed|0.080": [
+      237,
+      942,
+      15925
+    ],
+    "LCDM|Dovekie|fixed|0.085": [
+      438,
+      1510,
+      17671
+    ],
+    "LCDM|Dovekie|fixed|0.090": [
+      757,
+      2162,
+      19418
+    ],
+    "LCDM|Dovekie|fixed|0.095": [
+      1270,
+      2851,
+      21746
+    ],
+    "LCDM|Dovekie|fixed|0.100": [
+      1935,
+      2620,
+      49121
+    ],
+    "LCDM|Dovekie|fixed|0.105": [
+      4631,
+      4648,
+      70625
+    ],
+    "LCDM|Dovekie|fixed|0.110": [
+      3884,
+      3884,
+      83245
+    ],
+    "LCDM|Dovekie|fixed|0.115": [
+      2899,
+      2802,
+      92784
+    ],
+    "LCDM|Dovekie|fixed|0.120": [
+      2311,
+      2243,
+      90638
+    ],
+    "LCDM|Dovekie|fixed|free": [
+      595,
+      1064,
+      40330
+    ],
+    "LCDM|Dovekie|fixed|prior054": [
+      3,
+      45,
+      164
+    ],
+    "LCDM|Dovekie|fixed|prior058": [
+      5,
+      61,
+      646
+    ],
+    "LCDM|Dovekie|fixed|prior060": [
+      77,
+      310,
+      14041
+    ],
+    "LCDM|Dovekie|free|0.040": [
+      9,
+      74,
+      2155
+    ],
+    "LCDM|Dovekie|free|0.045": [
+      22,
+      138,
+      5678
+    ],
+    "LCDM|Dovekie|free|0.050": [
+      53,
+      258,
+      10513
+    ],
+    "LCDM|Dovekie|free|0.055": [
+      104,
+      450,
+      13776
+    ],
+    "LCDM|Dovekie|free|0.060": [
+      192,
+      714,
+      17222
+    ],
+    "LCDM|Dovekie|free|0.065": [
+      350,
+      1101,
+      20695
+    ],
+    "LCDM|Dovekie|free|0.070": [
+      582,
+      1595,
+      22876
+    ],
+    "LCDM|Dovekie|free|0.075": [
+      876,
+      2152,
+      23478
+    ],
+    "LCDM|Dovekie|free|0.080": [
+      1309,
+      2738,
+      24859
+    ],
+    "LCDM|Dovekie|free|0.085": [
+      1816,
+      2558,
+      46591
+    ],
+    "LCDM|Dovekie|free|0.090": [
+      4215,
+      4300,
+      70457
+    ],
+    "LCDM|Dovekie|free|0.095": [
+      3476,
+      3527,
+      80637
+    ],
+    "LCDM|Dovekie|free|0.100": [
+      3283,
+      3219,
+      90153
+    ],
+    "LCDM|Dovekie|free|0.105": [
+      2808,
+      2862,
+      82042
+    ],
+    "LCDM|Dovekie|free|0.110": [
+      1721,
+      1674,
+      88766
+    ],
+    "LCDM|Dovekie|free|0.115": [
+      1153,
+      1166,
+      82241
+    ],
+    "LCDM|Dovekie|free|0.120": [
+      4651,
+      4647,
+      74975
+    ],
+    "LCDM|Dovekie|free|free": [
+      891,
+      1468,
+      43359
+    ],
+    "LCDM|Dovekie|free|prior054": [
+      117,
+      473,
+      15062
+    ],
+    "LCDM|Dovekie|free|prior058": [
+      184,
+      664,
+      17784
+    ],
+    "LCDM|Dovekie|free|prior060": [
+      406,
+      1025,
+      26902
+    ],
+    "LCDM|Union3.1|fixed|0.040": [
+      0,
+      1,
+      0
+    ],
+    "LCDM|Union3.1|fixed|0.045": [
+      0,
+      3,
+      0
+    ],
+    "LCDM|Union3.1|fixed|0.050": [
+      0,
+      7,
+      0
+    ],
+    "LCDM|Union3.1|fixed|0.055": [
+      0,
+      20,
+      0
+    ],
+    "LCDM|Union3.1|fixed|0.060": [
+      4,
+      43,
+      468
+    ],
+    "LCDM|Union3.1|fixed|0.065": [
+      9,
+      103,
+      1562
+    ],
+    "LCDM|Union3.1|fixed|0.070": [
+      21,
+      235,
+      3101
+    ],
+    "LCDM|Union3.1|fixed|0.075": [
+      68,
+      417,
+      8816
+    ],
+    "LCDM|Union3.1|fixed|0.080": [
+      133,
+      756,
+      10443
+    ],
+    "LCDM|Union3.1|fixed|0.085": [
+      295,
+      1213,
+      14979
+    ],
+    "LCDM|Union3.1|fixed|0.090": [
+      577,
+      1794,
+      18986
+    ],
+    "LCDM|Union3.1|fixed|0.095": [
+      982,
+      2483,
+      20809
+    ],
+    "LCDM|Union3.1|fixed|0.100": [
+      1592,
+      2727,
+      33214
+    ],
+    "LCDM|Union3.1|fixed|0.105": [
+      4546,
+      4590,
+      68033
+    ],
+    "LCDM|Union3.1|fixed|0.110": [
+      4669,
+      4728,
+      58601
+    ],
+    "LCDM|Union3.1|fixed|0.115": [
+      3865,
+      3883,
+      81591
+    ],
+    "LCDM|Union3.1|fixed|0.120": [
+      2810,
+      2729,
+      91589
+    ],
+    "LCDM|Union3.1|fixed|free": [
+      443,
+      882,
+      35713
+    ],
+    "LCDM|Union3.1|fixed|prior054": [
+      6,
+      31,
+      1968
+    ],
+    "LCDM|Union3.1|fixed|prior058": [
+      7,
+      48,
+      1889
+    ],
+    "LCDM|Union3.1|fixed|prior060": [
+      53,
+      219,
+      12395
+    ],
+    "LCDM|Union3.1|free|0.040": [
+      1,
+      36,
+      0
+    ],
+    "LCDM|Union3.1|free|0.045": [
+      9,
+      90,
+      1783
+    ],
+    "LCDM|Union3.1|free|0.050": [
+      30,
+      159,
+      7831
+    ],
+    "LCDM|Union3.1|free|0.055": [
+      56,
+      288,
+      10099
+    ],
+    "LCDM|Union3.1|free|0.060": [
+      118,
+      503,
+      14244
+    ],
+    "LCDM|Union3.1|free|0.065": [
+      215,
+      794,
+      17401
+    ],
+    "LCDM|Union3.1|free|0.070": [
+      397,
+      1232,
+      20758
+    ],
+    "LCDM|Union3.1|free|0.075": [
+      635,
+      1742,
+      22283
+    ],
+    "LCDM|Union3.1|free|0.080": [
+      989,
+      2283,
+      24649
+    ],
+    "LCDM|Union3.1|free|0.085": [
+      1505,
+      2573,
+      34612
+    ],
+    "LCDM|Union3.1|free|0.090": [
+      2196,
+      2683,
+      58012
+    ],
+    "LCDM|Union3.1|free|0.095": [
+      4656,
+      4661,
+      72612
+    ],
+    "LCDM|Union3.1|free|0.100": [
+      3960,
+      3918,
+      87241
+    ],
+    "LCDM|Union3.1|free|0.105": [
+      3531,
+      3494,
+      87679
+    ],
+    "LCDM|Union3.1|free|0.110": [
+      2510,
+      2420,
+      92264
+    ],
+    "LCDM|Union3.1|free|0.115": [
+      1170,
+      1163,
+      84140
+    ],
+    "LCDM|Union3.1|free|0.120": [
+      3229,
+      3150,
+      91365
+    ],
+    "LCDM|Union3.1|free|free": [
+      686,
+      1205,
+      40893
+    ],
+    "LCDM|Union3.1|free|prior054": [
+      75,
+      385,
+      10854
+    ],
+    "LCDM|Union3.1|free|prior058": [
+      115,
+      535,
+      12915
+    ],
+    "LCDM|Union3.1|free|prior060": [
+      291,
+      856,
+      22673
+    ],
+    "canonical|base|fixed|0.040": [
+      0,
+      1,
+      0
+    ],
+    "canonical|base|fixed|0.045": [
+      0,
+      1,
+      0
+    ],
+    "canonical|base|fixed|0.050": [
+      0,
+      3,
+      0
+    ],
+    "canonical|base|fixed|0.055": [
+      1,
+      10,
+      0
+    ],
+    "canonical|base|fixed|0.060": [
+      2,
+      33,
+      35
+    ],
+    "canonical|base|fixed|0.065": [
+      3,
+      48,
+      154
+    ],
+    "canonical|base|fixed|0.070": [
+      12,
+      103,
+      2736
+    ],
+    "canonical|base|fixed|0.075": [
+      35,
+      180,
+      8616
+    ],
+    "canonical|base|fixed|0.080": [
+      59,
+      311,
+      9986
+    ],
+    "canonical|base|fixed|0.085": [
+      112,
+      538,
+      12433
+    ],
+    "canonical|base|fixed|0.090": [
+      242,
+      924,
+      16702
+    ],
+    "canonical|base|fixed|0.095": [
+      453,
+      1418,
+      20071
+    ],
+    "canonical|base|fixed|0.100": [
+      834,
+      2117,
+      22713
+    ],
+    "canonical|base|fixed|0.105": [
+      1456,
+      2908,
+      25137
+    ],
+    "canonical|base|fixed|0.110": [
+      2325,
+      3691,
+      26158
+    ],
+    "canonical|base|fixed|0.115": [
+      4839,
+      4872,
+      49447
+    ],
+    "canonical|base|fixed|0.120": [
+      4900,
+      4905,
+      54034
+    ],
+    "canonical|base|fixed|free": [
+      182,
+      414,
+      29258
+    ],
+    "canonical|base|fixed|prior054": [
+      0,
+      20,
+      0
+    ],
+    "canonical|base|fixed|prior058": [
+      0,
+      28,
+      0
+    ],
+    "canonical|base|fixed|prior060": [
+      20,
+      90,
+      7401
+    ],
+    "canonical|base|free|0.040": [
+      0,
+      17,
+      0
+    ],
+    "canonical|base|free|0.045": [
+      2,
+      38,
+      30
+    ],
+    "canonical|base|free|0.050": [
+      9,
+      58,
+      2720
+    ],
+    "canonical|base|free|0.055": [
+      18,
+      108,
+      5254
+    ],
+    "canonical|base|free|0.060": [
+      34,
+      207,
+      7199
+    ],
+    "canonical|base|free|0.065": [
+      70,
+      377,
+      10172
+    ],
+    "canonical|base|free|0.070": [
+      130,
+      608,
+      13003
+    ],
+    "canonical|base|free|0.075": [
+      258,
+      956,
+      17272
+    ],
+    "canonical|base|free|0.080": [
+      463,
+      1361,
+      21781
+    ],
+    "canonical|base|free|0.085": [
+      790,
+      1931,
+      24757
+    ],
+    "canonical|base|free|0.090": [
+      1317,
+      2577,
+      28542
+    ],
+    "canonical|base|free|0.095": [
+      2036,
+      3265,
+      31162
+    ],
+    "canonical|base|free|0.100": [
+      4019,
+      4239,
+      60013
+    ],
+    "canonical|base|free|0.105": [
+      4873,
+      4892,
+      50542
+    ],
+    "canonical|base|free|0.110": [
+      4670,
+      4682,
+      70345
+    ],
+    "canonical|base|free|0.115": [
+      4097,
+      4085,
+      83365
+    ],
+    "canonical|base|free|0.120": [
+      3152,
+      3254,
+      78059
+    ],
+    "canonical|base|free|free": [
+      273,
+      611,
+      30894
+    ],
+    "canonical|base|free|prior054": [
+      14,
+      132,
+      2828
+    ],
+    "canonical|base|free|prior058": [
+      25,
+      196,
+      4869
+    ],
+    "canonical|base|free|prior060": [
+      91,
+      331,
+      16138
+    ],
+    "canonical|Pantheon+|fixed|0.040": [
+      0,
+      0,
+      0
+    ],
+    "canonical|Pantheon+|fixed|0.045": [
+      0,
+      2,
+      0
+    ],
+    "canonical|Pantheon+|fixed|0.050": [
+      0,
+      3,
+      0
+    ],
+    "canonical|Pantheon+|fixed|0.055": [
+      1,
+      5,
+      1
+    ],
+    "canonical|Pantheon+|fixed|0.060": [
+      1,
+      20,
+      0
+    ],
+    "canonical|Pantheon+|fixed|0.065": [
+      2,
+      33,
+      35
+    ],
+    "canonical|Pantheon+|fixed|0.070": [
+      11,
+      94,
+      2541
+    ],
+    "canonical|Pantheon+|fixed|0.075": [
+      21,
+      214,
+      3411
+    ],
+    "canonical|Pantheon+|fixed|0.080": [
+      64,
+      388,
+      8806
+    ],
+    "canonical|Pantheon+|fixed|0.085": [
+      156,
+      715,
+      13463
+    ],
+    "canonical|Pantheon+|fixed|0.090": [
+      318,
+      1199,
+      16598
+    ],
+    "canonical|Pantheon+|fixed|0.095": [
+      676,
+      1770,
+      23457
+    ],
+    "canonical|Pantheon+|fixed|0.100": [
+      1197,
+      2460,
+      27504
+    ],
+    "canonical|Pantheon+|fixed|0.105": [
+      1889,
+      3181,
+      29637
+    ],
+    "canonical|Pantheon+|fixed|0.110": [
+      2810,
+      3941,
+      29035
+    ],
+    "canonical|Pantheon+|fixed|0.115": [
+      4893,
+      4892,
+      59145
+    ],
+    "canonical|Pantheon+|fixed|0.120": [
+      4800,
+      4804,
+      65940
+    ],
+    "canonical|Pantheon+|fixed|free": [
+      263,
+      562,
+      32419
+    ],
+    "canonical|Pantheon+|fixed|prior054": [
+      1,
+      10,
+      0
+    ],
+    "canonical|Pantheon+|fixed|prior058": [
+      1,
+      20,
+      0
+    ],
+    "canonical|Pantheon+|fixed|prior060": [
+      21,
+      94,
+      7661
+    ],
+    "canonical|Pantheon+|free|0.040": [
+      1,
+      19,
+      0
+    ],
+    "canonical|Pantheon+|free|0.045": [
+      3,
+      40,
+      184
+    ],
+    "canonical|Pantheon+|free|0.050": [
+      9,
+      93,
+      1727
+    ],
+    "canonical|Pantheon+|free|0.055": [
+      27,
+      165,
+      6479
+    ],
+    "canonical|Pantheon+|free|0.060": [
+      54,
+      304,
+      9113
+    ],
+    "canonical|Pantheon+|free|0.065": [
+      112,
+      534,
+      12535
+    ],
+    "canonical|Pantheon+|free|0.070": [
+      209,
+      843,
+      15696
+    ],
+    "canonical|Pantheon+|free|0.075": [
+      423,
+      1258,
+      21755
+    ],
+    "canonical|Pantheon+|free|0.080": [
+      697,
+      1751,
+      24751
+    ],
+    "canonical|Pantheon+|free|0.085": [
+      1127,
+      2292,
+      29028
+    ],
+    "canonical|Pantheon+|free|0.090": [
+      1659,
+      2844,
+      32127
+    ],
+    "canonical|Pantheon+|free|0.095": [
+      2337,
+      3461,
+      33267
+    ],
+    "canonical|Pantheon+|free|0.100": [
+      4657,
+      4690,
+      65706
+    ],
+    "canonical|Pantheon+|free|0.105": [
+      4869,
+      4867,
+      62698
+    ],
+    "canonical|Pantheon+|free|0.110": [
+      4293,
+      4359,
+      71339
+    ],
+    "canonical|Pantheon+|free|0.115": [
+      3877,
+      3913,
+      79778
+    ],
+    "canonical|Pantheon+|free|0.120": [
+      2713,
+      2759,
+      82665
+    ],
+    "canonical|Pantheon+|free|free": [
+      444,
+      768,
+      42064
+    ],
+    "canonical|Pantheon+|free|prior054": [
+      46,
+      177,
+      12702
+    ],
+    "canonical|Pantheon+|free|prior058": [
+      70,
+      256,
+      15133
+    ],
+    "canonical|Pantheon+|free|prior060": [
+      178,
+      509,
+      22904
+    ],
+    "canonical|Dovekie|fixed|0.040": [
+      0,
+      0,
+      0
+    ],
+    "canonical|Dovekie|fixed|0.045": [
+      0,
+      0,
+      0
+    ],
+    "canonical|Dovekie|fixed|0.050": [
+      0,
+      0,
+      0
+    ],
+    "canonical|Dovekie|fixed|0.055": [
+      0,
+      5,
+      0
+    ],
+    "canonical|Dovekie|fixed|0.060": [
+      0,
+      9,
+      0
+    ],
+    "canonical|Dovekie|fixed|0.065": [
+      2,
+      24,
+      47
+    ],
+    "canonical|Dovekie|fixed|0.070": [
+      9,
+      62,
+      2553
+    ],
+    "canonical|Dovekie|fixed|0.075": [
+      24,
+      155,
+      5783
+    ],
+    "canonical|Dovekie|fixed|0.080": [
+      66,
+      354,
+      10082
+    ],
+    "canonical|Dovekie|fixed|0.085": [
+      147,
+      660,
+      13736
+    ],
+    "canonical|Dovekie|fixed|0.090": [
+      313,
+      1109,
+      18004
+    ],
+    "canonical|Dovekie|fixed|0.095": [
+      570,
+      1795,
+      18695
+    ],
+    "canonical|Dovekie|fixed|0.100": [
+      1115,
+      2571,
+      22888
+    ],
+    "canonical|Dovekie|fixed|0.105": [
+      1973,
+      3486,
+      24083
+    ],
+    "canonical|Dovekie|fixed|0.110": [
+      3893,
+      4232,
+      52295
+    ],
+    "canonical|Dovekie|fixed|0.115": [
+      4883,
+      4898,
+      50947
+    ],
+    "canonical|Dovekie|fixed|0.120": [
+      4314,
+      4306,
+      81200
+    ],
+    "canonical|Dovekie|fixed|free": [
+      234,
+      553,
+      28811
+    ],
+    "canonical|Dovekie|fixed|prior054": [
+      0,
+      5,
+      0
+    ],
+    "canonical|Dovekie|fixed|prior058": [
+      0,
+      7,
+      0
+    ],
+    "canonical|Dovekie|fixed|prior060": [
+      14,
+      94,
+      3941
+    ],
+    "canonical|Dovekie|free|0.040": [
+      2,
+      20,
+      56
+    ],
+    "canonical|Dovekie|free|0.045": [
+      7,
+      40,
+      2241
+    ],
+    "canonical|Dovekie|free|0.050": [
+      11,
+      69,
+      3422
+    ],
+    "canonical|Dovekie|free|0.055": [
+      18,
+      146,
+      3912
+    ],
+    "canonical|Dovekie|free|0.060": [
+      36,
+      255,
+      6317
+    ],
+    "canonical|Dovekie|free|0.065": [
+      87,
+      417,
+      12003
+    ],
+    "canonical|Dovekie|free|0.070": [
+      189,
+      714,
+      16907
+    ],
+    "canonical|Dovekie|free|0.075": [
+      358,
+      1119,
+      20817
+    ],
+    "canonical|Dovekie|free|0.080": [
+      649,
+      1653,
+      24747
+    ],
+    "canonical|Dovekie|free|0.085": [
+      1127,
+      2365,
+      27377
+    ],
+    "canonical|Dovekie|free|0.090": [
+      1813,
+      3153,
+      28432
+    ],
+    "canonical|Dovekie|free|0.095": [
+      2705,
+      3451,
+      45107
+    ],
+    "canonical|Dovekie|free|0.100": [
+      4732,
+      4791,
+      53416
+    ],
+    "canonical|Dovekie|free|0.105": [
+      4698,
+      4764,
+      54567
+    ],
+    "canonical|Dovekie|free|0.110": [
+      4116,
+      4185,
+      73956
+    ],
+    "canonical|Dovekie|free|0.115": [
+      3544,
+      3580,
+      81565
+    ],
+    "canonical|Dovekie|free|0.120": [
+      2259,
+      2268,
+      85173
+    ],
+    "canonical|Dovekie|free|free": [
+      423,
+      823,
+      36696
+    ],
+    "canonical|Dovekie|free|prior054": [
+      29,
+      183,
+      6489
+    ],
+    "canonical|Dovekie|free|prior058": [
+      54,
+      252,
+      11032
+    ],
+    "canonical|Dovekie|free|prior060": [
+      140,
+      459,
+      19273
+    ],
+    "canonical|Union3.1|fixed|0.040": [
+      0,
+      0,
+      0
+    ],
+    "canonical|Union3.1|fixed|0.045": [
+      0,
+      0,
+      0
+    ],
+    "canonical|Union3.1|fixed|0.050": [
+      0,
+      0,
+      0
+    ],
+    "canonical|Union3.1|fixed|0.055": [
+      0,
+      4,
+      0
+    ],
+    "canonical|Union3.1|fixed|0.060": [
+      1,
+      10,
+      0
+    ],
+    "canonical|Union3.1|fixed|0.065": [
+      3,
+      29,
+      250
+    ],
+    "canonical|Union3.1|fixed|0.070": [
+      8,
+      65,
+      1905
+    ],
+    "canonical|Union3.1|fixed|0.075": [
+      20,
+      147,
+      4600
+    ],
+    "canonical|Union3.1|fixed|0.080": [
+      47,
+      295,
+      7826
+    ],
+    "canonical|Union3.1|fixed|0.085": [
+      107,
+      553,
+      11415
+    ],
+    "canonical|Union3.1|fixed|0.090": [
+      247,
+      974,
+      16048
+    ],
+    "canonical|Union3.1|fixed|0.095": [
+      495,
+      1540,
+      19848
+    ],
+    "canonical|Union3.1|fixed|0.100": [
+      992,
+      2304,
+      24331
+    ],
+    "canonical|Union3.1|fixed|0.105": [
+      1776,
+      3198,
+      26462
+    ],
+    "canonical|Union3.1|fixed|0.110": [
+      2857,
+      3544,
+      46603
+    ],
+    "canonical|Union3.1|fixed|0.115": [
+      4886,
+      4903,
+      49152
+    ],
+    "canonical|Union3.1|fixed|0.120": [
+      4726,
+      4747,
+      65105
+    ],
+    "canonical|Union3.1|fixed|free": [
+      240,
+      460,
+      36128
+    ],
+    "canonical|Union3.1|fixed|prior054": [
+      0,
+      8,
+      0
+    ],
+    "canonical|Union3.1|fixed|prior058": [
+      1,
+      11,
+      0
+    ],
+    "canonical|Union3.1|fixed|prior060": [
+      14,
+      72,
+      5085
+    ],
+    "canonical|Union3.1|free|0.040": [
+      2,
+      15,
+      74
+    ],
+    "canonical|Union3.1|free|0.045": [
+      7,
+      32,
+      2752
+    ],
+    "canonical|Union3.1|free|0.050": [
+      11,
+      57,
+      4099
+    ],
+    "canonical|Union3.1|free|0.055": [
+      18,
+      114,
+      4986
+    ],
+    "canonical|Union3.1|free|0.060": [
+      38,
+      204,
+      8526
+    ],
+    "canonical|Union3.1|free|0.065": [
+      81,
+      372,
+      12386
+    ],
+    "canonical|Union3.1|free|0.070": [
+      170,
+      640,
+      16886
+    ],
+    "canonical|Union3.1|free|0.075": [
+      322,
+      1053,
+      19856
+    ],
+    "canonical|Union3.1|free|0.080": [
+      593,
+      1586,
+      23587
+    ],
+    "canonical|Union3.1|free|0.085": [
+      1016,
+      2234,
+      26549
+    ],
+    "canonical|Union3.1|free|0.090": [
+      1599,
+      2966,
+      27477
+    ],
+    "canonical|Union3.1|free|0.095": [
+      2447,
+      3721,
+      27943
+    ],
+    "canonical|Union3.1|free|0.100": [
+      4748,
+      4734,
+      74857
+    ],
+    "canonical|Union3.1|free|0.105": [
+      4858,
+      4835,
+      74678
+    ],
+    "canonical|Union3.1|free|0.110": [
+      4297,
+      4264,
+      84857
+    ],
+    "canonical|Union3.1|free|0.115": [
+      3794,
+      3791,
+      83938
+    ],
+    "canonical|Union3.1|free|0.120": [
+      2654,
+      2545,
+      93678
+    ],
+    "canonical|Union3.1|free|free": [
+      360,
+      783,
+      32214
+    ],
+    "canonical|Union3.1|free|prior054": [
+      32,
+      161,
+      8481
+    ],
+    "canonical|Union3.1|free|prior058": [
+      47,
+      224,
+      10348
+    ],
+    "canonical|Union3.1|free|prior060": [
+      120,
+      423,
+      17483
+    ],
+    "nonphantom|base|fixed|0.040": [
+      0,
+      1,
+      0
+    ],
+    "nonphantom|base|fixed|0.045": [
+      0,
+      1,
+      0
+    ],
+    "nonphantom|base|fixed|0.050": [
+      0,
+      6,
+      0
+    ],
+    "nonphantom|base|fixed|0.055": [
+      0,
+      15,
+      0
+    ],
+    "nonphantom|base|fixed|0.060": [
+      0,
+      32,
+      0
+    ],
+    "nonphantom|base|fixed|0.065": [
+      4,
+      63,
+      324
+    ],
+    "nonphantom|base|fixed|0.070": [
+      20,
+      144,
+      4694
+    ],
+    "nonphantom|base|fixed|0.075": [
+      55,
+      273,
+      10418
+    ],
+    "nonphantom|base|fixed|0.080": [
+      126,
+      534,
+      14444
+    ],
+    "nonphantom|base|fixed|0.085": [
+      267,
+      998,
+      17058
+    ],
+    "nonphantom|base|fixed|0.090": [
+      508,
+      1436,
+      22580
+    ],
+    "nonphantom|base|fixed|0.095": [
+      841,
+      1918,
+      27054
+    ],
+    "nonphantom|base|fixed|0.100": [
+      1234,
+      2427,
+      29429
+    ],
+    "nonphantom|base|fixed|0.105": [
+      1728,
+      2979,
+      30582
+    ],
+    "nonphantom|base|fixed|0.110": [
+      2549,
+      3704,
+      30876
+    ],
+    "nonphantom|base|fixed|0.115": [
+      4870,
+      4887,
+      52175
+    ],
+    "nonphantom|base|fixed|0.120": [
+      4783,
+      4821,
+      54907
+    ],
+    "nonphantom|base|fixed|free": [
+      394,
+      638,
+      45079
+    ],
+    "nonphantom|base|fixed|prior054": [
+      3,
+      24,
+      298
+    ],
+    "nonphantom|base|fixed|prior058": [
+      3,
+      37,
+      198
+    ],
+    "nonphantom|base|fixed|prior060": [
+      40,
+      182,
+      10243
+    ],
+    "nonphantom|base|free|0.040": [
+      3,
+      39,
+      188
+    ],
+    "nonphantom|base|free|0.045": [
+      7,
+      85,
+      1091
+    ],
+    "nonphantom|base|free|0.050": [
+      21,
+      148,
+      4932
+    ],
+    "nonphantom|base|free|0.055": [
+      51,
+      270,
+      9546
+    ],
+    "nonphantom|base|free|0.060": [
+      106,
+      462,
+      13709
+    ],
+    "nonphantom|base|free|0.065": [
+      214,
+      734,
+      18946
+    ],
+    "nonphantom|base|free|0.070": [
+      364,
+      1025,
+      23682
+    ],
+    "nonphantom|base|free|0.075": [
+      578,
+      1376,
+      27913
+    ],
+    "nonphantom|base|free|0.080": [
+      845,
+      1735,
+      31827
+    ],
+    "nonphantom|base|free|0.085": [
+      1125,
+      2156,
+      32320
+    ],
+    "nonphantom|base|free|0.090": [
+      1547,
+      2634,
+      34313
+    ],
+    "nonphantom|base|free|0.095": [
+      2065,
+      3176,
+      34535
+    ],
+    "nonphantom|base|free|0.100": [
+      4598,
+      4659,
+      62370
+    ],
+    "nonphantom|base|free|0.105": [
+      4863,
+      4864,
+      61735
+    ],
+    "nonphantom|base|free|0.110": [
+      4606,
+      4623,
+      71492
+    ],
+    "nonphantom|base|free|0.115": [
+      3707,
+      3704,
+      84272
+    ],
+    "nonphantom|base|free|0.120": [
+      2419,
+      2398,
+      87301
+    ],
+    "nonphantom|base|free|free": [
+      425,
+      789,
+      38747
+    ],
+    "nonphantom|base|free|prior054": [
+      62,
+      313,
+      10573
+    ],
+    "nonphantom|base|free|prior058": [
+      99,
+      440,
+      13288
+    ],
+    "nonphantom|base|free|prior060": [
+      234,
+      649,
+      24160
+    ],
+    "nonphantom|Pantheon+|fixed|0.040": [
+      0,
+      1,
+      0
+    ],
+    "nonphantom|Pantheon+|fixed|0.045": [
+      0,
+      1,
+      0
+    ],
+    "nonphantom|Pantheon+|fixed|0.050": [
+      1,
+      1,
+      3
+    ],
+    "nonphantom|Pantheon+|fixed|0.055": [
+      1,
+      4,
+      1
+    ],
+    "nonphantom|Pantheon+|fixed|0.060": [
+      1,
+      6,
+      1
+    ],
+    "nonphantom|Pantheon+|fixed|0.065": [
+      2,
+      17,
+      66
+    ],
+    "nonphantom|Pantheon+|fixed|0.070": [
+      3,
+      33,
+      221
+    ],
+    "nonphantom|Pantheon+|fixed|0.075": [
+      11,
+      79,
+      3006
+    ],
+    "nonphantom|Pantheon+|fixed|0.080": [
+      25,
+      169,
+      5645
+    ],
+    "nonphantom|Pantheon+|fixed|0.085": [
+      59,
+      310,
+      10019
+    ],
+    "nonphantom|Pantheon+|fixed|0.090": [
+      119,
+      551,
+      13033
+    ],
+    "nonphantom|Pantheon+|fixed|0.095": [
+      258,
+      925,
+      17973
+    ],
+    "nonphantom|Pantheon+|fixed|0.100": [
+      504,
+      1494,
+      21167
+    ],
+    "nonphantom|Pantheon+|fixed|0.105": [
+      991,
+      2191,
+      26617
+    ],
+    "nonphantom|Pantheon+|fixed|0.110": [
+      1649,
+      2991,
+      28183
+    ],
+    "nonphantom|Pantheon+|fixed|0.115": [
+      2684,
+      3911,
+      27212
+    ],
+    "nonphantom|Pantheon+|fixed|0.120": [
+      4913,
+      4944,
+      32109
+    ],
+    "nonphantom|Pantheon+|fixed|free": [
+      104,
+      267,
+      23608
+    ],
+    "nonphantom|Pantheon+|fixed|prior054": [
+      0,
+      6,
+      0
+    ],
+    "nonphantom|Pantheon+|fixed|prior058": [
+      0,
+      12,
+      0
+    ],
+    "nonphantom|Pantheon+|fixed|prior060": [
+      5,
+      34,
+      1126
+    ],
+    "nonphantom|Pantheon+|free|0.040": [
+      1,
+      6,
+      1
+    ],
+    "nonphantom|Pantheon+|free|0.045": [
+      2,
+      14,
+      78
+    ],
+    "nonphantom|Pantheon+|free|0.050": [
+      5,
+      26,
+      1442
+    ],
+    "nonphantom|Pantheon+|free|0.055": [
+      11,
+      49,
+      4719
+    ],
+    "nonphantom|Pantheon+|free|0.060": [
+      21,
+      93,
+      7739
+    ],
+    "nonphantom|Pantheon+|free|0.065": [
+      42,
+      196,
+      10169
+    ],
+    "nonphantom|Pantheon+|free|0.070": [
+      68,
+      362,
+      10230
+    ],
+    "nonphantom|Pantheon+|free|0.075": [
+      159,
+      595,
+      16920
+    ],
+    "nonphantom|Pantheon+|free|0.080": [
+      295,
+      907,
+      21507
+    ],
+    "nonphantom|Pantheon+|free|0.085": [
+      492,
+      1374,
+      23098
+    ],
+    "nonphantom|Pantheon+|free|0.090": [
+      854,
+      1940,
+      27075
+    ],
+    "nonphantom|Pantheon+|free|0.095": [
+      1431,
+      2655,
+      30132
+    ],
+    "nonphantom|Pantheon+|free|0.100": [
+      2182,
+      3393,
+      31280
+    ],
+    "nonphantom|Pantheon+|free|0.105": [
+      4734,
+      4780,
+      57088
+    ],
+    "nonphantom|Pantheon+|free|0.110": [
+      4900,
+      4913,
+      48643
+    ],
+    "nonphantom|Pantheon+|free|0.115": [
+      4360,
+      4371,
+      77900
+    ],
+    "nonphantom|Pantheon+|free|0.120": [
+      3663,
+      3689,
+      81896
+    ],
+    "nonphantom|Pantheon+|free|free": [
+      190,
+      435,
+      29210
+    ],
+    "nonphantom|Pantheon+|free|prior054": [
+      14,
+      83,
+      4442
+    ],
+    "nonphantom|Pantheon+|free|prior058": [
+      22,
+      116,
+      6725
+    ],
+    "nonphantom|Pantheon+|free|prior060": [
+      53,
+      206,
+      13173
+    ],
+    "nonphantom|Dovekie|fixed|0.040": [
+      0,
+      0,
+      0
+    ],
+    "nonphantom|Dovekie|fixed|0.045": [
+      0,
+      0,
+      0
+    ],
+    "nonphantom|Dovekie|fixed|0.050": [
+      0,
+      0,
+      0
+    ],
+    "nonphantom|Dovekie|fixed|0.055": [
+      0,
+      2,
+      0
+    ],
+    "nonphantom|Dovekie|fixed|0.060": [
+      0,
+      3,
+      0
+    ],
+    "nonphantom|Dovekie|fixed|0.065": [
+      0,
+      8,
+      0
+    ],
+    "nonphantom|Dovekie|fixed|0.070": [
+      4,
+      23,
+      841
+    ],
+    "nonphantom|Dovekie|fixed|0.075": [
+      8,
+      47,
+      2591
+    ],
+    "nonphantom|Dovekie|fixed|0.080": [
+      23,
+      109,
+      7642
+    ],
+    "nonphantom|Dovekie|fixed|0.085": [
+      51,
+      231,
+      11175
+    ],
+    "nonphantom|Dovekie|fixed|0.090": [
+      119,
+      429,
+      17053
+    ],
+    "nonphantom|Dovekie|fixed|0.095": [
+      239,
+      763,
+      20616
+    ],
+    "nonphantom|Dovekie|fixed|0.100": [
+      456,
+      1243,
+      24138
+    ],
+    "nonphantom|Dovekie|fixed|0.105": [
+      853,
+      1886,
+      28290
+    ],
+    "nonphantom|Dovekie|fixed|0.110": [
+      1463,
+      2705,
+      29874
+    ],
+    "nonphantom|Dovekie|fixed|0.115": [
+      2380,
+      3561,
+      31241
+    ],
+    "nonphantom|Dovekie|fixed|0.120": [
+      4906,
+      4910,
+      53574
+    ],
+    "nonphantom|Dovekie|fixed|free": [
+      99,
+      242,
+      24536
+    ],
+    "nonphantom|Dovekie|fixed|prior054": [
+      0,
+      1,
+      0
+    ],
+    "nonphantom|Dovekie|fixed|prior058": [
+      0,
+      5,
+      0
+    ],
+    "nonphantom|Dovekie|fixed|prior060": [
+      11,
+      25,
+      8608
+    ],
+    "nonphantom|Dovekie|free|0.040": [
+      3,
+      7,
+      872
+    ],
+    "nonphantom|Dovekie|free|0.045": [
+      4,
+      13,
+      1394
+    ],
+    "nonphantom|Dovekie|free|0.050": [
+      6,
+      20,
+      2914
+    ],
+    "nonphantom|Dovekie|free|0.055": [
+      11,
+      42,
+      5437
+    ],
+    "nonphantom|Dovekie|free|0.060": [
+      21,
+      92,
+      7819
+    ],
+    "nonphantom|Dovekie|free|0.065": [
+      37,
+      159,
+      10514
+    ],
+    "nonphantom|Dovekie|free|0.070": [
+      71,
+      299,
+      13162
+    ],
+    "nonphantom|Dovekie|free|0.075": [
+      134,
+      502,
+      16623
+    ],
+    "nonphantom|Dovekie|free|0.080": [
+      236,
+      811,
+      18928
+    ],
+    "nonphantom|Dovekie|free|0.085": [
+      437,
+      1237,
+      23107
+    ],
+    "nonphantom|Dovekie|free|0.090": [
+      795,
+      1758,
+      28915
+    ],
+    "nonphantom|Dovekie|free|0.095": [
+      1310,
+      2420,
+      32126
+    ],
+    "nonphantom|Dovekie|free|0.100": [
+      2035,
+      3182,
+      33506
+    ],
+    "nonphantom|Dovekie|free|0.105": [
+      4596,
+      4623,
+      69675
+    ],
+    "nonphantom|Dovekie|free|0.110": [
+      4905,
+      4920,
+      46062
+    ],
+    "nonphantom|Dovekie|free|0.115": [
+      4744,
+      4739,
+      72129
+    ],
+    "nonphantom|Dovekie|free|0.120": [
+      4004,
+      3956,
+      87777
+    ],
+    "nonphantom|Dovekie|free|free": [
+      176,
+      408,
+      28566
+    ],
+    "nonphantom|Dovekie|free|prior054": [
+      10,
+      45,
+      4256
+    ],
+    "nonphantom|Dovekie|free|prior058": [
+      15,
+      70,
+      5878
+    ],
+    "nonphantom|Dovekie|free|prior060": [
+      48,
+      176,
+      13512
+    ],
+    "nonphantom|Union3.1|fixed|0.040": [
+      0,
+      0,
+      0
+    ],
+    "nonphantom|Union3.1|fixed|0.045": [
+      0,
+      0,
+      0
+    ],
+    "nonphantom|Union3.1|fixed|0.050": [
+      1,
+      4,
+      1
+    ],
+    "nonphantom|Union3.1|fixed|0.055": [
+      1,
+      7,
+      0
+    ],
+    "nonphantom|Union3.1|fixed|0.060": [
+      1,
+      14,
+      0
+    ],
+    "nonphantom|Union3.1|fixed|0.065": [
+      2,
+      26,
+      44
+    ],
+    "nonphantom|Union3.1|fixed|0.070": [
+      7,
+      45,
+      2008
+    ],
+    "nonphantom|Union3.1|fixed|0.075": [
+      16,
+      91,
+      5106
+    ],
+    "nonphantom|Union3.1|fixed|0.080": [
+      32,
+      158,
+      8639
+    ],
+    "nonphantom|Union3.1|fixed|0.085": [
+      65,
+      286,
+      12317
+    ],
+    "nonphantom|Union3.1|fixed|0.090": [
+      131,
+      501,
+      16214
+    ],
+    "nonphantom|Union3.1|fixed|0.095": [
+      249,
+      809,
+      20207
+    ],
+    "nonphantom|Union3.1|fixed|0.100": [
+      434,
+      1285,
+      21801
+    ],
+    "nonphantom|Union3.1|fixed|0.105": [
+      818,
+      1891,
+      26735
+    ],
+    "nonphantom|Union3.1|fixed|0.110": [
+      1398,
+      2639,
+      29526
+    ],
+    "nonphantom|Union3.1|fixed|0.115": [
+      2220,
+      3470,
+      30002
+    ],
+    "nonphantom|Union3.1|fixed|0.120": [
+      4866,
+      4889,
+      49669
+    ],
+    "nonphantom|Union3.1|fixed|free": [
+      108,
+      251,
+      26276
+    ],
+    "nonphantom|Union3.1|fixed|prior054": [
+      2,
+      9,
+      116
+    ],
+    "nonphantom|Union3.1|fixed|prior058": [
+      2,
+      14,
+      78
+    ],
+    "nonphantom|Union3.1|fixed|prior060": [
+      12,
+      60,
+      4590
+    ],
+    "nonphantom|Union3.1|free|0.040": [
+      0,
+      14,
+      0
+    ],
+    "nonphantom|Union3.1|free|0.045": [
+      1,
+      26,
+      0
+    ],
+    "nonphantom|Union3.1|free|0.050": [
+      7,
+      36,
+      2471
+    ],
+    "nonphantom|Union3.1|free|0.055": [
+      11,
+      68,
+      3470
+    ],
+    "nonphantom|Union3.1|free|0.060": [
+      21,
+      115,
+      6312
+    ],
+    "nonphantom|Union3.1|free|0.065": [
+      41,
+      198,
+      9744
+    ],
+    "nonphantom|Union3.1|free|0.070": [
+      70,
+      314,
+      12296
+    ],
+    "nonphantom|Union3.1|free|0.075": [
+      122,
+      470,
+      15947
+    ],
+    "nonphantom|Union3.1|free|0.080": [
+      236,
+      769,
+      20132
+    ],
+    "nonphantom|Union3.1|free|0.085": [
+      405,
+      1191,
+      22203
+    ],
+    "nonphantom|Union3.1|free|0.090": [
+      713,
+      1690,
+      26844
+    ],
+    "nonphantom|Union3.1|free|0.095": [
+      1193,
+      2359,
+      29685
+    ],
+    "nonphantom|Union3.1|free|0.100": [
+      1846,
+      3085,
+      31026
+    ],
+    "nonphantom|Union3.1|free|0.105": [
+      4130,
+      4453,
+      46530
+    ],
+    "nonphantom|Union3.1|free|0.110": [
+      4935,
+      4936,
+      49186
+    ],
+    "nonphantom|Union3.1|free|0.115": [
+      4851,
+      4854,
+      62000
+    ],
+    "nonphantom|Union3.1|free|0.120": [
+      4064,
+      4067,
+      81879
+    ],
+    "nonphantom|Union3.1|free|free": [
+      157,
+      366,
+      27964
+    ],
+    "nonphantom|Union3.1|free|prior054": [
+      19,
+      65,
+      9268
+    ],
+    "nonphantom|Union3.1|free|prior058": [
+      26,
+      88,
+      11242
+    ],
+    "nonphantom|Union3.1|free|prior060": [
+      54,
+      162,
+      17082
+    ],
+    "crossing|base|fixed|0.040": [
+      193,
+      533,
+      23958
+    ],
+    "crossing|base|fixed|0.045": [
+      314,
+      811,
+      26385
+    ],
+    "crossing|base|fixed|0.050": [
+      489,
+      1133,
+      29530
+    ],
+    "crossing|base|fixed|0.055": [
+      717,
+      1514,
+      31713
+    ],
+    "crossing|base|fixed|0.060": [
+      1064,
+      1929,
+      36202
+    ],
+    "crossing|base|fixed|0.065": [
+      1468,
+      2419,
+      37765
+    ],
+    "crossing|base|fixed|0.070": [
+      1905,
+      2550,
+      50644
+    ],
+    "crossing|base|fixed|0.075": [
+      2988,
+      3169,
+      73338
+    ],
+    "crossing|base|fixed|0.080": [
+      3690,
+      3721,
+      81334
+    ],
+    "crossing|base|fixed|0.085": [
+      2842,
+      2913,
+      80858
+    ],
+    "crossing|base|fixed|0.090": [
+      2438,
+      2515,
+      80720
+    ],
+    "crossing|base|fixed|0.095": [
+      2049,
+      2090,
+      82805
+    ],
+    "crossing|base|fixed|0.100": [
+      4422,
+      4394,
+      83269
+    ],
+    "crossing|base|fixed|0.105": [
+      4263,
+      4256,
+      81536
+    ],
+    "crossing|base|fixed|0.110": [
+      3534,
+      3547,
+      83491
+    ],
+    "crossing|base|fixed|0.115": [
+      1898,
+      1929,
+      83261
+    ],
+    "crossing|base|fixed|0.120": [
+      757,
+      794,
+      76505
+    ],
+    "crossing|base|fixed|free": [
+      3468,
+      3518,
+      80748
+    ],
+    "crossing|base|fixed|prior054": [
+      828,
+      1542,
+      36900
+    ],
+    "crossing|base|fixed|prior058": [
+      1052,
+      1840,
+      38454
+    ],
+    "crossing|base|fixed|prior060": [
+      1510,
+      2316,
+      42726
+    ],
+    "crossing|base|free|0.040": [
+      690,
+      1419,
+      33126
+    ],
+    "crossing|base|free|0.045": [
+      989,
+      1782,
+      37305
+    ],
+    "crossing|base|free|0.050": [
+      1326,
+      2178,
+      39687
+    ],
+    "crossing|base|free|0.055": [
+      1686,
+      2442,
+      45535
+    ],
+    "crossing|base|free|0.060": [
+      2056,
+      2448,
+      62418
+    ],
+    "crossing|base|free|0.065": [
+      2511,
+      2621,
+      78606
+    ],
+    "crossing|base|free|0.070": [
+      3131,
+      3125,
+      85857
+    ],
+    "crossing|base|free|0.075": [
+      3091,
+      3102,
+      84668
+    ],
+    "crossing|base|free|0.080": [
+      2012,
+      1956,
+      89664
+    ],
+    "crossing|base|free|0.085": [
+      1489,
+      1599,
+      76459
+    ],
+    "crossing|base|free|0.090": [
+      4591,
+      4585,
+      76886
+    ],
+    "crossing|base|free|0.095": [
+      4583,
+      4556,
+      81514
+    ],
+    "crossing|base|free|0.100": [
+      4210,
+      4177,
+      85303
+    ],
+    "crossing|base|free|0.105": [
+      2906,
+      2886,
+      87104
+    ],
+    "crossing|base|free|0.110": [
+      1037,
+      967,
+      90178
+    ],
+    "crossing|base|free|0.115": [
+      332,
+      303,
+      80497
+    ],
+    "crossing|base|free|0.120": [
+      1173,
+      1155,
+      85173
+    ],
+    "crossing|base|free|free": [
+      2911,
+      3014,
+      78613
+    ],
+    "crossing|base|free|prior054": [
+      1653,
+      2428,
+      44682
+    ],
+    "crossing|base|free|prior058": [
+      1863,
+      2460,
+      52495
+    ],
+    "crossing|base|free|prior060": [
+      2157,
+      2470,
+      66664
+    ],
+    "crossing|Pantheon+|fixed|0.040": [
+      10,
+      54,
+      3592
+    ],
+    "crossing|Pantheon+|fixed|0.045": [
+      15,
+      103,
+      4063
+    ],
+    "crossing|Pantheon+|fixed|0.050": [
+      35,
+      164,
+      9445
+    ],
+    "crossing|Pantheon+|fixed|0.055": [
+      58,
+      257,
+      11865
+    ],
+    "crossing|Pantheon+|fixed|0.060": [
+      120,
+      433,
+      17057
+    ],
+    "crossing|Pantheon+|fixed|0.065": [
+      210,
+      678,
+      20279
+    ],
+    "crossing|Pantheon+|fixed|0.070": [
+      341,
+      985,
+      23045
+    ],
+    "crossing|Pantheon+|fixed|0.075": [
+      563,
+      1357,
+      27565
+    ],
+    "crossing|Pantheon+|fixed|0.080": [
+      846,
+      1773,
+      30838
+    ],
+    "crossing|Pantheon+|fixed|0.085": [
+      1213,
+      2211,
+      34196
+    ],
+    "crossing|Pantheon+|fixed|0.090": [
+      1695,
+      2770,
+      35265
+    ],
+    "crossing|Pantheon+|fixed|0.095": [
+      4724,
+      4714,
+      74399
+    ],
+    "crossing|Pantheon+|fixed|0.100": [
+      4808,
+      4793,
+      72996
+    ],
+    "crossing|Pantheon+|fixed|0.105": [
+      3807,
+      3815,
+      82848
+    ],
+    "crossing|Pantheon+|fixed|0.110": [
+      2767,
+      2860,
+      79501
+    ],
+    "crossing|Pantheon+|fixed|0.115": [
+      1864,
+      1943,
+      79918
+    ],
+    "crossing|Pantheon+|fixed|0.120": [
+      4231,
+      4172,
+      88636
+    ],
+    "crossing|Pantheon+|fixed|free": [
+      922,
+      1299,
+      53461
+    ],
+    "crossing|Pantheon+|fixed|prior054": [
+      111,
+      280,
+      24342
+    ],
+    "crossing|Pantheon+|fixed|prior058": [
+      159,
+      374,
+      27757
+    ],
+    "crossing|Pantheon+|fixed|prior060": [
+      342,
+      660,
+      36833
+    ],
+    "crossing|Pantheon+|free|0.040": [
+      79,
+      244,
+      18465
+    ],
+    "crossing|Pantheon+|free|0.045": [
+      136,
+      387,
+      22279
+    ],
+    "crossing|Pantheon+|free|0.050": [
+      218,
+      575,
+      25429
+    ],
+    "crossing|Pantheon+|free|0.055": [
+      366,
+      817,
+      31262
+    ],
+    "crossing|Pantheon+|free|0.060": [
+      550,
+      1148,
+      33377
+    ],
+    "crossing|Pantheon+|free|0.065": [
+      812,
+      1517,
+      36861
+    ],
+    "crossing|Pantheon+|free|0.070": [
+      1116,
+      1895,
+      39666
+    ],
+    "crossing|Pantheon+|free|0.075": [
+      1488,
+      2353,
+      40601
+    ],
+    "crossing|Pantheon+|free|0.080": [
+      1954,
+      2873,
+      40650
+    ],
+    "crossing|Pantheon+|free|0.085": [
+      4683,
+      4669,
+      76688
+    ],
+    "crossing|Pantheon+|free|0.090": [
+      4698,
+      4694,
+      73543
+    ],
+    "crossing|Pantheon+|free|0.095": [
+      3808,
+      3855,
+      79216
+    ],
+    "crossing|Pantheon+|free|0.100": [
+      2787,
+      2859,
+      80860
+    ],
+    "crossing|Pantheon+|free|0.105": [
+      1534,
+      1551,
+      83431
+    ],
+    "crossing|Pantheon+|free|0.110": [
+      3976,
+      4013,
+      78922
+    ],
+    "crossing|Pantheon+|free|0.115": [
+      4695,
+      4665,
+      80803
+    ],
+    "crossing|Pantheon+|free|0.120": [
+      4489,
+      4472,
+      80709
+    ],
+    "crossing|Pantheon+|free|free": [
+      1027,
+      1503,
+      50307
+    ],
+    "crossing|Pantheon+|free|prior054": [
+      409,
+      862,
+      33421
+    ],
+    "crossing|Pantheon+|free|prior058": [
+      524,
+      1061,
+      34795
+    ],
+    "crossing|Pantheon+|free|prior060": [
+      723,
+      1293,
+      39755
+    ],
+    "crossing|Dovekie|fixed|0.040": [
+      20,
+      99,
+      6757
+    ],
+    "crossing|Dovekie|fixed|0.045": [
+      35,
+      186,
+      8341
+    ],
+    "crossing|Dovekie|fixed|0.050": [
+      82,
+      309,
+      15233
+    ],
+    "crossing|Dovekie|fixed|0.055": [
+      164,
+      506,
+      20936
+    ],
+    "crossing|Dovekie|fixed|0.060": [
+      286,
+      737,
+      26430
+    ],
+    "crossing|Dovekie|fixed|0.065": [
+      449,
+      1047,
+      29486
+    ],
+    "crossing|Dovekie|fixed|0.070": [
+      688,
+      1440,
+      32348
+    ],
+    "crossing|Dovekie|fixed|0.075": [
+      995,
+      1883,
+      34491
+    ],
+    "crossing|Dovekie|fixed|0.080": [
+      1419,
+      2409,
+      36261
+    ],
+    "crossing|Dovekie|fixed|0.085": [
+      1959,
+      2739,
+      45543
+    ],
+    "crossing|Dovekie|fixed|0.090": [
+      4675,
+      4682,
+      71432
+    ],
+    "crossing|Dovekie|fixed|0.095": [
+      4478,
+      4423,
+      87623
+    ],
+    "crossing|Dovekie|fixed|0.100": [
+      3033,
+      3107,
+      80318
+    ],
+    "crossing|Dovekie|fixed|0.105": [
+      2441,
+      2422,
+      87165
+    ],
+    "crossing|Dovekie|fixed|0.110": [
+      1771,
+      1793,
+      83655
+    ],
+    "crossing|Dovekie|fixed|0.115": [
+      4438,
+      4448,
+      76831
+    ],
+    "crossing|Dovekie|fixed|0.120": [
+      4340,
+      4307,
+      84612
+    ],
+    "crossing|Dovekie|fixed|free": [
+      1251,
+      1879,
+      46876
+    ],
+    "crossing|Dovekie|fixed|prior054": [
+      195,
+      541,
+      23861
+    ],
+    "crossing|Dovekie|fixed|prior058": [
+      257,
+      696,
+      24910
+    ],
+    "crossing|Dovekie|fixed|prior060": [
+      551,
+      1136,
+      33899
+    ],
+    "crossing|Dovekie|free|0.040": [
+      182,
+      484,
+      24811
+    ],
+    "crossing|Dovekie|free|0.045": [
+      281,
+      695,
+      27676
+    ],
+    "crossing|Dovekie|free|0.050": [
+      439,
+      971,
+      31494
+    ],
+    "crossing|Dovekie|free|0.055": [
+      665,
+      1336,
+      34379
+    ],
+    "crossing|Dovekie|free|0.060": [
+      950,
+      1733,
+      36969
+    ],
+    "crossing|Dovekie|free|0.065": [
+      1317,
+      2116,
+      41344
+    ],
+    "crossing|Dovekie|free|0.070": [
+      1718,
+      2577,
+      42069
+    ],
+    "crossing|Dovekie|free|0.075": [
+      2263,
+      2591,
+      65966
+    ],
+    "crossing|Dovekie|free|0.080": [
+      4554,
+      4611,
+      65210
+    ],
+    "crossing|Dovekie|free|0.085": [
+      3726,
+      3716,
+      84838
+    ],
+    "crossing|Dovekie|free|0.090": [
+      3397,
+      3351,
+      88610
+    ],
+    "crossing|Dovekie|free|0.095": [
+      2143,
+      2071,
+      90902
+    ],
+    "crossing|Dovekie|free|0.100": [
+      1297,
+      1273,
+      86112
+    ],
+    "crossing|Dovekie|free|0.105": [
+      4537,
+      4519,
+      80271
+    ],
+    "crossing|Dovekie|free|0.110": [
+      4636,
+      4631,
+      75613
+    ],
+    "crossing|Dovekie|free|0.115": [
+      4307,
+      4236,
+      90255
+    ],
+    "crossing|Dovekie|free|0.120": [
+      2975,
+      2927,
+      89102
+    ],
+    "crossing|Dovekie|free|free": [
+      1497,
+      2053,
+      52212
+    ],
+    "crossing|Dovekie|free|prior054": [
+      675,
+      1331,
+      35182
+    ],
+    "crossing|Dovekie|free|prior058": [
+      871,
+      1615,
+      36777
+    ],
+    "crossing|Dovekie|free|prior060": [
+      1139,
+      1857,
+      42086
+    ],
+    "crossing|Union3.1|fixed|0.040": [
+      33,
+      162,
+      8804
+    ],
+    "crossing|Union3.1|fixed|0.045": [
+      64,
+      275,
+      12568
+    ],
+    "crossing|Union3.1|fixed|0.050": [
+      125,
+      432,
+      17956
+    ],
+    "crossing|Union3.1|fixed|0.055": [
+      232,
+      665,
+      23277
+    ],
+    "crossing|Union3.1|fixed|0.060": [
+      384,
+      960,
+      27306
+    ],
+    "crossing|Union3.1|fixed|0.065": [
+      629,
+      1359,
+      31415
+    ],
+    "crossing|Union3.1|fixed|0.070": [
+      935,
+      1817,
+      33688
+    ],
+    "crossing|Union3.1|fixed|0.075": [
+      1307,
+      2295,
+      35398
+    ],
+    "crossing|Union3.1|fixed|0.080": [
+      1758,
+      2840,
+      35242
+    ],
+    "crossing|Union3.1|fixed|0.085": [
+      4134,
+      4254,
+      67945
+    ],
+    "crossing|Union3.1|fixed|0.090": [
+      4556,
+      4550,
+      77587
+    ],
+    "crossing|Union3.1|fixed|0.095": [
+      3370,
+      3401,
+      82568
+    ],
+    "crossing|Union3.1|fixed|0.100": [
+      2614,
+      2662,
+      82588
+    ],
+    "crossing|Union3.1|fixed|0.105": [
+      1949,
+      1891,
+      89782
+    ],
+    "crossing|Union3.1|fixed|0.110": [
+      3963,
+      3966,
+      82520
+    ],
+    "crossing|Union3.1|fixed|0.115": [
+      4369,
+      4413,
+      72861
+    ],
+    "crossing|Union3.1|fixed|0.120": [
+      3874,
+      3877,
+      83000
+    ],
+    "crossing|Union3.1|fixed|free": [
+      1583,
+      2125,
+      53439
+    ],
+    "crossing|Union3.1|fixed|prior054": [
+      304,
+      745,
+      28024
+    ],
+    "crossing|Union3.1|fixed|prior058": [
+      396,
+      928,
+      29484
+    ],
+    "crossing|Union3.1|fixed|prior060": [
+      749,
+      1388,
+      37743
+    ],
+    "crossing|Union3.1|free|0.040": [
+      271,
+      659,
+      28168
+    ],
+    "crossing|Union3.1|free|0.045": [
+      423,
+      934,
+      31601
+    ],
+    "crossing|Union3.1|free|0.050": [
+      620,
+      1294,
+      32969
+    ],
+    "crossing|Union3.1|free|0.055": [
+      880,
+      1674,
+      35339
+    ],
+    "crossing|Union3.1|free|0.060": [
+      1230,
+      2089,
+      38478
+    ],
+    "crossing|Union3.1|free|0.065": [
+      1592,
+      2524,
+      39105
+    ],
+    "crossing|Union3.1|free|0.070": [
+      2059,
+      2546,
+      57854
+    ],
+    "crossing|Union3.1|free|0.075": [
+      4230,
+      4255,
+      77707
+    ],
+    "crossing|Union3.1|free|0.080": [
+      3558,
+      3578,
+      82829
+    ],
+    "crossing|Union3.1|free|0.085": [
+      3430,
+      3507,
+      78812
+    ],
+    "crossing|Union3.1|free|0.090": [
+      2483,
+      2412,
+      90871
+    ],
+    "crossing|Union3.1|free|0.095": [
+      1354,
+      1336,
+      85745
+    ],
+    "crossing|Union3.1|free|0.100": [
+      4078,
+      4022,
+      88524
+    ],
+    "crossing|Union3.1|free|0.105": [
+      4658,
+      4641,
+      78024
+    ],
+    "crossing|Union3.1|free|0.110": [
+      4402,
+      4376,
+      83107
+    ],
+    "crossing|Union3.1|free|0.115": [
+      3506,
+      3433,
+      90773
+    ],
+    "crossing|Union3.1|free|0.120": [
+      1426,
+      1440,
+      83321
+    ],
+    "crossing|Union3.1|free|free": [
+      1737,
+      2369,
+      50543
+    ],
+    "crossing|Union3.1|free|prior054": [
+      886,
+      1675,
+      35611
+    ],
+    "crossing|Union3.1|free|prior058": [
+      1082,
+      1950,
+      36363
+    ],
+    "crossing|Union3.1|free|prior060": [
+      1364,
+      2176,
+      41353
+    ]
+  }
+}

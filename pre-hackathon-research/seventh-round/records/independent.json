@@ -1,0 +1,269 @@
+{
+ "scale": "10000000000000000000000000000000000",
+ "method": "Separate implementation with 34 decimal places and local binomial moments.",
+ "checker_sha256": "bde9c39a7568fdc8107173d858a910c506b054bf5695055e26a56676f24ff3c1",
+ "records": [
+  {
+   "record": "primary.json",
+   "sha256": "a0f00afe30bb82f4a29187c3e9ff287134bf001e995b9b67aa0d0857117f4359",
+   "results": [
+    {
+     "density": "33/20",
+     "density_end": "33/20",
+     "mass": "4159999/2000000",
+     "cap": "1/3",
+     "pressure": "10809116329497709/1000000000000000",
+     "mass_intervals": 44,
+     "bridges": 4,
+     "core_intervals": 94,
+     "earlier_or_different": 0,
+     "total_excess": "130103968264440096443184194786",
+     "bridge_floor": "1099254216539216209865468421946742",
+     "core_excess": "2181185976615420987845157018"
+    },
+    {
+     "density": "2",
+     "density_end": "2",
+     "mass": "3999999/2000000",
+     "cap": "1/3",
+     "pressure": "1885693722142603/100000000000000",
+     "mass_intervals": 46,
+     "bridges": 11,
+     "core_intervals": 42,
+     "earlier_or_different": 0,
+     "total_excess": "339796875039497235202807849430",
+     "bridge_floor": "1201074218750000000000000000000000",
+     "core_excess": "55412778729533537007025258905"
+    },
+    {
+     "density": "319/200",
+     "density_end": "319/200",
+     "mass": "4159999/2000000",
+     "cap": "1/3",
+     "pressure": "2448698090428557/250000000000000",
+     "mass_intervals": 43,
+     "bridges": 4,
+     "core_intervals": 384,
+     "earlier_or_different": 0,
+     "total_excess": "130103968264440096443184194786",
+     "bridge_floor": "1251062011718750000000000000000000",
+     "core_excess": "20424891818559671661144876"
+    }
+   ]
+  },
+  {
+   "record": "speed.json",
+   "sha256": "03ac42dc1fe767cfabfb0628bd4cae0e6b9cc73c0e823315c735839cb03dead6",
+   "results": [
+    {
+     "density": "33/20",
+     "density_end": "33/20",
+     "mass": "4159999/2000000",
+     "cap": "337/1000",
+     "pressure": "10809116329497709/1000000000000000",
+     "mass_intervals": 43,
+     "bridges": 5,
+     "core_intervals": 68,
+     "earlier_or_different": 0,
+     "total_excess": "130103968264440096443184194786",
+     "bridge_floor": "1340423583984375000000000000000000",
+     "core_excess": "5562479045504463850656023657"
+    },
+    {
+     "density": "17/10",
+     "density_end": "17/10",
+     "mass": "4159999/2000000",
+     "cap": "343/1000",
+     "pressure": "4911819613993900296429529011/416666666666750000000000000",
+     "mass_intervals": 43,
+     "bridges": 5,
+     "core_intervals": 58,
+     "earlier_or_different": 0,
+     "total_excess": "130103968264440096443184194786",
+     "bridge_floor": "1274780273437500000000000000000000",
+     "core_excess": "1763171770358994872652122751"
+    },
+    {
+     "density": "37/20",
+     "density_end": "37/20",
+     "mass": "3999999/2000000",
+     "cap": "1/3",
+     "pressure": "753091135460471/50000000000000",
+     "mass_intervals": 46,
+     "bridges": 5,
+     "core_intervals": 56,
+     "earlier_or_different": 0,
+     "total_excess": "339796875039497235202807849430",
+     "bridge_floor": "1231933593750000000000000000000000",
+     "core_excess": "13927815015048785255977326485"
+    },
+    {
+     "density": "9/5",
+     "density_end": "9/5",
+     "mass": "4159999/2000000",
+     "cap": "89/250",
+     "pressure": "1391378693319447/100000000000000",
+     "mass_intervals": 43,
+     "bridges": 5,
+     "core_intervals": 56,
+     "earlier_or_different": 0,
+     "total_excess": "130103968264440096443184194786",
+     "bridge_floor": "1248168522268424894024203564820716",
+     "core_excess": "3669794279805804046782169237"
+    },
+    {
+     "density": "19/10",
+     "density_end": "19/10",
+     "mass": "3999999/2000000",
+     "cap": "17/50",
+     "pressure": "16267911324739767/1000000000000000",
+     "mass_intervals": 46,
+     "bridges": 6,
+     "core_intervals": 70,
+     "earlier_or_different": 0,
+     "total_excess": "339796875039497235202807849430",
+     "bridge_floor": "1232353109100011476111730786819906",
+     "core_excess": "811664919801422689353219716"
+    },
+    {
+     "density": "19/10",
+     "density_end": "19/10",
+     "mass": "4159999/2000000",
+     "cap": "46/125",
+     "pressure": "16267911324739767/1000000000000000",
+     "mass_intervals": 44,
+     "bridges": 4,
+     "core_intervals": 58,
+     "earlier_or_different": 0,
+     "total_excess": "130103968264440096443184194786",
+     "bridge_floor": "1236909500385170353734241342096738",
+     "core_excess": "6405454570136153323418647846"
+    },
+    {
+     "density": "2",
+     "density_end": "2",
+     "mass": "3999999/2000000",
+     "cap": "7/20",
+     "pressure": "1885693722142603/100000000000000",
+     "mass_intervals": 46,
+     "bridges": 9,
+     "core_intervals": 78,
+     "earlier_or_different": 0,
+     "total_excess": "339796875039497235202807849430",
+     "bridge_floor": "1200318131527286658803089723687500",
+     "core_excess": "181628939307649691546953118"
+    },
+    {
+     "density": "2",
+     "density_end": "2",
+     "mass": "4159999/2000000",
+     "cap": "19/50",
+     "pressure": "1885693722142603/100000000000000",
+     "mass_intervals": 44,
+     "bridges": 6,
+     "core_intervals": 65,
+     "earlier_or_different": 0,
+     "total_excess": "130103968264440096443184194786",
+     "bridge_floor": "1212117900213601159686752550584009",
+     "core_excess": "6187724928482266211450026165"
+    }
+   ]
+  },
+  {
+   "record": "tail.json",
+   "sha256": "f16703c91fe8dfee5910676b7f998abfbe447a9c0c428d75e29075b2a7e037c0",
+   "results": [
+    {
+     "density": "319/200",
+     "density_end": "323/200",
+     "mass": "4159999/2000000",
+     "cap": "1/3",
+     "pressure": "50780605646394968988053476717/5000000000001000000000000000",
+     "mass_intervals": 43,
+     "bridges": 4,
+     "core_intervals": 410,
+     "earlier_or_different": 0,
+     "total_excess": "130103968264440096443184194786",
+     "bridge_floor": "1251062011718750000000000000000000",
+     "core_excess": "173130601658164315831023793"
+    },
+    {
+     "density": "323/200",
+     "density_end": "42/25",
+     "mass": "4159999/2000000",
+     "cap": "1/3",
+     "pressure": "11390030395665697/1000000000000000",
+     "mass_intervals": 43,
+     "bridges": 5,
+     "core_intervals": 96,
+     "earlier_or_different": 0,
+     "total_excess": "130103968264440096443184194786",
+     "bridge_floor": "1296478271484375000000000000000000",
+     "core_excess": "1701993508841818128519795140"
+    },
+    {
+     "density": "42/25",
+     "density_end": "46/25",
+     "mass": "4159999/2000000",
+     "cap": "1/3",
+     "pressure": "2965519101792189/200000000000000",
+     "mass_intervals": 44,
+     "bridges": 5,
+     "core_intervals": 40,
+     "earlier_or_different": 0,
+     "total_excess": "130103968264440096443184194786",
+     "bridge_floor": "1274313756939943666662877981983318",
+     "core_excess": "7955253508863521775911196408"
+    },
+    {
+     "density": "46/25",
+     "density_end": "2",
+     "mass": "4159999/2000000",
+     "cap": "1/3",
+     "pressure": "1885693722142603/100000000000000",
+     "mass_intervals": 44,
+     "bridges": 11,
+     "core_intervals": 30,
+     "earlier_or_different": 0,
+     "total_excess": "130103968264440096443184194786",
+     "bridge_floor": "1259225463867187500000000000000000",
+     "core_excess": "47899831046487245302152082000"
+    }
+   ]
+  },
+  {
+   "record": "tail2.json",
+   "sha256": "b460e9c03b13f2cf0b533b2cd1a3a57ee92458aa5c796f6bd3613788d75cc7a3",
+   "results": [
+    {
+     "density": "37/20",
+     "density_end": "19/10",
+     "mass": "3999999/2000000",
+     "cap": "1/3",
+     "pressure": "16267911324739767/1000000000000000",
+     "mass_intervals": 46,
+     "bridges": 4,
+     "core_intervals": 61,
+     "earlier_or_different": 0,
+     "total_excess": "339796875039497235202807849430",
+     "bridge_floor": "1159961416728874117808579072416917",
+     "core_excess": "26864631734748809024622777566"
+    },
+    {
+     "density": "19/10",
+     "density_end": "2",
+     "mass": "3999999/2000000",
+     "cap": "1/3",
+     "pressure": "1885693722142603/100000000000000",
+     "mass_intervals": 46,
+     "bridges": 6,
+     "core_intervals": 54,
+     "earlier_or_different": 0,
+     "total_excess": "339796875039497235202807849430",
+     "bridge_floor": "1158198360364334715723919371212657",
+     "core_excess": "681048807958994989412742241"
+    }
+   ]
+  }
+ ]
+}

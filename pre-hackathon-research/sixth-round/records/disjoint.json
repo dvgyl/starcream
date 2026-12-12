@@ -1,0 +1,184 @@
+{
+  "hashes": {
+    "datasets/cowls/M25/COSJ100018+022138/F277W/data.fits": "9633efb1b40df349972b8a6b1036a2b9630a732d726aff272eb809685505ea6c",
+    "datasets/cowls/M25/COSJ100018+022138/F277W/mask_extra_galaxies.fits": "7e20b820561b5af57818dcd2c67f2f2c12ae91c2e74df6b24c2d8510152e467e",
+    "datasets/cowls/M25/COSJ100018+022138/F277W/noise_map.fits": "183a6efe134b63b0999957f2d57cfb617faef1fc7f3bf37b61aed3f4231d333b",
+    "datasets/cowls/M25/COSJ100018+022138/F277W/psf_71x71.fits": "8e91eafecf4a8b2967ef7c9588b7e721f7f75bde653b94bb679432cecc9e8c59",
+    "pre-hackathon-research/second-round/records/lensing-extended-aperture.json": "6233610ab0dd2dcec926f951b5f806c9e32eae29307877ff8078ed79ce550463"
+  },
+  "intersection_size": 0,
+  "outer_peak_limit": 100000,
+  "replay_hashes": {
+    "disjoint-weights.json": "ec1d5c51ce102facdff855f91c532ab68a741619fa254069ba4db370cbb682c6",
+    "disjoint.py": "ae31e94627c80d3e89e3b252715cd9f3a3b7c35a62fc7f588ed083ab6b5e3c0a",
+    "localization.py": "97f4205d00c42156eb07bdd68ea6b87ab10524fbe4fe69bf3dd307e4ef00d78f",
+    "mixtures.py": "5de54990827ae9a207bfca2d93aeb037e7615585119fe8081c3e0b2bc82177ca",
+    "projections.json": "8255b6b43da256f875919e1674eb2b5ad8d1fae70fcce7ace65f33629e39abe6"
+  },
+  "scope": "Pre-event F277W. Two disjoint direct-pixel tests. One arbitrary detector pixel can be removed. Keep the specified limits on every other detector pixel.",
+  "sky_floor": "-0.015",
+  "tests": [
+    {
+      "cases": [
+        {
+          "clipped_uncapped_peak_lower_trillionths": 90059237611,
+          "clipped_uncapped_sum_lower_trillionths": 391504178787,
+          "cost_upper_trillionths": 388430459916,
+          "dark_outer_peak_threshold": 5910465,
+          "dark_outer_sum_threshold": 75612137,
+          "gap_lower_trillionths": 52883468273,
+          "model": "nominal",
+          "patch_peak_lower_trillionths": 88535512622,
+          "patch_sum_lower_trillionths": 384880264169,
+          "reserve_lower_trillionths": 51988725388
+        },
+        {
+          "clipped_uncapped_peak_lower_trillionths": 91392437749,
+          "clipped_uncapped_sum_lower_trillionths": 397299846603,
+          "cost_upper_trillionths": 387647594670,
+          "dark_outer_peak_threshold": 5997961,
+          "dark_outer_sum_threshold": 76731469,
+          "gap_lower_trillionths": 53666333519,
+          "model": "two zones",
+          "patch_peak_lower_trillionths": 89868712760,
+          "patch_sum_lower_trillionths": 390675931986,
+          "reserve_lower_trillionths": 52771590634
+        }
+      ],
+      "clipped_fg_upper_quadrillionths": [
+        -20540783042,
+        -84288849172,
+        -290451299633,
+        -855899426158,
+        -3029650709460,
+        -12121183309135,
+        -15328426977789,
+        -884213681362,
+        -3970534654556,
+        -21548124074915,
+        -35904876939121,
+        -43442627060606,
+        -46739737328775
+      ],
+      "only_positive_offset": [
+        0,
+        -6
+      ],
+      "patch": [
+        -2,
+        2,
+        -7,
+        -5
+      ],
+      "prices_upper_quintillionths": {
+        "patch_peak": 587207594426471850,
+        "patch_sum": 135077659803044303,
+        "remote_peak": 8947428853,
+        "remote_sum": 699404484
+      },
+      "signal_lower_trillionths": 442574444096,
+      "signed_fg_upper_quadrillionths": [
+        -20533794474,
+        -84288029914,
+        -290469931710,
+        -855967398864,
+        -3029919353530,
+        -12122338392168,
+        -15329843602367,
+        -884006489769,
+        -3970542575892,
+        -21552486334943,
+        -35915959098935,
+        -43458532153235,
+        -46758046583357
+      ],
+      "signed_projection_sha256": "b70a0a22a492f541f0f421288fe0ff4bc5afebdc26e820f35c4c07e7352ad04d",
+      "sky_upper_trillionths": 1260515908,
+      "support_size": 466
+    },
+    {
+      "cases": [
+        {
+          "clipped_uncapped_peak_lower_trillionths": 8339958324,
+          "clipped_uncapped_sum_lower_trillionths": 42917095791,
+          "cost_upper_trillionths": 391900125893,
+          "dark_outer_peak_threshold": 906573,
+          "dark_outer_sum_threshold": 16579637,
+          "gap_lower_trillionths": 5865727276,
+          "model": "nominal",
+          "patch_peak_lower_trillionths": 7420015277,
+          "patch_sum_lower_trillionths": 38183105244,
+          "reserve_lower_trillionths": 5218705455
+        },
+        {
+          "clipped_uncapped_peak_lower_trillionths": 20851876092,
+          "clipped_uncapped_sum_lower_trillionths": 107302929923,
+          "cost_upper_trillionths": 383100142191,
+          "dark_outer_peak_threshold": 2266648,
+          "dark_outer_sum_threshold": 41453030,
+          "gap_lower_trillionths": 14665710977,
+          "model": "two zones",
+          "patch_peak_lower_trillionths": 19931933045,
+          "patch_sum_lower_trillionths": 102568939376,
+          "reserve_lower_trillionths": 14018689156
+        }
+      ],
+      "clipped_fg_upper_quadrillionths": [
+        -12587666331,
+        -49861626761,
+        -160469065300,
+        -471393243801,
+        -1406179327823,
+        -4552894008611,
+        -11711681458705,
+        -7593340759865,
+        -3243642819436,
+        -9243892059656,
+        -16587132525228,
+        -20889249098022,
+        -22844553684346
+      ],
+      "only_positive_offset": [
+        0,
+        -7
+      ],
+      "patch": [
+        -5,
+        5,
+        -9,
+        -6
+      ],
+      "prices_upper_quintillionths": {
+        "patch_peak": 703328128000778821,
+        "patch_sum": 136675773792130514,
+        "remote_peak": 6470218211,
+        "remote_sum": 353791044
+      },
+      "signal_lower_trillionths": 398584436378,
+      "signed_fg_upper_quadrillionths": [
+        -12582409811,
+        -49859973556,
+        -160478102285,
+        -471432032696,
+        -1406307104015,
+        -4553320706239,
+        -11712778916116,
+        -7593847131759,
+        -3244017841026,
+        -9250215568762,
+        -16603850990545,
+        -20913673528812,
+        -22872863809720
+      ],
+      "signed_projection_sha256": "648e1156e215d0495760c75543f99432f2b0a6a32affb55d23a9b95b1b17a144",
+      "sky_upper_trillionths": 818583211,
+      "support_size": 638
+    }
+  ],
+  "two_zone_limits": [
+    "0.400 for centre radius at most 4 pixels",
+    "0.185 for the other pixels"
+  ],
+  "union_size": 1104,
+  "weight_denominator": 100000000000000
+}

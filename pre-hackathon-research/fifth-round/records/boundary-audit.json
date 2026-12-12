@@ -1,0 +1,279 @@
+{
+  "calibration": {
+    "lag_two_variances": {
+      "0": "45875923072210692480784649/735510468653540389891237478400",
+      "1": "2105573609070428309404417699/35304502495369938714779398963200",
+      "10": "1242680709145426187892453513/20921186663922926645795199385600",
+      "11": "2224292826785071509814530011/35304502495369938714779398963200",
+      "12": "10806726754450296571338788113/188290679975306339812156794470400",
+      "15": "8352618619203706260247950587/141218009981479754859117595852800",
+      "16": "27595499252558518688941/408012464119937346463334400",
+      "17": "8745369510141230533196919787/141218009981479754859117595852800",
+      "2": "7787795266161629245446971/137908212872538823104607027200",
+      "20": "135731275465450609713551747/2206531405960621169673712435200",
+      "21": "13757606316039554423486731/208902381629407921389227212800",
+      "22": "135552666022049913573634643/2206531405960621169673712435200",
+      "5": "487232363228800846021387/8704265901225330057884467200",
+      "6": "34800870305551407333287683/551632851490155292418428108800",
+      "7": "687997429200039258765101729/11768167498456646238259799654400"
+    },
+    "maximum_pair_index": 16,
+    "minimum_pair_index": 5,
+    "pixel_variance": "2535371906367879293303627/61292539054461699157603123200",
+    "radii": 6688,
+    "selected_pair_variance": "2224292826785071509814530011/35304502495369938714779398963200",
+    "stamps": 676
+  },
+  "extra_variance_and_area_foreground": {
+    "amplitude_L1": "3/4000",
+    "applies_to": "Seven fixed-core finite grids and the variable-core area source. Each permits either fixed foreground rule.",
+    "cap": 33,
+    "exclusion_cost": "399025376762151/200000000000000000",
+    "exclusion_margin": "34458623237849/200000000000000000",
+    "fit_cost": "1116530059/400000000000",
+    "fit_initial_slack": "116764608976962757/40000000000000000000",
+    "fit_margin": "5111603076962757/40000000000000000000",
+    "kernel_L1": "1/100000",
+    "largest_pair_growth_nano": 260000,
+    "largest_pair_loss_nano": 396000,
+    "relative_error_change": "1/400",
+    "sky_change": "1/10000"
+  },
+  "guarded_shifts": {
+    "joint": {
+      "changed_upper_trillionths": 388871552485,
+      "row": 4201,
+      "upper_trillionths": 985214606343
+    },
+    "near": {
+      "changed_upper_trillionths": 275124678392,
+      "row": 206,
+      "upper_trillionths": 708300005736
+    },
+    "refit": {
+      "changed_upper_trillionths": 514836001920,
+      "row": 4574,
+      "upper_trillionths": 905423672184
+    }
+  },
+  "inputs": {
+    "datasets/cowls/M25/COSJ100018+022138/F277W/data.fits": "9633efb1b40df349972b8a6b1036a2b9630a732d726aff272eb809685505ea6c",
+    "datasets/cowls/M25/COSJ100018+022138/F277W/mask_extra_galaxies.fits": "7e20b820561b5af57818dcd2c67f2f2c12ae91c2e74df6b24c2d8510152e467e",
+    "datasets/cowls/M25/COSJ100018+022138/F277W/noise_map.fits": "183a6efe134b63b0999957f2d57cfb617faef1fc7f3bf37b61aed3f4231d333b",
+    "pre-hackathon-research/fifth-round/records/area-near.json": "6c47fa543d5b7adc539f7c66589ac5f963a15e0288d9d639892a40b3ac33629b",
+    "pre-hackathon-research/fifth-round/records/area-wide-refit.json": "24a687e17203598deae0c3dfa1934a3f160babe739733be80cdbe18ed52b08b7",
+    "pre-hackathon-research/fourth-round/records/correlated/audit.json": "581438b6f680261eb4860174640ccb626f16ab73f851133eba5e9ab83d2416a4",
+    "pre-hackathon-research/fourth-round/records/correlated/survey.json": "2d358fa9a4c2e07647392fa4057e8266ba373e9286d1b5614cb51da394c36940",
+    "pre-hackathon-research/fourth-round/records/exclusion/frozen.json": "fa91ba458fad9ca2044d32c1bd84c470a964f63c6fa27c2cca30e566e738b003",
+    "pre-hackathon-research/fourth-round/records/exclusion/new_weights.json": "3f94caf0ac6df8941d5860b9c2b8abfa5684b18b8e00ea80d4e77341440f6e67",
+    "pre-hackathon-research/fourth-round/records/fit/audit.json": "0add39294f326c4d0c1cfb158fee5e3b83295803809627bec349c65095d7bd72",
+    "pre-hackathon-research/fourth-round/records/fit/first.json": "7dc48c636de6b9411b7a9d436c9e136a327d38e799211397fbb6b0ab44d43318",
+    "pre-hackathon-research/fourth-round/records/wide/foreground_change.json": "a47b82e842c0dc9616d5533990f83e5962abfe8d850f4f71c1fb1eec713b10d8",
+    "pre-hackathon-research/fourth-round/records/wide/proof1.json": "360a7759ff18ce74de340ff4fd8bbe636be1fbc14314b003357cfd04f13ad240",
+    "pre-hackathon-research/fourth-round/records/wide/trial1.json": "43a54b0ceb5cbb7b78f5bc6d1a0a7b4f6daa252b061114240d76d833c35ef33d",
+    "pre-hackathon-research/second-round/records/lensing-extended-aperture.json": "6233610ab0dd2dcec926f951b5f806c9e32eae29307877ff8078ed79ce550463",
+    "pre-hackathon-research/second-round/records/lensing-joint-refit.json": "cb0b01be87bd4f258c9fc86c80423b7b2734c5c6d0d777099a409926fd5ba2cf"
+  },
+  "minimum_native_slack_area": {
+    "near": "1753880789723359419/274877906944000000000",
+    "wide-refit": "43442294875032807844183/5629499534213120000000000"
+  },
+  "neighbour_audit": {
+    "affected_pixels": 98,
+    "changed": 30,
+    "index_old_new_nano": [
+      [
+        657,
+        80531023,
+        80406702
+      ],
+      [
+        685,
+        80567809,
+        80263647
+      ],
+      [
+        714,
+        81078142,
+        80484381
+      ],
+      [
+        811,
+        80352606,
+        80298045
+      ],
+      [
+        846,
+        80294502,
+        80278362
+      ],
+      [
+        883,
+        80303066,
+        80279604
+      ],
+      [
+        1001,
+        80733016,
+        80460593
+      ],
+      [
+        1171,
+        80965320,
+        80431086
+      ],
+      [
+        1217,
+        80976746,
+        80792523
+      ],
+      [
+        1264,
+        81363913,
+        81176961
+      ],
+      [
+        1671,
+        81041320,
+        80092365
+      ],
+      [
+        1727,
+        81290377,
+        80808414
+      ],
+      [
+        1843,
+        80708737,
+        80336813
+      ],
+      [
+        1846,
+        80976342,
+        80850918
+      ],
+      [
+        1903,
+        80894423,
+        80557634
+      ],
+      [
+        1960,
+        80797018,
+        80440892
+      ],
+      [
+        1961,
+        80752454,
+        80703640
+      ],
+      [
+        2017,
+        81019557,
+        80530779
+      ],
+      [
+        2071,
+        80311157,
+        80298976
+      ],
+      [
+        2131,
+        81141483,
+        80578059
+      ],
+      [
+        2194,
+        80786223,
+        80770305
+      ],
+      [
+        2195,
+        80792427,
+        80510028
+      ],
+      [
+        2314,
+        80680047,
+        80467794
+      ],
+      [
+        2315,
+        80486801,
+        80475870
+      ],
+      [
+        2320,
+        80966603,
+        80336852
+      ],
+      [
+        2330,
+        81555403,
+        80612537
+      ],
+      [
+        2398,
+        80929268,
+        80850507
+      ],
+      [
+        2714,
+        81223184,
+        80459247
+      ],
+      [
+        2834,
+        81117877,
+        80886024
+      ],
+      [
+        3018,
+        81382623,
+        80926635
+      ]
+    ],
+    "mask": 129,
+    "noise": 0,
+    "nonfinite": 0,
+    "removed": 129,
+    "sentinel": 0,
+    "tested": 26720
+  },
+  "passed_levels_and_minimum_slack_trillionths": {
+    "correlated/audit": [
+      21,
+      7262598
+    ],
+    "correlated/survey": [
+      35,
+      16304023
+    ],
+    "fit/audit": [
+      20,
+      6742141
+    ],
+    "fit/first": [
+      40,
+      6390142
+    ],
+    "wide/proof1": [
+      14,
+      7794119765
+    ]
+  },
+  "scope": "Pre-event arithmetic audit. No probability of coverage follows.",
+  "simultaneous": {
+    "amplitude_L1": "3/1000",
+    "applies_to": "Seven finite source grids with 25 foreground samples, and area source with either recorded foreground.",
+    "cap": 33,
+    "exclusion_cost": "779513259559/400000000000000",
+    "exclusion_margin": "87454740441/400000000000000",
+    "fit_cost": "2758495459/400000000000",
+    "fit_margin": "23099613105545205993139/28147497671065600000000000",
+    "kernel_L1": "1/100000",
+    "relative_error_change": "1/400",
+    "sky_change": "1/10000"
+  },
+  "source_sha256": "a278a775d229eb9b2211e793ea546f936ce091600479386dda36808a7192fa3b"
+}

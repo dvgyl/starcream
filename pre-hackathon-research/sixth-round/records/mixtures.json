@@ -1,0 +1,248 @@
+{
+  "checks": [
+    {
+      "clipped_foreground_upper_quadrillionths": [
+        -24522515985,
+        -93327793252,
+        -289601316492,
+        -751365597626,
+        -1917581591317,
+        -4577048847282,
+        -4677062153314,
+        -532038725765,
+        -5238765134686,
+        -16334828481139,
+        -25139334806671,
+        -29779348697533,
+        -31815698481506
+      ],
+      "clipped_max_outside": 0,
+      "clipped_prices_upper_quintillionths": {
+        "patch_peak": 516773185035904583,
+        "patch_sum": 133003177610356350
+      },
+      "only_positive_offset": [
+        0,
+        -6
+      ],
+      "patch": [
+        -1,
+        1,
+        -7,
+        -5
+      ],
+      "uncapped_lensed_integral_lower_trillionths": 1207336158,
+      "uncapped_patch_peak_lower_trillionths": 86315293857,
+      "uncapped_patch_sum_lower_trillionths": 335371155226
+    },
+    {
+      "clipped_foreground_upper_quadrillionths": [
+        -19400205290,
+        -76564585644,
+        -249733071203,
+        -689147060674,
+        -1979342470194,
+        -5783762970476,
+        -6853807510266,
+        -628814228227,
+        -4082784292074,
+        -15607477718688,
+        -25061925280628,
+        -30083182320501,
+        -32292059994694
+      ],
+      "clipped_max_outside": 0,
+      "clipped_prices_upper_quintillionths": {
+        "patch_peak": 595556213965354307,
+        "patch_sum": 135102897239459230
+      },
+      "only_positive_offset": [
+        0,
+        -6
+      ],
+      "patch": [
+        -2,
+        2,
+        -7,
+        -5
+      ],
+      "uncapped_lensed_integral_lower_trillionths": 1972113128,
+      "uncapped_patch_peak_lower_trillionths": 124271409876,
+      "uncapped_patch_sum_lower_trillionths": 547809202335
+    },
+    {
+      "clipped_foreground_upper_quadrillionths": [
+        -12587666331,
+        -49861626761,
+        -160469065300,
+        -471393243801,
+        -1406179327823,
+        -4552894008611,
+        -11711681458705,
+        -7593340759865,
+        -3243642819436,
+        -9243892059656,
+        -16587132525228,
+        -20889249098022,
+        -22844553684346
+      ],
+      "clipped_max_outside": 0,
+      "clipped_prices_upper_quintillionths": {
+        "patch_peak": 703256775467013380,
+        "patch_sum": 136661909039824483
+      },
+      "only_positive_offset": [
+        0,
+        -7
+      ],
+      "patch": [
+        -5,
+        5,
+        -9,
+        -6
+      ],
+      "uncapped_lensed_integral_lower_trillionths": 154517219,
+      "uncapped_patch_peak_lower_trillionths": 8340804497,
+      "uncapped_patch_sum_lower_trillionths": 42921449855,
+      "uncapped_source_integral_lower_trillionths": 6180688
+    }
+  ],
+  "hashes": {
+    "datasets/cowls/M25/COSJ100018+022138/F277W/data.fits": "9633efb1b40df349972b8a6b1036a2b9630a732d726aff272eb809685505ea6c",
+    "datasets/cowls/M25/COSJ100018+022138/F277W/mask_extra_galaxies.fits": "7e20b820561b5af57818dcd2c67f2f2c12ae91c2e74df6b24c2d8510152e467e",
+    "datasets/cowls/M25/COSJ100018+022138/F277W/noise_map.fits": "183a6efe134b63b0999957f2d57cfb617faef1fc7f3bf37b61aed3f4231d333b",
+    "datasets/cowls/M25/COSJ100018+022138/F277W/psf_71x71.fits": "8e91eafecf4a8b2967ef7c9588b7e721f7f75bde653b94bb679432cecc9e8c59",
+    "pre-hackathon-research/second-round/records/lensing-extended-aperture.json": "6233610ab0dd2dcec926f951b5f806c9e32eae29307877ff8078ed79ce550463"
+  },
+  "negative_mass": "254010703514429498007342793/2503739015395108512305611727547",
+  "normalized_l1_change": "508021407028858996014685586/2503739015395108512305611727547",
+  "positive_kernel_support_radius_squared": 1405,
+  "program_hashes": {
+    "localization.py": "97f4205d00c42156eb07bdd68ea6b87ab10524fbe4fe69bf3dd307e4ef00d78f",
+    "mixtures.py": "5de54990827ae9a207bfca2d93aeb037e7615585119fe8081c3e0b2bc82177ca",
+    "projections.json": "8255b6b43da256f875919e1674eb2b5ad8d1fae70fcce7ace65f33629e39abe6"
+  },
+  "scope": "Pre-event control. Set negative PSF entries to zero, then renormalize. The clipped endpoint needs no source brightness bound. For mixtures, multiply both outer prices by the signed fraction.",
+  "transfer": {
+    "all_cases": [
+      {
+        "foreground": [
+          {
+            "remaining_slack_trillionths": 1534960693,
+            "signed_minimum_slack_trillionths": 6380581143
+          },
+          {
+            "remaining_slack_trillionths": 1616978908,
+            "signed_minimum_slack_trillionths": 6462599358
+          }
+        ],
+        "sampling_side": "continuous"
+      },
+      {
+        "foreground": [
+          {
+            "remaining_slack_trillionths": 8714783236,
+            "signed_minimum_slack_trillionths": 13560403686
+          },
+          {
+            "remaining_slack_trillionths": 8602578388,
+            "signed_minimum_slack_trillionths": 13448198838
+          }
+        ],
+        "sampling_side": 2
+      },
+      {
+        "foreground": [
+          {
+            "remaining_slack_trillionths": 4192329004,
+            "signed_minimum_slack_trillionths": 9037949454
+          },
+          {
+            "remaining_slack_trillionths": 4274347219,
+            "signed_minimum_slack_trillionths": 9119967669
+          }
+        ],
+        "sampling_side": 4
+      },
+      {
+        "foreground": [
+          {
+            "remaining_slack_trillionths": 2933736201,
+            "signed_minimum_slack_trillionths": 7779356651
+          },
+          {
+            "remaining_slack_trillionths": 3015754417,
+            "signed_minimum_slack_trillionths": 7861374867
+          }
+        ],
+        "sampling_side": 8
+      },
+      {
+        "foreground": [
+          {
+            "remaining_slack_trillionths": 2835968362,
+            "signed_minimum_slack_trillionths": 7681588812
+          },
+          {
+            "remaining_slack_trillionths": 2917986577,
+            "signed_minimum_slack_trillionths": 7763607027
+          }
+        ],
+        "sampling_side": 16
+      },
+      {
+        "foreground": [
+          {
+            "remaining_slack_trillionths": 2729382954,
+            "signed_minimum_slack_trillionths": 7575003404
+          },
+          {
+            "remaining_slack_trillionths": 2811401170,
+            "signed_minimum_slack_trillionths": 7657021619
+          }
+        ],
+        "sampling_side": 32
+      },
+      {
+        "foreground": [
+          {
+            "remaining_slack_trillionths": 2756753272,
+            "signed_minimum_slack_trillionths": 7602373722
+          },
+          {
+            "remaining_slack_trillionths": 2838771488,
+            "signed_minimum_slack_trillionths": 7684391938
+          }
+        ],
+        "sampling_side": 64
+      },
+      {
+        "foreground": [
+          {
+            "remaining_slack_trillionths": 2719349202,
+            "signed_minimum_slack_trillionths": 7564969652
+          },
+          {
+            "remaining_slack_trillionths": 2801367417,
+            "signed_minimum_slack_trillionths": 7646987867
+          }
+        ],
+        "sampling_side": 128
+      }
+    ],
+    "amplitude_numerator": 319999999999,
+    "difference_change_upper_trillionths": 4845620450,
+    "fit_input_hashes": {
+      "area-near.json": "6c47fa543d5b7adc539f7c66589ac5f963a15e0288d9d639892a40b3ac33629b",
+      "midpoint-near.json": "bd30edd3a5df1d66d61cac40367757aa7afe9d633842a4778fe90e1fbc7e0cf5"
+    },
+    "maximum_source_coefficient": "208984199/125000000",
+    "outer_source_sum_upper": "1117856480451/31250000",
+    "pixel_change_upper_trillionths": 2422810225,
+    "preconvolution_upper": "119406080201/5000000000",
+    "scene_denominator": 10000000000,
+    "sky_numerator": -150000000,
+    "systematic_ratio": "28614046/40398201",
+    "total_foreground_amplitudes": "111046712241/5000000000"
+  }
+}

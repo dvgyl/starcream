@@ -1,0 +1,74 @@
+{
+  "scope": "Stored interval transfer for the same discrete source rules with a uniform area foreground. The original binary64 reference coefficients are fixed.",
+  "input_sha256": {
+    "measurements": "6233610ab0dd2dcec926f951b5f806c9e32eae29307877ff8078ed79ce550463",
+    "area": "24a687e17203598deae0c3dfa1934a3f160babe739733be80cdbe18ed52b08b7",
+    "discrete_fit": "360a7759ff18ce74de340ff4fd8bbe636be1fbc14314b003357cfd04f13ad240",
+    "discrete_exclusion": "3f94caf0ac6df8941d5860b9c2b8abfa5684b18b8e00ea80d4e77341440f6e67",
+    "source": "23299148bfd42dab0c2e53f0bfab5269be1563630a2cbc96197fd171774913ad"
+  },
+  "widths_micro": [
+    250,
+    500
+  ],
+  "largest_change_row": 6667,
+  "max_change_fraction": [
+    "21819655748435546875",
+    "409035607656437383168"
+  ],
+  "max_change_trillionths": 53344147405,
+  "max_statistical_ratio_trillionths": 968057934815,
+  "integrated_foreground_upper_billionths": [
+    128419,
+    251103,
+    294321,
+    296790,
+    294337,
+    -1220225,
+    -1957728,
+    329241,
+    308459,
+    -48742281,
+    -233624225,
+    -436287055,
+    -557992626
+  ],
+  "min_exclusion_gap_billionths": 2496661,
+  "levels": [
+    {
+      "rays": 4,
+      "statistical_ratio_trillionths": 968057934815,
+      "ten_pixel_gap_billionths": 2496661
+    },
+    {
+      "rays": 16,
+      "statistical_ratio_trillionths": 959467915669,
+      "ten_pixel_gap_billionths": 2496661
+    },
+    {
+      "rays": 64,
+      "statistical_ratio_trillionths": 961595499538,
+      "ten_pixel_gap_billionths": 2496661
+    },
+    {
+      "rays": 256,
+      "statistical_ratio_trillionths": 962534066992,
+      "ten_pixel_gap_billionths": 2496661
+    },
+    {
+      "rays": 1024,
+      "statistical_ratio_trillionths": 962413841570,
+      "ten_pixel_gap_billionths": 2496661
+    },
+    {
+      "rays": 4096,
+      "statistical_ratio_trillionths": 962415439252,
+      "ten_pixel_gap_billionths": 2496661
+    },
+    {
+      "rays": 16384,
+      "statistical_ratio_trillionths": 962415191533,
+      "ten_pixel_gap_billionths": 2496661
+    }
+  ]
+}

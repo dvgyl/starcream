@@ -1,0 +1,47 @@
+{
+  "scope": "Pre-event check by a separate AI agent. This is an independent numerical and mathematical review of the recorded model. No survey calibration, formal machine proof or external peer review is implied.",
+  "record": "transverse-response.json",
+  "record_sha256": "4c866dc8f7600ef0d3f61af35950df60d4297fa5fd0add9f6bdbd43303ef9e09",
+  "review_script": "referee_windows.py",
+  "review_script_sha256": "5fd2fcd0afdef81607c031d4aba37c2b337c4f51c14f42b87a5e79db10a93cd8",
+  "source_sha256": {
+    "mean.txt": "9ac154ab583ce759c0f7eef3c978c7c70a6ead2d18774caceadf1a350a640585",
+    "cov.txt": "252a143274c8a07c78694c119617d36594f6d7965d00319ca611c6ffb886e509",
+    "pantheon_plus.dat": "1cb0fc379ef066afdc2ffd1857681cc478024570d8a3eba284fb645775198cf8",
+    "pantheon_plus_cov.txt": "abf806d966485e64afdb359c87bffc0ecc00d05eff0a31ced66f247385df0fdc"
+  },
+  "method": [
+    "Rebuild 1657 selected rows from the four cosmology data files. Adapt the independent ladder review's table reader and covariance calculation. Check the covariance Gram residual with exact integer products and the other covariance by exact rational elimination.",
+    "Independently compute the 38 pairs of lower and upper bounds with 84-digit Decimal arithmetic. Use exact integer covariance products. No imports from the generating code or the original window checker.",
+    "For centered uniform windows, partition the windows into ranges between adjacent supernova redshifts. Test all endpoint weights, ordered cumulative sums, entropy adjustments, Taylor remainder terms and covariance bounds. Test each node assignment for uniqueness.",
+    "For adjustable windows, check a separate position in each range with the extremal location set by the sign of the weight. Verify all point displacements at the same displacement in both fits.",
+    "Check the ordered distances, positive conditional means, shared parameter constraints and subtraction of opposite endpoints. The scores are infima. Positive radial derivatives can be attained by arbitrarily narrow changes between the nodes."
+  ],
+  "results": {
+    "status": "PASS",
+    "profiles": 19,
+    "lower_bounds": 38,
+    "upper_bounds": 38,
+    "uniform_weight_terms": 768,
+    "covariance_eigenvalue_lower": "0.0004983321403117",
+    "min_lower_slack_approx": "4.24016e-14",
+    "min_upper_slack_approx": "1.30469e-15",
+    "max_covariance_ratio_approx": "0.824104486828",
+    "h_0.04_score_scale": 1000000000000,
+    "h_0.04": {
+      "arbitrary": [
+        2971159122027,
+        2971159158701
+      ],
+      "uniform": [
+        19026676496260,
+        19026676525892
+      ],
+      "shift": [
+        2939565195757,
+        2939565214901
+      ]
+    }
+  },
+  "limits": "Each calculation modifies only six transverse distance predictions. The adjustable windows may differ independently between tracers and fits, including point masses in the permitted intervals. The uniform windows average distance itself. The other seven measurements retain their original redshifts. The ranges do not measure redshift bias or an actual DESI response."
+}

@@ -1,0 +1,892 @@
+{
+  "denominator": 1000000000000,
+  "foreground_hash": "5160adbd4b206cc579546d4e1ec8451c4bbd42c0390fb570a2520c0afe10f94a",
+  "inputs": {
+    "datasets/cowls/M25/COSJ100018+022138/F277W/data.fits": "9633efb1b40df349972b8a6b1036a2b9630a732d726aff272eb809685505ea6c",
+    "datasets/cowls/M25/COSJ100018+022138/F277W/mask_extra_galaxies.fits": "7e20b820561b5af57818dcd2c67f2f2c12ae91c2e74df6b24c2d8510152e467e",
+    "datasets/cowls/M25/COSJ100018+022138/F277W/noise_map.fits": "183a6efe134b63b0999957f2d57cfb617faef1fc7f3bf37b61aed3f4231d333b",
+    "datasets/cowls/M25/COSJ100018+022138/F277W/psf_71x71.fits": "8e91eafecf4a8b2967ef7c9588b7e721f7f75bde653b94bb679432cecc9e8c59",
+    "pre-hackathon-research/second-round/records/lensing-extended-aperture.json": "6233610ab0dd2dcec926f951b5f806c9e32eae29307877ff8078ed79ce550463"
+  },
+  "optics": {
+    "area-near.json": "6c47fa543d5b7adc539f7c66589ac5f963a15e0288d9d639892a40b3ac33629b",
+    "midpoint-near.json": "bd30edd3a5df1d66d61cac40367757aa7afe9d633842a4778fe90e1fbc7e0cf5"
+  },
+  "pairs": [
+    [
+      33,
+      34
+    ],
+    [
+      34,
+      35
+    ],
+    [
+      57,
+      58
+    ],
+    [
+      68,
+      69
+    ],
+    [
+      81,
+      82
+    ],
+    [
+      71,
+      72
+    ],
+    [
+      104,
+      105
+    ],
+    [
+      105,
+      106
+    ]
+  ],
+  "profiles": {
+    "positive100": {
+      "direct_floor": [
+        973895033696,
+        973895033697
+      ],
+      "direct_index": 396,
+      "direct_offset": [
+        2,
+        -5
+      ],
+      "omitted": [],
+      "runs": [
+        {
+          "difference_floor": [
+            311435491064,
+            311435491065
+          ],
+          "direct_factor": [
+            973895033696,
+            973895033697
+          ],
+          "exact": {
+            "difference": {
+              "count": 8,
+              "ratio_upper": 311435491065,
+              "slack_lower": 66752070369,
+              "worst": 7
+            },
+            "direct": {
+              "count": 6680,
+              "ratio_upper": 973895033697,
+              "slack_lower": 2385675543,
+              "worst": 396
+            },
+            "systematic": {
+              "count": 6680,
+              "ratio_upper": 973895033697,
+              "slack_lower": 2197469126,
+              "worst": 396
+            },
+            "two_zone_ratio_upper": 1016138827403
+          },
+          "key": "positive100_balanced",
+          "path_indices": [
+            69,
+            68
+          ],
+          "path_offsets": [
+            [
+              0,
+              -4
+            ],
+            [
+              0,
+              -6
+            ]
+          ],
+          "rounded": {
+            "difference": {
+              "count": 8,
+              "ratio_upper": 311435491069,
+              "slack_lower": 66752070369,
+              "worst": 5
+            },
+            "direct": {
+              "count": 6680,
+              "ratio_upper": 973895033702,
+              "slack_lower": 2385675543,
+              "worst": 81
+            },
+            "systematic": {
+              "count": 6680,
+              "ratio_upper": 973895033702,
+              "slack_lower": 2197469127,
+              "worst": 68
+            },
+            "two_zone_ratio_upper": 1016138827403
+          }
+        },
+        {
+          "difference_floor": [
+            254436337112,
+            254436337113
+          ],
+          "direct_factor": [
+            1000000000000,
+            1000000000000
+          ],
+          "exact": {
+            "difference": {
+              "count": 8,
+              "ratio_upper": 254436337113,
+              "slack_lower": 72277785805,
+              "worst": 7
+            },
+            "direct": {
+              "count": 6680,
+              "ratio_upper": 1000000000000,
+              "slack_lower": 0,
+              "worst": 82
+            },
+            "systematic": {
+              "count": 6680,
+              "ratio_upper": 1000000000000,
+              "slack_lower": 0,
+              "worst": 105
+            },
+            "two_zone_ratio_upper": 1016138827403
+          },
+          "key": "positive100_tight_difference",
+          "path_indices": [
+            69,
+            68
+          ],
+          "path_offsets": [
+            [
+              0,
+              -4
+            ],
+            [
+              0,
+              -6
+            ]
+          ],
+          "rounded": {
+            "difference": {
+              "count": 8,
+              "ratio_upper": 254436358953,
+              "slack_lower": 72277783688,
+              "worst": 5
+            },
+            "direct": {
+              "count": 6680,
+              "ratio_upper": 999999990005,
+              "slack_lower": 913,
+              "worst": 81
+            },
+            "systematic": {
+              "count": 6680,
+              "ratio_upper": 999999990002,
+              "slack_lower": 894,
+              "worst": 68
+            },
+            "two_zone_ratio_upper": 1016138827403
+          }
+        }
+      ]
+    },
+    "positive99": {
+      "direct_floor": [
+        943737622039,
+        943737622040
+      ],
+      "direct_index": 396,
+      "direct_offset": [
+        2,
+        -5
+      ],
+      "omitted": [],
+      "runs": [
+        {
+          "difference_floor": [
+            371247627397,
+            371247627398
+          ],
+          "direct_factor": [
+            943737622039,
+            943737622040
+          ],
+          "exact": {
+            "difference": {
+              "count": 8,
+              "ratio_upper": 371247627398,
+              "slack_lower": 60953653690,
+              "worst": 7
+            },
+            "direct": {
+              "count": 6680,
+              "ratio_upper": 943737622040,
+              "slack_lower": 5141695169,
+              "worst": 396
+            },
+            "systematic": {
+              "count": 6680,
+              "ratio_upper": 943737622040,
+              "slack_lower": 4736065816,
+              "worst": 396
+            },
+            "two_zone_ratio_upper": 988395347602
+          },
+          "key": "positive99_balanced",
+          "path_indices": [
+            69,
+            68
+          ],
+          "path_offsets": [
+            [
+              0,
+              -4
+            ],
+            [
+              0,
+              -6
+            ]
+          ],
+          "rounded": {
+            "difference": {
+              "count": 8,
+              "ratio_upper": 371247627401,
+              "slack_lower": 60953653690,
+              "worst": 6
+            },
+            "direct": {
+              "count": 6680,
+              "ratio_upper": 943737622046,
+              "slack_lower": 5141695169,
+              "worst": 35
+            },
+            "systematic": {
+              "count": 6680,
+              "ratio_upper": 943737622044,
+              "slack_lower": 4736065817,
+              "worst": 68
+            },
+            "two_zone_ratio_upper": 988395347602
+          }
+        },
+        {
+          "difference_floor": [
+            248400966505,
+            248400966506
+          ],
+          "direct_factor": [
+            1000000000000,
+            1000000000000
+          ],
+          "exact": {
+            "difference": {
+              "count": 8,
+              "ratio_upper": 248400966506,
+              "slack_lower": 72862877657,
+              "worst": 7
+            },
+            "direct": {
+              "count": 6680,
+              "ratio_upper": 1000000000000,
+              "slack_lower": 0,
+              "worst": 82
+            },
+            "systematic": {
+              "count": 6680,
+              "ratio_upper": 1000000000000,
+              "slack_lower": 0,
+              "worst": 105
+            },
+            "two_zone_ratio_upper": 988395347602
+          },
+          "key": "positive99_tight_difference",
+          "path_indices": [
+            69,
+            68
+          ],
+          "path_offsets": [
+            [
+              0,
+              -4
+            ],
+            [
+              0,
+              -6
+            ]
+          ],
+          "rounded": {
+            "difference": {
+              "count": 8,
+              "ratio_upper": 248400988346,
+              "slack_lower": 72862875540,
+              "worst": 6
+            },
+            "direct": {
+              "count": 6680,
+              "ratio_upper": 999999990005,
+              "slack_lower": 913,
+              "worst": 57
+            },
+            "systematic": {
+              "count": 6680,
+              "ratio_upper": 999999990002,
+              "slack_lower": 894,
+              "worst": 68
+            },
+            "two_zone_ratio_upper": 988395347602
+          }
+        }
+      ]
+    },
+    "positive99to100": {
+      "direct_floor": [
+        973895033696,
+        973895033697
+      ],
+      "direct_index": 396,
+      "direct_offset": [
+        2,
+        -5
+      ],
+      "omitted": [],
+      "runs": [
+        {
+          "difference_floor": [
+            311435491064,
+            311435491065
+          ],
+          "direct_factor": [
+            973895033696,
+            973895033697
+          ],
+          "exact": {
+            "difference": {
+              "count": 8,
+              "ratio_upper": 311435491065,
+              "slack_lower": 66752070369,
+              "worst": 7
+            },
+            "direct": {
+              "count": 6680,
+              "ratio_upper": 973895033697,
+              "slack_lower": 2385675543,
+              "worst": 396
+            },
+            "systematic": {
+              "count": 6680,
+              "ratio_upper": 973895033697,
+              "slack_lower": 2197469126,
+              "worst": 396
+            },
+            "two_zone_ratio_upper": 1016138827403
+          },
+          "key": "positive99to100_balanced",
+          "path_indices": [
+            69,
+            68
+          ],
+          "path_offsets": [
+            [
+              0,
+              -4
+            ],
+            [
+              0,
+              -6
+            ]
+          ],
+          "rounded": {
+            "difference": {
+              "count": 8,
+              "ratio_upper": 311435491069,
+              "slack_lower": 66752070369,
+              "worst": 5
+            },
+            "direct": {
+              "count": 6680,
+              "ratio_upper": 973895033700,
+              "slack_lower": 2385675543,
+              "worst": 396
+            },
+            "systematic": {
+              "count": 6680,
+              "ratio_upper": 973895033702,
+              "slack_lower": 2197469127,
+              "worst": 68
+            },
+            "two_zone_ratio_upper": 1016138827403
+          }
+        },
+        {
+          "difference_floor": [
+            254436337112,
+            254436337113
+          ],
+          "direct_factor": [
+            1000000000000,
+            1000000000000
+          ],
+          "exact": {
+            "difference": {
+              "count": 8,
+              "ratio_upper": 254436337113,
+              "slack_lower": 72277785805,
+              "worst": 7
+            },
+            "direct": {
+              "count": 6680,
+              "ratio_upper": 1000000000000,
+              "slack_lower": 0,
+              "worst": 82
+            },
+            "systematic": {
+              "count": 6680,
+              "ratio_upper": 1000000000000,
+              "slack_lower": 0,
+              "worst": 105
+            },
+            "two_zone_ratio_upper": 1016138827403
+          },
+          "key": "positive99to100_tight_difference",
+          "path_indices": [
+            69,
+            68
+          ],
+          "path_offsets": [
+            [
+              0,
+              -4
+            ],
+            [
+              0,
+              -6
+            ]
+          ],
+          "rounded": {
+            "difference": {
+              "count": 8,
+              "ratio_upper": 254436358953,
+              "slack_lower": 72277783688,
+              "worst": 5
+            },
+            "direct": {
+              "count": 6680,
+              "ratio_upper": 999999990005,
+              "slack_lower": 913,
+              "worst": 57
+            },
+            "systematic": {
+              "count": 6680,
+              "ratio_upper": 999999990002,
+              "slack_lower": 894,
+              "worst": 68
+            },
+            "two_zone_ratio_upper": 1016138827403
+          }
+        }
+      ]
+    },
+    "zero3": {
+      "direct_floor": [
+        998606431652,
+        998606431653
+      ],
+      "direct_index": 6662,
+      "direct_offset": [
+        -1,
+        0
+      ],
+      "endpoint_vectors": [
+        [
+          1186422471,
+          489773390,
+          0,
+          939047860,
+          0,
+          48858348,
+          73065928,
+          0,
+          0,
+          1119931,
+          0,
+          0,
+          17467435,
+          -1500000
+        ],
+        [
+          1187425902,
+          489757840,
+          0,
+          938852685,
+          0,
+          48983264,
+          72977897,
+          0,
+          0,
+          1433987,
+          0,
+          0,
+          14174723,
+          1500000
+        ]
+      ],
+      "omitted": [
+        68,
+        361,
+        377
+      ],
+      "runs": [
+        {
+          "difference_floor": [
+            1456315960,
+            1456315961
+          ],
+          "direct_factor": [
+            998606431652,
+            998606431653
+          ],
+          "exact": {
+            "difference": {
+              "count": 7,
+              "ratio_upper": 1456315961,
+              "slack_lower": 96802634174,
+              "worst": 5
+            },
+            "direct": {
+              "count": 6677,
+              "ratio_upper": 998606431653,
+              "slack_lower": 127355151,
+              "worst": 6662
+            },
+            "systematic": {
+              "count": 6677,
+              "ratio_upper": 998606431653,
+              "slack_lower": 113684573,
+              "worst": 6662
+            },
+            "two_zone_ratio_upper": 1161479912734
+          },
+          "key": "zero3_balanced",
+          "path_indices": [
+            58,
+            57,
+            58
+          ],
+          "path_offsets": [
+            [
+              -2,
+              -4
+            ],
+            [
+              -2,
+              -6
+            ],
+            [
+              -2,
+              -4
+            ]
+          ],
+          "rounded": {
+            "difference": {
+              "count": 7,
+              "ratio_upper": 1456315962,
+              "slack_lower": 96802634174,
+              "worst": 2
+            },
+            "direct": {
+              "count": 6677,
+              "ratio_upper": 998606431657,
+              "slack_lower": 127355150,
+              "worst": 33
+            },
+            "systematic": {
+              "count": 6677,
+              "ratio_upper": 998606431656,
+              "slack_lower": 113684574,
+              "worst": 82
+            },
+            "two_zone_ratio_upper": 1161479912734
+          }
+        },
+        {
+          "difference_floor": [
+            1456315960,
+            1456315961
+          ],
+          "direct_factor": [
+            1000000000000,
+            1000000000000
+          ],
+          "exact": {
+            "difference": {
+              "count": 7,
+              "ratio_upper": 1456315961,
+              "slack_lower": 96802634174,
+              "worst": 5
+            },
+            "direct": {
+              "count": 6677,
+              "ratio_upper": 1000000000000,
+              "slack_lower": 0,
+              "worst": 106
+            },
+            "systematic": {
+              "count": 6677,
+              "ratio_upper": 1000000000000,
+              "slack_lower": 0,
+              "worst": 82
+            },
+            "two_zone_ratio_upper": 1161479912734
+          },
+          "key": "zero3_tight_difference",
+          "path_indices": [
+            58,
+            57,
+            58
+          ],
+          "path_offsets": [
+            [
+              -2,
+              -4
+            ],
+            [
+              -2,
+              -6
+            ],
+            [
+              -2,
+              -4
+            ]
+          ],
+          "rounded": {
+            "difference": {
+              "count": 7,
+              "ratio_upper": 1456315962,
+              "slack_lower": 96802634174,
+              "worst": 2
+            },
+            "direct": {
+              "count": 6677,
+              "ratio_upper": 999999990003,
+              "slack_lower": 913,
+              "worst": 33
+            },
+            "systematic": {
+              "count": 6677,
+              "ratio_upper": 999999989999,
+              "slack_lower": 861,
+              "worst": 82
+            },
+            "two_zone_ratio_upper": 1161479912734
+          }
+        }
+      ]
+    },
+    "zero5": {
+      "direct_floor": [
+        992079114878,
+        992079114879
+      ],
+      "direct_index": 47,
+      "direct_offset": [
+        -4,
+        0
+      ],
+      "endpoint_vectors": [
+        [
+          1473098537,
+          664395498,
+          0,
+          952879607,
+          7711227,
+          0,
+          57048120,
+          39910309,
+          0,
+          0,
+          0,
+          0,
+          4946702,
+          -1500000
+        ],
+        [
+          1477598672,
+          663026070,
+          0,
+          952691042,
+          7789294,
+          0,
+          56969461,
+          40048020,
+          0,
+          0,
+          0,
+          0,
+          1867442,
+          1500000
+        ]
+      ],
+      "omitted": [
+        68,
+        343,
+        361,
+        376,
+        377
+      ],
+      "runs": [
+        {
+          "difference_floor": [
+            1252094831,
+            1252094832
+          ],
+          "direct_factor": [
+            992079114878,
+            992079114879
+          ],
+          "exact": {
+            "difference": {
+              "count": 7,
+              "ratio_upper": 1252094832,
+              "slack_lower": 96822432150,
+              "worst": 5
+            },
+            "direct": {
+              "count": 6675,
+              "ratio_upper": 992079114879,
+              "slack_lower": 723872296,
+              "worst": 106
+            },
+            "systematic": {
+              "count": 6675,
+              "ratio_upper": 992079114879,
+              "slack_lower": 680260662,
+              "worst": 81
+            },
+            "two_zone_ratio_upper": 992079907837
+          },
+          "key": "zero5_balanced",
+          "path_indices": [
+            58,
+            57,
+            58
+          ],
+          "path_offsets": [
+            [
+              -2,
+              -4
+            ],
+            [
+              -2,
+              -6
+            ],
+            [
+              -2,
+              -4
+            ]
+          ],
+          "rounded": {
+            "difference": {
+              "count": 7,
+              "ratio_upper": 1252094839,
+              "slack_lower": 96822432149,
+              "worst": 4
+            },
+            "direct": {
+              "count": 6675,
+              "ratio_upper": 992079114882,
+              "slack_lower": 723872296,
+              "worst": 35
+            },
+            "systematic": {
+              "count": 6675,
+              "ratio_upper": 992079114883,
+              "slack_lower": 680260663,
+              "worst": 58
+            },
+            "two_zone_ratio_upper": 992079907837
+          }
+        },
+        {
+          "difference_floor": [
+            1252094831,
+            1252094832
+          ],
+          "direct_factor": [
+            1000000000000,
+            1000000000000
+          ],
+          "exact": {
+            "difference": {
+              "count": 7,
+              "ratio_upper": 1252094832,
+              "slack_lower": 96822432150,
+              "worst": 5
+            },
+            "direct": {
+              "count": 6675,
+              "ratio_upper": 1000000000000,
+              "slack_lower": 0,
+              "worst": 106
+            },
+            "systematic": {
+              "count": 6675,
+              "ratio_upper": 1000000000000,
+              "slack_lower": 0,
+              "worst": 81
+            },
+            "two_zone_ratio_upper": 992079907837
+          },
+          "key": "zero5_tight_difference",
+          "path_indices": [
+            58,
+            57,
+            58
+          ],
+          "path_offsets": [
+            [
+              -2,
+              -4
+            ],
+            [
+              -2,
+              -6
+            ],
+            [
+              -2,
+              -4
+            ]
+          ],
+          "rounded": {
+            "difference": {
+              "count": 7,
+              "ratio_upper": 1252094838,
+              "slack_lower": 96822432149,
+              "worst": 2
+            },
+            "direct": {
+              "count": 6675,
+              "ratio_upper": 999999990002,
+              "slack_lower": 913,
+              "worst": 35
+            },
+            "systematic": {
+              "count": 6675,
+              "ratio_upper": 999999990002,
+              "slack_lower": 861,
+              "worst": 81
+            },
+            "two_zone_ratio_upper": 992079907837
+          }
+        }
+      ]
+    }
+  },
+  "scene_denominator": 100000000,
+  "shift_denominator": 1000000000000,
+  "shifts_sha256": "085536be17ce190a9a67e45a7609430ff83dc302e49ab8bf536b22328a8afab3"
+}

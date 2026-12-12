@@ -1,0 +1,63 @@
+{
+  "checks": {
+    "disk": {
+      "input_columns": 29241,
+      "leading_entries": 203045,
+      "steps_sha256": "8c54b07650532492557b3627620078267a726aec56af91878aa68751cce42ea5"
+    },
+    "square": {
+      "input_columns": 29241,
+      "leading_entries": 95686,
+      "steps_sha256": "a78f7658c9eb1c6e86b3b837ce46be0001149d9d2c26e0cd4fb2672d7f419a86"
+    }
+  },
+  "foreground_ratio_upper": "3585098489844675602312565866198633260631/597415399380068421040211995949357072384000000000000",
+  "geometry": [
+    {
+      "alternative_centre_yx": [
+        "-0.03",
+        "-0.015"
+      ],
+      "alternative_radius_millionths": 138427,
+      "half_width_millionths": 2000,
+      "jacobian_lower": null,
+      "origin_disk_radius_millionths": 146266,
+      "source_box_yx_millionths": [
+        -75311,
+        22451,
+        -145454,
+        101031
+      ]
+    },
+    {
+      "alternative_centre_yx": [
+        "-0.03",
+        "-0.015"
+      ],
+      "alternative_radius_millionths": 151246,
+      "half_width_millionths": 10000,
+      "jacobian_lower": null,
+      "origin_disk_radius_millionths": 159086,
+      "source_box_yx_millionths": [
+        -87861,
+        35270,
+        -158273,
+        112124
+      ]
+    }
+  ],
+  "pivot_magnitudes": [
+    "55646386590855766016/2503739015395108512305611727547",
+    "869545077009757184/278193223932789834700623525283",
+    "7547593810079599616/2503739015395108512305611727547",
+    "13145908514574770176/2503739015395108512305611727547"
+  ],
+  "sha256": {
+    "check_leading.py": "e755a741969dc4c990732e183b721f2f728903232b4b4be058c4075dc03bb6eb",
+    "localization.py": "97f4205d00c42156eb07bdd68ea6b87ab10524fbe4fe69bf3dd307e4ef00d78f",
+    "oblique.py": "e8d35215177eeccb5794ee8e8fac894a9ff41bb70c8286057d87bcbf1b708438",
+    "order.json": "9248e31904462cc2457826c4fc6e6b9854690036713d4a66653e2bacef4722a6",
+    "order.py": "1723e49ead4f40a619e79bf7572be96000b129464e7ff3d01b6d6224371aef7e",
+    "signed_rows.py": "1dd24bf2772e2be66f4f18d58cba03bdb2d0c28cff72e69f2dce1048bf5c1c21"
+  }
+}

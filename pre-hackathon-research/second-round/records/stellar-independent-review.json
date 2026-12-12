@@ -1,0 +1,26 @@
+{
+  "scope": "Independent numerical check of the pre-event stellar bound. The bound assumes the specified soft equation of state, an isotropic static spherical star and a nondecreasing energy density minus three times pressure above the interface. The comparison assumes the stated constants. It makes no statistical claim.",
+  "evidence_sha256": "09b0beb30d8d1e4a2dd22469742ba39fac5bd3020dea86d2ae58b3435ffb295d",
+  "table_sha256": "a4ea73e7cecb8855ee8f90dea043de28b1c3dcf26977d4a2bc81d95f3927f693",
+  "checker_sha256": "107868394be078a26ca2c7f965b3e65f2a5b337ecde95e1c83908b559d9d0bb4",
+  "verified_n_match_over_nsat": "1.4669981024171",
+  "excluded_mass_at_least_solar": "2.0799995",
+  "excess_denominator": "1000000000000000000000000000000000000",
+  "low": {
+    "count": 38,
+    "strict_mass_excess": 38,
+    "equal_first_pass": 38,
+    "max_passes": 33,
+    "minimum_excess_numerator": "11129702670033208316242788144165"
+  },
+  "core": {
+    "count": 122,
+    "strict_mass_excess": 122,
+    "equal_first_pass": 122,
+    "max_passes": 75,
+    "minimum_excess_numerator": "57339090945648866567807056920"
+  },
+  "envelope_enthalpy_upper_numerator": "44744395456484204788849948950765493",
+  "method": "Independent implementation with directed integer arithmetic on a 36-place decimal grid. The low branch uses a separate inversion and exterior mass sum. The high branch computes the two envelope factors by direct integer division and integrates the linear core bounds by expanding each monomial in local cell coordinates. The bounds on four times pi use Machin's identity and a remainder. The proof does not need a bound on the number of core density jumps.",
+  "review": "The result covers every total compactness below 0.2 by the low comparison. At or above 0.2 the interface must be reached at core compactness at least 0.125. The checked core intervals cover 0.12 to 0.5. Each interval ends in strict mass excess. This independent AI calculation does not independently check the stellar stability witness, tidal computation or physical suitability of the soft matter model. No external peer review is implied."
+}

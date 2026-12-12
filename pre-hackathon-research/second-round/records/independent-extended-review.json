@@ -1,0 +1,197 @@
+{
+  "reference_sha256": "6233610ab0dd2dcec926f951b5f806c9e32eae29307877ff8078ed79ce550463",
+  "review": "Independent pre-event arithmetic replay by a second AI agent. It uses the earlier independent F277W detector and ray conventions. It is not an external peer review.",
+  "scope": "The 11 extra rows exclude 28 nodes per axis over the closed rectangle only with the declared cap, floor, finite source basis, original noise model and lens geometry. The near-catalogue example and 28-node free-sky example are points. No claim of observational coverage, identification of the true source, or minimum number of new rows.",
+  "method": "Rebuild the F277W detector from four raw FITS inputs. Check the pixel selection, 676 sky stamps, observation intervals and all radii. Calculate signed projections with unbounded integers. Check every weighted model column. Rebuild the fitting scenes by integer sums of shifted model images. Verify every stored endpoint, exact data residual and shift. Check nominal tolerances again at adverse rounded endpoints.",
+  "raw_files": 4,
+  "blank_stamps": 676,
+  "pixels": 6680,
+  "differences": 8,
+  "additional_coordinates": [
+    [
+      -13,
+      26
+    ],
+    [
+      -10,
+      26
+    ],
+    [
+      -7,
+      27
+    ],
+    [
+      -5,
+      27
+    ],
+    [
+      -1,
+      0
+    ],
+    [
+      1,
+      -1
+    ],
+    [
+      2,
+      -18
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      12,
+      -12
+    ],
+    [
+      13,
+      -11
+    ],
+    [
+      16,
+      -6
+    ]
+  ],
+  "exclusions": [
+    {
+      "rectangle_micro": [
+        1200000,
+        1200000,
+        -178000,
+        -178000
+      ],
+      "margin_1e9": 4911666,
+      "column_count": 797,
+      "counts": {
+        "original": 27,
+        "inner": 0,
+        "outer": 18,
+        "difference": 1
+      }
+    },
+    {
+      "rectangle_micro": [
+        1199750,
+        1200000,
+        -178500,
+        -178000
+      ],
+      "margin_1e9": 629626,
+      "column_count": 797,
+      "counts": {
+        "original": 12,
+        "inner": 3,
+        "outer": 8,
+        "difference": 1
+      }
+    },
+    {
+      "rectangle_micro": [
+        1199750,
+        1200000,
+        -178000,
+        -177500
+      ],
+      "margin_1e9": 3335635,
+      "column_count": 797,
+      "counts": {
+        "original": 12,
+        "inner": 3,
+        "outer": 8,
+        "difference": 1
+      }
+    },
+    {
+      "rectangle_micro": [
+        1200000,
+        1200250,
+        -178500,
+        -178000
+      ],
+      "margin_1e9": 1501571,
+      "column_count": 797,
+      "counts": {
+        "original": 12,
+        "inner": 3,
+        "outer": 8,
+        "difference": 1
+      }
+    },
+    {
+      "rectangle_micro": [
+        1200000,
+        1200250,
+        -178000,
+        -177500
+      ],
+      "margin_1e9": 4069073,
+      "column_count": 797,
+      "counts": {
+        "original": 12,
+        "inner": 3,
+        "outer": 8,
+        "difference": 1
+      }
+    }
+  ],
+  "fits": [
+    {
+      "N": 30,
+      "box_micro": [
+        1199750,
+        1200250,
+        -178500,
+        -177500
+      ],
+      "coefficient_sum_numerator": 319999999999,
+      "sky_numerator": -150000000,
+      "sky_free": false,
+      "x_denominator": 10000000000,
+      "rows": 6688,
+      "endpoint_matches": 13376,
+      "max_stat_ratio": 0.9539999998472382,
+      "max_systematic_ratio": 0.9539999999857852,
+      "min_nominal_stat_slack_1e9": 4203839,
+      "min_nominal_systematic_slack_1e9": 3694367
+    },
+    {
+      "N": 24,
+      "box_micro": [
+        403560,
+        403560,
+        -177800,
+        -177800
+      ],
+      "coefficient_sum_numerator": 319999999999,
+      "sky_numerator": -150000000,
+      "sky_free": false,
+      "x_denominator": 10000000000,
+      "rows": 6688,
+      "endpoint_matches": 13376,
+      "max_stat_ratio": 0.7082999998827247,
+      "max_systematic_ratio": 0.7082999999437749,
+      "min_nominal_stat_slack_1e9": 26657822,
+      "min_nominal_systematic_slack_1e9": 23445343
+    },
+    {
+      "N": 28,
+      "box_micro": [
+        1200000,
+        1200000,
+        -178000,
+        -178000
+      ],
+      "coefficient_sum_numerator": 319999999998,
+      "sky_numerator": -1317504455,
+      "sky_free": true,
+      "x_denominator": 10000000000,
+      "rows": 6688,
+      "endpoint_matches": 13376,
+      "max_stat_ratio": 0.9234999971219353,
+      "max_systematic_ratio": 0.923499999991155,
+      "min_nominal_stat_slack_1e9": 6991167,
+      "min_nominal_systematic_slack_1e9": 6126839
+    }
+  ]
+}

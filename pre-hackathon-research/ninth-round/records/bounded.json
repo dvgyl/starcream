@@ -1,0 +1,506 @@
+{
+  "geometry": {
+    "core_radius_arcsec": [
+      "0",
+      "0.0001"
+    ],
+    "half_widths_millionths": [
+      2000,
+      2000
+    ],
+    "input_union": [
+      -8,
+      8,
+      -12,
+      0
+    ],
+    "lens_centre_millionths": [
+      403560,
+      -177800
+    ],
+    "origin_radius_millionths": 599381
+  },
+  "hashes": {
+    "datasets/cowls/M25/COSJ100018+022138/F277W/data.fits": "9633efb1b40df349972b8a6b1036a2b9630a732d726aff272eb809685505ea6c",
+    "datasets/cowls/M25/COSJ100018+022138/F277W/mask_extra_galaxies.fits": "7e20b820561b5af57818dcd2c67f2f2c12ae91c2e74df6b24c2d8510152e467e",
+    "datasets/cowls/M25/COSJ100018+022138/F277W/noise_map.fits": "183a6efe134b63b0999957f2d57cfb617faef1fc7f3bf37b61aed3f4231d333b",
+    "datasets/cowls/M25/COSJ100018+022138/F277W/psf_71x71.fits": "8e91eafecf4a8b2967ef7c9588b7e721f7f75bde653b94bb679432cecc9e8c59",
+    "pre-hackathon-research/second-round/records/lensing-extended-aperture.json": "6233610ab0dd2dcec926f951b5f806c9e32eae29307877ff8078ed79ce550463"
+  },
+  "lower": {
+    "distinct_pixels": 1605,
+    "pairwise_disjoint": true,
+    "tests": [
+      {
+        "all_mixtures_peak_lower_trillionths": 2123009260,
+        "all_mixtures_sum_lower_trillionths": 13099398702,
+        "clipped": {
+          "foreground_rule": 1,
+          "kernel_projection_sha256": "aa4a56d8d75f41ce3a548c647075a5fe70f1e175e16a94c361ddcbdc12806a77",
+          "maximum_foreground_projection_trillionths": -2158380,
+          "peak_foreground_component": 1
+        },
+        "clipped_uncapped_peak_lower_trillionths": 3950552961,
+        "clipped_uncapped_sum_lower_trillionths": 24375712797,
+        "error_upper_trillionths": 385129392437,
+        "gap_lower_trillionths": 3370485906,
+        "patch": [
+          -8,
+          8,
+          -12,
+          0
+        ],
+        "positive_offset": [
+          1,
+          -6
+        ],
+        "prices_upper_quintillionths": {
+          "outer_peak": 15590181409,
+          "outer_sum": 2249497112,
+          "patch_peak": 853254763886796059,
+          "patch_sum": 138286329511285707
+        },
+        "signed": {
+          "foreground_rule": 1,
+          "kernel_projection_sha256": "7f47626f8e9ed7872f7318f9d0bb8c005223c9c0e8549596879956f32ecaf1cd",
+          "maximum_foreground_projection_trillionths": -2158008,
+          "peak_foreground_component": 1
+        },
+        "signed_dark_outer_peak_minimum": 216192,
+        "sky_upper_trillionths": 1087291238,
+        "slack_lower_trillionths": 1811467765,
+        "support_size": 860,
+        "weighted_data_lower_trillionths": 389587169579
+      },
+      {
+        "all_mixtures_peak_lower_trillionths": 51053599278,
+        "all_mixtures_sum_lower_trillionths": 261813058264,
+        "clipped": {
+          "foreground_rule": 0,
+          "kernel_projection_sha256": "c98a73a74eaa32401ead0527517213beeb668181bcdbc1e642f56a416dfe60d7",
+          "maximum_foreground_projection_trillionths": -29293147,
+          "peak_foreground_component": 0
+        },
+        "clipped_uncapped_peak_lower_trillionths": 53487666855,
+        "clipped_uncapped_sum_lower_trillionths": 274295441324,
+        "error_upper_trillionths": 387167872726,
+        "gap_lower_trillionths": 37512341280,
+        "patch": [
+          -3,
+          3,
+          -8,
+          -4
+        ],
+        "positive_offset": [
+          0,
+          -7
+        ],
+        "prices_upper_quintillionths": {
+          "outer_peak": 17034443642,
+          "outer_sum": 1162897927,
+          "patch_peak": 701398087937945109,
+          "patch_sum": 136772768911714480
+        },
+        "signed": {
+          "foreground_rule": 0,
+          "kernel_projection_sha256": "286749464d4ed0e448b8199fc4ed88d95f11fb09decbb23e4ad1677095391d60",
+          "maximum_foreground_projection_trillionths": -29295745,
+          "peak_foreground_component": 0
+        },
+        "signed_dark_outer_peak_minimum": 2202146,
+        "sky_upper_trillionths": 1184318392,
+        "slack_lower_trillionths": 35808896916,
+        "support_size": 452,
+        "weighted_data_lower_trillionths": 425864532397
+      },
+      {
+        "all_mixtures_peak_lower_trillionths": 39111568975,
+        "all_mixtures_sum_lower_trillionths": 171333297394,
+        "clipped": {
+          "foreground_rule": 0,
+          "kernel_projection_sha256": "6f1b4fb4d3544e0ef37d02282df760e65ca2586171a912bcae71e1e76097893c",
+          "maximum_foreground_projection_trillionths": -58056519,
+          "peak_foreground_component": 0
+        },
+        "clipped_uncapped_peak_lower_trillionths": 41436352412,
+        "clipped_uncapped_sum_lower_trillionths": 181517311888,
+        "error_upper_trillionths": 418353806492,
+        "gap_lower_trillionths": 24500369741,
+        "patch": [
+          -2,
+          2,
+          -7,
+          -5
+        ],
+        "positive_offset": [
+          0,
+          -6
+        ],
+        "prices_upper_quintillionths": {
+          "outer_peak": 13722451446,
+          "outer_sum": 594349549,
+          "patch_peak": 591337172178071535,
+          "patch_sum": 134989082386201175
+        },
+        "signed": {
+          "foreground_rule": 0,
+          "kernel_projection_sha256": "307605cfab66c629dd2daae8324530e2b2c14fc00c129755840cdcb41cea39ec",
+          "maximum_foreground_projection_trillionths": -58061255,
+          "peak_foreground_component": 0
+        },
+        "signed_dark_outer_peak_minimum": 1785422,
+        "sky_upper_trillionths": 2152500727,
+        "slack_lower_trillionths": 23128124597,
+        "support_size": 293,
+        "weighted_data_lower_trillionths": 445006676959
+      }
+    ]
+  },
+  "mean_field_sha256": "5160adbd4b206cc579546d4e1ec8451c4bbd42c0390fb570a2520c0afe10f94a",
+  "program_hashes": {
+    "bounded.py": "65c1cbf9f506d2c2e781e43f5ae6bb418dda3c504e83dba60d5ff24b0594b4bb",
+    "corruption.py": "4a04c18f5509cc4d244a4ed151ab9637b36373b94dad8a9b52aba3b111b57747",
+    "field.cc": "e0184f30e69c83955a498aea564700979f79d1d933464951415a75283dabf65a",
+    "fields.py": "2fb536d23100a57659ee3d0f97e2be243836139d18cf776462a35c12d642a4a9",
+    "localization.py": "97f4205d00c42156eb07bdd68ea6b87ab10524fbe4fe69bf3dd307e4ef00d78f",
+    "witnesses.json": "138006a7bf61d5e391d9dcce3f432ec111a29366823b762ba54943b0c270d061"
+  },
+  "scene_denominator": 100000000,
+  "scope": "Pre-event F277W. Direct limits only. Fixed sky throughout [-0.015,0.015].",
+  "sensitivity_trillionths": {
+    "dark_fit": {
+      "maximum_height_upper": 16644170422989,
+      "minimum_height_lower": 15661519953,
+      "range_kernel_L1_ceiling": 95053591,
+      "ratio_upper": 995728109461,
+      "slack_lower": 790299749,
+      "unit_mass_kernel_L1_ceiling": 94964150
+    },
+    "detector_tests_by_outer_peak": {
+      "100000": [
+        {
+          "additive_ceiling": 874055454,
+          "multiplier_ceiling": 1004703530295,
+          "reserve_lower": 1811467765,
+          "unit_mass_kernel_L1_ceiling": null,
+          "weight_norm": "207248608247147/100000000000000"
+        },
+        {
+          "additive_ceiling": 17224473114,
+          "multiplier_ceiling": 1092489329405,
+          "reserve_lower": 35808896915,
+          "unit_mass_kernel_L1_ceiling": null,
+          "weight_norm": "207895455944977/100000000000000"
+        },
+        {
+          "additive_ceiling": 10789887601,
+          "multiplier_ceiling": 1055283648045,
+          "reserve_lower": 23128124596,
+          "unit_mass_kernel_L1_ceiling": null,
+          "weight_norm": "107175002420571/50000000000000"
+        }
+      ],
+      "32": [
+        {
+          "additive_ceiling": 1626060145,
+          "multiplier_ceiling": 1008750272210,
+          "reserve_lower": 3369987020,
+          "unit_mass_kernel_L1_ceiling": 101628759,
+          "weight_norm": "207248608247147/100000000000000"
+        },
+        {
+          "additive_ceiling": 18043586382,
+          "multiplier_ceiling": 1096887677982,
+          "reserve_lower": 37511796177,
+          "unit_mass_kernel_L1_ceiling": 1127724148,
+          "weight_norm": "207895455944977/100000000000000"
+        },
+        {
+          "additive_ceiling": 11429871737,
+          "multiplier_ceiling": 1058562705160,
+          "reserve_lower": 24499930622,
+          "unit_mass_kernel_L1_ceiling": 714366983,
+          "weight_norm": "107175002420571/50000000000000"
+        }
+      ]
+    },
+    "exact_count_two": {
+      "intervals_by_outer_peak": {
+        "100000": {
+          "additive_closed_open": [
+            -790299749,
+            874055454
+          ],
+          "multiplier_closed_open": [
+            995728109461,
+            1004703530295
+          ]
+        },
+        "32": {
+          "additive_closed_open": [
+            -790299749,
+            1626060145
+          ],
+          "multiplier_closed_open": [
+            995728109461,
+            1008750272210
+          ]
+        }
+      },
+      "strict_unit_mass_kernel_L1_ceiling_for_total_height_32": 94964150
+    }
+  },
+  "simpson_subintervals": [
+    256,
+    158,
+    100,
+    62,
+    38,
+    24,
+    16,
+    10,
+    6,
+    4,
+    4,
+    2,
+    2
+  ],
+  "upper": [
+    {
+      "amplitudes_then_sky": [
+        0,
+        0,
+        2129262700,
+        119589349,
+        0,
+        50837174,
+        73015939,
+        0,
+        0,
+        0,
+        297146,
+        0,
+        19069997,
+        -1500000
+      ],
+      "dark_fit": {
+        "cases": [
+          {
+            "checked": 6677,
+            "deleted_min_ratio_lower_trillionths": 1132628313169,
+            "foreground": "25 points",
+            "kernel": "signed",
+            "maximum_ratio_upper_trillionths": 995727781018,
+            "minimum_slack_lower_trillionths": 790570512,
+            "worst_offset": [
+              1,
+              0
+            ]
+          },
+          {
+            "checked": 6677,
+            "deleted_min_ratio_lower_trillionths": 1132433012860,
+            "foreground": "continuous",
+            "kernel": "signed",
+            "maximum_ratio_upper_trillionths": 995728109461,
+            "minimum_slack_lower_trillionths": 790299749,
+            "worst_offset": [
+              3,
+              -3
+            ]
+          },
+          {
+            "checked": 6677,
+            "deleted_min_ratio_lower_trillionths": 1132723837703,
+            "foreground": "25 points",
+            "kernel": "clipped",
+            "maximum_ratio_upper_trillionths": 995726832730,
+            "minimum_slack_lower_trillionths": 790535945,
+            "worst_offset": [
+              -1,
+              -6
+            ]
+          },
+          {
+            "checked": 6677,
+            "deleted_min_ratio_lower_trillionths": 1132528557257,
+            "foreground": "continuous",
+            "kernel": "clipped",
+            "maximum_ratio_upper_trillionths": 995727007892,
+            "minimum_slack_lower_trillionths": 790503540,
+            "worst_offset": [
+              7,
+              -1
+            ]
+          }
+        ],
+        "dropped": [
+          [
+            0,
+            -6
+          ],
+          [
+            0,
+            -7
+          ],
+          [
+            1,
+            -6
+          ]
+        ],
+        "foreground_sum": "478414461/20000000",
+        "sky": "-3/200"
+      },
+      "pre_convolution_trillionths": [
+        {
+          "maximum": [
+            16644169306225,
+            16644170422989
+          ],
+          "minimum": [
+            19358360876,
+            19358407309
+          ],
+          "rule": "25 points",
+          "sum": [
+            3337938592880178,
+            3337939614133474
+          ]
+        },
+        {
+          "maximum": [
+            16542624601001,
+            16542626162118
+          ],
+          "minimum": [
+            19358403320,
+            19358450292
+          ],
+          "rule": "continuous",
+          "sum": [
+            3337937423949040,
+            3337938595952135
+          ]
+        }
+      ]
+    },
+    {
+      "amplitudes_then_sky": [
+        0,
+        0,
+        2129932850,
+        119234628,
+        0,
+        50868163,
+        72997254,
+        0,
+        0,
+        0,
+        944517,
+        0,
+        15428223,
+        1500000
+      ],
+      "dark_fit": {
+        "cases": [
+          {
+            "checked": 6677,
+            "deleted_min_ratio_lower_trillionths": 1132620432110,
+            "foreground": "25 points",
+            "kernel": "signed",
+            "maximum_ratio_upper_trillionths": 995723163063,
+            "minimum_slack_lower_trillionths": 791427853,
+            "worst_offset": [
+              1,
+              0
+            ]
+          },
+          {
+            "checked": 6677,
+            "deleted_min_ratio_lower_trillionths": 1132425133929,
+            "foreground": "continuous",
+            "kernel": "signed",
+            "maximum_ratio_upper_trillionths": 995723503937,
+            "minimum_slack_lower_trillionths": 791151771,
+            "worst_offset": [
+              3,
+              -3
+            ]
+          },
+          {
+            "checked": 6677,
+            "deleted_min_ratio_lower_trillionths": 1132715276132,
+            "foreground": "25 points",
+            "kernel": "clipped",
+            "maximum_ratio_upper_trillionths": 995722195205,
+            "minimum_slack_lower_trillionths": 791393887,
+            "worst_offset": [
+              -1,
+              -6
+            ]
+          },
+          {
+            "checked": 6677,
+            "deleted_min_ratio_lower_trillionths": 1132519997802,
+            "foreground": "continuous",
+            "kernel": "clipped",
+            "maximum_ratio_upper_trillionths": 995722403359,
+            "minimum_slack_lower_trillionths": 791355378,
+            "worst_offset": [
+              7,
+              -1
+            ]
+          }
+        ],
+        "dropped": [
+          [
+            0,
+            -6
+          ],
+          [
+            0,
+            -7
+          ],
+          [
+            1,
+            -6
+          ]
+        ],
+        "foreground_sum": "477881127/20000000",
+        "sky": "3/200"
+      },
+      "pre_convolution_trillionths": [
+        {
+          "maximum": [
+            16615853296499,
+            16615854413485
+          ],
+          "minimum": [
+            15661519953,
+            15661561749
+          ],
+          "rule": "25 points",
+          "sum": [
+            2758179093133429,
+            2758180068443378
+          ]
+        },
+        {
+          "maximum": [
+            16514288662953,
+            16514290224289
+          ],
+          "minimum": [
+            15661554285,
+            15661596529
+          ],
+          "rule": "continuous",
+          "sum": [
+            2758178137049167,
+            2758179261472173
+          ]
+        }
+      ]
+    }
+  ]
+}

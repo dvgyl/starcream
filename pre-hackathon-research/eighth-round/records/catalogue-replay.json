@@ -1,0 +1,61 @@
+{
+  "scope": "Stored optical bounds checked against raw data, rational detector costs and guarded shift limits. This check does not recompute the ray bounds.",
+  "inputs_sha256": {
+    "catalogue_verify.py": "0b1c06adfb41f9cf71c2f400728fa1e07095d9fec436813e4619653446802a4a",
+    "lensing-extended-aperture.json": "6233610ab0dd2dcec926f951b5f806c9e32eae29307877ff8078ed79ce550463",
+    "boundary-audit.json": "bfac4bb3c87a99a1629135cb51cf11cc25eff17b672fd6a6d924cc003f0b8e83",
+    "data.fits": "9633efb1b40df349972b8a6b1036a2b9630a732d726aff272eb809685505ea6c"
+  },
+  "checks": [
+    {
+      "record": "catalogue-base-proof.json",
+      "sha256": "242ab46caceb461ed087f78d61535f259bc2abd6602fd971a1262e74ee558050",
+      "systematic_low": [
+        314617559,
+        575308682
+      ],
+      "systematic_high": [
+        46060605,
+        84178202
+      ],
+      "lower_trillionths": 546867392833,
+      "upper_trillionths": 547179719995,
+      "min_slack_raw": [
+        8940036076689,
+        8796093022208000000000
+      ],
+      "checked_rows": 6688,
+      "checked_inner_columns": 589,
+      "cap": 32,
+      "origin_eighths": [
+        0,
+        0
+      ]
+    },
+    {
+      "record": "catalogue-shift-proof.json",
+      "sha256": "4694fdd667d9dd39829a086343f293ce413126e358f1c6fb5a11e6197f4ad1da",
+      "systematic_low": [
+        310091189,
+        572573051
+      ],
+      "systematic_high": [
+        466553009,
+        860906350
+      ],
+      "lower_trillionths": 541574893296,
+      "upper_trillionths": 541932358845,
+      "min_slack_raw": [
+        2900085948304541,
+        2814749767106560000000000
+      ],
+      "checked_rows": 6688,
+      "checked_inner_columns": 589,
+      "cap": 32,
+      "origin_eighths": [
+        -2,
+        0
+      ]
+    }
+  ]
+}

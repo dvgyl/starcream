@@ -1,0 +1,66 @@
+{
+  "additive": [
+    "-413/10000000",
+    "93/500000"
+  ],
+  "all_pixels_sky_minus_0015_absolute": [
+    [
+      35473259053,
+      35425359053,
+      35503965133
+    ],
+    [
+      1974065053,
+      1974110053,
+      2047771133
+    ]
+  ],
+  "both": {
+    "absolute_shift": "1/20000",
+    "factor_change": "1/5000",
+    "kernel_L1": "1/12500"
+  },
+  "dark_fit_absolute_and_fractional": [
+    12079,
+    308544,
+    202880717
+  ],
+  "detector_reserves": [
+    [
+      124650,
+      92539,
+      536554652
+    ],
+    [
+      34131416064,
+      34130546571,
+      34669353039
+    ],
+    [
+      21014599543,
+      20994518392,
+      21565404796
+    ]
+  ],
+  "input_range": [
+    0,
+    32
+  ],
+  "inputs": {
+    "ninth-round/records/bounded.json": "9ba0a576eb0c35898c7a82b37cab78187558f564f24f690d5bad100e2cbca3a3",
+    "sixth-round/records/direct.json": "0500b7ad730284c4e87cb75fb1f0bbc7d8410ce18948d76b2da568769cbff8f1",
+    "sixth-round/records/mixtures.json": "2f10e7bb6879f9604a2af8b57f7804ccbc2f245275cd43c449331b42118842a4"
+  },
+  "kernel_L1": "9/100000",
+  "limit_types": [
+    "additive",
+    "multiplicative",
+    "both"
+  ],
+  "multiplicative": [
+    "999777/1000000",
+    "1001001/1000000"
+  ],
+  "program": "0444040bdd7c13bfb1ccd5907da350df5ad3c48a89703590e95839f6d4de41ec",
+  "unit": "trillionths"
+}

@@ -1,0 +1,78 @@
+{
+  "detector_square": [
+    -50,
+    50
+  ],
+  "geometry": {
+    "abs_gamma1_max": "1/5",
+    "abs_gamma2_max": "1/40",
+    "b_max": "11/25",
+    "deflection_derivative_upper": "23594853656000/34672099584393",
+    "detector_radius_lower": "10044998780441/5000000000000",
+    "minimum_mesh_separation": "3/128000",
+    "separation_at_reach": "3/10000",
+    "source_radius_strict_lower": "129/125"
+  },
+  "hashes": {
+    "datasets/cowls/M25/COSJ100018+022138/F277W/psf_71x71.fits": "8e91eafecf4a8b2967ef7c9588b7e721f7f75bde653b94bb679432cecc9e8c59"
+  },
+  "input_columns": [
+    -65,
+    65
+  ],
+  "input_rows": [
+    [
+      -84,
+      -35
+    ],
+    [
+      34,
+      84
+    ]
+  ],
+  "negative_taps": 349,
+  "nonzero_taps": 4169,
+  "program_sha256": "1dd24bf2772e2be66f4f18d58cba03bdb2d0c28cff72e69f2dce1048bf5c1c21",
+  "rows": [
+    {
+      "columns": [
+        -15,
+        15
+      ],
+      "integer_check": {
+        "bisections": 32,
+        "checked_rows": 101,
+        "largest_entry_bits": 7184,
+        "null_length": 131,
+        "null_sha256": "736f20a1197d174bc0c5c20383e4d507d660083ec84f025d40c65876394d9422",
+        "ratio": "43118911147/274877906944",
+        "smallest_entry_bits": 6302
+      },
+      "kernel_row": -34,
+      "one": "980334224304430593888165/39614081257132168796771975168",
+      "one_over_64": "-65417885956013363731592225583591146950576378601456604382307468309998281/60708402882054033466233184588234965832575213720379360039119137804340758912662765568",
+      "zero": "5268954099981591/19807040628566084398385987584"
+    },
+    {
+      "columns": [
+        -15,
+        15
+      ],
+      "integer_check": {
+        "bisections": 64,
+        "checked_rows": 101,
+        "largest_entry_bits": 7929,
+        "null_length": 131,
+        "null_sha256": "5da592488f38cf57550f365f90641de70e4bfdfc9270e637022ad0b935954eae",
+        "ratio": "331341408220457580703/1180591620717411303424",
+        "smallest_entry_bits": 7202
+      },
+      "kernel_row": 34,
+      "one": "446211364913417032214943/19807040628566084398385987584",
+      "one_over_64": "-4625936604828175721971040205828667934233959280760415040320662373101139/15177100720513508366558296147058741458143803430094840009779784451085189728165691392",
+      "zero": "3774226154661573/19807040628566084398385987584"
+    }
+  ],
+  "scope": "Pre-event F277W. Exact surjectivity on a finite detector. No bound on nonnegative source brightness.",
+  "signed_sum": "2503739015395108512305611727547/2535301200456458802993406410752"
+}

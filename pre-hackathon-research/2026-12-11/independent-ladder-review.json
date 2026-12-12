@@ -1,0 +1,31 @@
+{
+  "scope": "Independent pre-event calculation by a second AI agent. It did not use the original solver or verifier. The arithmetic cross-check is not a formal proof or a human peer review.",
+  "reviewed_sha256": "bf1950fac23312de2da3e40bf97ecd141f00a54825816a0642f7d76f6d562a9e",
+  "reviewed_file": "curvature_ladder_evidence.json",
+  "input_sha256": {
+    "mean.txt": "9ac154ab583ce759c0f7eef3c978c7c70a6ead2d18774caceadf1a350a640585",
+    "cov.txt": "252a143274c8a07c78694c119617d36594f6d7965d00319ca611c6ffb886e509",
+    "pantheon_plus.dat": "1cb0fc379ef066afdc2ffd1857681cc478024570d8a3eba284fb645775198cf8",
+    "pantheon_plus_cov.txt": "abf806d966485e64afdb359c87bffc0ecc00d05eff0a31ced66f247385df0fdc"
+  },
+  "method": [
+    "Reconstruct the 1657 selected rows and their covariance directly from printed decimals. Rebuild 1405 nodes and check every rational node.",
+    "Use exact integer products for the supernova covariance Gram residual and weight projections. Test DESI covariance by rational elimination.",
+    "Use 84-digit Decimal for logarithms, square roots and exponentials. Test primal costs and dual margins independently, including all four early groups and every early exterior bound.",
+    "Check the calibration signs, the two chain orders and the positivity of conditional radial means. Test upper witness distances against the 10000 Mpc radius for closed geometry.",
+    "Combine branches by minimum, with opposite endpoints for the subtraction. Recompute all allowances and transverse perturbations."
+  ],
+  "checks_passed": {
+    "input_hashes": 4,
+    "eigenvalue_lower": "0.0004983321403117",
+    "early_turn_groups": 4,
+    "late_lower_witnesses": 45,
+    "upper_witnesses": 13,
+    "profile_classes": 2,
+    "calibration_brackets": 3,
+    "bias_cases": 24,
+    "min_lower_spare_margin_approx": "4.24228e-14",
+    "min_upper_spare_margin_approx": "1.27194e-13"
+  },
+  "limits": "This calculation uses the released compressed point-distance Gaussians as given. It does not establish their validity for rapid expansion changes, a measured bias or statistical significance."
+}

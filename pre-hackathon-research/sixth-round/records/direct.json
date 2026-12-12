@@ -1,0 +1,245 @@
+{
+  "bias": [
+    "0.155",
+    "0.065"
+  ],
+  "combined_limits": [
+    "0.400",
+    "0.185"
+  ],
+  "inputs": {
+    "datasets/cowls/M25/COSJ100018+022138/F277W/data.fits": "9633efb1b40df349972b8a6b1036a2b9630a732d726aff272eb809685505ea6c",
+    "datasets/cowls/M25/COSJ100018+022138/F277W/mask_extra_galaxies.fits": "7e20b820561b5af57818dcd2c67f2f2c12ae91c2e74df6b24c2d8510152e467e",
+    "datasets/cowls/M25/COSJ100018+022138/F277W/noise_map.fits": "183a6efe134b63b0999957f2d57cfb617faef1fc7f3bf37b61aed3f4231d333b",
+    "datasets/cowls/M25/COSJ100018+022138/F277W/psf_71x71.fits": "8e91eafecf4a8b2967ef7c9588b7e721f7f75bde653b94bb679432cecc9e8c59",
+    "pre-hackathon-research/fifth-round/records/area-near.json": "6c47fa543d5b7adc539f7c66589ac5f963a15e0288d9d639892a40b3ac33629b",
+    "pre-hackathon-research/fifth-round/records/midpoint-near.json": "bd30edd3a5df1d66d61cac40367757aa7afe9d633842a4778fe90e1fbc7e0cf5",
+    "pre-hackathon-research/fifth-round/records/model-links.json": "f9c3e194578a252501ff177714a1531646c4bf24273b88a9bb4975b4cdba1950",
+    "pre-hackathon-research/second-round/records/lensing-extended-aperture.json": "6233610ab0dd2dcec926f951b5f806c9e32eae29307877ff8078ed79ce550463",
+    "pre-hackathon-research/sixth-round/records/disjoint-weights.json": "ec1d5c51ce102facdff855f91c532ab68a741619fa254069ba4db370cbb682c6",
+    "pre-hackathon-research/sixth-round/records/disjoint.json": "985309ba3971a1e4f3faa1190a73f9d1e567b45914ecf812e0a21a960fe6a3f4",
+    "pre-hackathon-research/sixth-round/records/localization.json": "5162585936b07394fb02255c5dfb6d42a2967cc3ac72faba54ea7c9fe989adba",
+    "pre-hackathon-research/sixth-round/records/mixtures.json": "2f10e7bb6879f9604a2af8b57f7804ccbc2f245275cd43c449331b42118842a4",
+    "pre-hackathon-research/sixth-round/records/projections.json": "8255b6b43da256f875919e1674eb2b5ad8d1fae70fcce7ace65f33629e39abe6",
+    "pre-hackathon-research/sixth-round/research-only/disjoint.py": "ae31e94627c80d3e89e3b252715cd9f3a3b7c35a62fc7f588ed083ab6b5e3c0a",
+    "pre-hackathon-research/sixth-round/research-only/localization.py": "97f4205d00c42156eb07bdd68ea6b87ab10524fbe4fe69bf3dd307e4ef00d78f",
+    "pre-hackathon-research/sixth-round/research-only/mixtures.py": "5de54990827ae9a207bfca2d93aeb037e7615585119fe8081c3e0b2bc82177ca"
+  },
+  "maximum_preconvolution": 32,
+  "near_fits": [
+    {
+      "central": true,
+      "kernel_cost": "119406080201/40000000000000",
+      "pixels": 49,
+      "remaining": "1441074879799/40000000000000",
+      "unperturbed_max": "45123497/125000000"
+    },
+    {
+      "central": false,
+      "kernel_cost": "119406080201/40000000000000",
+      "pixels": 6631,
+      "remaining": "101107119799/40000000000000",
+      "unperturbed_max": "17948717/100000000"
+    }
+  ],
+  "noise_scale_by_max_radius_squared": {
+    "10": "0.043",
+    "16": "0.0214",
+    "other": "0.0211"
+  },
+  "original_integral_sky_threshold_millionths": -110629,
+  "scope": "Conditional direct-pixel tests. The tail bound assumes fixed bias and noise envelopes for one full 209 by 209 image. No calibration is inferred from the data.",
+  "source_sha256": "8863f3f684caddf5d37d4962d0a36368948a07bc9755dc8a866a42def782f41b",
+  "sufficient_original_integral_allowance_increase_ppm": 13316,
+  "tests": [
+    {
+      "absolute_weight": "20625637665959/10000000000000",
+      "patch": [
+        -1,
+        1,
+        -7,
+        -5
+      ],
+      "positive": [
+        0,
+        -6
+      ],
+      "results": [
+        {
+          "model": "two_zone",
+          "peak_lower_trillionths": 33748275458,
+          "slack_lower_trillionths": 17441973170,
+          "sum_lower_trillionths": 131126219121
+        },
+        {
+          "model": "variable_kernel",
+          "peak_lower_trillionths": 19789281340,
+          "slack_lower_trillionths": 10227607470,
+          "sum_lower_trillionths": 76889666391
+        },
+        {
+          "model": "gradient_and_fixed_scale",
+          "slack_lower_trillionths": -23902497101
+        }
+      ],
+      "signal": "11606547031835506366848539/27487790694400000000000000",
+      "sky": "1876912997877/2000000000000000",
+      "support": 636,
+      "two_zone_cost": "2014135353133571/5000000000000000"
+    },
+    {
+      "absolute_weight": "20667486786699/10000000000000",
+      "patch": [
+        -2,
+        2,
+        -7,
+        -5
+      ],
+      "positive": [
+        0,
+        -6
+      ],
+      "results": [
+        {
+          "model": "two_zone",
+          "peak_lower_trillionths": 75763283628,
+          "slack_lower_trillionths": 45125872116,
+          "sum_lower_trillionths": 333977252555
+        },
+        {
+          "model": "variable_kernel",
+          "peak_lower_trillionths": 63583404311,
+          "slack_lower_trillionths": 37871333372,
+          "sum_lower_trillionths": 280286303114
+        },
+        {
+          "model": "gradient_and_fixed_scale",
+          "peak_lower_trillionths": 8548681737,
+          "slack_lower_trillionths": 5091737057,
+          "sum_lower_trillionths": 37684021903
+        }
+      ],
+      "signal": "6206572706617798298942179/13743895347200000000000000",
+      "sky": "2002460360097/2000000000000000",
+      "support": 687,
+      "two_zone_cost": "505559646337383/1250000000000000"
+    },
+    {
+      "absolute_weight": "102728610702073/50000000000000",
+      "patch": [
+        -5,
+        5,
+        -9,
+        -6
+      ],
+      "positive": [
+        0,
+        -7
+      ],
+      "results": [
+        {
+          "integral": [
+            {
+              "centre": [
+                "-0.02",
+                "-0.14"
+              ],
+              "half_width": ".002",
+              "lower_jacobian": ".040",
+              "lower_trillionths": 14769927,
+              "radius_millionths": 225746
+            },
+            {
+              "centre": [
+                "-0.02",
+                "-0.14"
+              ],
+              "half_width": ".010",
+              "lower_jacobian": ".012",
+              "lower_trillionths": 4430978,
+              "radius_millionths": 240078
+            }
+          ],
+          "model": "two_zone",
+          "peak_lower_trillionths": 19931933045,
+          "slack_lower_trillionths": 14018689156,
+          "sum_lower_trillionths": 102568939376
+        },
+        {
+          "integral": [
+            {
+              "centre": [
+                "-0.02",
+                "-0.14"
+              ],
+              "half_width": ".002",
+              "lower_jacobian": ".040",
+              "lower_trillionths": 6792710,
+              "radius_millionths": 225746
+            },
+            {
+              "centre": [
+                "-0.02",
+                "-0.14"
+              ],
+              "half_width": ".010",
+              "lower_jacobian": ".012",
+              "lower_trillionths": 2037813,
+              "radius_millionths": 240078
+            }
+          ],
+          "model": "variable_kernel",
+          "peak_lower_trillionths": 9166724346,
+          "slack_lower_trillionths": 6447215074,
+          "sum_lower_trillionths": 47171601048
+        },
+        {
+          "model": "gradient_and_fixed_scale",
+          "slack_lower_trillionths": -54521201235
+        }
+      ],
+      "signal": "684762847576717833868059/1717986918400000000000000",
+      "sky": "8185832106219/10000000000000000",
+      "support": 638,
+      "two_zone_cost": "1915500710954079/5000000000000000"
+    },
+    {
+      "absolute_weight": "104201719693017/50000000000000",
+      "patch": [
+        -2,
+        2,
+        -7,
+        -5
+      ],
+      "positive": [
+        0,
+        -6
+      ],
+      "results": [
+        {
+          "model": "two_zone",
+          "peak_lower_trillionths": 89868712760,
+          "slack_lower_trillionths": 52771590634,
+          "sum_lower_trillionths": 390675931986
+        },
+        {
+          "model": "variable_kernel",
+          "peak_lower_trillionths": 77195714184,
+          "slack_lower_trillionths": 45329909626,
+          "sum_lower_trillionths": 335584060993
+        },
+        {
+          "model": "gradient_and_fixed_scale",
+          "slack_lower_trillionths": -8328594277
+        }
+      ],
+      "signal": "19464629897636445247034611/43980465111040000000000000",
+      "sky": "12605159079051/10000000000000000",
+      "support": 466,
+      "two_zone_cost": "1938237973347549/5000000000000000"
+    }
+  ],
+  "threshold": "142/25",
+  "upper_union_trillionths": 8622464628,
+  "variable_kernel_l1": "1/4000"
+}

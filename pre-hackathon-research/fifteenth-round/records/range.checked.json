@@ -1,0 +1,39 @@
+{
+  "score_denominator": 10000000000,
+  "inputs": {
+    "mean.txt": "9ac154ab583ce759c0f7eef3c978c7c70a6ead2d18774caceadf1a350a640585",
+    "cov.txt": "252a143274c8a07c78694c119617d36594f6d7965d00319ca611c6ffb886e509",
+    "pantheon_plus.dat": "1cb0fc379ef066afdc2ffd1857681cc478024570d8a3eba284fb645775198cf8",
+    "pantheon_plus_cov.txt": "abf806d966485e64afdb359c87bffc0ecc00d05eff0a31ced66f247385df0fdc"
+  },
+  "profile": {
+    "free": {
+      "lower": 11635176207426,
+      "upper": 11718040401440,
+      "penalty_upper": [
+        22817091390,
+        6695817722,
+        183031684,
+        4995590551,
+        0,
+        5774478
+      ]
+    },
+    "long": {
+      "lower": 11740238189532,
+      "upper": 11961281212387,
+      "penalty_upper": [
+        88130788406,
+        4172887791,
+        362913490,
+        1532738475,
+        16353209,
+        0
+      ]
+    },
+    "delta": [
+      22197788092,
+      326105004961
+    ]
+  }
+}

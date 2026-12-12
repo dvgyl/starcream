@@ -1,0 +1,28 @@
+{
+  "trial": [
+    {
+      "Z": "1/1000000000",
+      "checked_masses": 6,
+      "horizon_signs": 214,
+      "pressure_signs": 352,
+      "shape_signs": 70
+    },
+    {
+      "Z": "1/10000",
+      "checked_masses": 6,
+      "horizon_signs": 214,
+      "pressure_signs": 352,
+      "shape_signs": 70
+    }
+  ],
+  "upper": {
+    "grid": 12000,
+    "iteration": 40,
+    "max_ratio_numerator": "99999998925553928751731949419374107463173599",
+    "scale": "100000000000000000000000000000000000000000000",
+    "upper_mass_at_008_times_1e12": [
+      "1918250647671",
+      "1918250647672"
+    ]
+  }
+}

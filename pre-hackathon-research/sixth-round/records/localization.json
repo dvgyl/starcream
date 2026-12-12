@@ -1,0 +1,338 @@
+{
+  "checks": [
+    {
+      "contrast_weights": [
+        [
+          3,
+          8679909959464
+        ]
+      ],
+      "count_nonzero_pixels": 636,
+      "examples": [
+        {
+          "lensed_integral_lower_trillionths": 1207204709,
+          "patch_peak_lower_trillionths": 86305896154,
+          "patch_sum_lower_trillionths": 335334641453,
+          "remote_bound": 32,
+          "remote_bound_type": "peak"
+        },
+        {
+          "lensed_integral_lower_trillionths": 1179169112,
+          "patch_peak_lower_trillionths": 84301565603,
+          "patch_sum_lower_trillionths": 327546975760,
+          "remote_bound": 100000,
+          "remote_bound_type": "peak"
+        },
+        {
+          "lensed_integral_lower_trillionths": 1191744546,
+          "patch_peak_lower_trillionths": 85200612827,
+          "patch_sum_lower_trillionths": 331040151685,
+          "remote_bound": 1000000,
+          "remote_bound_type": "sum"
+        }
+      ],
+      "foreground_upper_quadrillionths": [
+        -24514243441,
+        -93324166434,
+        -289610645574,
+        -751409350334,
+        -1917723952627,
+        -4577425193183,
+        -4677390588351,
+        -531823754094,
+        -5239102137070,
+        -16339266024948,
+        -25150277755465,
+        -29794993586574,
+        -31833690598647
+      ],
+      "gap_lower_trillionths": 44605429324,
+      "geometry": [
+        {
+          "alternative_centre_yx": [
+            "-0.03",
+            "-0.015"
+          ],
+          "alternative_radius_millionths": 121806,
+          "half_width_millionths": 2000,
+          "jacobian_lower": null,
+          "origin_disk_radius_millionths": 134323,
+          "source_box_yx_millionths": [
+            -60609,
+            1710,
+            -134195,
+            101031
+          ]
+        },
+        {
+          "alternative_centre_yx": [
+            "-0.03",
+            "-0.015"
+          ],
+          "alternative_radius_millionths": 134467,
+          "half_width_millionths": 10000,
+          "jacobian_lower": null,
+          "origin_disk_radius_millionths": 146985,
+          "source_box_yx_millionths": [
+            -73107,
+            14372,
+            -146857,
+            112124
+          ]
+        }
+      ],
+      "if_dark_minimum_remote_mean": 3647,
+      "if_dark_minimum_remote_peak": 4304625,
+      "if_dark_minimum_remote_sum": 78040142,
+      "max_other_inner_projection_quintillionths": -44389602,
+      "patch": [
+        -1,
+        1,
+        -7,
+        -5
+      ],
+      "prices_upper_quintillionths": {
+        "patch_peak": 516825613556654984,
+        "patch_sum": 133016671168141305,
+        "remote_peak": 10362209573,
+        "remote_sum": 571570324
+      },
+      "projection_sha256": "18138a7d255ac198290f7fe710bb3134229e15cd711f21faf9800072056d2d30",
+      "remote_input_count": 21396,
+      "signal_lower_trillionths": 422243721253,
+      "sky_upper_trillionths": 938456499,
+      "sky_weight": "-625637665959/10000000000000",
+      "stat_upper_trillionths": 181306253333,
+      "systematic_upper_trillionths": 195393582098
+    },
+    {
+      "contrast_weights": [
+        [
+          3,
+          9131673801888
+        ]
+      ],
+      "count_nonzero_pixels": 687,
+      "examples": [
+        {
+          "lensed_integral_lower_trillionths": 1971904437,
+          "patch_peak_lower_trillionths": 124258259129,
+          "patch_sum_lower_trillionths": 547751232574,
+          "remote_bound": 32,
+          "remote_bound_type": "peak"
+        },
+        {
+          "lensed_integral_lower_trillionths": 1944928911,
+          "patch_peak_lower_trillionths": 122558414112,
+          "patch_sum_lower_trillionths": 540258030836,
+          "remote_bound": 100000,
+          "remote_bound_type": "peak"
+        },
+        {
+          "lensed_integral_lower_trillionths": 1957029385,
+          "patch_peak_lower_trillionths": 123320917513,
+          "patch_sum_lower_trillionths": 543619273626,
+          "remote_bound": 1000000,
+          "remote_bound_type": "sum"
+        }
+      ],
+      "foreground_upper_quadrillionths": [
+        -19391592315,
+        -76559091771,
+        -249737157200,
+        -689181508034,
+        -1979485311202,
+        -5784251043640,
+        -6854339032221,
+        -628578175019,
+        -4082991628620,
+        -15612268101316,
+        -25074117397447,
+        -30100744389634,
+        -32312305952748
+      ],
+      "gap_lower_trillionths": 74010610370,
+      "geometry": [
+        {
+          "alternative_centre_yx": [
+            "-0.03",
+            "-0.015"
+          ],
+          "alternative_radius_millionths": 138427,
+          "half_width_millionths": 2000,
+          "jacobian_lower": null,
+          "origin_disk_radius_millionths": 146266,
+          "source_box_yx_millionths": [
+            -75311,
+            22451,
+            -145454,
+            101031
+          ]
+        },
+        {
+          "alternative_centre_yx": [
+            "-0.03",
+            "-0.015"
+          ],
+          "alternative_radius_millionths": 151246,
+          "half_width_millionths": 10000,
+          "jacobian_lower": null,
+          "origin_disk_radius_millionths": 159086,
+          "source_box_yx_millionths": [
+            -87861,
+            35270,
+            -158273,
+            112124
+          ]
+        }
+      ],
+      "if_dark_minimum_remote_mean": 6192,
+      "if_dark_minimum_remote_peak": 7307668,
+      "if_dark_minimum_remote_sum": 132488210,
+      "max_other_inner_projection_quintillionths": -389808252,
+      "patch": [
+        -2,
+        2,
+        -7,
+        -5
+      ],
+      "prices_upper_quintillionths": {
+        "patch_peak": 595616635862901099,
+        "patch_sum": 135116603815029268,
+        "remote_peak": 10127800602,
+        "remote_sum": 558620350
+      },
+      "projection_sha256": "effdef6f54628137dd8c74dbd8b3368e86a7b1a755b1de8153f67b28f4179468",
+      "remote_input_count": 21396,
+      "signal_lower_trillionths": 451587599426,
+      "sky_upper_trillionths": 1001230181,
+      "sky_weight": "-667486786699/10000000000000",
+      "stat_upper_trillionths": 181313104183,
+      "systematic_upper_trillionths": 195262654695
+    },
+    {
+      "contrast_weights": [],
+      "count_nonzero_pixels": 638,
+      "examples": [
+        {
+          "lensed_integral_lower_trillionths": 154496091,
+          "patch_peak_lower_trillionths": 8339663942,
+          "patch_sum_lower_trillionths": 42915580914,
+          "remote_bound": 32,
+          "remote_bound_type": "peak",
+          "source_integral_lower_trillionths": 6179843
+        },
+        {
+          "lensed_integral_lower_trillionths": 137459178,
+          "patch_peak_lower_trillionths": 7420015277,
+          "patch_sum_lower_trillionths": 38183105244,
+          "remote_bound": 100000,
+          "remote_bound_type": "peak",
+          "source_integral_lower_trillionths": 5498367
+        },
+        {
+          "lensed_integral_lower_trillionths": 145182792,
+          "patch_peak_lower_trillionths": 7836934161,
+          "patch_sum_lower_trillionths": 40328553334,
+          "remote_bound": 1000000,
+          "remote_bound_type": "sum",
+          "source_integral_lower_trillionths": 5807311
+        }
+      ],
+      "foreground_upper_quadrillionths": [
+        -12582409811,
+        -49859973556,
+        -160478102285,
+        -471432032696,
+        -1406307104015,
+        -4553320706239,
+        -11712778916116,
+        -7593847131759,
+        -3244017841026,
+        -9250215568762,
+        -16603850990545,
+        -20913673528812,
+        -22872863809720
+      ],
+      "gap_lower_trillionths": 5865727276,
+      "geometry": [
+        {
+          "alternative_centre_yx": [
+            "-0.02",
+            "-0.14"
+          ],
+          "alternative_radius_millionths": 225746,
+          "half_width_millionths": 2000,
+          "jacobian_lower": "0.040",
+          "origin_disk_radius_millionths": 336471,
+          "source_box_yx_millionths": [
+            -150622,
+            130135,
+            -312865,
+            30519
+          ]
+        },
+        {
+          "alternative_centre_yx": [
+            "-0.02",
+            "-0.14"
+          ],
+          "alternative_radius_millionths": 240078,
+          "half_width_millionths": 10000,
+          "jacobian_lower": "0.012",
+          "origin_disk_radius_millionths": 350803,
+          "source_box_yx_millionths": [
+            -164506,
+            144467,
+            -327197,
+            42093
+          ]
+        }
+      ],
+      "if_dark_minimum_remote_mean": 774,
+      "if_dark_minimum_remote_peak": 906573,
+      "if_dark_minimum_remote_sum": 16579637,
+      "max_other_inner_projection_quintillionths": -480785526,
+      "patch": [
+        -5,
+        5,
+        -9,
+        -6
+      ],
+      "prices_upper_quintillionths": {
+        "patch_peak": 703328128000778821,
+        "patch_sum": 136675773792130514,
+        "remote_peak": 6470218211,
+        "remote_sum": 353791044
+      },
+      "projection_sha256": "648e1156e215d0495760c75543f99432f2b0a6a32affb55d23a9b95b1b17a144",
+      "remote_input_count": 21396,
+      "signal_lower_trillionths": 398584436378,
+      "sky_upper_trillionths": 818583211,
+      "sky_weight": "-2728610702073/50000000000000",
+      "stat_upper_trillionths": 187884816687,
+      "systematic_upper_trillionths": 204015309206
+    }
+  ],
+  "core_radius_closed": [
+    "0",
+    "0.0001"
+  ],
+  "examples_scope": "The source integral uses the continuous model and half-width 0.002. For half-width 0.010 multiply its stated lower bound by 0.3.",
+  "hashes": {
+    "datasets/cowls/M25/COSJ100018+022138/F277W/data.fits": "9633efb1b40df349972b8a6b1036a2b9630a732d726aff272eb809685505ea6c",
+    "datasets/cowls/M25/COSJ100018+022138/F277W/mask_extra_galaxies.fits": "7e20b820561b5af57818dcd2c67f2f2c12ae91c2e74df6b24c2d8510152e467e",
+    "datasets/cowls/M25/COSJ100018+022138/F277W/noise_map.fits": "183a6efe134b63b0999957f2d57cfb617faef1fc7f3bf37b61aed3f4231d333b",
+    "datasets/cowls/M25/COSJ100018+022138/F277W/psf_71x71.fits": "8e91eafecf4a8b2967ef7c9588b7e721f7f75bde653b94bb679432cecc9e8c59",
+    "pre-hackathon-research/second-round/records/lensing-extended-aperture.json": "6233610ab0dd2dcec926f951b5f806c9e32eae29307877ff8078ed79ce550463"
+  },
+  "lens_centre_b_gamma1": [
+    "0.403560",
+    "-0.177800"
+  ],
+  "program_sha256": "97f4205d00c42156eb07bdd68ea6b87ab10524fbe4fe69bf3dd307e4ef00d78f",
+  "projection_file_sha256": "8255b6b43da256f875919e1674eb2b5ad8d1fae70fcce7ace65f33629e39abe6",
+  "scope": "Pre-event F277W. This exploratory projection uses the stored statistical radii. The source and foreground have no amplitude cap inside the aperture.",
+  "sky_floor": "-0.015",
+  "weights_denominator": 100000000000000
+}

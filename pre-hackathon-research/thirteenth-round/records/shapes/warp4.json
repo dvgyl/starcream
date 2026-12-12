@@ -1,0 +1,278 @@
+{
+  "scope": "Uniform detector area. Arbitrary translated, axis-aligned rectangle indicators. This includes all unit-peak tensor tents with arbitrary positive half-widths. The joint nonnegative coefficient measure and 13 foreground amplitudes have total at most 32. The sky is at least -0.015.",
+  "inputs_sha256": {
+    "continuous_area.cpp": "c6a78a1b4f155e92fbd83e13fe6d78642e3a96454a9121a277ad8c18e2e865ba",
+    "warped.cpp": "8b1e303db97f3b734b0ddcbdc45c2f61bfe5670797e4f1c2ed076a9e648d58a2",
+    "rectangle.cpp": "985ff14c61499d7ed8f1d0bfccd21f5e5730a5dfbde56bf82aa39db781fefa6e",
+    "peak.hpp": "1f5c31ad5151df8dbfeed6815c2849258e6811624fa235b789a9eab7123baf90",
+    "warped.py": "e6f39f8c96f15e8495e6e4720e6b68b43fc685bd20055cd73453a6efc9f124ee",
+    "lensing-extended-aperture.json": "6233610ab0dd2dcec926f951b5f806c9e32eae29307877ff8078ed79ce550463",
+    "rectangle-weights.json": "5845ff1c3178008abf4c47c6e42d0970d527236862bca77da14ad7e6e2e2c95b",
+    "data.fits": "9633efb1b40df349972b8a6b1036a2b9630a732d726aff272eb809685505ea6c",
+    "psf_71x71.fits": "8e91eafecf4a8b2967ef7c9588b7e721f7f75bde653b94bb679432cecc9e8c59"
+  },
+  "weight_denominator": 10000000000,
+  "signal_denominator": 1000000000,
+  "projection_denominator": 144115188075855872,
+  "weights": [
+    [
+      -6,
+      2,
+      71795086
+    ],
+    [
+      -4,
+      10,
+      -341983928
+    ],
+    [
+      0,
+      -6,
+      96080157
+    ],
+    [
+      0,
+      4,
+      50750933
+    ],
+    [
+      2,
+      -4,
+      -39593425
+    ],
+    [
+      4,
+      10,
+      -366051236
+    ],
+    [
+      8,
+      8,
+      -61679727
+    ],
+    [
+      -6,
+      11,
+      -1330099066
+    ],
+    [
+      -5,
+      -5,
+      -19595947
+    ],
+    [
+      -4,
+      11,
+      -77661573
+    ],
+    [
+      -3,
+      11,
+      -377363132
+    ],
+    [
+      -2,
+      -7,
+      -35738607
+    ],
+    [
+      -2,
+      11,
+      -658774311
+    ],
+    [
+      -1,
+      11,
+      -332968238
+    ],
+    [
+      1,
+      10,
+      -159824588
+    ],
+    [
+      1,
+      11,
+      -622393703
+    ],
+    [
+      3,
+      0,
+      1045828416
+    ],
+    [
+      3,
+      10,
+      -422701073
+    ],
+    [
+      5,
+      -2,
+      -77264240
+    ],
+    [
+      6,
+      3,
+      219893305
+    ],
+    [
+      6,
+      9,
+      -487748686
+    ],
+    [
+      7,
+      -2,
+      42011016
+    ],
+    [
+      7,
+      8,
+      -228855641
+    ],
+    [
+      9,
+      6,
+      -161910660
+    ],
+    [
+      9,
+      7,
+      -358236615
+    ],
+    [
+      10,
+      3,
+      -686293947
+    ],
+    [
+      11,
+      -2,
+      -670356033
+    ],
+    [
+      -2,
+      0,
+      2653839833
+    ],
+    [
+      -2,
+      2,
+      -594781175
+    ],
+    [
+      -1,
+      0,
+      7239330178
+    ],
+    [
+      -1,
+      2,
+      -334364950
+    ],
+    [
+      1,
+      0,
+      -10000000000
+    ]
+  ],
+  "pair_weights": [
+    0,
+    0,
+    0,
+    9882073,
+    0,
+    0,
+    0,
+    0
+  ],
+  "lens_decimal": [
+    "0.4035608056006097",
+    "-0.1777856049171243"
+  ],
+  "core_radius_arcsec": [
+    "0",
+    "0.0001"
+  ],
+  "foreground_rules": [
+    "exact 5 by 5 midpoint",
+    "uniform area"
+  ],
+  "foreground_upper": [
+    [
+      570666,
+      4140463,
+      5981975,
+      4018863,
+      4946702,
+      5910415,
+      -8241212,
+      -78416951,
+      -257553311,
+      -459684330,
+      -591160010,
+      -656027964,
+      -684025093
+    ],
+    [
+      646373,
+      4112924,
+      5890667,
+      3965183,
+      4912256,
+      5890667,
+      -8250096,
+      -78426740,
+      -257556188,
+      -459681259,
+      -591157250,
+      -656026550,
+      -684024484
+    ]
+  ],
+  "source": {
+    "maximum_rates_y_x": [
+      1024,
+      2048
+    ],
+    "half_extent": 3968,
+    "halo": 2,
+    "curvature_numerator": 26,
+    "split_limit": 10,
+    "whole_area_units": 30661410816,
+    "visited": 6577612,
+    "fine_cells": 1621170817,
+    "max_area_exponent": 34,
+    "deposited_positive": 75592113579557801,
+    "deposited_negative": 169580578095038672,
+    "interval_cells": 165260,
+    "interval_mass": 1106140229593340,
+    "bound_calls": 72874,
+    "maximum_integer_rectangle": [
+      -1275,
+      1358,
+      282,
+      1547
+    ],
+    "positive": 7693435655111056,
+    "negative": 6569217894440145,
+    "interval_charge": 1512693282634,
+    "maximum": 1125730453953545,
+    "upper": 7811325
+  },
+  "budget": {
+    "signal": 824715803,
+    "stat": 410268973,
+    "systematic": 609604741,
+    "sky": 10540068,
+    "weight_sum": -7026711577
+  },
+  "required_before_systematic": 403906761,
+  "peak": 7811325,
+  "cap": 32,
+  "sky_floor": "-0.015",
+  "systematic_lower": [
+    153944361,
+    609604741
+  ]
+}

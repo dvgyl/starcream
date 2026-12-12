@@ -1,0 +1,1274 @@
+{
+  "denominator": 1000000000000,
+  "digest": "6ef28590292917baa126f4f4f449b930a520c4b9c2e9fcc7097a4e38944623ad",
+  "inputs": {
+    "datasets/cowls/M25/COSJ100018+022138/F277W/data.fits": "9633efb1b40df349972b8a6b1036a2b9630a732d726aff272eb809685505ea6c",
+    "datasets/cowls/M25/COSJ100018+022138/F277W/mask_extra_galaxies.fits": "7e20b820561b5af57818dcd2c67f2f2c12ae91c2e74df6b24c2d8510152e467e",
+    "datasets/cowls/M25/COSJ100018+022138/F277W/noise_map.fits": "183a6efe134b63b0999957f2d57cfb617faef1fc7f3bf37b61aed3f4231d333b",
+    "datasets/cowls/M25/COSJ100018+022138/F277W/psf_71x71.fits": "8e91eafecf4a8b2967ef7c9588b7e721f7f75bde653b94bb679432cecc9e8c59",
+    "pre-hackathon-research/second-round/records/lensing-extended-aperture.json": "6233610ab0dd2dcec926f951b5f806c9e32eae29307877ff8078ed79ce550463"
+  },
+  "means": "5160adbd4b206cc579546d4e1ec8451c4bbd42c0390fb570a2520c0afe10f94a",
+  "result": {
+    "geometry": {
+      "final_squares": 1738,
+      "radius_millionths": 574094,
+      "subdivisions": 512
+    },
+    "rule": "larger",
+    "sites": [
+      [
+        -8,
+        -12
+      ],
+      [
+        -8,
+        -9
+      ],
+      [
+        -8,
+        -8
+      ],
+      [
+        -8,
+        -7
+      ],
+      [
+        -8,
+        -6
+      ],
+      [
+        -8,
+        -5
+      ],
+      [
+        -8,
+        -4
+      ],
+      [
+        -7,
+        -12
+      ],
+      [
+        -7,
+        -10
+      ],
+      [
+        -7,
+        -9
+      ],
+      [
+        -7,
+        -8
+      ],
+      [
+        -7,
+        -7
+      ],
+      [
+        -7,
+        -6
+      ],
+      [
+        -7,
+        -5
+      ],
+      [
+        -7,
+        -4
+      ],
+      [
+        -6,
+        -12
+      ],
+      [
+        -6,
+        -11
+      ],
+      [
+        -6,
+        -10
+      ],
+      [
+        -6,
+        -9
+      ],
+      [
+        -6,
+        -8
+      ],
+      [
+        -6,
+        -7
+      ],
+      [
+        -6,
+        -6
+      ],
+      [
+        -6,
+        -5
+      ],
+      [
+        -6,
+        -4
+      ],
+      [
+        -6,
+        -3
+      ],
+      [
+        -5,
+        -12
+      ],
+      [
+        -5,
+        -11
+      ],
+      [
+        -5,
+        -10
+      ],
+      [
+        -5,
+        -9
+      ],
+      [
+        -5,
+        -8
+      ],
+      [
+        -5,
+        -7
+      ],
+      [
+        -5,
+        -6
+      ],
+      [
+        -5,
+        -5
+      ],
+      [
+        -5,
+        -4
+      ],
+      [
+        -5,
+        -3
+      ],
+      [
+        -5,
+        -2
+      ],
+      [
+        -5,
+        -1
+      ],
+      [
+        -4,
+        -12
+      ],
+      [
+        -4,
+        -11
+      ],
+      [
+        -4,
+        -10
+      ],
+      [
+        -4,
+        -9
+      ],
+      [
+        -4,
+        -8
+      ],
+      [
+        -4,
+        -7
+      ],
+      [
+        -4,
+        -6
+      ],
+      [
+        -4,
+        -5
+      ],
+      [
+        -4,
+        -4
+      ],
+      [
+        -4,
+        -3
+      ],
+      [
+        -4,
+        -2
+      ],
+      [
+        -4,
+        -1
+      ],
+      [
+        -4,
+        0
+      ],
+      [
+        -3,
+        -12
+      ],
+      [
+        -3,
+        -11
+      ],
+      [
+        -3,
+        -10
+      ],
+      [
+        -3,
+        -9
+      ],
+      [
+        -3,
+        -8
+      ],
+      [
+        -3,
+        -7
+      ],
+      [
+        -3,
+        -6
+      ],
+      [
+        -3,
+        -5
+      ],
+      [
+        -3,
+        -4
+      ],
+      [
+        -3,
+        -3
+      ],
+      [
+        -3,
+        -2
+      ],
+      [
+        -3,
+        -1
+      ],
+      [
+        -3,
+        0
+      ],
+      [
+        -2,
+        -12
+      ],
+      [
+        -2,
+        -11
+      ],
+      [
+        -2,
+        -10
+      ],
+      [
+        -2,
+        -9
+      ],
+      [
+        -2,
+        -8
+      ],
+      [
+        -2,
+        -7
+      ],
+      [
+        -2,
+        -6
+      ],
+      [
+        -2,
+        -5
+      ],
+      [
+        -2,
+        -4
+      ],
+      [
+        -2,
+        -3
+      ],
+      [
+        -2,
+        -2
+      ],
+      [
+        -2,
+        -1
+      ],
+      [
+        -2,
+        0
+      ],
+      [
+        -1,
+        -12
+      ],
+      [
+        -1,
+        -11
+      ],
+      [
+        -1,
+        -10
+      ],
+      [
+        -1,
+        -9
+      ],
+      [
+        -1,
+        -8
+      ],
+      [
+        -1,
+        -7
+      ],
+      [
+        -1,
+        -6
+      ],
+      [
+        -1,
+        -5
+      ],
+      [
+        -1,
+        -4
+      ],
+      [
+        -1,
+        -3
+      ],
+      [
+        -1,
+        -2
+      ],
+      [
+        -1,
+        -1
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        -12
+      ],
+      [
+        0,
+        -11
+      ],
+      [
+        0,
+        -10
+      ],
+      [
+        0,
+        -9
+      ],
+      [
+        0,
+        -8
+      ],
+      [
+        0,
+        -7
+      ],
+      [
+        0,
+        -6
+      ],
+      [
+        0,
+        -5
+      ],
+      [
+        0,
+        -4
+      ],
+      [
+        0,
+        -3
+      ],
+      [
+        0,
+        -2
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        -12
+      ],
+      [
+        1,
+        -11
+      ],
+      [
+        1,
+        -10
+      ],
+      [
+        1,
+        -9
+      ],
+      [
+        1,
+        -8
+      ],
+      [
+        1,
+        -7
+      ],
+      [
+        1,
+        -6
+      ],
+      [
+        1,
+        -5
+      ],
+      [
+        1,
+        -4
+      ],
+      [
+        1,
+        -3
+      ],
+      [
+        1,
+        -2
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        -12
+      ],
+      [
+        2,
+        -11
+      ],
+      [
+        2,
+        -10
+      ],
+      [
+        2,
+        -9
+      ],
+      [
+        2,
+        -8
+      ],
+      [
+        2,
+        -7
+      ],
+      [
+        2,
+        -6
+      ],
+      [
+        2,
+        -5
+      ],
+      [
+        2,
+        -4
+      ],
+      [
+        2,
+        -3
+      ],
+      [
+        2,
+        -2
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        -12
+      ],
+      [
+        3,
+        -11
+      ],
+      [
+        3,
+        -10
+      ],
+      [
+        3,
+        -9
+      ],
+      [
+        3,
+        -8
+      ],
+      [
+        3,
+        -7
+      ],
+      [
+        3,
+        -6
+      ],
+      [
+        3,
+        -5
+      ],
+      [
+        3,
+        -4
+      ],
+      [
+        3,
+        -3
+      ],
+      [
+        3,
+        -2
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        4,
+        -12
+      ],
+      [
+        4,
+        -11
+      ],
+      [
+        4,
+        -10
+      ],
+      [
+        4,
+        -9
+      ],
+      [
+        4,
+        -8
+      ],
+      [
+        4,
+        -7
+      ],
+      [
+        4,
+        -6
+      ],
+      [
+        4,
+        -5
+      ],
+      [
+        4,
+        -4
+      ],
+      [
+        4,
+        -3
+      ],
+      [
+        4,
+        -2
+      ],
+      [
+        4,
+        -1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        5,
+        -12
+      ],
+      [
+        5,
+        -11
+      ],
+      [
+        5,
+        -10
+      ],
+      [
+        5,
+        -9
+      ],
+      [
+        5,
+        -8
+      ],
+      [
+        5,
+        -7
+      ],
+      [
+        5,
+        -6
+      ],
+      [
+        5,
+        -5
+      ],
+      [
+        5,
+        -4
+      ],
+      [
+        5,
+        -3
+      ],
+      [
+        5,
+        -2
+      ],
+      [
+        5,
+        -1
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        6,
+        -12
+      ],
+      [
+        6,
+        -11
+      ],
+      [
+        6,
+        -10
+      ],
+      [
+        6,
+        -9
+      ],
+      [
+        6,
+        -8
+      ],
+      [
+        6,
+        -7
+      ],
+      [
+        6,
+        -6
+      ],
+      [
+        6,
+        -5
+      ],
+      [
+        6,
+        -4
+      ],
+      [
+        6,
+        -3
+      ],
+      [
+        6,
+        -2
+      ],
+      [
+        6,
+        -1
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        7,
+        -12
+      ],
+      [
+        7,
+        -11
+      ],
+      [
+        7,
+        -10
+      ],
+      [
+        7,
+        -9
+      ],
+      [
+        7,
+        -8
+      ],
+      [
+        7,
+        -7
+      ],
+      [
+        7,
+        -6
+      ],
+      [
+        7,
+        -5
+      ],
+      [
+        7,
+        -4
+      ],
+      [
+        7,
+        -3
+      ],
+      [
+        7,
+        -2
+      ],
+      [
+        7,
+        -1
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        8,
+        -10
+      ],
+      [
+        8,
+        -9
+      ],
+      [
+        8,
+        -8
+      ],
+      [
+        8,
+        -7
+      ],
+      [
+        8,
+        -6
+      ],
+      [
+        8,
+        -5
+      ],
+      [
+        8,
+        -4
+      ],
+      [
+        8,
+        -2
+      ],
+      [
+        8,
+        -1
+      ],
+      [
+        8,
+        0
+      ]
+    ],
+    "summary": {
+      "additive_lower": 1221839815,
+      "clipped_peak_lower": 3514359908,
+      "clipped_reserve_lower": 2999913745,
+      "clipped_sum_lower": 21685946441,
+      "outer_cap_open": 513342,
+      "peak_lower": 2936481747,
+      "reserve_lower": 2506882346,
+      "sum_lower": 18120054779
+    },
+    "tests": [
+      {
+        "coverage": {
+          "available_controls": 2143,
+          "max_losses": 3,
+          "maximum_tests_hit": 3,
+          "patterns": 4
+        },
+        "target": [
+          0,
+          -6
+        ],
+        "tests": [
+          {
+            "inner_sites": 166,
+            "larger": {
+              "additive_lower": 57158667134,
+              "clipped_peak_lower": 137333607500,
+              "clipped_reserve_lower": 118197680023,
+              "clipped_sum_lower": 854422742612,
+              "outer_cap_open": 15630824,
+              "peak_lower": 136441146049,
+              "reserve_lower": 117441496732,
+              "sum_lower": 848870353913
+            },
+            "nominal": {
+              "additive_lower": 61992886160,
+              "clipped_peak_lower": 148874348210,
+              "clipped_reserve_lower": 128130345468,
+              "clipped_sum_lower": 926223604097,
+              "outer_cap_open": 16944350,
+              "peak_lower": 147980715063,
+              "reserve_lower": 127374162178,
+              "sum_lower": 920663931707
+            },
+            "outer_charge_upper": 756183291,
+            "projection_upper": [
+              -3458107,
+              -3460830
+            ],
+            "support": 947,
+            "zone": {
+              "additive_lower": 59725502887,
+              "clipped_peak_lower": 143461419606,
+              "clipped_reserve_lower": 123471648921,
+              "clipped_sum_lower": 892547001643,
+              "outer_cap_open": 16328269,
+              "peak_lower": 142568336017,
+              "reserve_lower": 122715465630,
+              "sum_lower": 886990745507
+            }
+          },
+          {
+            "inner_sites": 145,
+            "larger": {
+              "additive_lower": 51239820429,
+              "clipped_peak_lower": 125761625950,
+              "clipped_reserve_lower": 107878916430,
+              "clipped_sum_lower": 779711759742,
+              "outer_cap_open": 9262428,
+              "peak_lower": 124391219583,
+              "reserve_lower": 106714222778,
+              "sum_lower": 771215511759
+            },
+            "nominal": {
+              "additive_lower": 56950939256,
+              "clipped_peak_lower": 139627507023,
+              "clipped_reserve_lower": 119773134672,
+              "clipped_sum_lower": 865679084430,
+              "outer_cap_open": 10283659,
+              "peak_lower": 138255691202,
+              "reserve_lower": 118608441020,
+              "sum_lower": 857174115675
+            },
+            "outer_charge_upper": 1164693652,
+            "projection_upper": [
+              -4152224,
+              -4174844
+            ],
+            "support": 535,
+            "zone": {
+              "additive_lower": 53312958416,
+              "clipped_peak_lower": 130794945277,
+              "clipped_reserve_lower": 112196521510,
+              "clipped_sum_lower": 810917926488,
+              "outer_cap_open": 9633135,
+              "peak_lower": 129424027277,
+              "reserve_lower": 111031827858,
+              "sum_lower": 802418512862
+            }
+          },
+          {
+            "inner_sites": 132,
+            "larger": {
+              "additive_lower": 45149590703,
+              "clipped_peak_lower": 113059718726,
+              "clipped_reserve_lower": 95656604839,
+              "clipped_sum_lower": 691369050519,
+              "outer_cap_open": 30871975,
+              "peak_lower": 112682059540,
+              "reserve_lower": 95346755524,
+              "sum_lower": 689059671980
+            },
+            "nominal": {
+              "additive_lower": 50637620146,
+              "clipped_peak_lower": 126757854696,
+              "clipped_reserve_lower": 107246207169,
+              "clipped_sum_lower": 775134226715,
+              "outer_cap_open": 34612375,
+              "peak_lower": 126378805199,
+              "reserve_lower": 106936357853,
+              "sum_lower": 772816350808
+            },
+            "outer_charge_upper": 309849316,
+            "projection_upper": [
+              -7867147,
+              -7877816
+            ],
+            "support": 369,
+            "zone": {
+              "additive_lower": 47523455582,
+              "clipped_peak_lower": 118984891727,
+              "clipped_reserve_lower": 100669724797,
+              "clipped_sum_lower": 727601948301,
+              "outer_cap_open": 32489897,
+              "peak_lower": 118606631158,
+              "reserve_lower": 100359875481,
+              "sum_lower": 725288894198
+            }
+          },
+          {
+            "inner_sites": 123,
+            "larger": {
+              "additive_lower": 33077764214,
+              "clipped_peak_lower": 85492628978,
+              "clipped_reserve_lower": 73076491934,
+              "clipped_sum_lower": 528277377528,
+              "outer_cap_open": 26077505,
+              "peak_lower": 85156132512,
+              "reserve_lower": 72796263856,
+              "sum_lower": 526198194846
+            },
+            "nominal": {
+              "additive_lower": 39032368390,
+              "clipped_peak_lower": 100823852748,
+              "clipped_reserve_lower": 86181154448,
+              "clipped_sum_lower": 623012312974,
+              "outer_cap_open": 30753932,
+              "peak_lower": 100485798053,
+              "reserve_lower": 85900926370,
+              "sum_lower": 620923519930
+            },
+            "outer_charge_upper": 280228079,
+            "projection_upper": [
+              -9086045,
+              -9097517
+            ],
+            "support": 296,
+            "zone": {
+              "additive_lower": 35189231659,
+              "clipped_peak_lower": 90928990310,
+              "clipped_reserve_lower": 77723327805,
+              "clipped_sum_lower": 561869825695,
+              "outer_cap_open": 27735738,
+              "peak_lower": 90591941305,
+              "reserve_lower": 77443099727,
+              "sum_lower": 559787235235
+            }
+          }
+        ]
+      },
+      {
+        "coverage": {
+          "available_controls": 1598,
+          "max_losses": 2,
+          "maximum_tests_hit": 2,
+          "patterns": 3
+        },
+        "target": [
+          0,
+          -7
+        ],
+        "tests": [
+          {
+            "inner_sites": 148,
+            "larger": {
+              "additive_lower": 23706499849,
+              "clipped_peak_lower": 56468712162,
+              "clipped_reserve_lower": 48788229493,
+              "clipped_sum_lower": 352510342473,
+              "outer_cap_open": 12233838,
+              "peak_lower": 56001450096,
+              "reserve_lower": 48389432098,
+              "sum_lower": 349593438248
+            },
+            "nominal": {
+              "additive_lower": 29125072982,
+              "clipped_peak_lower": 69270211925,
+              "clipped_reserve_lower": 59848558026,
+              "clipped_sum_lower": 432424703771,
+              "outer_cap_open": 15007259,
+              "peak_lower": 68801650667,
+              "reserve_lower": 59449760631,
+              "sum_lower": 429499692817
+            },
+            "outer_charge_upper": 398797395,
+            "projection_upper": [
+              -5006033,
+              -5010814
+            ],
+            "support": 714,
+            "zone": {
+              "additive_lower": 34045909577,
+              "clipped_peak_lower": 80895798026,
+              "clipped_reserve_lower": 69892912518,
+              "clipped_sum_lower": 504998332263,
+              "outer_cap_open": 17525920,
+              "peak_lower": 80426056916,
+              "reserve_lower": 69494115123,
+              "sum_lower": 502065959246
+            }
+          },
+          {
+            "inner_sites": 135,
+            "larger": {
+              "additive_lower": 20140319916,
+              "clipped_peak_lower": 48808432555,
+              "clipped_reserve_lower": 41771033103,
+              "clipped_sum_lower": 301884525834,
+              "outer_cap_open": 15883307,
+              "peak_lower": 48496215448,
+              "reserve_lower": 41508046114,
+              "sum_lower": 299953454508
+            },
+            "nominal": {
+              "additive_lower": 26057622679,
+              "clipped_peak_lower": 63058251975,
+              "clipped_reserve_lower": 53966255272,
+              "clipped_sum_lower": 390020934927,
+              "outer_cap_open": 20520503,
+              "peak_lower": 62744588404,
+              "reserve_lower": 53703268283,
+              "sum_lower": 388080922804
+            },
+            "outer_charge_upper": 262986990,
+            "projection_upper": [
+              -5579022,
+              -5590908
+            ],
+            "support": 513,
+            "zone": {
+              "additive_lower": 30347101964,
+              "clipped_peak_lower": 73388009920,
+              "clipped_reserve_lower": 62806626464,
+              "clipped_sum_lower": 453911412782,
+              "outer_cap_open": 23882028,
+              "peak_lower": 73073297802,
+              "reserve_lower": 62543639475,
+              "sum_lower": 451964919436
+            }
+          },
+          {
+            "inner_sites": 134,
+            "larger": {
+              "additive_lower": 13995427013,
+              "clipped_peak_lower": 34948025422,
+              "clipped_reserve_lower": 30029708497,
+              "clipped_sum_lower": 217049560582,
+              "outer_cap_open": 4820729,
+              "peak_lower": 34219596925,
+              "reserve_lower": 29406779808,
+              "sum_lower": 212525577897
+            },
+            "nominal": {
+              "additive_lower": 20373989885,
+              "clipped_peak_lower": 50545550158,
+              "clipped_reserve_lower": 43432157290,
+              "clipped_sum_lower": 313920151959,
+              "outer_cap_open": 6972251,
+              "peak_lower": 49815537673,
+              "reserve_lower": 42809228600,
+              "sum_lower": 309386342432
+            },
+            "outer_charge_upper": 622928690,
+            "projection_upper": [
+              -7648563,
+              -7663647
+            ],
+            "support": 374,
+            "zone": {
+              "additive_lower": 23813010178,
+              "clipped_peak_lower": 58954999930,
+              "clipped_reserve_lower": 50658125630,
+              "clipped_sum_lower": 366148206492,
+              "outer_cap_open": 8132251,
+              "peak_lower": 58224133432,
+              "reserve_lower": 50035196941,
+              "sum_lower": 361609098796
+            }
+          }
+        ]
+      },
+      {
+        "coverage": {
+          "available_controls": 1579,
+          "max_losses": 1,
+          "maximum_tests_hit": 2,
+          "patterns": 6
+        },
+        "target": [
+          1,
+          -6
+        ],
+        "tests": [
+          {
+            "inner_sites": 176,
+            "larger": {
+              "additive_lower": 1633138764,
+              "clipped_peak_lower": 4887538305,
+              "clipped_reserve_lower": 4174257552,
+              "clipped_sum_lower": 30188234133,
+              "outer_cap_open": 513342,
+              "peak_lower": 3935037049,
+              "reserve_lower": 3361104285,
+              "sum_lower": 24305043202
+            },
+            "nominal": {
+              "additive_lower": 6360621544,
+              "clipped_peak_lower": 16279533374,
+              "clipped_reserve_lower": 13903720212,
+              "clipped_sum_lower": 100551716288,
+              "outer_cap_open": 1709852,
+              "peak_lower": 15325875530,
+              "reserve_lower": 13090566946,
+              "sum_lower": 94661387484
+            },
+            "outer_charge_upper": 813153267,
+            "projection_upper": [
+              -2667619,
+              -2667901
+            ],
+            "support": 1011,
+            "zone": {
+              "additive_lower": 2473304390,
+              "clipped_peak_lower": 6912117371,
+              "clipped_reserve_lower": 5903372277,
+              "clipped_sum_lower": 42693193280,
+              "outer_cap_open": 725985,
+              "peak_lower": 5959410566,
+              "reserve_lower": 5090219010,
+              "sum_lower": 36808733810
+            }
+          },
+          {
+            "inner_sites": 154,
+            "larger": {
+              "additive_lower": 1221839815,
+              "clipped_peak_lower": 3514359908,
+              "clipped_reserve_lower": 2999913745,
+              "clipped_sum_lower": 21685946441,
+              "outer_cap_open": 608463,
+              "peak_lower": 2936481747,
+              "reserve_lower": 2506882346,
+              "sum_lower": 18120054779
+            },
+            "nominal": {
+              "additive_lower": 6431910211,
+              "clipped_peak_lower": 16037139546,
+              "clipped_reserve_lower": 13689558443,
+              "clipped_sum_lower": 98959855649,
+              "outer_cap_open": 2776609,
+              "peak_lower": 15457989420,
+              "reserve_lower": 13196527045,
+              "sum_lower": 95386125018
+            },
+            "outer_charge_upper": 493031399,
+            "projection_upper": [
+              -694517,
+              -762316
+            ],
+            "support": 648,
+            "zone": {
+              "additive_lower": 1526426250,
+              "clipped_peak_lower": 4246455355,
+              "clipped_reserve_lower": 3624842110,
+              "clipped_sum_lower": 26203464011,
+              "outer_cap_open": 735215,
+              "peak_lower": 3668502833,
+              "reserve_lower": 3131810712,
+              "sum_lower": 22637114075
+            }
+          },
+          {
+            "inner_sites": 148,
+            "larger": {
+              "additive_lower": 1749647532,
+              "clipped_peak_lower": 4964027074,
+              "clipped_reserve_lower": 4182726050,
+              "clipped_sum_lower": 30246752833,
+              "outer_cap_open": 698586,
+              "peak_lower": 4253013478,
+              "reserve_lower": 3583984626,
+              "sum_lower": 25914415407
+            },
+            "nominal": {
+              "additive_lower": 6518933111,
+              "clipped_peak_lower": 16558302633,
+              "clipped_reserve_lower": 13952148677,
+              "clipped_sum_lower": 100892859689,
+              "outer_cap_open": 2330246,
+              "peak_lower": 15846111785,
+              "reserve_lower": 13353407253,
+              "sum_lower": 96553355753
+            },
+            "outer_charge_upper": 598741424,
+            "projection_upper": [
+              -696342,
+              -805115
+            ],
+            "support": 579,
+            "zone": {
+              "additive_lower": 2647428069,
+              "clipped_peak_lower": 7146558347,
+              "clipped_reserve_lower": 6021743098,
+              "clipped_sum_lower": 43545327356,
+              "outer_cap_open": 1005733,
+              "peak_lower": 6435323143,
+              "reserve_lower": 5423001674,
+              "sum_lower": 39211640892
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

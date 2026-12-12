@@ -1,0 +1,65 @@
+{
+  "scope": "Fixed archived predictions at ordinary integration settings. No new CAMB runs, continuous fit or confidence claim. The two comparison sets permit the same free bounded magnitude offset at every point.",
+  "inputs": {
+    "sky_points.json": "70b522c9476d9e8e2ef4c8b717891ca1e4b1aab2c00e5b416be2b70d9c8847e0",
+    "transition_points.json": "40052b1a3eaba0a449ea084836f508f693598f913e8add50c3b24e9e611fbaa0"
+  },
+  "path": "experiments/attack_hubble_tension",
+  "selection": "Take the archived ΛCDM and CPL families under results.py eligibility. Use 372 main points then 42 transition points. Use the original common calibrated Pantheon+ covariance.",
+  "method": "Let B equal the sum of parts plus Pcal shape_chi2. Let d be absolute Pcal difference_mag. At |delta|<=A the profiled score is B+max(0,d-A)^2/sigma_mag^2. The stored common sigma_mag is used for all points. A CPL point with a lower B and larger d than the fixed scalar first ties it at d_CPL minus sigma_mag times sqrt(B_scalar minus B_CPL) if that root exceeds d_scalar. Points with larger B must be checked for earlier crossings. A difference is monotone up to the larger d and constant later. Take the earliest root.",
+  "sigma_mag": "0.029746624583609233",
+  "sizes": [
+    24,
+    82
+  ],
+  "scalar": {
+    "194": {
+      "bounded_delta_zero": "2078.5355371186789058224239299013668426307615382800645707",
+      "free_offset": "2077.873750452611404314",
+      "gap_to_best_freely_split_LCDM_even_with_scalar_offset_tied": "0.0554029894059718775760700986331573692384617199354293",
+      "first_CPL_tie_mag": "0.074896845545480032101312392406050125321668812300060618518",
+      "CPL_index": 253,
+      "points": [
+        [
+          "194",
+          "2077.873750452611404314",
+          "0.024198959838091838"
+        ],
+        [
+          "253",
+          "2071.70593487471915755",
+          "0.1487728471827232"
+        ],
+        [
+          "4",
+          "2078.5909401080848777",
+          "0.167509241718232"
+        ]
+      ]
+    },
+    "323": {
+      "bounded_delta_zero": "2078.5197203760480908112025574595428494290682721395595060",
+      "free_offset": "2077.85179715350293692",
+      "gap_to_best_freely_split_LCDM_even_with_scalar_offset_tied": "0.0712197320367868887974425404571505709317278604404940",
+      "first_CPL_tie_mag": "0.075028437327437087583659251096992193875344498666551438964",
+      "CPL_index": 253,
+      "points": [
+        [
+          "323",
+          "2077.85179715350293692",
+          "0.024310895929268383"
+        ],
+        [
+          "253",
+          "2071.70593487471915755",
+          "0.1487728471827232"
+        ],
+        [
+          "4",
+          "2078.5909401080848777",
+          "0.167509241718232"
+        ]
+      ]
+    }
+  }
+}

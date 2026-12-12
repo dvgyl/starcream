@@ -1,0 +1,126 @@
+{
+  "energy_cut": "5/4",
+  "pressure_cut": "1049/102400",
+  "rows": [
+    {
+      "elementary_radius_hundredths_km": 1115,
+      "examples": [
+        {
+          "mass_upper_millionths": 1951382,
+          "radius_km": 16
+        },
+        {
+          "mass_upper_millionths": 1954263,
+          "radius_km": 20
+        }
+      ],
+      "series_margin_times_1e18": 3650415865504,
+      "series_radius_hundredths_km": 1115,
+      "target": "1.95",
+      "truncated_mass": "1.9497"
+    },
+    {
+      "elementary_radius_hundredths_km": 3511,
+      "examples": [
+        {
+          "mass_upper_millionths": 1951382,
+          "radius_km": 16
+        },
+        {
+          "mass_upper_millionths": 1954263,
+          "radius_km": 20
+        }
+      ],
+      "series_margin_times_1e18": 155664814785285,
+      "series_radius_hundredths_km": 3513,
+      "target": "2.0",
+      "truncated_mass": "1.9497"
+    },
+    {
+      "elementary_radius_hundredths_km": 3668,
+      "examples": [
+        {
+          "mass_upper_millionths": 1951382,
+          "radius_km": 16
+        },
+        {
+          "mass_upper_millionths": 1954263,
+          "radius_km": 20
+        }
+      ],
+      "series_margin_times_1e18": 133661892541831,
+      "series_radius_hundredths_km": 3671,
+      "target": "2.01",
+      "truncated_mass": "1.9497"
+    },
+    {
+      "elementary_radius_hundredths_km": 4432,
+      "examples": [
+        {
+          "mass_upper_millionths": 1951382,
+          "radius_km": 16
+        },
+        {
+          "mass_upper_millionths": 1954263,
+          "radius_km": 20
+        }
+      ],
+      "series_margin_times_1e18": 11719530180138,
+      "series_radius_hundredths_km": 4438,
+      "target": "2.08",
+      "truncated_mass": "1.9497"
+    },
+    {
+      "elementary_radius_hundredths_km": 1248,
+      "examples": [
+        {
+          "mass_upper_millionths": 2001116,
+          "radius_km": 16
+        },
+        {
+          "mass_upper_millionths": 2003903,
+          "radius_km": 20
+        }
+      ],
+      "series_margin_times_1e18": 4555201904620,
+      "series_radius_hundredths_km": 1248,
+      "target": "2.0",
+      "truncated_mass": "1.9995"
+    },
+    {
+      "elementary_radius_hundredths_km": 2441,
+      "examples": [
+        {
+          "mass_upper_millionths": 2001116,
+          "radius_km": 16
+        },
+        {
+          "mass_upper_millionths": 2003903,
+          "radius_km": 20
+        }
+      ],
+      "series_margin_times_1e18": 89766141701938,
+      "series_radius_hundredths_km": 2441,
+      "target": "2.01",
+      "truncated_mass": "1.9995"
+    },
+    {
+      "elementary_radius_hundredths_km": 3963,
+      "examples": [
+        {
+          "mass_upper_millionths": 2001116,
+          "radius_km": 16
+        },
+        {
+          "mass_upper_millionths": 2003903,
+          "radius_km": 20
+        }
+      ],
+      "series_margin_times_1e18": 82649305485489,
+      "series_radius_hundredths_km": 3967,
+      "target": "2.08",
+      "truncated_mass": "1.9995"
+    }
+  ],
+  "terms": 24
+}

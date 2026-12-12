@@ -1,0 +1,41 @@
+{
+ "scale": "10000000000000000000000000000000000",
+ "method": "Separate implementation with 34 decimal places and local binomial moments.",
+ "checker_sha256": "bde9c39a7568fdc8107173d858a910c506b054bf5695055e26a56676f24ff3c1",
+ "records": [
+  {
+   "record": "pressure.json",
+   "sha256": "350ad44b7ef1fbfd4874d451e1b88219769088d22991218db2ab95d310a926be",
+   "results": [
+    {
+     "density": "33/20",
+     "density_end": "33/20",
+     "mass": "4159999/2000000",
+     "cap": "1/3",
+     "pressure": "23/2",
+     "mass_intervals": 44,
+     "bridges": 4,
+     "core_intervals": 262,
+     "earlier_or_different": 0,
+     "total_excess": "130103968264440096443184194786",
+     "bridge_floor": "1039179397047604242073929661922023",
+     "core_excess": "1397895723861024955980786556"
+    },
+    {
+     "density": "161/100",
+     "density_end": "161/100",
+     "mass": "4159999/2000000",
+     "cap": "1/3",
+     "pressure": "101/10",
+     "mass_intervals": 43,
+     "bridges": 4,
+     "core_intervals": 507,
+     "earlier_or_different": 0,
+     "total_excess": "130103968264440096443184194786",
+     "bridge_floor": "1033935546875000000000000000000000",
+     "core_excess": "151996282275626865741017664"
+    }
+   ]
+  }
+ ]
+}

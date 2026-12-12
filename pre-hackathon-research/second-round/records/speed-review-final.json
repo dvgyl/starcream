@@ -1,0 +1,103 @@
+{
+  "scope": "Independent numerical check of the pre-event upper mass bounds for specified sound-speed caps. The calculation uses the stated soft envelope, static spherical isotropic stars and a nondecreasing energy density minus alpha times pressure in the core. No observational significance or claim of optimality.",
+  "evidence_sha256": "ea069122b5fbbe8ecd2c817ea1fb9fbd7a3e48d02b5ba6d21581ad6e648ecba0",
+  "table_sha256": "a4ea73e7cecb8855ee8f90dea043de28b1c3dcf26977d4a2bc81d95f3927f693",
+  "checker_sha256": "586b399820f085fa46d90d4c45b5b3970f9c834338f85f2489787a0f735aef04",
+  "excluded_mass_at_least_solar": "2.0799995",
+  "excess_denominator": "1000000000000000000000000000000000000",
+  "low": {
+    "count": 38,
+    "strict_mass_excess": 38,
+    "equal_first_pass": 38,
+    "max_passes": 33,
+    "minimum_excess_numerator": "11129702670033208316242788144165"
+  },
+  "cases": [
+    {
+      "density": "1.49997837836",
+      "rounded_density": "1.5",
+      "excluded_cap": "169/500",
+      "alpha": "500/169",
+      "enthalpy_upper_numerator": "46348546618369660825561932550763926",
+      "core": {
+        "count": 65,
+        "strict_mass_excess": 65,
+        "equal_first_pass": 65,
+        "max_passes": 39,
+        "minimum_excess_numerator": "8353486118938499852792597567149"
+      }
+    },
+    {
+      "density": "1.59998572976",
+      "rounded_density": "1.6",
+      "excluded_cap": "71/200",
+      "alpha": "200/71",
+      "enthalpy_upper_numerator": "47805538252894854193015083596547435",
+      "core": {
+        "count": 45,
+        "strict_mass_excess": 45,
+        "equal_first_pass": 45,
+        "max_passes": 26,
+        "minimum_excess_numerator": "40659602589138363044543443680697"
+      }
+    },
+    {
+      "density": "1.69999146416",
+      "rounded_density": "1.7",
+      "excluded_cap": "3/8",
+      "alpha": "8/3",
+      "enthalpy_upper_numerator": "49216491974876538476442057328443045",
+      "core": {
+        "count": 41,
+        "strict_mass_excess": 41,
+        "equal_first_pass": 41,
+        "max_passes": 31,
+        "minimum_excess_numerator": "12136710695348692250282435844463"
+      }
+    },
+    {
+      "density": "1.799987904",
+      "rounded_density": "1.8",
+      "excluded_cap": "79/200",
+      "alpha": "200/79",
+      "enthalpy_upper_numerator": "50585282354333332419439283672220878",
+      "core": {
+        "count": 39,
+        "strict_mass_excess": 39,
+        "equal_first_pass": 39,
+        "max_passes": 32,
+        "minimum_excess_numerator": "1079218338277451317583756560413"
+      }
+    },
+    {
+      "density": "1.89997836875",
+      "rounded_density": "1.9",
+      "excluded_cap": "21/50",
+      "alpha": "50/21",
+      "enthalpy_upper_numerator": "51915396993796001216557534103961427",
+      "core": {
+        "count": 98,
+        "strict_mass_excess": 98,
+        "equal_first_pass": 98,
+        "max_passes": 32,
+        "minimum_excess_numerator": "1119114060712872768769212266626"
+      }
+    },
+    {
+      "density": "1.99997115131",
+      "rounded_density": "2.0",
+      "excluded_cap": "11/25",
+      "alpha": "25/11",
+      "enthalpy_upper_numerator": "52629633179858548896330442910280374",
+      "core": {
+        "count": 47,
+        "strict_mass_excess": 47,
+        "equal_first_pass": 47,
+        "max_passes": 28,
+        "minimum_excess_numerator": "12170013536435174133795367594382"
+      }
+    }
+  ],
+  "method": "Directed arithmetic on a 36-place decimal grid. Use a common low-compactness inverse enthalpy table with final slope 20/9. Bound pi with Machin's identity. Integrate core gradients by expanding each monomial in local cell coordinates. Keep alpha as an exact rational. The pressure moment contributes alpha/3 to mean density and alpha to the inward derivative bound. The gravity denominator term at the right edge retains its factor four.",
+  "review": "Total compactness up to 0.2 uses the low branch. Higher compactness requires an interface at core compactness of at least 3/26, covered by the interval 0.11 to 0.5. Each case excludes the stated cap through the centre even with upward density jumps. For piecewise smooth matter a local squared sound speed must exceed the cap somewhere above the matching pressure if the mass condition holds. No feasibility claim above each cap. Separate AI implementation, no external peer review."
+}

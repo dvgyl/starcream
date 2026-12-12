@@ -1,0 +1,269 @@
+{
+  "scope": "Every centred constant-spacing lattice node outside the named frame. The indices i,j have physical coordinates (i+1/2,j+1/2)*6/115 arcsec. The bound uses nonnegative detector input brightness and the positive part of the exact projected kernel. Each input pixel can use any probability distribution over its area.",
+  "inputs_sha256": {
+    "lensing-extended-aperture.json": "6233610ab0dd2dcec926f951b5f806c9e32eae29307877ff8078ed79ce550463",
+    "continuous_area.cpp": "c6a78a1b4f155e92fbd83e13fe6d78642e3a96454a9121a277ad8c18e2e865ba",
+    "outer_lattice.cpp": "9e8fd103f9d519942bcec80bc3baeb7bcf3ecfdc69a474efc4d8d117016dcc83",
+    "outer_lattice.py": "377503139143b1cff66bcae6f2c815be4aaca8718037d855ea0f73d6a0809f2f",
+    "psf_71x71.fits": "8e91eafecf4a8b2967ef7c9588b7e721f7f75bde653b94bb679432cecc9e8c59",
+    "half-area.json": "378f148cb3d427fa9283e4227db3d1c571b4f8380146490ef39893fac467c3f9"
+  },
+  "centre_micro": [
+    403560,
+    -177800
+  ],
+  "half_width_micro": [
+    2000,
+    2000
+  ],
+  "core_radius_arcsec": [
+    "0",
+    "0.0001"
+  ],
+  "trials": [
+    {
+      "subdivisions": 1,
+      "whole_lattice_index_range": [
+        -57,
+        55
+      ],
+      "projections": [
+        [
+          {
+            "exterior_of": 24,
+            "upper_nano": 272698,
+            "node": [
+              -2,
+              -13
+            ]
+          },
+          {
+            "exterior_of": 26,
+            "upper_nano": 217089,
+            "node": [
+              -2,
+              -14
+            ]
+          },
+          {
+            "exterior_of": 28,
+            "upper_nano": 185124,
+            "node": [
+              -21,
+              18
+            ]
+          }
+        ],
+        [
+          {
+            "exterior_of": 24,
+            "upper_nano": 2250634,
+            "node": [
+              -1,
+              -13
+            ]
+          },
+          {
+            "exterior_of": 26,
+            "upper_nano": 856478,
+            "node": [
+              -1,
+              -14
+            ]
+          },
+          {
+            "exterior_of": 28,
+            "upper_nano": 427618,
+            "node": [
+              -2,
+              -15
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "subdivisions": 2,
+      "whole_lattice_index_range": [
+        -57,
+        55
+      ],
+      "projections": [
+        [
+          {
+            "exterior_of": 24,
+            "upper_nano": 224186,
+            "node": [
+              -2,
+              -13
+            ]
+          },
+          {
+            "exterior_of": 26,
+            "upper_nano": 162591,
+            "node": [
+              -2,
+              -14
+            ]
+          },
+          {
+            "exterior_of": 28,
+            "upper_nano": 146507,
+            "node": [
+              -21,
+              18
+            ]
+          }
+        ],
+        [
+          {
+            "exterior_of": 24,
+            "upper_nano": 1024515,
+            "node": [
+              -1,
+              -13
+            ]
+          },
+          {
+            "exterior_of": 26,
+            "upper_nano": 370073,
+            "node": [
+              -2,
+              -14
+            ]
+          },
+          {
+            "exterior_of": 28,
+            "upper_nano": 242938,
+            "node": [
+              -2,
+              -15
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "subdivisions": 4,
+      "whole_lattice_index_range": [
+        -57,
+        55
+      ],
+      "projections": [
+        [
+          {
+            "exterior_of": 24,
+            "upper_nano": 182885,
+            "node": [
+              -2,
+              -13
+            ]
+          },
+          {
+            "exterior_of": 26,
+            "upper_nano": 146929,
+            "node": [
+              -2,
+              -14
+            ]
+          },
+          {
+            "exterior_of": 28,
+            "upper_nano": 129215,
+            "node": [
+              -21,
+              18
+            ]
+          }
+        ],
+        [
+          {
+            "exterior_of": 24,
+            "upper_nano": 672372,
+            "node": [
+              -1,
+              -13
+            ]
+          },
+          {
+            "exterior_of": 26,
+            "upper_nano": 308947,
+            "node": [
+              -2,
+              -14
+            ]
+          },
+          {
+            "exterior_of": 28,
+            "upper_nano": 171388,
+            "node": [
+              -2,
+              -15
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "subdivisions": 8,
+      "whole_lattice_index_range": [
+        -57,
+        55
+      ],
+      "projections": [
+        [
+          {
+            "exterior_of": 24,
+            "upper_nano": 156390,
+            "node": [
+              -2,
+              -13
+            ]
+          },
+          {
+            "exterior_of": 26,
+            "upper_nano": 126928,
+            "node": [
+              -2,
+              -14
+            ]
+          },
+          {
+            "exterior_of": 28,
+            "upper_nano": 118364,
+            "node": [
+              -21,
+              18
+            ]
+          }
+        ],
+        [
+          {
+            "exterior_of": 24,
+            "upper_nano": 514733,
+            "node": [
+              -1,
+              -13
+            ]
+          },
+          {
+            "exterior_of": 26,
+            "upper_nano": 253661,
+            "node": [
+              -2,
+              -14
+            ]
+          },
+          {
+            "exterior_of": 28,
+            "upper_nano": 158385,
+            "node": [
+              -2,
+              -15
+            ]
+          }
+        ]
+      ]
+    }
+  ]
+}

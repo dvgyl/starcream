@@ -1,0 +1,150 @@
+{
+  "amplitude_numerator": 319999000001,
+  "checked_counts": {
+    "foreground": 6,
+    "observations": 6688,
+    "source": 10,
+    "systematic_floors": 6680
+  },
+  "engine_input_sha256": "433086955b426ae15796c55c0a99cffae41a328bef607d8482ab72847bcdacc6",
+  "fixed_centre_millionths": [
+    1200000,
+    -178000
+  ],
+  "hashes": {
+    "datasets/cowls/M25/COSJ100018+022138/F277W/data.fits": "9633efb1b40df349972b8a6b1036a2b9630a732d726aff272eb809685505ea6c",
+    "datasets/cowls/M25/COSJ100018+022138/F277W/mask_extra_galaxies.fits": "7e20b820561b5af57818dcd2c67f2f2c12ae91c2e74df6b24c2d8510152e467e",
+    "datasets/cowls/M25/COSJ100018+022138/F277W/noise_map.fits": "183a6efe134b63b0999957f2d57cfb617faef1fc7f3bf37b61aed3f4231d333b",
+    "datasets/cowls/M25/COSJ100018+022138/F277W/psf_71x71.fits": "8e91eafecf4a8b2967ef7c9588b7e721f7f75bde653b94bb679432cecc9e8c59",
+    "pre-hackathon-research/2026-12-11/lensing-research.json": "e90fbb7d50dc5769e8074258db54202ce30d89949b1c4e63ea242961e7d31f3d",
+    "pre-hackathon-research/second-round/records/lensing-extended-aperture.json": "6233610ab0dd2dcec926f951b5f806c9e32eae29307877ff8078ed79ce550463",
+    "pre-hackathon-research/second-round/records/lensing-joint-refit.json": "cb0b01be87bd4f258c9fc86c80423b7b2734c5c6d0d777099a409926fd5ba2cf"
+  },
+  "kernel_norm": "2504247036802137371301626413133/2503739015395108512305611727547",
+  "kernel_signed_sum": "2503739015395108512305611727547/2535301200456458802993406410752",
+  "levels": [
+    {
+      "corner_counts": [
+        350,
+        350,
+        350,
+        350
+      ],
+      "half_width_millionths": 142,
+      "limb_rows_sha256": "239c0a0c422bf992c48c1e5768d57315663cc775c5feac71b2dc10324b16c0ab",
+      "minimum_native_slack_trillionths": -1779067,
+      "offset_or_pair": [
+        35,
+        2
+      ],
+      "open_rows": 1,
+      "proved_corner_violations": [],
+      "rays": 4,
+      "row": 5920,
+      "statistical_upper_trillionths": 1000019467223
+    },
+    {
+      "corner_counts": [
+        350,
+        350,
+        350,
+        350
+      ],
+      "half_width_millionths": 150,
+      "limb_rows_sha256": "879b02ce6215cd3a21dd300d3b4a26814f3b856e4bda27c83c6ec4187a36c970",
+      "minimum_native_slack_trillionths": -74117419,
+      "offset_or_pair": [
+        35,
+        2
+      ],
+      "open_rows": 1,
+      "proved_corner_violations": [],
+      "rays": 4,
+      "row": 5920,
+      "statistical_upper_trillionths": 1000811020881
+    },
+    {
+      "corner_counts": [
+        350,
+        350,
+        350,
+        350
+      ],
+      "half_width_millionths": 160,
+      "limb_rows_sha256": "a33e760c2c478e8423c2ece6405e6080e4c6a0daf3525c7d0e23760ce9614c9a",
+      "minimum_native_slack_trillionths": -164553696,
+      "offset_or_pair": [
+        35,
+        2
+      ],
+      "open_rows": 1,
+      "proved_corner_violations": [],
+      "rays": 4,
+      "row": 5920,
+      "statistical_upper_trillionths": 1001800608901
+    },
+    {
+      "corner_counts": [
+        350,
+        350,
+        350,
+        350
+      ],
+      "half_width_millionths": 180,
+      "limb_rows_sha256": "312c9db9e18ebf9cee7b34735151b5875fea228a79dd10506010c69574d1ab55",
+      "minimum_native_slack_trillionths": -345471352,
+      "offset_or_pair": [
+        35,
+        2
+      ],
+      "open_rows": 1,
+      "proved_corner_violations": [
+        [
+          5920,
+          2,
+          1001386272427
+        ]
+      ],
+      "rays": 4,
+      "row": 5920,
+      "statistical_upper_trillionths": 1003780278466
+    },
+    {
+      "corner_counts": [
+        352,
+        352,
+        352,
+        352
+      ],
+      "half_width_millionths": 200,
+      "limb_rows_sha256": "937f7d85aeeaa782b72898b53bd4ccfd6874faf67b176b807735076f1d002915",
+      "minimum_native_slack_trillionths": -526448530,
+      "offset_or_pair": [
+        35,
+        2
+      ],
+      "open_rows": 2,
+      "proved_corner_violations": [
+        [
+          5920,
+          2,
+          1003178306455
+        ]
+      ],
+      "rays": 4,
+      "row": 5920,
+      "statistical_upper_trillionths": 1005760599343
+    }
+  ],
+  "order": "Original 140 pixels, 448 additional annulus pixels, 6067 outer pixels, 25 inner pixels, 8 shared differences. Indices start at zero.",
+  "proof_files_sha256": {
+    "optic.cc": "c51aabe857ed9a5e35b8714c90d57872dbe449f0696578a426fe57a5f03db1d7",
+    "replay.py": "471f343607b8d75fc45fcab92937966cd3026afad0623f328f615ab72979b92c"
+  },
+  "sample_tolerance": "2^-33 per affine coefficient. 2^-33 per foreground sample in [0,1].",
+  "scene_denominator": 10000000000,
+  "scope": "Pre-event F277W. Fixed scene. The statistical radii are inputs. Each result concerns one closed rectangle and one midpoint rule.",
+  "sky_numerator": -150000000,
+  "systematic_peak_row": 4201,
+  "systematic_upper_trillionths": 985214606343
+}

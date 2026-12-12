@@ -1,0 +1,269 @@
+{
+  "scope": "Pre-event existence proof for the fixed 30 by 30 source, sky and shifts of the joint refit. Use the extended aperture, its 6680 statistical and systematic pixel bounds and eight differences with shared shifts. The optical model uses frozen binary64 affine coefficients and foreground samples. This does not assert continuous optics or statistical calibration.",
+  "input_sha256": {
+    "lensing-joint-refit.json": "cb0b01be87bd4f258c9fc86c80423b7b2734c5c6d0d777099a409926fd5ba2cf",
+    "lensing-extended-aperture.json": "6233610ab0dd2dcec926f951b5f806c9e32eae29307877ff8078ed79ce550463",
+    "lensing-ray-sampling.json": "21c28490ae2e644109fe90d54650452678f0a0d992d8ba113c0dab36177deb57",
+    "lensing-research.json": "e90fbb7d50dc5769e8074258db54202ce30d89949b1c4e63ea242961e7d31f3d",
+    "finite_light.cpp": "373b1d084ccdfa9f02bf19032cc7ddd108c4c5cb1305bea0d6ea61196c565ca5",
+    "finite_light.py": "c9d7b0a356baddc06b76d550ccaf0abcf7cc4263442d9ab07d11d558edea609c"
+  },
+  "raw_sha256": {
+    "F277W/data.fits": "9633efb1b40df349972b8a6b1036a2b9630a732d726aff272eb809685505ea6c",
+    "F277W/psf_71x71.fits": "8e91eafecf4a8b2967ef7c9588b7e721f7f75bde653b94bb679432cecc9e8c59"
+  },
+  "method": [
+    "Keep the known binary64 affine coefficients, then round each outwards on the 2^-28 grid. Enclose each product at both endpoints of the scale and shear intervals with signed integer arithmetic. Transform to indices with exact factor 115/6 and origin 14.5. Round the resulting end points outwards on the same grid.",
+    "Bound both tent factors by minimum and maximum absolute distance to each node, including the peak. Sum the nonnegative amplitudes times their products and divide by the number of rays. Enclose the foreground samples on the 2^-40 grid. Use the native unshifted offsets and sample each Gaussian at 5 by 5 positions. Round source and foreground separately to 2^-28.",
+    "Normalize the full signed kernel using rational arithmetic and bound it on the 2^-40 grid. Convolve the 171 by 171 image by direct signed sums. Round outwards to 2^-28. Reuse parent pixels for differences with opposite endpoints. Add the exact sky and shifts before testing against outward measurement bounds. The numerator for the statistical test is in units of 1/(10^10 times 2^28).",
+    "The five diagnostic scene estimates are separate binary64 calculations at the specified points only. Rebuild the kernel sum directly. For differences, compute shortest paths on their small graph with one fixed zero node and test all ordered endpoints. Single pixels outside this graph connect only to zero. Published measurement radii and offsets are treated as inputs."
+  ],
+  "amplitude_numerator": 319999000001,
+  "amplitude_denominator": 10000000000,
+  "systematic": {
+    "numerator": 795786793,
+    "denominator": 807729390,
+    "upper_ppm": 985215
+  },
+  "bounds": [
+    {
+      "rays": 4,
+      "max_statistical": {
+        "numerator": 119392888442429,
+        "denominator": 119783823769600,
+        "upper_ppm": 996737
+      },
+      "row": 2252,
+      "minimum_statistical_slack_numerator": 800635550046208,
+      "slack_denominator": 2684354560000000000,
+      "integer_bounds_sha256": "99445b964b66554ff29db22bf5135c0034644067f0b243758986ea98bb94b66f",
+      "centre_numerical_peak": 0.9852147287168164
+    },
+    {
+      "rays": 16,
+      "max_statistical": {
+        "numerator": 23828929774721,
+        "denominator": 23956764753920,
+        "upper_ppm": 994664
+      },
+      "row": 2630,
+      "minimum_statistical_slack_numerator": 1309030186997760,
+      "slack_denominator": 2684354560000000000,
+      "integer_bounds_sha256": "eb0a15be70a2e8286f3faa4e9124cee244ecd875cddda4ac492f7782de57b760",
+      "centre_numerical_peak": 0.9852145946659644
+    },
+    {
+      "rays": 64,
+      "max_statistical": {
+        "numerator": 238105942900929,
+        "denominator": 239567647539200,
+        "upper_ppm": 993899
+      },
+      "row": 2691,
+      "minimum_statistical_slack_numerator": 1496785549589504,
+      "slack_denominator": 2684354560000000000,
+      "integer_bounds_sha256": "5a059e94c12e13f361adb4ebfb2610051ba879fa074247f4c7ee17957258bd49",
+      "centre_numerical_peak": 0.9852145942156401
+    },
+    {
+      "rays": 256,
+      "max_statistical": {
+        "numerator": 119046023208277,
+        "denominator": 119783823769600,
+        "upper_ppm": 993841
+      },
+      "row": 2691,
+      "minimum_statistical_slack_numerator": 1511015549589504,
+      "slack_denominator": 2684354560000000000,
+      "integer_bounds_sha256": "cfb6e5bdd427fc3b23c7ca8efb4efb8075c46dfe8b0e88dbfb448e743ac00b34",
+      "centre_numerical_peak": 0.9852145945254934
+    },
+    {
+      "rays": 1024,
+      "max_statistical": {
+        "numerator": 11905241053113,
+        "denominator": 11978382376960,
+        "upper_ppm": 993894
+      },
+      "row": 2570,
+      "minimum_statistical_slack_numerator": 1497934312386560,
+      "slack_denominator": 2684354560000000000,
+      "integer_bounds_sha256": "8f0b8d09b23d4d89ea4dbf768c1f13bdd353be65e32a53192827cd0832519679",
+      "centre_numerical_peak": 0.9862182326267112
+    },
+    {
+      "rays": 4096,
+      "max_statistical": {
+        "numerator": 5952734784369,
+        "denominator": 5989191188480,
+        "upper_ppm": 993913
+      },
+      "row": 2570,
+      "minimum_statistical_slack_numerator": 1493254312386560,
+      "slack_denominator": 2684354560000000000,
+      "integer_bounds_sha256": "ed170cda0e0a88fd18837b351ed96447f7f37beef2e7372853e70acb2f5ab8c8",
+      "centre_numerical_peak": 0.9864130285421532
+    },
+    {
+      "rays": 16384,
+      "max_statistical": {
+        "numerator": 23811062184351,
+        "denominator": 23956764753920,
+        "upper_ppm": 993919
+      },
+      "row": 2570,
+      "minimum_statistical_slack_numerator": 1491994312386560,
+      "slack_denominator": 2684354560000000000,
+      "integer_bounds_sha256": "0875bc3b297ededd1509f6110217409250df1b63c5c39d2c5454fc961dc8389a",
+      "centre_numerical_peak": 0.986456339829366
+    }
+  ],
+  "diagnostics": [
+    {
+      "name": "wide_N30",
+      "rays": 4,
+      "fixed_peak": 0.9531130066368129,
+      "optimized": 0.8042640375993766,
+      "max_difference": 7.771561172376096e-16
+    },
+    {
+      "name": "dense_N28",
+      "rays": 4,
+      "fixed_peak": 0.839923226763663,
+      "optimized": 0.7665997240129218,
+      "max_difference": 2.9976021664879227e-15
+    },
+    {
+      "name": "dense_N30",
+      "rays": 4,
+      "fixed_peak": 0.6499405921856964,
+      "optimized": 0.22952499864814543,
+      "max_difference": 2.9976021664879227e-15
+    },
+    {
+      "name": "near_N24",
+      "rays": 4,
+      "fixed_peak": 0.7082963304828152,
+      "optimized": 0.4505497271263762,
+      "max_difference": 1.3322676295501878e-15
+    },
+    {
+      "name": "free_N28",
+      "rays": 4,
+      "fixed_peak": 0.9234955558849514,
+      "optimized": 0.8559977074529507,
+      "max_difference": 6.661338147750939e-16
+    },
+    {
+      "name": "wide_N30",
+      "rays": 16,
+      "fixed_peak": 1.1856331917647007,
+      "optimized": 1.0248534865159882,
+      "max_difference": 2.4424906541753444e-15
+    },
+    {
+      "name": "dense_N28",
+      "rays": 16,
+      "fixed_peak": 1.1350430788297499,
+      "optimized": 0.9239959636297616,
+      "max_difference": 3.1086244689504383e-15
+    },
+    {
+      "name": "dense_N30",
+      "rays": 16,
+      "fixed_peak": 1.2475155818102126,
+      "optimized": 0.7041047399454057,
+      "max_difference": 1.4432899320127035e-15
+    },
+    {
+      "name": "near_N24",
+      "rays": 16,
+      "fixed_peak": 0.8904744615959292,
+      "optimized": 0.4776440175498923,
+      "max_difference": 5.551115123125783e-15
+    },
+    {
+      "name": "free_N28",
+      "rays": 16,
+      "fixed_peak": 1.0902694011551974,
+      "optimized": 1.0083557984460962,
+      "max_difference": 1.7763568394002505e-15
+    },
+    {
+      "name": "wide_N30",
+      "rays": 64,
+      "fixed_peak": 1.1865286909754993,
+      "optimized": 1.0257489857267867,
+      "max_difference": 2.220446049250313e-16
+    },
+    {
+      "name": "dense_N28",
+      "rays": 64,
+      "fixed_peak": 1.3136268850789758,
+      "optimized": 1.0237913446503006,
+      "max_difference": 3.1086244689504383e-15
+    },
+    {
+      "name": "dense_N30",
+      "rays": 64,
+      "fixed_peak": 1.2351207616535451,
+      "optimized": 0.6917099197887383,
+      "max_difference": 1.3322676295501878e-15
+    },
+    {
+      "name": "near_N24",
+      "rays": 64,
+      "fixed_peak": 0.9070176238179022,
+      "optimized": 0.4863751676063483,
+      "max_difference": 5.551115123125783e-15
+    },
+    {
+      "name": "free_N28",
+      "rays": 64,
+      "fixed_peak": 1.0882719453044862,
+      "optimized": 1.006358342595385,
+      "max_difference": 4.440892098500626e-16
+    },
+    {
+      "name": "wide_N30",
+      "rays": 256,
+      "fixed_peak": 1.1880241837449532,
+      "optimized": 1.0272444784962407,
+      "max_difference": 1.1102230246251565e-15
+    },
+    {
+      "name": "dense_N28",
+      "rays": 256,
+      "fixed_peak": 1.3337858761884969,
+      "optimized": 1.0355991649718965,
+      "max_difference": 1.1102230246251565e-15
+    },
+    {
+      "name": "dense_N30",
+      "rays": 256,
+      "fixed_peak": 1.2308721551259794,
+      "optimized": 0.6874613132611723,
+      "max_difference": 1.1102230246251565e-16
+    },
+    {
+      "name": "near_N24",
+      "rays": 256,
+      "fixed_peak": 0.9091106610180185,
+      "optimized": 0.4887700817111141,
+      "max_difference": 3.885780586188048e-15
+    },
+    {
+      "name": "free_N28",
+      "rays": 256,
+      "fixed_peak": 1.0911676756189819,
+      "optimized": 1.0092540729098807,
+      "max_difference": 4.440892098500626e-15
+    }
+  ],
+  "box_micro": [
+    1199960,
+    1200040,
+    -178040,
+    -177960
+  ]
+}

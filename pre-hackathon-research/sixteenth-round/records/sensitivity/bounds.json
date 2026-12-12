@@ -1,0 +1,312 @@
+{
+  "central": [
+    {
+      "combined_upper": 5704527894000,
+      "index": 6667,
+      "measured_upper": 5774718784000,
+      "offset": [
+        0,
+        0
+      ],
+      "positive_floor": 40342324663,
+      "signed_floor": 40240872114
+    },
+    {
+      "combined_upper": 3662697592000,
+      "index": 6668,
+      "measured_upper": 3694578637000,
+      "offset": [
+        0,
+        1
+      ],
+      "positive_floor": 21362958055,
+      "signed_floor": 21261505506
+    },
+    {
+      "combined_upper": 3978980341000,
+      "index": 6672,
+      "measured_upper": 3983039455000,
+      "offset": [
+        1,
+        0
+      ],
+      "positive_floor": 20245606171,
+      "signed_floor": 20144153623
+    },
+    {
+      "combined_upper": 5291069069000,
+      "index": 6662,
+      "measured_upper": 5327420876000,
+      "offset": [
+        -1,
+        0
+      ],
+      "positive_floor": 26413224809,
+      "signed_floor": 26311772260
+    },
+    {
+      "combined_upper": 4596361676000,
+      "index": 6666,
+      "measured_upper": 4665890482000,
+      "offset": [
+        0,
+        -1
+      ],
+      "positive_floor": 22757968593,
+      "signed_floor": 22656516045
+    },
+    {
+      "combined_upper": 2705018811000,
+      "index": 6673,
+      "measured_upper": 2705018811000,
+      "offset": [
+        1,
+        1
+      ],
+      "positive_floor": 11758665055,
+      "signed_floor": 11657212507
+    }
+  ],
+  "denominator": 1000000000000,
+  "eta_upper": 101452549,
+  "patches": {
+    "compact": {
+      "cap32_clipped": 9784865,
+      "cap32_signed": 9783626,
+      "radius_millionths": 282457,
+      "signed_relative_cap32": 869035324,
+      "uncapped_relative": 885098059
+    },
+    "larger": {
+      "cap32_clipped": 208506588,
+      "cap32_signed": 208504185,
+      "radius_millionths": 574094,
+      "signed_relative_cap32": 18786390798,
+      "uncapped_relative": 19136627080
+    }
+  },
+  "upper": {
+    "positive100": {
+      "adaptive": {
+        "foreground_positive": 206361114,
+        "foreground_signed": 206319251,
+        "psf": 191914208,
+        "relative_positive": 793656772,
+        "relative_signed": 792991365,
+        "shape": {
+          "centre_arcsec": 3184114,
+          "log_width_or_axis_ratio": 280325070,
+          "rotation_radians": 336406973
+        },
+        "signal": 4583144670
+      },
+      "amplitude_upper": 22209342448200,
+      "fixed": {
+        "foreground_positive": 107417657,
+        "foreground_signed": 107395866,
+        "psf": 99897573,
+        "relative_positive": 413124107,
+        "relative_signed": 412777741,
+        "shape": {
+          "centre_arcsec": 1657434,
+          "log_width_or_axis_ratio": 145918296,
+          "rotation_radians": 175110747
+        },
+        "signal": 2385675543
+      },
+      "height_upper": 23881216040200
+    },
+    "positive99": {
+      "adaptive": {
+        "foreground_positive": 97641168,
+        "foreground_signed": 97621360,
+        "psf": 90805516,
+        "relative_positive": 371768872,
+        "relative_signed": 371460294,
+        "shape": {
+          "centre_arcsec": 1506585,
+          "log_width_or_axis_ratio": 132637718,
+          "rotation_radians": 159173253
+        },
+        "signal": 2146860693
+      },
+      "amplitude_upper": 21987249023718,
+      "fixed": {
+        "foreground_positive": 97641168,
+        "foreground_signed": 97621360,
+        "psf": 90805516,
+        "relative_positive": 371768872,
+        "relative_signed": 371460294,
+        "shape": {
+          "centre_arcsec": 1506585,
+          "log_width_or_axis_ratio": 132637718,
+          "rotation_radians": 159173253
+        },
+        "signal": 2146860693
+      },
+      "height_upper": 23642403879798
+    },
+    "positive99to100": {
+      "adaptive": {
+        "foreground_positive": 206361114,
+        "foreground_signed": 206319251,
+        "psf": 191914208,
+        "relative_positive": 793656772,
+        "relative_signed": 792991365,
+        "shape": {
+          "centre_arcsec": 3184114,
+          "log_width_or_axis_ratio": 280325070,
+          "rotation_radians": 336406973
+        },
+        "signal": 4583144670
+      },
+      "amplitude_upper": 22209342448200,
+      "fixed": {
+        "foreground_positive": 107417657,
+        "foreground_signed": 107395866,
+        "psf": 99897573,
+        "relative_positive": 413124107,
+        "relative_signed": 412777741,
+        "shape": {
+          "centre_arcsec": 1657434,
+          "log_width_or_axis_ratio": 145918296,
+          "rotation_radians": 175110747
+        },
+        "signal": 2385675543
+      },
+      "height_upper": 23881216040200
+    },
+    "zero3": {
+      "adaptive": {
+        "foreground_positive": 8746775,
+        "foreground_signed": 8745000,
+        "psf": 16493734,
+        "relative_positive": 41740512,
+        "relative_signed": 41719090,
+        "shape": {
+          "centre_arcsec": 134961,
+          "log_width_or_axis_ratio": 11881794,
+          "rotation_radians": 14258869
+        },
+        "signal": 241039724
+      },
+      "amplitude_upper": 27557553630000,
+      "fixed": {
+        "foreground_positive": 4621424,
+        "foreground_signed": 4620486,
+        "psf": 8714588,
+        "relative_positive": 22053913,
+        "relative_signed": 22042595,
+        "shape": {
+          "centre_arcsec": 71307,
+          "log_width_or_axis_ratio": 6277835,
+          "rotation_radians": 7533780
+        },
+        "signal": 127355150
+      },
+      "height_upper": 14614017188550
+    },
+    "zero5": {
+      "adaptive": {
+        "foreground_positive": 43879292,
+        "foreground_signed": 43870390,
+        "psf": 87842471,
+        "relative_positive": 243151746,
+        "relative_signed": 243015257,
+        "shape": {
+          "centre_arcsec": 677049,
+          "log_width_or_axis_ratio": 59606508,
+          "rotation_radians": 71531401
+        },
+        "signal": 1404132959
+      },
+      "amplitude_upper": 31999900010000,
+      "fixed": {
+        "foreground_positive": 22621079,
+        "foreground_signed": 22616490,
+        "psf": 45285406,
+        "relative_positive": 125351956,
+        "relative_signed": 125281591,
+        "shape": {
+          "centre_arcsec": 349039,
+          "log_width_or_axis_ratio": 30728927,
+          "rotation_radians": 36876564
+        },
+        "signal": 723872296
+      },
+      "height_upper": 15984670519829
+    }
+  },
+  "zero": {
+    "combined_extra": {
+      "clipped": {
+        "cap32": 39660372,
+        "cap32_halo": 79320673,
+        "uncapped": 7247955,
+        "uncapped_halo": 14500227
+      },
+      "relative": 3687572907,
+      "signed": {
+        "cap32": 39660372,
+        "cap32_halo": 79320673,
+        "uncapped": 7216378,
+        "uncapped_halo": 14437056
+      },
+      "signed_relative": 3293360602,
+      "signed_relative_cap32": 3617653464,
+      "sites": [
+        6667,
+        6668,
+        6672
+      ]
+    },
+    "combined_primary": {
+      "clipped": {
+        "cap32": 269482170,
+        "cap32_halo": 538964126,
+        "uncapped": 37751479,
+        "uncapped_halo": 75737558
+      },
+      "relative": 24188615022,
+      "signed": {
+        "cap32": 269482170,
+        "cap32_halo": 538964126,
+        "uncapped": 37429617,
+        "uncapped_halo": 75091882
+      },
+      "signed_relative": 21307427229,
+      "signed_relative_cap32": 23755247657,
+      "sites": [
+        6667,
+        6668,
+        6672,
+        6662,
+        6666,
+        6673
+      ]
+    },
+    "nominal": {
+      "clipped": {
+        "cap32": 255387563,
+        "cap32_halo": 510774924,
+        "uncapped": 40833028,
+        "uncapped_halo": 81784467
+      },
+      "relative": 22892371538,
+      "signed": {
+        "cap32": 255387563,
+        "cap32_halo": 510774924,
+        "uncapped": 40677908,
+        "uncapped_halo": 81473802
+      },
+      "signed_relative": 20481457158,
+      "signed_relative_cap32": 22482737696,
+      "sites": [
+        6667,
+        6668,
+        6672,
+        6662
+      ]
+    }
+  }
+}

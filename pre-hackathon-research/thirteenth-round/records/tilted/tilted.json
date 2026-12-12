@@ -1,0 +1,308 @@
+{
+  "midpoint_count": 2048,
+  "denominator": 1208925819614629174706176,
+  "reference_ratio": [
+    41,
+    50
+  ],
+  "reference_multiplier": [
+    926251,
+    1000000
+  ],
+  "records": [
+    {
+      "rho": [
+        1,
+        1
+      ],
+      "lower_mixed_million": 1000000,
+      "upper_mixed_million": 1000000,
+      "independent_upper_million": 1000000,
+      "coefficient_million": 1000000,
+      "final_upper_million": 1000000,
+      "original_s_million": 178583,
+      "joint_s_million": 223920,
+      "fine_s_million": 252531
+    },
+    {
+      "rho": [
+        19,
+        20
+      ],
+      "lower_mixed_million": 1006025,
+      "upper_mixed_million": 1006058,
+      "independent_upper_million": 1012115,
+      "coefficient_million": 961509,
+      "final_upper_million": 1012115,
+      "original_s_million": 172719,
+      "joint_s_million": 218605,
+      "fine_s_million": 247563
+    },
+    {
+      "rho": [
+        9,
+        10
+      ],
+      "lower_mixed_million": 1021565,
+      "upper_mixed_million": 1021584,
+      "independent_upper_million": 1043168,
+      "coefficient_million": 938851,
+      "final_upper_million": 1043168,
+      "original_s_million": 157690,
+      "joint_s_million": 204984,
+      "fine_s_million": 234830
+    },
+    {
+      "rho": [
+        17,
+        20
+      ],
+      "lower_mixed_million": 1045876,
+      "upper_mixed_million": 1045891,
+      "independent_upper_million": 1091781,
+      "coefficient_million": 928014,
+      "final_upper_million": 1091781,
+      "original_s_million": 134162,
+      "joint_s_million": 183660,
+      "fine_s_million": 214897
+    },
+    {
+      "rho": [
+        83,
+        100
+      ],
+      "lower_mixed_million": 1058105,
+      "upper_mixed_million": 1058118,
+      "independent_upper_million": 1116236,
+      "coefficient_million": 926476,
+      "final_upper_million": 1116236,
+      "original_s_million": 122326,
+      "joint_s_million": 172933,
+      "fine_s_million": 204870
+    },
+    {
+      "rho": [
+        33,
+        40
+      ],
+      "lower_mixed_million": 1061392,
+      "upper_mixed_million": 1061406,
+      "independent_upper_million": 1122811,
+      "coefficient_million": 926319,
+      "final_upper_million": 1122811,
+      "original_s_million": 119144,
+      "joint_s_million": 170048,
+      "fine_s_million": 202173
+    },
+    {
+      "rho": [
+        41,
+        50
+      ],
+      "lower_mixed_million": 1064774,
+      "upper_mixed_million": 1064787,
+      "independent_upper_million": 1129574,
+      "coefficient_million": 926251,
+      "final_upper_million": 1129574,
+      "original_s_million": 115871,
+      "joint_s_million": 167082,
+      "fine_s_million": 199400
+    },
+    {
+      "rho": [
+        163,
+        200
+      ],
+      "lower_mixed_million": 1068250,
+      "upper_mixed_million": 1068263,
+      "independent_upper_million": 1136526,
+      "coefficient_million": 926269,
+      "final_upper_million": 1136505,
+      "original_s_million": 112516,
+      "joint_s_million": 164041,
+      "fine_s_million": 196558
+    },
+    {
+      "rho": [
+        81,
+        100
+      ],
+      "lower_mixed_million": 1071822,
+      "upper_mixed_million": 1071835,
+      "independent_upper_million": 1143670,
+      "coefficient_million": 926373,
+      "final_upper_million": 1143520,
+      "original_s_million": 109121,
+      "joint_s_million": 160964,
+      "fine_s_million": 193682
+    },
+    {
+      "rho": [
+        161,
+        200
+      ],
+      "lower_mixed_million": 1075491,
+      "upper_mixed_million": 1075503,
+      "independent_upper_million": 1151006,
+      "coefficient_million": 926560,
+      "final_upper_million": 1150623,
+      "original_s_million": 105683,
+      "joint_s_million": 157849,
+      "fine_s_million": 190769
+    },
+    {
+      "rho": [
+        4,
+        5
+      ],
+      "lower_mixed_million": 1079256,
+      "upper_mixed_million": 1079269,
+      "independent_upper_million": 1158538,
+      "coefficient_million": 926830,
+      "final_upper_million": 1157814,
+      "original_s_million": 102203,
+      "joint_s_million": 154694,
+      "fine_s_million": 187821
+    },
+    {
+      "rho": [
+        3,
+        4
+      ],
+      "lower_mixed_million": 1122529,
+      "upper_mixed_million": 1122541,
+      "independent_upper_million": 1245081,
+      "coefficient_million": 933811,
+      "final_upper_million": 1235002,
+      "original_s_million": 64845,
+      "joint_s_million": 120836,
+      "fine_s_million": 156171
+    },
+    {
+      "rho": [
+        7,
+        10
+      ],
+      "lower_mixed_million": 1177007,
+      "upper_mixed_million": 1177019,
+      "independent_upper_million": 1354037,
+      "coefficient_million": 947826,
+      "final_upper_million": 1323216,
+      "original_s_million": 22150,
+      "joint_s_million": 82140,
+      "fine_s_million": 119999
+    },
+    {
+      "rho": [
+        17,
+        25
+      ],
+      "lower_mixed_million": 1202337,
+      "upper_mixed_million": 1202349,
+      "independent_upper_million": 1404697,
+      "coefficient_million": 955194,
+      "final_upper_million": 1362134,
+      "original_s_million": 3314,
+      "joint_s_million": 65069,
+      "fine_s_million": 104041
+    },
+    {
+      "rho": [
+        13,
+        20
+      ],
+      "lower_mixed_million": 1244580,
+      "upper_mixed_million": 1244593,
+      "independent_upper_million": 1489185,
+      "coefficient_million": 967970,
+      "final_upper_million": 1425002,
+      "original_s_million": -27113,
+      "joint_s_million": 37492,
+      "fine_s_million": 78263
+    },
+    {
+      "rho": [
+        3,
+        5
+      ],
+      "lower_mixed_million": 1327888,
+      "upper_mixed_million": 1327901,
+      "independent_upper_million": 1655802,
+      "coefficient_million": 993482,
+      "final_upper_million": 1543752,
+      "original_s_million": -84587,
+      "joint_s_million": -14598,
+      "fine_s_million": 29571
+    },
+    {
+      "rho": [
+        29,
+        50
+      ],
+      "lower_mixed_million": 1366398,
+      "upper_mixed_million": 1366412,
+      "independent_upper_million": 1732824,
+      "coefficient_million": 1005038,
+      "final_upper_million": 1596985,
+      "original_s_million": -110351,
+      "joint_s_million": -37949,
+      "fine_s_million": 7743
+    },
+    {
+      "rho": [
+        23,
+        40
+      ],
+      "lower_mixed_million": 1376542,
+      "upper_mixed_million": 1376557,
+      "independent_upper_million": 1753113,
+      "coefficient_million": 1008040,
+      "final_upper_million": 1610872,
+      "original_s_million": -117072,
+      "joint_s_million": -44040,
+      "fine_s_million": 2049
+    },
+    {
+      "rho": [
+        57,
+        100
+      ],
+      "lower_mixed_million": 1386903,
+      "upper_mixed_million": 1386918,
+      "independent_upper_million": 1773835,
+      "coefficient_million": 1011086,
+      "final_upper_million": 1625002,
+      "original_s_million": -123911,
+      "joint_s_million": -50238,
+      "fine_s_million": -3745
+    },
+    {
+      "rho": [
+        11,
+        20
+      ],
+      "lower_mixed_million": 1430619,
+      "upper_mixed_million": 1430635,
+      "independent_upper_million": 1861269,
+      "coefficient_million": 1023698,
+      "final_upper_million": 1684093,
+      "original_s_million": -152510,
+      "joint_s_million": -76159,
+      "fine_s_million": -27975
+    },
+    {
+      "rho": [
+        1,
+        2
+      ],
+      "lower_mixed_million": 1558007,
+      "upper_mixed_million": 1558026,
+      "independent_upper_million": 2116051,
+      "coefficient_million": 1058026,
+      "final_upper_million": 1852502,
+      "original_s_million": -234018,
+      "joint_s_million": -150032,
+      "fine_s_million": -97029
+    }
+  ]
+}

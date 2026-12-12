@@ -1,0 +1,218 @@
+"""Enclose every source disk and compute the implied systematic bound."""
+from collections import defaultdict
+from fractions import Fraction as Q
+from hashlib import sha256
+from pathlib import Path
+import argparse
+import ctypes as ct
+import json
+import math
+import subprocess
+import tempfile
+import numpy as np
+from astropy.io import fits
+if not __debug__:
+    raise RuntimeError("Enable assertions.")
+ap=argparse.ArgumentParser()
+ap.add_argument('root',type=Path)
+ap.add_argument('input',type=Path)
+ap.add_argument('output',type=Path)
+ap.add_argument('--upper',type=int,default=6520755)
+args=ap.parse_args()
+assert not args.output.exists()
+root=args.root
+q=256
+
+R=root/'pre-hackathon-research'
+C=R/'fifth-round/research-only'
+common=C/'continuous_area.cpp'
+cpp=Path(__file__).resolve().with_name('disk.cpp')
+tenth=R/'tenth-round/research-only'
+peakfile=tenth/'peak.hpp'
+ref=R/'second-round/records/lensing-extended-aperture.json'
+base=root/'datasets/cowls/M25/COSJ100018+022138/F277W'
+def sha(p):
+    return sha256(p.read_bytes()).hexdigest()
+def read(p):
+    return json.loads(p.read_bytes())
+def iv(r):
+    d=float(r)
+    low=math.nextafter(d,-math.inf) if d>r else d
+    high=math.nextafter(d,math.inf) if d<r else d
+    assert Q(low)<=r<=Q(high)
+    return [low,high]
+def exact(r):
+    return [r.numerator,r.denominator]
+files={p.name:sha(p) for p in (common,cpp,cpp.with_name("outer.inc"),tenth/"rectangle.cpp",peakfile,Path(__file__),ref,args.input)}
+e=read(ref)
+detector=e['measurements']
+pairs=e['pairs']
+points=detector['offsets']
+mapping={tuple(p):i for i,p in enumerate(points)}
+assert len(points)==len(mapping)==6680 and len(pairs)==8
+radii=detector['radii']
+assert len(radii)==6688 and all(type(x) is int and x>0 for x in radii)
+def raw(name):
+    path=base/name
+    files[name]=sha(path)
+    assert files[name]==e['raw_sha256']['F277W/'+name]
+    return fits.getdata(path).astype(float).tolist()
+image=raw('data.fits')
+psf=raw('psf_71x71.fits')
+den=max(x.as_integer_ratio()[1] for row in psf for x in row)
+taps=[(35-i,35-j,int(x*den)) for i,row in enumerate(psf) for j,x in enumerate(row)]
+ksum=sum(x for i,j,x in taps)
+assert len(taps)==5041 and sum(v<0 for i,j,v in taps)==349 and ksum>0
+W=10**10
+U=10**9
+D=2**57
+trial=read(args.input)
+assert trial['weight_denominator']==W
+lens=['0.4035608056006097','-0.1777856049171243']
+geometry=[Q('-.029'),Q('.08'),Q('-.0320002439118'),Q('-.01593327260276'),
+          Q('.02095511620674982'),Q(lens[0]),Q(lens[1])]
+settings=np.asarray([v for x in geometry for v in iv(x)]+[0,0,26])
+direct={(i,j):w for i,j,w in trial['weights']}
+assert len(direct)==len(trial['weights']) and all(type(v) is int for v in direct.values())
+folded=defaultdict(int,direct)
+stat=sum(abs(v)*radii[mapping[p]] for p,v in direct.items())
+for k,(w,(i,j)) in enumerate(zip(trial['pair_weights'],pairs,strict=True)):
+    assert type(w) is int
+    stat+=abs(w)*radii[6680+k]
+    folded[tuple(points[i])]+=w
+    folded[tuple(points[j])]-=w
+wsum=sum(folded.values())
+assert wsum==sum(direct.values())<=0
+signal=Q(0)
+err=Q(0)
+back=defaultdict(int)
+for (i,j),w in folded.items():
+    if not w:
+        continue
+    y,x=104+i,104+j
+    d=Q(image[y][x])
+    grad=max(abs(d-Q(image[y+p][x+r])) for p,r in [(1,0),(-1,0),(0,1),(0,-1)])
+    signal+=d*w
+    err+=abs(w)*(Q(2,25)+grad/10)
+    for p,r,v in taps:
+        back[i+p,j+r]+=w*v
+assert sum(back.values())==wsum*ksum
+budget=dict(signal=math.floor(signal*U/W),stat=math.ceil(Q(stat,W)),
+            systematic=math.ceil(err*U/W),sky=math.ceil(Q(-15000000*wsum,W)),weight_sum=wsum)
+weights=np.zeros(171**2,dtype=np.int64)
+for (i,j),w in back.items():
+    assert max(abs(i),abs(j))<=85
+    weights[(i+85)*171+j+85]=math.ceil(Q(w*D,W*ksum))
+assert sum(abs(int(w)) for w in weights)<3*D
+assert max(abs(int(w)) for w in weights)<2*D
+with tempfile.TemporaryDirectory() as folder:
+    path=Path(folder)/'rectangle.so'
+    subprocess.run(['clang++','-std=c++17','-O3','-ffp-contract=off','-fno-fast-math',
+                    '-I',str(C),'-I',str(tenth),'-shared','-fPIC',str(cpp),'-o',str(path)],check=True)
+    lib=ct.CDLL(str(path))
+P=np.ctypeslib.ndpointer(dtype=np.int64,flags='C_CONTIGUOUS')
+T=np.ctypeslib.ndpointer(dtype=np.float64,flags='C_CONTIGUOUS')
+lib.disks.argtypes=[T,P,ct.c_int,ct.c_int64,ct.c_int64,ct.c_int,ct.c_int,P,ct.c_int,P]
+lib.disks.restype=None
+lib.fg_projection.argtypes=[T,T,P,P,T]
+lib.fg_projection.restype=None
+def legendre(n,x):
+    a,b=Q(1),x
+    for k in range(1,n+1):
+        a,b=b,((2*k+1)*x*b-k*a)/(k+1)
+    return a
+def quadrature(n):
+    tab=[]
+    last=-1
+    for x0 in np.polynomial.legendre.leggauss(n)[0]:
+        j=math.floor(x0*2**36)
+        l,h=Q(j-2,2**36),Q(j+2,2**36)
+        s=legendre(n,l)
+        assert last<l<h<1 and s*legendre(n,h)<0
+        for _ in range(68):
+            x=(l+h)/2
+            p=legendre(n,x)
+            if p==0:
+                l=h=x
+                break
+            if p*s>0: l=x
+            else: h=x
+        last=h
+        m=abs(legendre(n-1,l))
+        r=(n-1)*3**(n-1)*(h-l)
+        assert m>r
+        amin=0 if l*h<=0 else min(abs(l),abs(h))
+        amax=max(abs(l),abs(h))
+        wl=(1-amax**2)/(n*(m+r))**2
+        wh=(1-amin**2)/(n*(m-r))**2
+        tab.append([iv(l/2)[0],iv(h/2)[1],iv(wl)[0],iv(wh)[1]])
+    assert len(tab)==n
+    return tab
+fact=math.factorial
+def trig(first):
+    x=Q(146573,100000)
+    p=sum((-1)**(k//2)*x**k/fact(k) for k in range(first,29,2))
+    e=x**29/fact(29)
+    return [iv(p-e)[0],iv(p+e)[1]]
+order=np.zeros((2,13),dtype=np.int64)
+rules=np.zeros((2,13,16,4))
+fsettings=[trig(0),trig(1)]
+for m in range(13):
+    l,h=Q(0),Q(8)
+    for _ in range(80):
+        x=(l+h)/2
+        if (x*50)**12<300**m:l=x
+        else:h=x
+    fsettings.append([iv(l)[0],iv(h)[1]])
+    A=Q(3,50)/(Q(46839,100000)*l)
+    for n in range(2,17):
+        err=2*A**(2*n)*fact(n)**3/((2*n+1)*fact(2*n)**2*2**n)
+        if err<Q(2e-11):
+            break
+    assert err<Q(2e-11)
+    order[:,m]=[5,n]
+    rules[0,m,:5,:]=[iv(Q(a,5))+iv(Q(1,5)) for a in range(-2,3)]
+    rules[1,m,:n,:]=quadrature(n)
+fsettings=np.asarray(fsettings)
+assert Q(41,64)**18/fact(18)<Q(1e-18) and Q(27,10)**-40<Q(1e-16)
+assert 2*Q(56,100)**55/(55*(1-Q(56,100)**2))<Q(1e-14)
+fg=np.zeros((2,13))
+lib.fg_projection(fsettings,rules,order,weights,fg)
+foreground=[[math.ceil(Q(x)*U) for x in row] for row in fg.tolist()]
+print('Foreground maximum',max(max(row) for row in foreground),flush=True)
+
+required=budget['signal']-budget['stat']-budget['sky']-1
+assert budget['systematic']>0
+cut=args.upper
+assert 0<cut<=10**9
+target=math.floor(Q(cut*D,U))
+print('Budget',budget,'required',required,'target',cut,flush=True)
+a=np.asarray(trial['witness_y_x_radius'],dtype=np.int64).reshape(-1,3)
+assert a.shape==(1,3)
+s=np.zeros(162,dtype=np.int64)
+lib.disks(settings,weights,8,target,70000000,16,0,s,1,a)
+assert s[2]==171**2*4**10 and s[6]+s[0]<s[7] and s[0]<s[40]
+assert s[42]==2*s[44]-5 and s[42]<=70000000
+assert 0<s[160]==s[41]<=s[161]<=s[40] and s[51]<=s[40]
+source=math.ceil(Q(int(s[40])*U,D))
+peak=max(source,*map(max,foreground))
+lower=Q(required-32*peak,budget['systematic'])
+assert lower<=(signal/W-Q(stat,U*W)+Q(15*wsum,1000*W)-Q(32*peak,U))/(err/W)
+proof=dict(scope='Uniform detector area. All disks and all circular nonincreasing source profiles with unit peak. The total nonnegative source and foreground coefficient mass is at most 32. The sky is at least -0.015.',
+    inputs_sha256=files,weight_denominator=W,signal_denominator=U,projection_denominator=D,
+    weights=trial['weights'],pair_weights=trial['pair_weights'],lens_decimal=lens,
+    core_radius_arcsec=['0','0.0001'],foreground_rules=['exact 5 by 5 midpoint','uniform area'],
+    foreground_upper=foreground,budget=budget,required_before_systematic=required,cap=32,sky_floor='-0.015',
+    source=dict(max_rate=q,source_scale_arcsec=[6,115],parameter_denominator=16384,
+                split_limit=10,whole_area_units=int(s[2]),visited=int(s[3]),fine_cells=int(s[4]),max_depth=int(s[5]),
+                positive=int(s[6]),negative=int(s[7]),interval_cells=int(s[1]),interval_positive=int(s[0]),interval_negative=int(s[8]),
+                rates={str(1<<j):list(map(int,s[16+2*j:18+2*j])) for j in range(9)},
+                target_upper=cut,exterior_calls=int(s[60]),box_calls=int(s[42]),rows=int(s[43]),leaves=int(s[44]),largest_central_box=list(map(int,s[45:51])),
+                largest_exterior_box=list(map(int,s[52:60])),exterior_upper=int(s[51]),upper_numerator=int(s[40]),
+                witness_y_x_radius=a.ravel().tolist(),witness_projection_numerators=list(map(int,s[160:162])),
+                upper=source),peak=peak,systematic_lower=exact(lower))
+with args.output.open('x') as f:
+    json.dump(proof,f,indent=2)
+    f.write('\n')
+print('Source maximum',source,'lower multiplier',float(lower),flush=True)
+

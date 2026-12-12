@@ -1,0 +1,52 @@
+{
+  "bridge": {
+    "compactness_bins": 60,
+    "crossings": 178,
+    "different_stops": 0,
+    "high": "1566682692033453782210385393463459",
+    "horizons": 0,
+    "min_volume": "8219198179511367935313719934067",
+    "minimum_crossing": "1301759022130076718534844658600827",
+    "volume": 60
+  },
+  "bridge_sha256": "0311debb2618f28031b038728271a8d7e187e34dfe972da4c1fb6d71136a7e73",
+  "checker_sha256": "023b5938bdcd0fef2833f3dd90a6aaf6d0432bc01bc10243808eed02d770ef24",
+  "common_sha256": "bde9c39a7568fdc8107173d858a910c506b054bf5695055e26a56676f24ff3c1",
+  "results": [
+    {
+      "checks": [
+        {
+          "different_stops": 0,
+          "energy_bins": 4,
+          "min_gap": "647876329719832795879722915",
+          "parameters": {
+            "cap": "1/3",
+            "end": "2",
+            "mass": "2.0795",
+            "t": "1.7"
+          },
+          "rectangles": 153
+        }
+      ],
+      "sha256": "6129c1728f4b73d46f02161451623044bf91e85f9208f6029473685374cfbd18"
+    },
+    {
+      "checks": [
+        {
+          "different_stops": 0,
+          "energy_bins": 19,
+          "min_gap": "50531496492350902857396689",
+          "parameters": {
+            "cap": "1/3",
+            "end": "2",
+            "mass": "1.9995",
+            "t": "1.85"
+          },
+          "rectangles": 1249
+        }
+      ],
+      "sha256": "0a7a9219f25a62b73afbaadbbdfc16bcc45913af50493dd43caf5edcdf2f9e3d"
+    }
+  ],
+  "scale": "10000000000000000000000000000000000"
+}

@@ -1,0 +1,338 @@
+{
+  "detector_checks": [
+    {
+      "altered_pixels": [],
+      "area": "archive",
+      "budget": {
+        "signal": 568794024,
+        "sky": 9447307,
+        "stat": 263262010,
+        "systematic": 279041795,
+        "w_sum": -6298204140
+      },
+      "index": 0,
+      "nonzero": 24
+    },
+    {
+      "altered_pixels": [],
+      "area": "archive",
+      "budget": {
+        "signal": 597544555,
+        "sky": 9717488,
+        "stat": 272415632,
+        "systematic": 298180765,
+        "w_sum": -6478325136
+      },
+      "index": 1,
+      "nonzero": 15
+    },
+    {
+      "altered_pixels": [],
+      "area": "wide",
+      "budget": {
+        "signal": 573966687,
+        "sky": 9790908,
+        "stat": 267066608,
+        "systematic": 284076797,
+        "w_sum": -6527271927
+      },
+      "index": 0,
+      "nonzero": 23
+    },
+    {
+      "altered_pixels": [],
+      "area": "wide",
+      "budget": {
+        "signal": 597449609,
+        "sky": 9768080,
+        "stat": 272727109,
+        "systematic": 298460639,
+        "w_sum": -6512052756
+      },
+      "index": 1,
+      "nonzero": 15
+    },
+    {
+      "altered_pixels": [],
+      "area": "wide-refit",
+      "budget": {
+        "signal": 573966687,
+        "sky": 9790908,
+        "stat": 267066608,
+        "systematic": 284076797,
+        "w_sum": -6527271927
+      },
+      "index": 0,
+      "nonzero": 23
+    },
+    {
+      "altered_pixels": [],
+      "area": "wide-refit",
+      "budget": {
+        "signal": 597449609,
+        "sky": 9768080,
+        "stat": 272727109,
+        "systematic": 298460639,
+        "w_sum": -6512052756
+      },
+      "index": 1,
+      "nonzero": 15
+    },
+    {
+      "altered_pixels": [],
+      "area": "focus-fine",
+      "budget": {
+        "signal": 573949550,
+        "sky": 9791033,
+        "stat": 267067189,
+        "systematic": 284074430,
+        "w_sum": -6527355009
+      },
+      "index": 0,
+      "nonzero": 23
+    },
+    {
+      "altered_pixels": [],
+      "area": "focus-fine",
+      "budget": {
+        "signal": 597468058,
+        "sky": 9768472,
+        "stat": 272737837,
+        "systematic": 298474574,
+        "w_sum": -6512314447
+      },
+      "index": 1,
+      "nonzero": 15
+    }
+  ],
+  "exclusion": {
+    "focus-fine": {
+      "gaps_area_then_grids": [
+        [
+          90822,
+          90822
+        ],
+        [
+          218854,
+          218854
+        ],
+        [
+          163078,
+          163078
+        ],
+        [
+          220390,
+          220390
+        ],
+        [
+          220390,
+          220390
+        ],
+        [
+          220390,
+          220390
+        ],
+        [
+          220390,
+          220390
+        ],
+        [
+          219334,
+          219334
+        ]
+      ],
+      "minimum_gap": 90822,
+      "old_grids_both_foregrounds_min": 220390,
+      "peak": 512386,
+      "required": 16487174
+    },
+    "wide-refit": {
+      "gaps_area_then_grids": [
+        [
+          3136981,
+          2496661
+        ],
+        [
+          1693461,
+          1693461
+        ],
+        [
+          2672181,
+          2496661
+        ],
+        [
+          3379701,
+          2496661
+        ],
+        [
+          3379701,
+          2496661
+        ],
+        [
+          3379701,
+          2496661
+        ],
+        [
+          3379701,
+          2496661
+        ],
+        [
+          3379701,
+          2496661
+        ]
+      ],
+      "minimum_gap": 1693461,
+      "old_grids_both_foregrounds_min": 2496661,
+      "peak": 354341,
+      "required": 13032373
+    }
+  },
+  "fit": {
+    "near": {
+      "N": 24,
+      "half_width": [
+        2000,
+        2000
+      ],
+      "max_ppm": 936988,
+      "min_slack": "1753880789723359419/274877906944000000000",
+      "total_rows": 107008,
+      "upper_ppm_area_then_grids": [
+        [
+          930182,
+          936988
+        ],
+        [
+          851617,
+          852845
+        ],
+        [
+          904157,
+          916250
+        ],
+        [
+          922593,
+          934686
+        ],
+        [
+          923249,
+          935342
+        ],
+        [
+          923609,
+          935702
+        ],
+        [
+          923501,
+          935594
+        ],
+        [
+          923539,
+          935632
+        ]
+      ]
+    },
+    "wide-refit": {
+      "N": 30,
+      "half_width": [
+        250,
+        500
+      ],
+      "max_ppm": 916384,
+      "min_slack": "21509084548253625601779/2814749767106560000000000",
+      "total_rows": 107008,
+      "upper_ppm_area_then_grids": [
+        [
+          915559,
+          915559
+        ],
+        [
+          916383,
+          916384
+        ],
+        [
+          906103,
+          906103
+        ],
+        [
+          909604,
+          909604
+        ],
+        [
+          910546,
+          910546
+        ],
+        [
+          910470,
+          910471
+        ],
+        [
+          910467,
+          910467
+        ],
+        [
+          910461,
+          910462
+        ]
+      ]
+    }
+  },
+  "inputs": {
+    "datasets/cowls/M25/COSJ100018+022138/F277W/data.fits": "9633efb1b40df349972b8a6b1036a2b9630a732d726aff272eb809685505ea6c",
+    "datasets/cowls/M25/COSJ100018+022138/F277W/mask_extra_galaxies.fits": "7e20b820561b5af57818dcd2c67f2f2c12ae91c2e74df6b24c2d8510152e467e",
+    "datasets/cowls/M25/COSJ100018+022138/F277W/noise_map.fits": "183a6efe134b63b0999957f2d57cfb617faef1fc7f3bf37b61aed3f4231d333b",
+    "datasets/cowls/M25/COSJ100018+022138/F277W/psf_71x71.fits": "8e91eafecf4a8b2967ef7c9588b7e721f7f75bde653b94bb679432cecc9e8c59",
+    "pre-hackathon-research/fifth-round/records/area-archive.json": "d243ac4d429635421b8d23fb306dfc77be45f30af984f370c07ee197a2932aa1",
+    "pre-hackathon-research/fifth-round/records/area-focus-fine.json": "8b2248fbfd70a6f67001d20778cc97aed3663d57a34181db42b8afcc2501145d",
+    "pre-hackathon-research/fifth-round/records/area-integer-replay.json": "2617c28cb462be61487201d18b54032efdf125d887319cf8b3bcbc2cbc3b19ae",
+    "pre-hackathon-research/fifth-round/records/area-near.json": "6c47fa543d5b7adc539f7c66589ac5f963a15e0288d9d639892a40b3ac33629b",
+    "pre-hackathon-research/fifth-round/records/area-wide-refit.json": "24a687e17203598deae0c3dfa1934a3f160babe739733be80cdbe18ed52b08b7",
+    "pre-hackathon-research/fifth-round/records/area-wide.json": "727180b23e27dbb2e1fc1483cf6828d223465e75fab05dbd024ea0b83b79c619",
+    "pre-hackathon-research/fifth-round/records/boundary-audit.json": "bfac4bb3c87a99a1629135cb51cf11cc25eff17b672fd6a6d924cc003f0b8e83",
+    "pre-hackathon-research/fifth-round/records/midpoint-dual.json": "ee4c98613754e29578c47685951ea7124a8e449313ee5ca0bc9e56ac9d3d29b0",
+    "pre-hackathon-research/fifth-round/records/midpoint-near.json": "bd30edd3a5df1d66d61cac40367757aa7afe9d633842a4778fe90e1fbc7e0cf5",
+    "pre-hackathon-research/fifth-round/records/midpoint-wide-refit.json": "ec6239e2c91458403d481897e0df8d9b9f067e37e8e1a75827ecbce47d370f98",
+    "pre-hackathon-research/fifth-round/research-only/area-focus.patch": "69a89ab83accc9b60af08dfb40f0e6ed9efd91f35896956ddfa08051859252b3",
+    "pre-hackathon-research/fifth-round/research-only/boundary_audit.py": "a278a775d229eb9b2211e793ea546f936ce091600479386dda36808a7192fa3b",
+    "pre-hackathon-research/fifth-round/research-only/check_area_bounds.py": "c9a0eb17d5480f96b6f9b9b94807981ead521d374c34581590134149c84d904c",
+    "pre-hackathon-research/fifth-round/research-only/continuous_area.cpp": "c6a78a1b4f155e92fbd83e13fe6d78642e3a96454a9121a277ad8c18e2e865ba",
+    "pre-hackathon-research/fifth-round/research-only/continuous_area.py": "bd462f721278edf6e4be1ace5268b95088ff73dea15a0ae4a7f900f341fb4081",
+    "pre-hackathon-research/fifth-round/research-only/midpoint_area.cpp": "680a3a06312f1cb133f8e726217e7ada4ea460a0eac2c9c8aaaf26afc7f49c83",
+    "pre-hackathon-research/fifth-round/research-only/midpoint_area.py": "25a04e64381a18a98889178641a37c1fa416f3df68921cf649212395a3e5f26c",
+    "pre-hackathon-research/fifth-round/research-only/midpoint_dual.cpp": "388ff1798d157f33d50dafb953aef432a6eb8d8937cc5c27945c152f0af28cb6",
+    "pre-hackathon-research/fifth-round/research-only/midpoint_dual.py": "c91cd8ca5d3a05188a6e16917e57e3397090d1210eb95026771826717363dc8b",
+    "pre-hackathon-research/fourth-round/records/correlated/audit.json": "581438b6f680261eb4860174640ccb626f16ab73f851133eba5e9ab83d2416a4",
+    "pre-hackathon-research/fourth-round/records/correlated/survey.json": "2d358fa9a4c2e07647392fa4057e8266ba373e9286d1b5614cb51da394c36940",
+    "pre-hackathon-research/fourth-round/records/exclusion/frozen.json": "fa91ba458fad9ca2044d32c1bd84c470a964f63c6fa27c2cca30e566e738b003",
+    "pre-hackathon-research/fourth-round/records/exclusion/new_weights.json": "3f94caf0ac6df8941d5860b9c2b8abfa5684b18b8e00ea80d4e77341440f6e67",
+    "pre-hackathon-research/fourth-round/records/fit/audit.json": "0add39294f326c4d0c1cfb158fee5e3b83295803809627bec349c65095d7bd72",
+    "pre-hackathon-research/fourth-round/records/fit/first.json": "7dc48c636de6b9411b7a9d436c9e136a327d38e799211397fbb6b0ab44d43318",
+    "pre-hackathon-research/fourth-round/records/wide/area_discrete.json": "40526aac69c8d197970e84bd48b0cec0784ab5b03fc607f2961ad8d1a4596e3e",
+    "pre-hackathon-research/fourth-round/records/wide/foreground_change.json": "a47b82e842c0dc9616d5533990f83e5962abfe8d850f4f71c1fb1eec713b10d8",
+    "pre-hackathon-research/fourth-round/records/wide/proof1.json": "360a7759ff18ce74de340ff4fd8bbe636be1fbc14314b003357cfd04f13ad240",
+    "pre-hackathon-research/fourth-round/records/wide/trial1.json": "43a54b0ceb5cbb7b78f5bc6d1a0a7b4f6daa252b061114240d76d833c35ef33d",
+    "pre-hackathon-research/second-round/records/lensing-common-rays-exact-16.json": "f3abf0b4744f8bb55ef965ebf3d5aa5728f7fbaa50e15cc4fa6882f5c783b463",
+    "pre-hackathon-research/second-round/records/lensing-common-rays-four-16.json": "144469a9366d2efafbd20ed09a4e663275c7a75720df5d60a94935593cffc917",
+    "pre-hackathon-research/second-round/records/lensing-extended-aperture.json": "6233610ab0dd2dcec926f951b5f806c9e32eae29307877ff8078ed79ce550463",
+    "pre-hackathon-research/second-round/records/lensing-joint-refit.json": "cb0b01be87bd4f258c9fc86c80423b7b2734c5c6d0d777099a409926fd5ba2cf"
+  },
+  "linked_hashes": 55,
+  "overlapping_changed_centre_bounds": [
+    57,
+    57
+  ],
+  "patched_source": "639cc2117455d6116a37b8b23ed6d3530e4acd51c88bcab3b60e6ef1f5fc8d84",
+  "scope": "This calculation uses stored optical bounds. The simultaneous changes apply only to the ten extra pixels and the full stress rectangle with real geometry.",
+  "simultaneous": {
+    "amplitude_L1": "3/1000",
+    "cap": 33,
+    "exclusion_cost": "584171217032001/500000000000000000",
+    "exclusion_margin": "85388782967999/500000000000000000",
+    "fit_cost": "7013226859/1000000000000",
+    "fit_margin": "44215147005447607367099/70368744177664000000000000",
+    "kernel_L1": "1/100000",
+    "relative": "1/1000",
+    "sky": "1/10000"
+  },
+  "source_sha256": "7d07fb4081b0d81adcce010f6eff304585c5191b3ee84cee6a053ed2af1fe200"
+}

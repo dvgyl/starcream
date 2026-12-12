@@ -1,0 +1,185 @@
+{
+  "absolute_detector_mass": "3325088643/1250000000",
+  "absolute_projected_mass_upper": 1685952682629,
+  "added_nonnegative_response": {
+    "combined": {
+      "addition": "At most the negative mass in each row.",
+      "b_half_width": "1/1000000",
+      "extra_l1_open_limit_lower": 49757943,
+      "normalized_extra_l1": "9/200000",
+      "relative_width": "1/200000",
+      "remaining_lower": 202503488,
+      "shear_half_width": "1/1000000",
+      "sky_floor_drop": "1/10000"
+    },
+    "independent_negative_entry_clip_remaining_lower": 4697809340,
+    "limit_open_lower": 230082568,
+    "limit_test": "0.00022",
+    "negative_mass": [
+      101452548,
+      101452549
+    ],
+    "positive_folded_weight": "11481258761/10000000000",
+    "signed_detector_floor": "223085051/1000000000",
+    "test_remaining_lower": 368190649
+  },
+  "angular_moment_upper": 582507739652,
+  "cap_33_half_gap": 1695113000,
+  "cap_minimum_at_half": 33252670602401,
+  "clipped_cost_upper": 6531463129,
+  "clipped_remaining_lower": 1872435871,
+  "deflection_norm_supremum": [
+    1025164022220,
+    1025164022223
+  ],
+  "extra_image_integral_lower": 280069871,
+  "extra_lensed_mean_peak_lower": 12712632831,
+  "extra_lensed_mean_sum_lower": 77797186619,
+  "independent_clip": {
+    "folded_pixels": 27,
+    "peak_change_upper": 6531463129,
+    "remaining_lower": 1872435871,
+    "visited_nodes": 593,
+    "visits_by_depth": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      4,
+      8,
+      10,
+      14,
+      16,
+      24,
+      28,
+      42,
+      50,
+      44,
+      44,
+      58,
+      56,
+      60,
+      26,
+      26,
+      20,
+      16,
+      14,
+      10,
+      10,
+      2,
+      2
+    ],
+    "worst_vertex": "All folded pixels use the normalized positive response."
+  },
+  "inputs": {
+    "lensing-extended-aperture.json": "6233610ab0dd2dcec926f951b5f806c9e32eae29307877ff8078ed79ce550463",
+    "psf_71x71.fits": "8e91eafecf4a8b2967ef7c9588b7e721f7f75bde653b94bb679432cecc9e8c59",
+    "rectangle-fine.json": "ab8582b3a2c066b66e7584a61ea402465d4ec5c33bea7b2f54c5d36c588411a4",
+    "signed_rows.py": "1dd24bf2772e2be66f4f18d58cba03bdb2d0c28cff72e69f2dce1048bf5c1c21",
+    "translated-proof.json": "f256ae77695ec9f0c9903ca0409be78c0bfef48d657cfb02a070e8ada94ea24a"
+  },
+  "largest_positive_entry_upper": 108023173655,
+  "nominal_half_gap": 8403899000,
+  "normalized_response_l1_open_limit_lower": 77057513,
+  "positive_projected_mass_upper": 661066760215,
+  "program": "b80f033e7d370b3353673aaf712fed41c7a7a28595621e178f297d35fcd412cb",
+  "rotated_axial_ratio_3_to_4_floor": 17253948817,
+  "rotated_axial_ratio_4_to_5_floor": 57586299185,
+  "sersic": [
+    {
+      "cost": [
+        1426122638850,
+        1426122638851
+      ],
+      "index": "1/4",
+      "systematic_floor": -27654980549
+    },
+    {
+      "cost": [
+        1379936122331,
+        1379936122332
+      ],
+      "index": "13/50",
+      "systematic_floor": -5301251351
+    },
+    {
+      "cost": [
+        1338087575951,
+        1338087575952
+      ],
+      "index": "27/100",
+      "systematic_floor": 14952951469
+    },
+    {
+      "cost": [
+        1234400153452,
+        1234400153453
+      ],
+      "index": "3/10",
+      "systematic_floor": 65136440905
+    },
+    {
+      "cost": [
+        1150311658339,
+        1150311658340
+      ],
+      "index": "333/1000",
+      "systematic_floor": 105834280666
+    },
+    {
+      "cost": [
+        1149593931721,
+        1149593931722
+      ],
+      "index": "1/3",
+      "systematic_floor": 106181651883
+    },
+    {
+      "cost": [
+        1046826882694,
+        1046826882695
+      ],
+      "index": "2/5",
+      "systematic_floor": 155919691415
+    },
+    {
+      "cost": [
+        1000000000000,
+        1000000000000
+      ],
+      "index": "1/2",
+      "systematic_floor": 178583350289
+    },
+    {
+      "cost": [
+        1000000000000,
+        1000000000000
+      ],
+      "index": "1",
+      "systematic_floor": 178583350289
+    },
+    {
+      "cost": [
+        1000000000000,
+        1000000000000
+      ],
+      "index": "4",
+      "systematic_floor": 178583350289
+    }
+  ],
+  "signed_input_error_sup_lower": 4984658873,
+  "simultaneous": {
+    "b_half_width": "1/500000",
+    "lens_and_width_cost_upper": 5087861879,
+    "relative_width": "1/100000",
+    "remaining_lower": 1151598473,
+    "response_cost_upper": 2128056732,
+    "response_l1": "1/20000",
+    "shear_half_width": "1/500000",
+    "sky_cost_upper": 36381917,
+    "sky_floor_drop": "1/10000"
+  },
+  "simultaneous_at_alpha_1_05_lower": 1078959749,
+  "unit": "trillionths except explicit fractions and indices"
+}

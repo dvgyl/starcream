@@ -1,0 +1,189 @@
+round	check	kind	result	reference	sha256	note
+00	00-desi	test	PASS			
+01	01-historical-inputs	input check	PASS			
+01	01-poly_band208	calculation	PASS			
+01	01-poly_band208-certificate	file	PASS	experiments/attack_qcd_phase_boundary/poly_band208.certificate.json	3577f55857c6f54df6e57a798bbe6e53d116e8827eed8711ea1437e119254032	
+01	01-poly_band208-family.interval	file	PASS	experiments/attack_qcd_phase_boundary/poly_band208.family.interval.json	539a505e452291c1972e9673a700fdc9e5d3a41ff323474fb6a6abb8d8d6e09d	
+01	01-poly_band208-heavy.interval	file	PASS	experiments/attack_qcd_phase_boundary/poly_band208.heavy.interval.json	8a66e08aaa4c1b12aaed73f0d9450fac8a8d1e524420069cbb125c119370d90e	
+01	01-poly_band208-left.interval	file	PASS	experiments/attack_qcd_phase_boundary/poly_band208.left.interval.json	52f4379f05c7e129172c300cb398a896e660d8a9e36d701820e6678655dc4d17	
+01	01-poly_band208-model	file	PASS	experiments/attack_qcd_phase_boundary/poly_band208.model.json	740bf2cf55c7f1e4d8d04e4920c0261c7fb809ed1619701f7d31cbf7588dc431	
+01	01-poly_band208-right.interval	file	PASS	experiments/attack_qcd_phase_boundary/poly_band208.right.interval.json	6a7566a0cf9b6c7b9e5619afa5cb3dbccaa47ddc78f44e761f12c0c7079be305	
+01	01-pre-event-inputs	test	PASS			
+01	01-stronger	calculation	PASS			
+01	01-stronger-certificate	member	PASS	pre-hackathon-research/2026-12-11/soft-lower.json#raw/stronger.certificate.json	58bcb62b30aa62f100ffe5020aeec79f51881bc0e5205e62fc75528ad7e5b54d	UTF-8, sorted keys, compact JSON and one final line feed
+01	01-stronger-family.interval	member	PASS	pre-hackathon-research/2026-12-11/soft-lower.json#raw/stronger.family.interval.json	35443f1231607dca9643d399b16839148002fb95ebb687f88d5d3484b0796357	UTF-8, sorted keys, compact JSON and one final line feed
+01	01-stronger-heavy.interval	member	PASS	pre-hackathon-research/2026-12-11/soft-lower.json#raw/stronger.heavy.interval.json	cd6891ffb59362eb757439a62cfffeddfe23b70e1c9ac41dc2e1fae983f31916	UTF-8, sorted keys, compact JSON and one final line feed
+01	01-stronger-left.interval	member	PASS	pre-hackathon-research/2026-12-11/soft-lower.json#raw/stronger.left.interval.json	e8d05b81b733cc8f2ec8a417c23091d981e574708fd648f9d1b95ea5695df9e3	UTF-8, sorted keys, compact JSON and one final line feed
+01	01-stronger-model	member	PASS	pre-hackathon-research/2026-12-11/soft-lower.json#raw/stronger.model.json	b7e50f0f55df20aceafa7edf16804bb820ecc4bc393fe6391b85c2c63b2597e4	UTF-8, sorted keys, compact JSON and one final line feed
+01	01-stronger-right.interval	member	PASS	pre-hackathon-research/2026-12-11/soft-lower.json#raw/stronger.right.interval.json	c3e8accf9fc4a5e9b46b47e87331981ceedf7f72c322bcfd430593ab70fb5baa	UTF-8, sorted keys, compact JSON and one final line feed
+02	02-extended	test	PASS			
+02	02-fixed-refit	file	PASS	pre-hackathon-research/second-round/records/lensing-joint-refit.json	cb0b01be87bd4f258c9fc86c80423b7b2734c5c6d0d777099a409926fd5ba2cf	
+02	02-ray-exact	test	PASS			
+02	02-ray-four	test	PASS			
+02	02-referee	file	PASS	pre-hackathon-research/second-round/records/stellar-independent-review.json	f0c74a2fbe910eb3226fde3a8d55ed9e081a793b49b919f7b43be215054254a0	
+02	02-referee-windows	test	PASS			
+02	02-review	file	PASS	pre-hackathon-research/second-round/records/independent-extended-review.json	34c9d584388def6881d4bcab78c5414c6162836fb67adde6c92b4084492318c6	
+02	02-sampling	file	PASS	pre-hackathon-research/second-round/records/lensing-ray-sampling.json	21c28490ae2e644109fe90d54650452678f0a0d992d8ba113c0dab36177deb57	
+02	02-speed_referee	file	PASS	pre-hackathon-research/second-round/records/speed-review-final.json	0e1f80f6ddf0316201d25a8de752895d7b2b112d59728aa7653b8392d189409d	
+02	02-speed_replay	test	PASS			
+02	02-stellar_replay	test	PASS			
+02	02-windows	test	PASS			
+03	03-expanded-optical-bounds	file	PASS	pre-hackathon-research/third-round/records/expanded-optical-bounds.json	9ca9cc95db4ab32148629029d5a0c57b76584e307b1a07a638c2a8a2d3cc2b17	
+03	03-fine-optical-128	file	PASS	pre-hackathon-research/third-round/records/fine-optical-128.json	48aea29f4ae3f706dc9095331a9e8ef0621e981a1afe54531e28bf3375de5374	
+03	03-finite-128	file	PASS	pre-hackathon-research/third-round/records/finite-light-128.json	9dc6749526042573f2665f130a6265a71ab72a019efae2f683751e57c480519f	
+03	03-finite-32	file	PASS	pre-hackathon-research/third-round/records/finite-light-32.json	8688e6cc97d6d88ea8018c7d597c6a4307c8ca699c682ea4d8008e245bfe5c09	
+03	03-independent-optical-bounds	file	PASS	pre-hackathon-research/third-round/records/independent-optical-bounds.json	d9be3585ceb69e7cdda9c356e955fbdd7232f1ee62eac0aa27c52141745d9ccc	
+04	04-compare	file	PASS	pre-hackathon-research/fourth-round/records/exclusion/comparison.json	ee0682677d9fafcc1b3de9697c6387f71a489759424a8704304e248063938971	
+04	04-correlated-audit	file	PASS	pre-hackathon-research/fourth-round/records/correlated/audit.json	581438b6f680261eb4860174640ccb626f16ab73f851133eba5e9ab83d2416a4	
+04	04-correlated-boundary	file	PASS	pre-hackathon-research/fourth-round/records/correlated/boundary.json	ffef1bad92c507b99341eee69a519ff0c770b56d83e382dcdd785664ca1428a2	
+04	04-correlated-survey	file	PASS	pre-hackathon-research/fourth-round/records/correlated/survey.json	2d358fa9a4c2e07647392fa4057e8266ba373e9286d1b5614cb51da394c36940	
+04	04-exclusion-frozen	file	PASS	pre-hackathon-research/fourth-round/records/exclusion/frozen.json	fa91ba458fad9ca2044d32c1bd84c470a964f63c6fa27c2cca30e566e738b003	
+04	04-exclusion-new_weights	file	PASS	pre-hackathon-research/fourth-round/records/exclusion/new_weights.json	3f94caf0ac6df8941d5860b9c2b8abfa5684b18b8e00ea80d4e77341440f6e67	
+04	04-exclusion-shared	file	PASS	pre-hackathon-research/fourth-round/records/exclusion/shared.json	41d2f4e44d4697defcb108d473dd834d4732b09e37c7b1bbef4dc2a1f73c6808	
+04	04-exclusion-shared_pilot	file	PASS	pre-hackathon-research/fourth-round/records/exclusion/shared_pilot.json	03fa63a5c4c41fcb0c4ecd18e489200f3f12d2c30e1c96922b14b32309189aa0	
+04	04-fit-audit	file	PASS	pre-hackathon-research/fourth-round/records/fit/audit.json	0add39294f326c4d0c1cfb158fee5e3b83295803809627bec349c65095d7bd72	
+04	04-fit-first	file	PASS	pre-hackathon-research/fourth-round/records/fit/first.json	7dc48c636de6b9411b7a9d436c9e136a327d38e799211397fbb6b0ab44d43318	
+04	04-foreground	file	PASS	pre-hackathon-research/fourth-round/records/wide/foreground_change.json	a47b82e842c0dc9616d5533990f83e5962abfe8d850f4f71c1fb1eec713b10d8	
+04	04-test_fractions	file	PASS	pre-hackathon-research/fourth-round/records/exclusion/test_fractions.json	089f034f084acb7d77eeea708ad023b02c3048fc4de46eb85ae7e237854833f2	
+04	04-test_shared	file	PASS	pre-hackathon-research/fourth-round/records/exclusion/test_shared.json	7894e864b003b2e70406b62978818ade8ca5252144587f3fd113a991949e73ff	
+04	04-wide-area_discrete	file	PASS	pre-hackathon-research/fourth-round/records/wide/area_discrete.json	40526aac69c8d197970e84bd48b0cec0784ab5b03fc607f2961ad8d1a4596e3e	
+04	04-wide-proof1	file	PASS	pre-hackathon-research/fourth-round/records/wide/proof1.json	360a7759ff18ce74de340ff4fd8bbe636be1fbc14314b003357cfd04f13ad240	
+05	05-area-archive	file	PASS	pre-hackathon-research/fifth-round/records/area-archive.json	d243ac4d429635421b8d23fb306dfc77be45f30af984f370c07ee197a2932aa1	
+05	05-area-focus-fine	file	PASS	pre-hackathon-research/fifth-round/records/area-focus-fine.json	8b2248fbfd70a6f67001d20778cc97aed3663d57a34181db42b8afcc2501145d	Applied the archived focus patch in a temporary folder.
+05	05-area-integer-replay	file	PASS	pre-hackathon-research/fifth-round/records/area-integer-replay.json	2617c28cb462be61487201d18b54032efdf125d887319cf8b3bcbc2cbc3b19ae	
+05	05-area-near	file	PASS	pre-hackathon-research/fifth-round/records/area-near.json	6c47fa543d5b7adc539f7c66589ac5f963a15e0288d9d639892a40b3ac33629b	
+05	05-area-wide	file	PASS	pre-hackathon-research/fifth-round/records/area-wide.json	727180b23e27dbb2e1fc1483cf6828d223465e75fab05dbd024ea0b83b79c619	
+05	05-area-wide-refit	file	PASS	pre-hackathon-research/fifth-round/records/area-wide-refit.json	24a687e17203598deae0c3dfa1934a3f160babe739733be80cdbe18ed52b08b7	
+05	05-boundary-audit	file	PASS	pre-hackathon-research/fifth-round/records/boundary-audit.json	bfac4bb3c87a99a1629135cb51cf11cc25eff17b672fd6a6d924cc003f0b8e83	
+05	05-midpoint-dual	file	PASS	pre-hackathon-research/fifth-round/records/midpoint-dual.json	ee4c98613754e29578c47685951ea7124a8e449313ee5ca0bc9e56ac9d3d29b0	
+05	05-midpoint-near	file	PASS	pre-hackathon-research/fifth-round/records/midpoint-near.json	bd30edd3a5df1d66d61cac40367757aa7afe9d633842a4778fe90e1fbc7e0cf5	
+05	05-midpoint-wide-refit	file	PASS	pre-hackathon-research/fifth-round/records/midpoint-wide-refit.json	ec6239e2c91458403d481897e0df8d9b9f067e37e8e1a75827ecbce47d370f98	
+05	05-model-links	file	PASS	pre-hackathon-research/fifth-round/records/model-links.json	f9c3e194578a252501ff177714a1531646c4bf24273b88a9bb4975b4cdba1950	
+05	05-patch	patch check	PASS			
+06	06-leading	file	PASS	pre-hackathon-research/sixth-round/records/leading.json	57deff45c2895a6dfed08fa52caa1ad1255a0d36dbce40ad95f1e23b5565b652	
+06	06-sources-direct.json	file	PASS	pre-hackathon-research/sixth-round/records/direct.json	0500b7ad730284c4e87cb75fb1f0bbc7d8410ce18948d76b2da568769cbff8f1	
+06	06-sources-disjoint.json	file	PASS	pre-hackathon-research/sixth-round/records/disjoint.json	985309ba3971a1e4f3faa1190a73f9d1e567b45914ecf812e0a21a960fe6a3f4	
+06	06-sources-localization.json	file	PASS	pre-hackathon-research/sixth-round/records/localization.json	5162585936b07394fb02255c5dfb6d42a2967cc3ac72faba54ea7c9fe989adba	
+06	06-sources-measurement.json	file	PASS	pre-hackathon-research/sixth-round/records/measurement.json	e7a2d339b686639f5a391754527d2c9c3b606ae04ee046859e1531b90f3d1a07	
+06	06-sources-mixtures.json	file	PASS	pre-hackathon-research/sixth-round/records/mixtures.json	2f10e7bb6879f9604a2af8b57f7804ccbc2f245275cd43c449331b42118842a4	
+06	06-sources-oblique.json	file	PASS	pre-hackathon-research/sixth-round/records/oblique.json	fde001943d20c6c341c107addfa3f03eb4dd730fbdbc953cef6753bb8cd8aa4d	
+06	06-sources-order.json	file	PASS	pre-hackathon-research/sixth-round/records/order.json	9248e31904462cc2457826c4fc6e6b9854690036713d4a66653e2bacef4722a6	
+06	06-sources-relocate.json	file	PASS	pre-hackathon-research/sixth-round/records/relocate.json	57dc263510764bf86b4a84dd723a7e640169e28f9a4cfc56ab515cc1261e5d96	
+06	06-sources-signed_rows.json	file	PASS	pre-hackathon-research/sixth-round/records/signed_rows.json	2d504cb4274207a60e0f37845d47d57347f02690c34a9f18029583689365b316	
+07	07-bytes-primary	file	PASS	pre-hackathon-research/seventh-round/records/scaled-primary.json	0bd9ded94dbcc2bb55cce7fdcce8b3ebd00c5a3bae2b494dd945aefdf5363548	
+07	07-bytes-speed	file	PASS	pre-hackathon-research/seventh-round/records/scaled-speed.json	a070cff2f71baf387789288f1d4b1df9c6a6b4814acbc24b191724f44e03567b	
+07	07-bytes-tail	file	PASS	pre-hackathon-research/seventh-round/records/scaled-tail.json	ec93e776fbb20ae96d33aa8aaa00650a1052b1b811b899d0dd2b61ad538b6a2f	
+07	07-bytes-tail2	file	PASS	pre-hackathon-research/seventh-round/records/scaled-tail2.json	6aa71f97fd520285a48f459acc9eec059310a9a708204e732b853418ab0c2138	
+07	07-independent	file	PASS	pre-hackathon-research/seventh-round/records/independent.json	661215a20724eea61d6706fc36311024ceeb78747e08eae851cbc66ea6595b7a	
+07	07-lower	file	PASS	pre-hackathon-research/seventh-round/records/lower-scope.json	c4e74f84054e5d7cfd61fd9f2d5956710c03fc8739438840941974eff17d88fb	
+07	07-outer	test	PASS			
+07	07-outer-independent	file	PASS	pre-hackathon-research/seventh-round/records/outer-independent.json	824a9bfe90d02115f269ff9dea4fca7801950e7c7e4a373344bf02dabcb66a2f	
+07	07-pressure	test	PASS			
+07	07-pressure-independent	file	PASS	pre-hackathon-research/seventh-round/records/pressure-independent.json	406952b1a7d98bbbbf20e53e3da789c5612257afb24030bd5232326395453cd7	
+07	07-primary	test	PASS			
+07	07-reduced	calculation	PASS			
+07	07-reduced-pressure	file	PASS	pre-hackathon-research/seventh-round/records/scaled-pressure.json	2216279cd24b95a8cc5761a1351e00fb508dfc9d42f164a75d41d5dd044d51ce	
+07	07-scaled-confirmation	file	PASS	pre-hackathon-research/seventh-round/records/scaled-confirmation.json	5cf4cd41dc51076f61e4382fc2ac931c4a260a115dbf2d0f87d58c1f2f698b74	
+07	07-scaled-pressure	test	PASS			
+07	07-scaled-pressure-confirmation	file	PASS	pre-hackathon-research/seventh-round/records/scaled-pressure-confirmation.json	9563d48dea121f553e913d998ca6004cf7961bcf591d04863ece359fca897d6e	
+07	07-scaled-primary	test	PASS			
+07	07-scaled-speed	test	PASS			
+07	07-scaled-tail	test	PASS			
+07	07-scaled-tail2	test	PASS			
+07	07-speed	test	PASS			
+07	07-tail	test	PASS			
+07	07-tail2	test	PASS			
+08	08-catalogue-base-proof	file	PASS	pre-hackathon-research/eighth-round/records/catalogue-base-proof.json	242ab46caceb461ed087f78d61535f259bc2abd6602fd971a1262e74ee558050	
+08	08-catalogue-replay	file	PASS	pre-hackathon-research/eighth-round/records/catalogue-replay.json	f4a4f30f648fad86728f212068b1baed4fbf893f6ac7ec1a46d3b7c3a4c8f5a8	
+08	08-catalogue-shift-proof	file	PASS	pre-hackathon-research/eighth-round/records/catalogue-shift-proof.json	4694fdd667d9dd39829a086343f293ce413126e358f1c6fb5a11e6197f4ad1da	
+08	08-half-area	file	PASS	pre-hackathon-research/eighth-round/records/half-area.json	378f148cb3d427fa9283e4227db3d1c571b4f8380146490ef39893fac467c3f9	
+08	08-outer-area	file	PASS	pre-hackathon-research/eighth-round/records/outer-area.json	da77a08796b0e2db5babbee54b88063de58cf8a70660c63f508c9445a91a4f1b	
+08	08-positive-50-64	file	PASS	pre-hackathon-research/eighth-round/records/positive-50-64.json	b92b5177fc2471256438036cbfee358cbf94b850806e38d7f8b111870c5e1d97	
+09	09-bounded	file	PASS	pre-hackathon-research/ninth-round/records/bounded.json	9ba0a576eb0c35898c7a82b37cab78187558f564f24f690d5bad100e2cbca3a3	
+09	09-corruption	file	PASS	pre-hackathon-research/ninth-round/records/corruption.json	91ac76c9203229fe09612228bb92eeea45f93046bd5c57af929b9e886016926f	
+09	09-joint	file	PASS	pre-hackathon-research/ninth-round/records/joint-limits.json	0fc97e233013747429b4681b9342ce0a2534b8caf532b9e97ffeec7b404d19cd	
+10	10-rectangle-fine	file	PASS	pre-hackathon-research/tenth-round/records/rectangle-fine.json	ab8582b3a2c066b66e7584a61ea402465d4ec5c33bea7b2f54c5d36c588411a4	
+10	10-rectangle-proof	file	PASS	pre-hackathon-research/tenth-round/records/rectangle-proof.json	792dcd5495fac815965b46f427ee6913353bc376ccfba0463552b974f6403b8c	
+10	10-rectangle_scan_test	test	PASS			
+10	10-shapes	file	PASS	pre-hackathon-research/tenth-round/records/shape-limits.json	d9202418b895630cb6977033450c7a618438b36310a8a4f15b255e1c9f52334f	
+10	10-translated-proof	file	PASS	pre-hackathon-research/tenth-round/records/translated-proof.json	f256ae77695ec9f0c9903ca0409be78c0bfef48d657cfb02a070e8ada94ea24a	
+10	10-translated_test	test	PASS			
+11	11-coarse_ray.cc	source check	PASS	pre-hackathon-research/eleventh-round/research-only/pilot/coarse16/coarse_ray.cc	a287d9f73a51ca31112e5f545c79f440da9127ddc984dde98e4b8e527aab9460	The source matches the recorded digest. The search was not repeated.
+11	11-coarse_search.py	source check	PASS	pre-hackathon-research/eleventh-round/research-only/pilot/coarse16/coarse_search.py	5afd1077431571d404d8365ed17ddb008771bb34a616a0c02801e8d89d62aa8d	The source matches the recorded digest. The search was not repeated.
+12	12-archive-DMX3.0	radio input	PASS	gridPDFs.J0740+6620.DMX3.0.npz	baaa8b6e37dd43023b155961fdedff32483a9971eaae886e58d407a7f6411fb9	Checked archive length, MD5 and SHA-256.
+12	12-archive-DMX6.5	radio input	PASS	gridPDFs.J0740+6620.DMX6.5.npz	54aaaee04b5215f7171bf7b6d357b0549961dc9d09c6cf9bf700c25e278639e3	Checked archive length, MD5 and SHA-256.
+12	12-archive-DMXhybrid	radio input	PASS	gridPDFs.J0740+6620.DMXhybrid.npz	f152d5c58d63aa3fa02def906c25829ca15a65a71127da142367347c9a5dee00	Checked archive length, MD5 and SHA-256.
+12	12-archive-ModelAveraged	radio input	PASS	gridPDFs.J0740+6620.ModelAveraged.npz	6dc5570b0da094fb2e193335882f9812b598e67a6479ce5d3a68352f9624608e	Checked archive length, MD5 and SHA-256.
+12	12-grid	file	PASS	pre-hackathon-research/twelfth-round/records/mass-grid.json	3275a992915c4f3580022ac0202af47fbecdb4b0e48fbc59376044ea503f27b2	
+12	12-joint	file	PASS	pre-hackathon-research/twelfth-round/records/mass-joint.json	2c0b1ff7c526065c009cbc9e8520e86a6719d5f5c2e87265b90cff69847cd7e9	
+12	12-same-cells	test	PASS			
+12	12-tails	file	PASS	pre-hackathon-research/twelfth-round/records/mass-tails.json	1cd3333337fb42cbd27bf6f5297295d0ecf3d242ccda5e3c5c6e3d003a998d06	
+13	13-check_joint	test	PASS			
+13	13-compile-disk_bounds_test	compiler check	PASS			
+13	13-compile-warp_test	compiler check	PASS			
+13	13-disk	file	PASS	pre-hackathon-research/thirteenth-round/records/shapes/disk.json	25aa0d165054ba9ea9851087c04a47f70905f74f0e484e783f1a957eb7e1dea7	Only the outer.inc digest changed from the first replay. The final output matches the archived file.
+13	13-disk_bounds_test	test	PASS			
+13	13-guard-build-disk	calculation	PASS			
+13	13-guard-build-joint-disk	calculation	PASS			
+13	13-guard-build-warp4	calculation	PASS			
+13	13-guard-compile-disk_bounds_test	compiler check	PASS			
+13	13-guard-compile-warp_test	compiler check	PASS			
+13	13-guard-digest-disk	source check	PASS			Verified inputs_sha256/outer.inc against the corrected source.
+13	13-guard-digest-joint-disk	source check	PASS			Verified inputs_sha256/outer.inc against the corrected source.
+13	13-guard-digest-warp4	source check	PASS			Verified inputs_sha256/warped.cpp against the corrected source.
+13	13-guard-disk_bounds_test	test	PASS			
+13	13-guard-joint	test	PASS			
+13	13-guard-warp_test	test	PASS			
+13	13-inclined	file	PASS	pre-hackathon-research/thirteenth-round/records/tilted/inclined.json	4d8fb3e388d7c0282ef40e87b11329ccfc82687d56084d358a2fef3c3a54b777	
+13	13-joint-disk	file	PASS	pre-hackathon-research/thirteenth-round/records/shapes/joint-disk.json	e488aa5edfc0f86e73b848ca288e1a35a303cb3b36bd2e1134f37861be745736	Only the outer.inc digest changed from the first replay. The final output matches the archived file.
+13	13-tilted	file	PASS	pre-hackathon-research/thirteenth-round/records/tilted/tilted.json	1ff8aef0b09a9cd3b7e705e1e68c9c62f43077377da5ee452ee4be17841cd076	
+13	13-warp4	file	PASS	pre-hackathon-research/thirteenth-round/records/shapes/warp4.json	94155b4b0c5052901ef17355a19e728600fed4eed80cd1248540005955eda675	Only the warped.cpp digest changed from the first replay. The final output matches the archived file.
+13	13-warp_test	test	PASS			
+14	14-coefficients	file	PASS	pre-hackathon-research/fourteenth-round/records/critical/thresholds.json	f68354c6ed5197ac31f2252b6617297ce79d7ab41d0aa6842c3684ae71d4795e	
+14	14-compact-bridge	test	PASS			
+14	14-compact-primary	test	PASS			
+14	14-compact-second	test	PASS			
+14	14-critical-bridge	test	PASS			
+14	14-critical-primary	test	PASS			
+14	14-critical-second	file	PASS	pre-hackathon-research/fourteenth-round/records/critical/replay.json	ff00ed71d234deb830fe33bb25defc0fe20c84e0634f4362908f0525ee95a8c9	
+14	14-crusts	file	PASS	pre-hackathon-research/fourteenth-round/records/dilute/crusts.json	7146151f94d44ef5d0e78f86a3217eaf681fec58cb793c598aee0c706f7bbab8	
+14	14-dilute	file	PASS	pre-hackathon-research/fourteenth-round/records/dilute/dilute.json	fa31443807ff0b06d982de634d24ee8d22656fe6b3570ceafda1f2e6ad10d195	
+14	14-dilute_independent	file	PASS	pre-hackathon-research/fourteenth-round/records/dilute/dilute_independent.json	93b008d2f36820fd7732d5edfd1750785102afc26504cfdcd12ac82facf9d1ab	
+14	14-lane_emden	file	PASS	pre-hackathon-research/fourteenth-round/records/dilute/lane_emden.json	ad948195b14d986fa7ebc419a6e97a18abf6f99426d25640fcbdf76a4742c661	
+14	14-radius	file	PASS	pre-hackathon-research/fourteenth-round/records/compact/radius.json	1f62da43feb03f570a4e0e802b5b0a732ed896d808205518dece118afa733b84	
+14	14-rest	file	PASS	pre-hackathon-research/fourteenth-round/records/rest/rest_energy.json	1aee30827ff0687bf53f58234ff438db248c610deb1f56a1d00bd0520e0b7ffd	
+14	14-trial_density	file	PASS	pre-hackathon-research/fourteenth-round/records/dilute/trial_density.json	3922d42b0f00b7cfd5efd2d44892e801f713041d742fcef6f275a4bb2a30c46e	
+15	15-common	calculation	PASS			
+15	15-common-A-10.checked.json	file	PASS	pre-hackathon-research/fifteenth-round/records/common-A-10.checked.json	0616b9120c3a4caf9b731d1c0a879a8563cfb26a5a1a599b7968e6fc6c84e6db	
+15	15-common-A-1_100000000.checked.json	file	PASS	pre-hackathon-research/fifteenth-round/records/common-A-1_100000000.checked.json	eaf2602b7ecc144496ff161e8e137d27531dcd2c907eda7160f9a3bb908fea9a	
+15	15-common-A-50.checked.json	file	PASS	pre-hackathon-research/fifteenth-round/records/common-A-50.checked.json	69ef178c51a53a4eec040d8c649022981128092fcd9026f450c2c956ca6171af	
+15	15-common-B-10.checked.json	file	PASS	pre-hackathon-research/fifteenth-round/records/common-B-10.checked.json	c46fa4ebf44c8b53a24e9b5f0f210de24d505a9f0fc9988a325e7f4582f629ba	
+15	15-common-B-1_100000000.checked.json	file	PASS	pre-hackathon-research/fifteenth-round/records/common-B-1_100000000.checked.json	f60932a7a10aa3fb08bf9746cebc72a186d86c22ed0fde4d59f8ca1783897046	
+15	15-common-B-50.checked.json	file	PASS	pre-hackathon-research/fifteenth-round/records/common-B-50.checked.json	adb8ed122ee0c99848bf2982c0f592b2335f2cb4cb2792e8d34f1c209d3cf263	
+15	15-mean-20000-0.checked.json	file	PASS	pre-hackathon-research/fifteenth-round/records/mean-20000-0.checked.json	0b215ba70a8879f0c0e4e00d888c68cc64bc7cf15fe7a44a35bb1c7557b9803b	
+15	15-mean-40000-0.checked.json	file	PASS	pre-hackathon-research/fifteenth-round/records/mean-40000-0.checked.json	f1dd74b31455a144ad15f0a18bed937287173bfd0b1925cc3bb4a8ea5b41c9a6	
+15	15-mean-40000-1000.checked.json	file	PASS	pre-hackathon-research/fifteenth-round/records/mean-40000-1000.checked.json	801b0247c65d891a7931997ccd8ef5ac90d344933fd23f10d56befa6a9bbe853	
+15	15-mean-40000-10000.checked.json	file	PASS	pre-hackathon-research/fifteenth-round/records/mean-40000-10000.checked.json	335f7ba80aa03459b65b730d62ec9c9f77eeff1a33c03e939232efafcb7b529b	
+15	15-mean-40000-20000.checked.json	file	PASS	pre-hackathon-research/fifteenth-round/records/mean-40000-20000.checked.json	4fde59a9539016badfbccd2ecb24560a701f6545379b7655de7d8e433c45626e	
+15	15-mean-40000-40000.checked.json	file	PASS	pre-hackathon-research/fifteenth-round/records/mean-40000-40000.checked.json	f4126e55da4049ed9efed07deab706fd6a8cf8075341062f783965fd849718f1	
+15	15-mean-40000-5000.checked.json	file	PASS	pre-hackathon-research/fifteenth-round/records/mean-40000-5000.checked.json	69824511d6c951ee0e1c025f27b3b9a96fa153f22b5a288ccbae99c41cea5d3d	
+15	15-mean-60000-0.checked.json	file	PASS	pre-hackathon-research/fifteenth-round/records/mean-60000-0.checked.json	c3b8355149ace605a86b708f8c65594c3e1a12f7d02c8213e1777709a4d81368	
+15	15-range.checked.json	file	PASS	pre-hackathon-research/fifteenth-round/records/range.checked.json	d695a138e76d10c192dd814e79acde4c6eadf8f5a64c6cd7373d3c32835d5b10	
+15	15-sha256	input check	PASS			
+15	15-symmetric-40000-0.checked.json	file	PASS	pre-hackathon-research/fifteenth-round/records/symmetric-40000-0.checked.json	02e05e27f4ccaf5143e133795d4993158f6cf0ae82ad98a41d3d40b04c47e2d3	
+15	15-uniform_range	calculation	PASS			
+15	15-verify	calculation	PASS			
+16	16-core-nominal.json	file	PASS	pre-hackathon-research/sixteenth-round/records/core/nominal.json	c2dc56f7b87e383cba9b91c830d2330941a7224917598d96f473be2eb38f539a	Exact output text and UTF-8 bytes with unchanged line endings.
+16	16-differences-all_rows.json	file	PASS	pre-hackathon-research/sixteenth-round/records/differences/all_rows.json	7caf89c2d1117fd6545efaf9635ac1848c6e574fc3eb16bb740958be16370909	Exact output text and UTF-8 bytes with unchanged line endings.
+16	16-differences-shifts.json.gz	file	PASS	pre-hackathon-research/sixteenth-round/records/differences/shifts.json.gz	482e71f7f4a2fce3c77873f32aab467ebbc6295c242c5711e75eb59a748f5281	Matched expanded bytes. Recompression with mtime 0 reproduced the complete gzip file.
+16	16-hashes-core	input check	PASS			
+16	16-hashes-differences	input check	PASS			
+16	16-hashes-minimum	input check	PASS			
+16	16-hashes-patches	input check	PASS			
+16	16-hashes-sensitivity	input check	PASS			
+16	16-midpoints	file	PASS	pre-hackathon-research/sixteenth-round/records/core/mid.json.gz	5ca883a77ab3121440f8435244fc000676bdb59ebd8ac958a1fbb43d7408a112	
+16	16-minimum-minimum-checked.json	file	PASS	pre-hackathon-research/sixteenth-round/records/minimum/minimum-checked.json	d38dc102bf0d9dddece4d5e81a8d8ec4aac3aa000a0eba4d3d2e64585c950ff3	Exact output text and UTF-8 bytes with unchanged line endings.
+16	16-patches-compact.checked.json	file	PASS	pre-hackathon-research/sixteenth-round/records/patches/compact.checked.json	3ae651ec85353157a0f1f394c74e514105ae183af66709670bfb3a481358e461	Exact output text and UTF-8 bytes with unchanged line endings.
+16	16-patches-larger.checked.json	file	PASS	pre-hackathon-research/sixteenth-round/records/patches/larger.checked.json	5a70321f7391e1c93f38629a0b6ddbfd4d9ddae35ab91c1d16f7168f8f53c692	Exact output text and UTF-8 bytes with unchanged line endings.
+16	16-scale-label	file	PASS	pre-hackathon-research/sixteenth-round/records/core/positive.json	f1aad0639a2b9be472fa22bd33347c6ebf8a9e0a300bd0b7e6e23c874200e46b	Rechecked the scale range and the number of sampling rules.
+16	16-sensitivity-bounds.json	file	PASS	pre-hackathon-research/sixteenth-round/records/sensitivity/bounds.json	74ef3edaafe2e6bb0f55fe2b7307ab353f72f6728bd50b144f4ea27f20536dd2	Exact output text and UTF-8 bytes with unchanged line endings.

@@ -1,0 +1,927 @@
+{
+  "reference": "lensing-research.json",
+  "reference_sha256": "e90fbb7d50dc5769e8074258db54202ce30d89949b1c4e63ea242961e7d31f3d",
+  "box_micro": [
+    1199750,
+    1200250,
+    -178500,
+    -177500
+  ],
+  "cap": 32,
+  "signal_denominator": 1000000000,
+  "weight_denominator": 10000000000,
+  "scope": [
+    "Use the parameters, rays, detector, 13 foreground columns, signed point spread function, radii and shift limits from the reference. Hold all other parameters fixed.",
+    "All bounds hold throughout the closed box. Each bound permits the source, foreground, sky and shifts to change at each point. Only the sum of the nonnegative source and foreground amplitudes has a cap. The constant sky can have either sign.",
+    "Indices start at zero. Node i on the N by N grid has row floor(i/N) and column i mod N. Coordinates increase with row and column. Edge names refer to array coordinates.",
+    "Each bound concerns a sum of model coefficients. It gives no confidence level or physical flux. The position depends on the grid and source basis.",
+    "The two three-node targets share the y coordinates (-27, -21, -15) / 115 arcsec. Their x coordinates are 81 / 115 and 87 / 115 arcsec for N = 28 and 30 respectively. The masks and shift assumptions differ. No individual node is asserted to be mandatory."
+  ],
+  "replay": {
+    "raw_F277W_hashes_matched": 4,
+    "blank_stamps": 676,
+    "negative_psf_entries": 349,
+    "dense_pixel_count": 588,
+    "original_pixel_prefix": 140,
+    "contrasts_after_pixels": 8,
+    "radii_matched": 596,
+    "systematic_limits_matched": 588,
+    "data_intervals_matched": 596,
+    "method": "Use the exact rational values of the binary64 ray coefficients, including their signs. Bound each bilinear hat on the rectangle. Use 52 fractional bits for each foreground sample. Normalize the signed kernel by its exact sum. Subtract kernel rows for the contrasts before interval multiplication. Apply each systematic shift to its pixel and all related contrasts. Check the residual against the exact observation. The original fit intervals enclose this calculation with at most one extra signal unit per endpoint.",
+    "fits": [
+      {
+        "record": "dense.results[4]",
+        "N": 28,
+        "min_slack": 6903669,
+        "max_shift_fraction_approx": 0.9218758894110444,
+        "sum_amplitudes_x1e10": 319899999999,
+        "sky_x1e10": -150000000,
+        "ring_sum_x1e10": 273534105987,
+        "max_abs_error_upper_difference": 1
+      },
+      {
+        "record": "dense.results[3]",
+        "N": 30,
+        "min_slack": 27330536,
+        "max_shift_fraction_approx": 0.5441045127941061,
+        "sum_amplitudes_x1e10": 319900000001,
+        "sky_x1e10": -150000000,
+        "ring_sum_x1e10": 158074930809,
+        "max_abs_error_upper_difference": 1
+      },
+      {
+        "record": "wider_source_tests[0]",
+        "N": 30,
+        "min_slack": 9436912,
+        "max_shift_fraction_approx": 0,
+        "sum_amplitudes_x1e10": 319899999997,
+        "sky_x1e10": 150000000,
+        "ring_sum_x1e10": 174321380319,
+        "max_abs_error_upper_difference": 1
+      }
+    ]
+  },
+  "proof": [
+    "Let m be the maximum projection upper bound among the target columns. Let c be the maximum of zero and all other column upper bounds. Let s be the sum of the target coefficients.",
+    "Sky cancels because the pixel weights sum to zero. Let D = projected_data - stat - sysmult * systematic - numerical. Then D <= c * (32 - s) + m * s. Thus s >= (D - 32 * c) / (m - c) when m > c. All recorded ratios have a positive numerator and denominator.",
+    "For a ring extension use the reference weight vector and projected allowances without change. Use the listed upper bounds for the new ring in row-major order. Shift each original source node by one row and one column. The original source and foreground projections remain valid. These bounds use 140 pixels and eight contrasts. They apply to the denser mask because it includes those same constraints.",
+    "For each additional projection the weights use dense array indices. Pixels are 0 to 587. Contrasts are 588 to 595. Index 591 denotes the fourth contrast on either mask. All unlisted weights are zero. Divide the integer weights by the weight denominator. Use the 35-bit ray bounds and 38-bit model columns from the reference. Combine contrast and pixel weights for the systematic allowance and signed kernel. Use separate contrast weights for statistical radii. Project the kernel first. Apply the signs of that projection to the interval model columns. Round the data down. Round the allowances and column projections up. Reserve one more signal unit. The required sum is at least net / divisor."
+  ],
+  "ring_extensions": [
+    {
+      "N": 28,
+      "weight_record": "capped_exclusions[2]",
+      "sysmult": 1,
+      "inner_max": 396094,
+      "outer_upper": [
+        4755,
+        7816,
+        3579,
+        -8040,
+        -6893,
+        -9719,
+        -9534,
+        -12976,
+        -17463,
+        -16195,
+        -2562,
+        2548,
+        9622,
+        21144,
+        26160,
+        22366,
+        7243,
+        11873,
+        24637,
+        11877,
+        14023,
+        34512,
+        50702,
+        71420,
+        71365,
+        61727,
+        56702,
+        44873,
+        -2191,
+        29103,
+        -10229,
+        24527,
+        -2764,
+        2862,
+        1841,
+        101893,
+        -4345,
+        295220,
+        -10851,
+        647338,
+        -10024,
+        1262218,
+        -12107,
+        3120583,
+        -7808,
+        11097993,
+        5642,
+        18936151,
+        13667,
+        14552786,
+        679,
+        6194718,
+        10665,
+        2450865,
+        3005,
+        1112876,
+        -3718,
+        348693,
+        -4192,
+        286026,
+        -7771,
+        207431,
+        -13992,
+        156257,
+        -15116,
+        87239,
+        -18547,
+        32129,
+        -39172,
+        -18605,
+        -29202,
+        -177,
+        -20043,
+        41704,
+        -7844,
+        55176,
+        -184,
+        70240,
+        7099,
+        31683,
+        2903,
+        -1502,
+        -10306,
+        -19437,
+        -31672,
+        -39536,
+        -42859,
+        -44890,
+        -74898,
+        -147412,
+        -136763,
+        -293739,
+        -123156,
+        -87382,
+        -176780,
+        -34253,
+        -86400,
+        -23495,
+        -31319,
+        8815,
+        79940,
+        55081,
+        191600,
+        114771,
+        187210,
+        37927,
+        100665,
+        31365
+      ],
+      "targets": [
+        {
+          "indices": "outermost ring",
+          "max_inside": 18936151,
+          "max_other": 396094,
+          "net": 40106117,
+          "divisor": 18540057
+        },
+        {
+          "indices": [
+            195,
+            223,
+            251,
+            279,
+            307,
+            335,
+            363,
+            391,
+            419
+          ],
+          "max_inside": 18936151,
+          "max_other": 396094,
+          "net": 40106117,
+          "divisor": 18540057
+        },
+        {
+          "indices": [
+            251,
+            279,
+            307,
+            335,
+            363,
+            391
+          ],
+          "max_inside": 18936151,
+          "max_other": 1262218,
+          "net": 12390149,
+          "divisor": 17673933
+        }
+      ]
+    },
+    {
+      "N": 30,
+      "weight_record": "capped_exclusions[0]",
+      "sysmult": 0,
+      "inner_max": 1281744,
+      "outer_upper": [
+        -1221,
+        -507,
+        26816,
+        24840,
+        69563,
+        6489,
+        91396,
+        173934,
+        67108,
+        62098,
+        55951,
+        9158,
+        13140,
+        -2571,
+        15976,
+        9562,
+        30576,
+        59132,
+        59779,
+        100143,
+        80701,
+        166761,
+        114443,
+        143714,
+        109662,
+        65655,
+        35784,
+        3703,
+        -26145,
+        -22721,
+        25712,
+        -46051,
+        173784,
+        -123089,
+        59193,
+        -237207,
+        -2594,
+        -364232,
+        691754,
+        -371864,
+        669675,
+        -364109,
+        1696485,
+        -573084,
+        1209822,
+        -495866,
+        1366920,
+        3479048,
+        1262978,
+        12602139,
+        1241459,
+        14518236,
+        1611540,
+        7873207,
+        1656592,
+        3763029,
+        1456135,
+        725961,
+        741619,
+        240699,
+        803150,
+        110876,
+        327181,
+        57054,
+        352668,
+        11588,
+        223189,
+        -41287,
+        194852,
+        -37592,
+        188133,
+        -27404,
+        189589,
+        37180,
+        161288,
+        103861,
+        156798,
+        475028,
+        41332,
+        847180,
+        203976,
+        641231,
+        70488,
+        294029,
+        16029,
+        82221,
+        51895,
+        -198,
+        18125,
+        70671,
+        131619,
+        111095,
+        192032,
+        332215,
+        615872,
+        534672,
+        474198,
+        1379803,
+        204560,
+        1584149,
+        274486,
+        1181861,
+        718502,
+        438005,
+        1388734,
+        1055561,
+        682248,
+        712844,
+        581504,
+        939146,
+        198196,
+        918605,
+        106144,
+        597,
+        557,
+        653
+      ],
+      "targets": [
+        {
+          "indices": "outermost ring",
+          "max_inside": 14518236,
+          "max_other": 1281744,
+          "net": 47264597,
+          "divisor": 13236492
+        },
+        {
+          "indices": [
+            299,
+            329,
+            359,
+            389,
+            419
+          ],
+          "max_inside": 14518236,
+          "max_other": 1696485,
+          "net": 33992885,
+          "divisor": 12821751
+        }
+      ]
+    }
+  ],
+  "additional_projections": [
+    {
+      "N": 28,
+      "n_pixels": 588,
+      "sysmult": 1,
+      "indices": [
+        279,
+        307,
+        335
+      ],
+      "w_nonzero_dense_order": [
+        [
+          13,
+          1
+        ],
+        [
+          40,
+          40339160
+        ],
+        [
+          63,
+          36542129
+        ],
+        [
+          68,
+          10000000000
+        ],
+        [
+          76,
+          -38500330
+        ],
+        [
+          85,
+          41891040
+        ],
+        [
+          102,
+          -103807
+        ],
+        [
+          111,
+          32045066
+        ],
+        [
+          182,
+          -4810703778
+        ],
+        [
+          327,
+          -2328475281
+        ],
+        [
+          341,
+          -87463159
+        ],
+        [
+          375,
+          -1133946379
+        ],
+        [
+          395,
+          -400230640
+        ],
+        [
+          396,
+          -884098141
+        ],
+        [
+          411,
+          -467295881
+        ],
+        [
+          591,
+          1264557776
+        ]
+      ],
+      "max_other": 806957,
+      "max_inside": 38200770,
+      "projected_data": 478405723,
+      "stat": 197791290,
+      "systematic": 217977888,
+      "numerical": 1,
+      "net": 36813920,
+      "divisor": 37393813
+    },
+    {
+      "N": 30,
+      "n_pixels": 140,
+      "sysmult": 0,
+      "indices": [
+        329,
+        359,
+        389
+      ],
+      "w_nonzero_dense_order": [
+        [
+          28,
+          -1
+        ],
+        [
+          34,
+          1254637002
+        ],
+        [
+          35,
+          816450169
+        ],
+        [
+          47,
+          2196854902
+        ],
+        [
+          67,
+          -7842705007
+        ],
+        [
+          69,
+          -4888946929
+        ],
+        [
+          70,
+          4471211837
+        ],
+        [
+          71,
+          1549910308
+        ],
+        [
+          75,
+          469714572
+        ],
+        [
+          98,
+          589485294
+        ],
+        [
+          104,
+          1012579802
+        ],
+        [
+          105,
+          97759437
+        ],
+        [
+          111,
+          273048614
+        ],
+        [
+          591,
+          10000000000
+        ]
+      ],
+      "max_other": 7782670,
+      "max_inside": 35447529,
+      "projected_data": 602020001,
+      "stat": 329957472,
+      "systematic": 485971783,
+      "numerical": 1,
+      "net": 23017088,
+      "divisor": 27664859
+    },
+    {
+      "N": 28,
+      "n_pixels": 588,
+      "sysmult": 1,
+      "indices": [
+        251,
+        279,
+        307,
+        335,
+        363,
+        391
+      ],
+      "w_nonzero_dense_order": [
+        [
+          13,
+          2
+        ],
+        [
+          40,
+          57304043
+        ],
+        [
+          56,
+          -257227750
+        ],
+        [
+          63,
+          47431249
+        ],
+        [
+          68,
+          10000000000
+        ],
+        [
+          76,
+          -24310690
+        ],
+        [
+          85,
+          55165757
+        ],
+        [
+          102,
+          -13090818
+        ],
+        [
+          111,
+          41915137
+        ],
+        [
+          170,
+          -4551709528
+        ],
+        [
+          182,
+          -2528747060
+        ],
+        [
+          303,
+          -271378265
+        ],
+        [
+          341,
+          -248134285
+        ],
+        [
+          375,
+          -1970640986
+        ],
+        [
+          411,
+          -336576806
+        ],
+        [
+          591,
+          1901478695
+        ]
+      ],
+      "max_other": 838360,
+      "max_inside": 39753850,
+      "projected_data": 553523108,
+      "stat": 204897978,
+      "systematic": 230805726,
+      "numerical": 1,
+      "net": 90991883,
+      "divisor": 38915490
+    },
+    {
+      "N": 28,
+      "n_pixels": 588,
+      "sysmult": 1,
+      "indices": [
+        27,
+        55,
+        83,
+        111,
+        139,
+        167,
+        195,
+        223,
+        251,
+        279,
+        307,
+        335,
+        363,
+        391,
+        419,
+        447,
+        475,
+        503,
+        531,
+        559,
+        587,
+        615,
+        643,
+        671,
+        699,
+        727,
+        755,
+        783
+      ],
+      "w_nonzero_dense_order": [
+        [
+          40,
+          59335203
+        ],
+        [
+          56,
+          -337600584
+        ],
+        [
+          63,
+          48562960
+        ],
+        [
+          68,
+          10000000000
+        ],
+        [
+          76,
+          -24113242
+        ],
+        [
+          85,
+          56571545
+        ],
+        [
+          102,
+          -18998122
+        ],
+        [
+          111,
+          42889385
+        ],
+        [
+          170,
+          -5390245628
+        ],
+        [
+          182,
+          -2039961255
+        ],
+        [
+          341,
+          -239568542
+        ],
+        [
+          375,
+          -1971169353
+        ],
+        [
+          410,
+          -185702367
+        ],
+        [
+          591,
+          1978518037
+        ]
+      ],
+      "max_other": 862000,
+      "max_inside": 40157853,
+      "projected_data": 563196096,
+      "stat": 205746138,
+      "systematic": 232155588,
+      "numerical": 1,
+      "net": 97710369,
+      "divisor": 39295853
+    },
+    {
+      "N": 30,
+      "n_pixels": 140,
+      "sysmult": 0,
+      "indices": [
+        269,
+        299,
+        329,
+        359,
+        389,
+        419
+      ],
+      "w_nonzero_dense_order": [
+        [
+          28,
+          250276096
+        ],
+        [
+          34,
+          504566756
+        ],
+        [
+          35,
+          449050754
+        ],
+        [
+          40,
+          309949077
+        ],
+        [
+          47,
+          1416022117
+        ],
+        [
+          64,
+          308285086
+        ],
+        [
+          65,
+          260409178
+        ],
+        [
+          67,
+          -6267852346
+        ],
+        [
+          70,
+          2230094512
+        ],
+        [
+          71,
+          772146927
+        ],
+        [
+          74,
+          264258243
+        ],
+        [
+          75,
+          187953062
+        ],
+        [
+          78,
+          -2212166490
+        ],
+        [
+          98,
+          274682441
+        ],
+        [
+          104,
+          457740631
+        ],
+        [
+          105,
+          621010572
+        ],
+        [
+          111,
+          173573384
+        ],
+        [
+          591,
+          10000000000
+        ]
+      ],
+      "max_other": 4258191,
+      "max_inside": 40186944,
+      "projected_data": 500837072,
+      "stat": 252137765,
+      "systematic": 388534102,
+      "numerical": 1,
+      "net": 112437194,
+      "divisor": 35928753
+    },
+    {
+      "N": 30,
+      "n_pixels": 140,
+      "sysmult": 0,
+      "indices": "outermost ring",
+      "w_nonzero_dense_order": [
+        [
+          28,
+          201795214
+        ],
+        [
+          34,
+          514070213
+        ],
+        [
+          35,
+          643113268
+        ],
+        [
+          40,
+          222485346
+        ],
+        [
+          47,
+          1352522907
+        ],
+        [
+          63,
+          187399708
+        ],
+        [
+          64,
+          268381588
+        ],
+        [
+          65,
+          213914423
+        ],
+        [
+          67,
+          -6358397664
+        ],
+        [
+          70,
+          2733182164
+        ],
+        [
+          71,
+          914754417
+        ],
+        [
+          74,
+          96628911
+        ],
+        [
+          75,
+          138901628
+        ],
+        [
+          78,
+          -2381809518
+        ],
+        [
+          85,
+          166985990
+        ],
+        [
+          92,
+          46424480
+        ],
+        [
+          98,
+          132829905
+        ],
+        [
+          99,
+          32257079
+        ],
+        [
+          104,
+          412385592
+        ],
+        [
+          105,
+          67690882
+        ],
+        [
+          111,
+          144457366
+        ],
+        [
+          122,
+          250026101
+        ],
+        [
+          591,
+          10000000000
+        ]
+      ],
+      "max_other": 3512949,
+      "max_inside": 39869406,
+      "projected_data": 499380223,
+      "stat": 256884410,
+      "systematic": 393881079,
+      "numerical": 1,
+      "net": 130081444,
+      "divisor": 36356457
+    }
+  ]
+}

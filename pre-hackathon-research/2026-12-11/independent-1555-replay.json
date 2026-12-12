@@ -1,0 +1,32 @@
+{
+  "input_sha256": "05d522a8593d4fc442007b3488c8ba53af1873e16e31ab002be4f05d1f14c394",
+  "description": "Independent replay of the sharper crossing inequalities using the earlier stellar comparison implementation. No stellar search or optimisation. This does not validate the observational assumptions.",
+  "physical_checks": {
+    "least_tabulated_ratio": "167800/2163",
+    "least_polytropic_ratio": "1053859006/16073253",
+    "lower_bound_four_pi": "166692838939068259684112/13264995059967041015625",
+    "low_prefactor": "13591644286170159/250000000000000",
+    "high_prefactor": "21746846811981416637/400000000000000000"
+  },
+  "density_over_nsat": "1.55498846976",
+  "mass_target_solar": "2.0799995",
+  "low": {
+    "count": 38,
+    "shells": 128,
+    "first_contradiction_identical_count": 38,
+    "max_passes": 25,
+    "smallest_excess_lower_numerator": "111104738463938452885084376946",
+    "excess_denominator": "10000000000000000000000000000000000",
+    "strict_density_rejections": 38
+  },
+  "high": {
+    "count": 85,
+    "shells": 480,
+    "first_contradiction_identical_count": 85,
+    "max_passes": 116,
+    "smallest_excess_lower_numerator": "338159857184657309263818539258",
+    "excess_denominator": "10000000000000000000000000000000000",
+    "strict_density_rejections": 85
+  },
+  "result": "PASS"
+}

@@ -1,0 +1,78 @@
+{
+ "files": {
+  "primary": {
+   "proof.md": "f6e05d52af044bd4b2bd8a4f30c2fc2e72f41942b818a705ff286f9c0ebacf8a",
+   "check.py": "eb9764c54e752b7b32814da6e918fd8ba997afda689d840f3f2da4e014a51b75",
+   "primary.json": "a0f00afe30bb82f4a29187c3e9ff287134bf001e995b9b67aa0d0857117f4359",
+   "speed.json": "03ac42dc1fe767cfabfb0628bd4cae0e6b9cc73c0e823315c735839cb03dead6",
+   "tail_check.py": "c614fe37b1270933957c42073cbe526ec6d3132cab8454789bf5dda5e4f80d51",
+   "tail.json": "f16703c91fe8dfee5910676b7f998abfbe447a9c0c428d75e29075b2a7e037c0",
+   "tail2.json": "b460e9c03b13f2cf0b533b2cd1a3a57ee92458aa5c796f6bd3613788d75cc7a3",
+   "independent.py": "bde9c39a7568fdc8107173d858a910c506b054bf5695055e26a56676f24ff3c1",
+   "independent.json": "661215a20724eea61d6706fc36311024ceeb78747e08eae851cbc66ea6595b7a"
+  },
+  "pressure": {
+   "pressure-proof.md": "57bd2a5d2cbb52e2d8ee96c771a0e318dded39062389854edaf1d032858f356e",
+   "pressure_check.py": "cdd28a7445dad10d9d55ed11b226566451bfcb5fe58cbd1e231cbde6902af5c5",
+   "pressure.json": "350ad44b7ef1fbfd4874d451e1b88219769088d22991218db2ab95d310a926be",
+   "pressure-independent.json": "406952b1a7d98bbbbf20e53e3da789c5612257afb24030bd5232326395453cd7"
+  },
+  "variable": {
+   "outer-proof.md": "c41d5425e191d735d2e240e4fa4fe41813a8cb30057b48b557ff0773f3bc530c",
+   "outer_check.py": "3a4bf4ba15d0096a63705b87068c9ceaa502efac17ee54862e6a6f8ab083e5c6",
+   "outer.json": "720d21dbf731a31564739406639367b018c74d663228394bdd49860810fdc8d8",
+   "outer_independent.py": "2942230343dd179c8b2fb513c1bbdce1624dd85bf07280dca5b055fe1c458c93",
+   "outer-independent.json": "824a9bfe90d02115f269ff9dea4fca7801950e7c7e4a373344bf02dabcb66a2f"
+  },
+  "lower": {
+   "lower-scope.md": "ee9ea1b56e52f57baf269710ef86b5aca619a829d4f71be2ce49e3cf089066b4",
+   "lower_scope.py": "7425a8db87ccc9a108ccd3a0bef9295c90ad5c8fdbc3211239de5dbd3951ea2f",
+   "lower-scope.json": "c4e74f84054e5d7cfd61fd9f2d5956710c03fc8739438840941974eff17d88fb"
+  },
+  "scaled": {
+   "scale_check.py": "4ca3b5809d85f8cdcd2acbff0929113118184901826b88a4f89677743c79d452",
+   "scaled-primary.json": "0bd9ded94dbcc2bb55cce7fdcce8b3ebd00c5a3bae2b494dd945aefdf5363548",
+   "scaled-speed.json": "a070cff2f71baf387789288f1d4b1df9c6a6b4814acbc24b191724f44e03567b",
+   "scaled-tail.json": "ec93e776fbb20ae96d33aa8aaa00650a1052b1b811b899d0dd2b61ad538b6a2f",
+   "scaled-tail2.json": "6aa71f97fd520285a48f459acc9eec059310a9a708204e732b853418ab0c2138",
+   "scaled-confirmation.json": "5cf4cd41dc51076f61e4382fc2ac931c4a260a115dbf2d0f87d58c1f2f698b74"
+  },
+  "scaled_pressure": {
+   "scale_pressure.py": "7b2dcd3609504974c9200de145ecf706a1cd399d03d4de7c88115176a80a11a0",
+   "scaled-pressure.json": "2216279cd24b95a8cc5761a1351e00fb508dfc9d42f164a75d41d5dd044d51ce",
+   "scaled-pressure-confirmation.json": "9563d48dea121f553e913d998ca6004cf7961bcf591d04863ece359fca897d6e"
+  }
+ },
+ "primary": {
+  "cases": 17,
+  "total_mass": 754,
+  "bridges": 99,
+  "core": 1720
+ },
+ "pressure": {
+  "cases": 2,
+  "total_mass": 87,
+  "bridges": 8,
+  "core": 769
+ },
+ "variable": {
+  "cases": 3,
+  "volume": 78,
+  "bridges": 186,
+  "core": 272
+ },
+ "scaled": {
+  "cases": 17,
+  "mass_factor": "9999/10000",
+  "total_mass": 754,
+  "bridges": 99,
+  "core": 1785
+ },
+ "scaled_pressure": {
+  "cases": 2,
+  "mass_factor": "9999/10000",
+  "total_mass": 87,
+  "bridges": 8,
+  "core": 794
+ }
+}

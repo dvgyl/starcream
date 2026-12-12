@@ -1,0 +1,132 @@
+{
+  "midpoint_count": 8192,
+  "scale": 1208925819614629174706176,
+  "records": [
+    {
+      "minimum_n": [
+        2,
+        5
+      ],
+      "minimum_rho": [
+        19,
+        20
+      ],
+      "cost_upper_million": 1173475,
+      "original_s_million": 94623,
+      "joint_s_million": 147825,
+      "fine_s_million": 181399
+    },
+    {
+      "minimum_n": [
+        2,
+        5
+      ],
+      "minimum_rho": [
+        9,
+        10
+      ],
+      "cost_upper_million": 1228201,
+      "original_s_million": 68136,
+      "joint_s_million": 123819,
+      "fine_s_million": 158959
+    },
+    {
+      "minimum_n": [
+        2,
+        5
+      ],
+      "minimum_rho": [
+        17,
+        20
+      ],
+      "cost_upper_million": 1315995,
+      "original_s_million": 25645,
+      "joint_s_million": 85308,
+      "fine_s_million": 122960
+    },
+    {
+      "minimum_n": [
+        2,
+        5
+      ],
+      "minimum_rho": [
+        4,
+        5
+      ],
+      "cost_upper_million": 1436499,
+      "original_s_million": -32678,
+      "joint_s_million": 32449,
+      "fine_s_million": 73549
+    },
+    {
+      "minimum_n": [
+        2,
+        5
+      ],
+      "minimum_rho": [
+        31,
+        40
+      ],
+      "cost_upper_million": 1507087,
+      "original_s_million": -66841,
+      "joint_s_million": 1485,
+      "fine_s_million": 44605
+    },
+    {
+      "minimum_n": [
+        2,
+        5
+      ],
+      "minimum_rho": [
+        3,
+        4
+      ],
+      "cost_upper_million": 1584729,
+      "original_s_million": -104419,
+      "joint_s_million": -32573,
+      "fine_s_million": 12769
+    },
+    {
+      "minimum_n": [
+        1,
+        3
+      ],
+      "minimum_rho": [
+        19,
+        20
+      ],
+      "cost_upper_million": 1453801,
+      "original_s_million": -41051,
+      "joint_s_million": 24859,
+      "fine_s_million": 66454
+    },
+    {
+      "minimum_n": [
+        1,
+        3
+      ],
+      "minimum_rho": [
+        9,
+        10
+      ],
+      "cost_upper_million": 1500466,
+      "original_s_million": -63637,
+      "joint_s_million": 4389,
+      "fine_s_million": 47320
+    },
+    {
+      "minimum_n": [
+        1,
+        3
+      ],
+      "minimum_rho": [
+        17,
+        20
+      ],
+      "cost_upper_million": 1577488,
+      "original_s_million": -100915,
+      "joint_s_million": -29396,
+      "fine_s_million": 15738
+    }
+  ]
+}

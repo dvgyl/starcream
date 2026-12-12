@@ -1,0 +1,72 @@
+{
+  "empty_near_source_radius": "1.20",
+  "empty_source_radius": "1.109",
+  "faces": [
+    {
+      "constant_bit_length": 25818,
+      "input_count": 5367,
+      "input_degree_range": [
+        0,
+        617
+      ],
+      "largest_layer": 34,
+      "largest_output_grade": 600,
+      "layer_count": 250,
+      "negative_magnitude_per_signed_fraction": "55646386590855766016/2503739015395108512305611727547",
+      "negative_tap": [
+        -22,
+        -30
+      ],
+      "output_count": 5117,
+      "positive_max": "869545077009757184/278193223932789834700623525283",
+      "positive_min": "1956476423271953664/625998256524655735450904767585",
+      "positive_tap": [
+        -19,
+        -32
+      ],
+      "sign": 1,
+      "smallest_output_grade": -16
+    },
+    {
+      "constant_bit_length": 25676,
+      "input_count": 5333,
+      "input_degree_range": [
+        0,
+        615
+      ],
+      "largest_layer": 34,
+      "largest_output_grade": 600,
+      "layer_count": 249,
+      "negative_magnitude_per_signed_fraction": "7547593810079599616/2503739015395108512305611727547",
+      "negative_tap": [
+        22,
+        30
+      ],
+      "output_count": 5084,
+      "positive_max": "13145908514574770176/2503739015395108512305611727547",
+      "positive_min": "3286477128643692544/625998256524655735450904767585",
+      "positive_tap": [
+        19,
+        32
+      ],
+      "sign": -1,
+      "smallest_output_grade": -14
+    }
+  ],
+  "grade_yx": [
+    5,
+    7
+  ],
+  "hashes": {
+    "datasets/cowls/M25/COSJ100018+022138/F277W/psf_71x71.fits": "8e91eafecf4a8b2967ef7c9588b7e721f7f75bde653b94bb679432cecc9e8c59",
+    "oblique.py": "e8d35215177eeccb5794ee8e8fac894a9ff41bb70c8286057d87bcbf1b708438",
+    "signed_rows.py": "1dd24bf2772e2be66f4f18d58cba03bdb2d0c28cff72e69f2dce1048bf5c1c21"
+  },
+  "input_peak_upper": "10^9000 times the maximum absolute output times the signed fraction to power -617",
+  "normal_yx": [
+    2,
+    3
+  ],
+  "scope": "Pre-event. Every positive signed fraction, up to one. Arbitrary finite detector square. No brightness limit.",
+  "whole_pixel_min_image_radius": "25219971/12020000"
+}

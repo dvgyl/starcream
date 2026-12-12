@@ -1,0 +1,238 @@
+{
+  "scope": "Uniform detector area. Unit-peak tensor tents with half-widths 6/115 arcsec on both axes. No lattice is needed. Arbitrary nonnegative coefficient measure on the centres. Its mass plus the 13 nonnegative Gaussian amplitudes is at most 32. The sky is at least -0.015.",
+  "inputs_sha256": {
+    "continuous_area.cpp": "c6a78a1b4f155e92fbd83e13fe6d78642e3a96454a9121a277ad8c18e2e865ba",
+    "translated.cpp": "21badebb48d2b743f5911858abec20bdfd16f95e73441f1ef5c0df8c216a6ff1",
+    "rectangle.cpp": "985ff14c61499d7ed8f1d0bfccd21f5e5730a5dfbde56bf82aa39db781fefa6e",
+    "peak.hpp": "1f5c31ad5151df8dbfeed6815c2849258e6811624fa235b789a9eab7123baf90",
+    "translated.py": "27d92ef0c4fc5c2569d149278ca3f84f8a653e013e2dd1aee8a47d1703da34b8",
+    "lensing-extended-aperture.json": "6233610ab0dd2dcec926f951b5f806c9e32eae29307877ff8078ed79ce550463",
+    "translated-weights.json": "70ddfe02a60128dc27e1691fd17b624d814a4aa88f90e349f30fcddc488fba49",
+    "data.fits": "9633efb1b40df349972b8a6b1036a2b9630a732d726aff272eb809685505ea6c",
+    "psf_71x71.fits": "8e91eafecf4a8b2967ef7c9588b7e721f7f75bde653b94bb679432cecc9e8c59"
+  },
+  "weight_denominator": 10000000000,
+  "signal_denominator": 1000000000,
+  "projection_denominator": 144115188075855872,
+  "weights": [
+    [
+      -4,
+      0,
+      201447080
+    ],
+    [
+      -4,
+      10,
+      -249445519
+    ],
+    [
+      2,
+      10,
+      -182437501
+    ],
+    [
+      4,
+      10,
+      -503397551
+    ],
+    [
+      8,
+      8,
+      -131218418
+    ],
+    [
+      10,
+      4,
+      -131262073
+    ],
+    [
+      -6,
+      11,
+      -224459209
+    ],
+    [
+      -5,
+      11,
+      -568325675
+    ],
+    [
+      -3,
+      11,
+      -78147892
+    ],
+    [
+      -2,
+      11,
+      -627912912
+    ],
+    [
+      -1,
+      11,
+      -172305580
+    ],
+    [
+      0,
+      -7,
+      233865626
+    ],
+    [
+      1,
+      10,
+      -35787715
+    ],
+    [
+      1,
+      11,
+      -482922746
+    ],
+    [
+      3,
+      -3,
+      -640599094
+    ],
+    [
+      6,
+      3,
+      296689090
+    ],
+    [
+      6,
+      9,
+      -417901327
+    ],
+    [
+      7,
+      -2,
+      180710528
+    ],
+    [
+      7,
+      -1,
+      120179748
+    ],
+    [
+      7,
+      8,
+      -143348848
+    ],
+    [
+      9,
+      6,
+      -148873551
+    ],
+    [
+      9,
+      7,
+      -153670000
+    ],
+    [
+      -2,
+      0,
+      3162144562
+    ],
+    [
+      -1,
+      0,
+      7058787355
+    ],
+    [
+      1,
+      0,
+      -10000000000
+    ]
+  ],
+  "pair_weights": [
+    0,
+    0,
+    0,
+    227434772,
+    0,
+    0,
+    0,
+    0
+  ],
+  "lens_decimal": [
+    "0.4035608056006097",
+    "-0.1777856049171243"
+  ],
+  "core_radius_arcsec": [
+    "0",
+    "0.0001"
+  ],
+  "foreground_rules": [
+    "exact 5 by 5 midpoint",
+    "uniform area"
+  ],
+  "foreground_upper": [
+    [
+      471565,
+      4106869,
+      6520089,
+      5886390,
+      6463894,
+      6451023,
+      6439855,
+      -10703715,
+      -100329366,
+      -217243994,
+      -296110486,
+      -335431149,
+      -352460576
+    ],
+    [
+      549306,
+      4080619,
+      6434053,
+      5837144,
+      6434053,
+      6434053,
+      6434053,
+      -10711705,
+      -100333403,
+      -217243208,
+      -296109223,
+      -335430445,
+      -352460266
+    ]
+  ],
+  "source": {
+    "rate": 128,
+    "half_extent": 1408,
+    "grid_step_arcsec": [
+      3,
+      7360
+    ],
+    "curvature_numerator": 26,
+    "factor": 1.0,
+    "split_limit": 10,
+    "whole_area_units": 30661410816,
+    "visited": 2802584,
+    "fine_cells": 3823270,
+    "max_depth": 14,
+    "interval_cells": 1933,
+    "interval_mass": 14499503745867,
+    "peak_grid_position": [
+      -203,
+      950
+    ],
+    "peak_charge": 9589817632413,
+    "interior_maximum": 966837939659660,
+    "exterior_maximum": 797376368872820,
+    "upper": 6708786
+  },
+  "budget": {
+    "signal": 893797865,
+    "stat": 378028146,
+    "systematic": 574454758,
+    "sky": 5457288,
+    "weight_sum": -3638191622
+  },
+  "required_before_systematic": 510312430,
+  "peak": 6708786,
+  "cap": 32,
+  "sky_floor": "-0.015",
+  "systematic_lower": [
+    147815639,
+    287227379
+  ]
+}

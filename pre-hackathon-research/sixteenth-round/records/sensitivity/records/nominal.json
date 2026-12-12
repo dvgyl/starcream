@@ -1,0 +1,787 @@
+{
+  "amplitude_denominator": 100000000,
+  "deleted": [
+    [
+      0,
+      -6
+    ],
+    [
+      0,
+      -7
+    ],
+    [
+      1,
+      -6
+    ]
+  ],
+  "denominator": 1000000000000,
+  "files": {
+    "corruption.py": "4a04c18f5509cc4d244a4ed151ab9637b36373b94dad8a9b52aba3b111b57747",
+    "field.cc": "e0184f30e69c83955a498aea564700979f79d1d933464951415a75283dabf65a",
+    "fields.py": "2fb536d23100a57659ee3d0f97e2be243836139d18cf776462a35c12d642a4a9",
+    "localization.py": "97f4205d00c42156eb07bdd68ea6b87ab10524fbe4fe69bf3dd307e4ef00d78f",
+    "quad.json": "b0a345f25b644e2cb6182b05b12f318406fcb603267b0497ddf950f812d1d72f",
+    "witnesses.json": "138006a7bf61d5e391d9dcce3f432ec111a29366823b762ba54943b0c270d061"
+  },
+  "geometry": {
+    "core_radius_arcsec": [
+      "0",
+      "0.0001"
+    ],
+    "half_widths_millionths": [
+      2000,
+      2000
+    ],
+    "input_union": [
+      -8,
+      8,
+      -12,
+      0
+    ],
+    "lens_centre_millionths": [
+      403560,
+      -177800
+    ],
+    "origin_radius_millionths": 599381
+  },
+  "inputs": {
+    "datasets/cowls/M25/COSJ100018+022138/F277W/data.fits": "9633efb1b40df349972b8a6b1036a2b9630a732d726aff272eb809685505ea6c",
+    "datasets/cowls/M25/COSJ100018+022138/F277W/mask_extra_galaxies.fits": "7e20b820561b5af57818dcd2c67f2f2c12ae91c2e74df6b24c2d8510152e467e",
+    "datasets/cowls/M25/COSJ100018+022138/F277W/noise_map.fits": "183a6efe134b63b0999957f2d57cfb617faef1fc7f3bf37b61aed3f4231d333b",
+    "datasets/cowls/M25/COSJ100018+022138/F277W/psf_71x71.fits": "8e91eafecf4a8b2967ef7c9588b7e721f7f75bde653b94bb679432cecc9e8c59",
+    "pre-hackathon-research/second-round/records/lensing-extended-aperture.json": "6233610ab0dd2dcec926f951b5f806c9e32eae29307877ff8078ed79ce550463"
+  },
+  "mean_field_sha256": "5160adbd4b206cc579546d4e1ec8451c4bbd42c0390fb570a2520c0afe10f94a",
+  "patch": [
+    {
+      "additive_lower": 4659649451,
+      "clipped_peak_lower": 13146384994,
+      "clipped_sum_lower": 81115861005,
+      "endpoint_checks": [
+        {
+          "foreground_rule": 1,
+          "kernel_projection_sha256": "7f47626f8e9ed7872f7318f9d0bb8c005223c9c0e8549596879956f32ecaf1cd",
+          "maximum_foreground_projection_trillionths": -2158008,
+          "peak_foreground_component": 1
+        },
+        {
+          "foreground_rule": 1,
+          "kernel_projection_sha256": "aa4a56d8d75f41ce3a548c647075a5fe70f1e175e16a94c361ddcbdc12806a77",
+          "maximum_foreground_projection_trillionths": -2158380,
+          "peak_foreground_component": 1
+        }
+      ],
+      "gap_lower": 11216076779,
+      "max_error_rule_reserve_lower": -13854998,
+      "outer_charge_upper": 1559018141,
+      "patch": [
+        -8,
+        8,
+        -12,
+        0
+      ],
+      "peak_lower": 11317907672,
+      "positive": [
+        1,
+        -6
+      ],
+      "reserve_lower": 9657058638,
+      "sum_lower": 69833791037,
+      "support": 860
+    },
+    {
+      "additive_lower": 12746647309,
+      "clipped_peak_lower": 40213976720,
+      "clipped_sum_lower": 206225306514,
+      "endpoint_checks": [
+        {
+          "foreground_rule": 0,
+          "kernel_projection_sha256": "286749464d4ed0e448b8199fc4ed88d95f11fb09decbb23e4ad1677095391d60",
+          "maximum_foreground_projection_trillionths": -29295745,
+          "peak_foreground_component": 0
+        },
+        {
+          "foreground_rule": 0,
+          "kernel_projection_sha256": "c98a73a74eaa32401ead0527517213beeb668181bcdbc1e642f56a416dfe60d7",
+          "maximum_foreground_projection_trillionths": -29293147,
+          "peak_foreground_component": 0
+        }
+      ],
+      "gap_lower": 28203144905,
+      "max_error_rule_reserve_lower": 14746019618,
+      "outer_charge_upper": 1703444365,
+      "patch": [
+        -3,
+        3,
+        -8,
+        -4
+      ],
+      "peak_lower": 37781255747,
+      "positive": [
+        0,
+        -7
+      ],
+      "reserve_lower": 26499700541,
+      "sum_lower": 193749828654,
+      "support": 452
+    },
+    {
+      "additive_lower": 20203863852,
+      "clipped_peak_lower": 75563931012,
+      "clipped_sum_lower": 331017592877,
+      "endpoint_checks": [
+        {
+          "foreground_rule": 0,
+          "kernel_projection_sha256": "307605cfab66c629dd2daae8324530e2b2c14fc00c129755840cdcb41cea39ec",
+          "maximum_foreground_projection_trillionths": -58061255,
+          "peak_foreground_component": 0
+        },
+        {
+          "foreground_rule": 0,
+          "kernel_projection_sha256": "6f1b4fb4d3544e0ef37d02282df760e65ca2586171a912bcae71e1e76097893c",
+          "maximum_foreground_projection_trillionths": -58056519,
+          "peak_foreground_component": 0
+        }
+      ],
+      "gap_lower": 44679228290,
+      "max_error_rule_reserve_lower": 16565223288,
+      "outer_charge_upper": 1372245145,
+      "patch": [
+        -2,
+        2,
+        -7,
+        -5
+      ],
+      "peak_lower": 73235685466,
+      "positive": [
+        0,
+        -6
+      ],
+      "reserve_lower": 43306983146,
+      "sum_lower": 320818412724,
+      "support": 293
+    }
+  ],
+  "sky_fits": [
+    {
+      "foreground_and_sky": [
+        1186422471,
+        489773390,
+        0,
+        939047860,
+        0,
+        48858348,
+        73065928,
+        0,
+        0,
+        1119931,
+        0,
+        0,
+        17467435,
+        -1500000
+      ],
+      "height_upper": 14614017188550,
+      "tests": [
+        {
+          "checked": 6677,
+          "deleted_ratio_lower": 1167054011395,
+          "foreground": 0,
+          "kernel": 0,
+          "ratio_upper": 998606092169,
+          "slack_lower": 241147815,
+          "worst": [
+            2,
+            0
+          ],
+          "zone_slack_lower": -29456450965
+        },
+        {
+          "checked": 6677,
+          "deleted_ratio_lower": 1166762532416,
+          "foreground": 1,
+          "kernel": 0,
+          "ratio_upper": 998606227627,
+          "slack_lower": 242109207,
+          "worst": [
+            3,
+            -3
+          ],
+          "zone_slack_lower": -35306809811
+        },
+        {
+          "checked": 6677,
+          "deleted_ratio_lower": 1167153840585,
+          "foreground": 0,
+          "kernel": 1,
+          "ratio_upper": 998605446969,
+          "slack_lower": 244134254,
+          "worst": [
+            -1,
+            -6
+          ],
+          "zone_slack_lower": -29393199515
+        },
+        {
+          "checked": 6677,
+          "deleted_ratio_lower": 1166862391213,
+          "foreground": 1,
+          "kernel": 1,
+          "ratio_upper": 998606428698,
+          "slack_lower": 245095529,
+          "worst": [
+            -1,
+            0
+          ],
+          "zone_slack_lower": -35743718937
+        }
+      ]
+    },
+    {
+      "foreground_and_sky": [
+        1187425902,
+        489757840,
+        0,
+        938852685,
+        0,
+        48983264,
+        72977897,
+        0,
+        0,
+        1433987,
+        0,
+        0,
+        14174723,
+        1500000
+      ],
+      "height_upper": 14585523486138,
+      "tests": [
+        {
+          "checked": 6677,
+          "deleted_ratio_lower": 1167057716936,
+          "foreground": 0,
+          "kernel": 0,
+          "ratio_upper": 998596328233,
+          "slack_lower": 242836157,
+          "worst": [
+            2,
+            0
+          ],
+          "zone_slack_lower": -29454259200
+        },
+        {
+          "checked": 6677,
+          "deleted_ratio_lower": 1166766312768,
+          "foreground": 1,
+          "kernel": 0,
+          "ratio_upper": 998596480361,
+          "slack_lower": 243780325,
+          "worst": [
+            3,
+            -3
+          ],
+          "zone_slack_lower": -35302778138
+        },
+        {
+          "checked": 6677,
+          "deleted_ratio_lower": 1167156427256,
+          "foreground": 0,
+          "kernel": 1,
+          "ratio_upper": 998595659792,
+          "slack_lower": 245558529,
+          "worst": [
+            -1,
+            -6
+          ],
+          "zone_slack_lower": -29391230148
+        },
+        {
+          "checked": 6677,
+          "deleted_ratio_lower": 1166865052670,
+          "foreground": 1,
+          "kernel": 1,
+          "ratio_upper": 998596647374,
+          "slack_lower": 246502578,
+          "worst": [
+            -1,
+            0
+          ],
+          "zone_slack_lower": -35739450838
+        }
+      ]
+    }
+  ],
+  "zero_only": [
+    {
+      "additive_lower": 70722371571,
+      "controls": [
+        [
+          -10,
+          4
+        ],
+        [
+          3,
+          -3
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "gap_lower": 141444813865,
+      "max_error_rule_gap_lower": 132342258011,
+      "maximum_foreground_upper": [
+        -890484,
+        -890398
+      ],
+      "target": [
+        0,
+        -6
+      ],
+      "zone_gap_lower": 138219776549
+    },
+    {
+      "additive_lower": 68982183617,
+      "controls": [
+        [
+          -11,
+          3
+        ],
+        [
+          4,
+          -3
+        ],
+        [
+          -17,
+          1
+        ],
+        [
+          -5,
+          -22
+        ],
+        [
+          18,
+          -11
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "gap_lower": 137964436218,
+      "max_error_rule_gap_lower": 127517995571,
+      "maximum_foreground_upper": [
+        -890455,
+        -897767
+      ],
+      "target": [
+        0,
+        -6
+      ],
+      "zone_gap_lower": 131829465910
+    },
+    {
+      "additive_lower": 68025861600,
+      "controls": [
+        [
+          -9,
+          4
+        ],
+        [
+          -9,
+          5
+        ],
+        [
+          2,
+          -3
+        ],
+        [
+          -11,
+          -24
+        ],
+        [
+          1,
+          -2
+        ],
+        [
+          2,
+          -2
+        ]
+      ],
+      "gap_lower": 136051791226,
+      "max_error_rule_gap_lower": 120155458237,
+      "maximum_foreground_upper": [
+        -890284,
+        -941791
+      ],
+      "target": [
+        0,
+        -6
+      ],
+      "zone_gap_lower": 123854925672
+    },
+    {
+      "additive_lower": 66554899288,
+      "controls": [
+        [
+          -11,
+          4
+        ],
+        [
+          -10,
+          3
+        ],
+        [
+          1,
+          -3
+        ],
+        [
+          26,
+          -31
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "gap_lower": 133109865131,
+      "max_error_rule_gap_lower": 114366285048,
+      "maximum_foreground_upper": [
+        -890889,
+        -894549
+      ],
+      "target": [
+        0,
+        -6
+      ],
+      "zone_gap_lower": 118065752483
+    },
+    {
+      "additive_lower": 35702533101,
+      "controls": [
+        [
+          -11,
+          4
+        ],
+        [
+          -10,
+          5
+        ],
+        [
+          3,
+          -3
+        ],
+        [
+          3,
+          -2
+        ],
+        [
+          -17,
+          1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "gap_lower": 71405101905,
+      "max_error_rule_gap_lower": 59033515354,
+      "maximum_foreground_upper": [
+        -903506,
+        -895571
+      ],
+      "target": [
+        0,
+        -7
+      ],
+      "zone_gap_lower": 80234537947
+    },
+    {
+      "additive_lower": 35233654238,
+      "controls": [
+        [
+          -12,
+          6
+        ],
+        [
+          4,
+          -2
+        ],
+        [
+          -9,
+          5
+        ],
+        [
+          13,
+          -5
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "gap_lower": 70467343711,
+      "max_error_rule_gap_lower": 59641547022,
+      "maximum_foreground_upper": [
+        -896660,
+        -914621
+      ],
+      "target": [
+        0,
+        -7
+      ],
+      "zone_gap_lower": 80349841187
+    },
+    {
+      "additive_lower": 34243151827,
+      "controls": [
+        [
+          -10,
+          4
+        ],
+        [
+          2,
+          -3
+        ],
+        [
+          11,
+          -5
+        ],
+        [
+          -16,
+          3
+        ],
+        [
+          2,
+          -2
+        ]
+      ],
+      "gap_lower": 68486337897,
+      "max_error_rule_gap_lower": 53594046821,
+      "maximum_foreground_upper": [
+        -897570,
+        -944301
+      ],
+      "target": [
+        0,
+        -7
+      ],
+      "zone_gap_lower": 74004847650
+    },
+    {
+      "additive_lower": 33292546692,
+      "controls": [
+        [
+          -13,
+          4
+        ],
+        [
+          -11,
+          3
+        ],
+        [
+          -11,
+          6
+        ],
+        [
+          1,
+          -3
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "gap_lower": 66585126678,
+      "max_error_rule_gap_lower": 51243688618,
+      "maximum_foreground_upper": [
+        -903763,
+        -895552
+      ],
+      "target": [
+        0,
+        -7
+      ],
+      "zone_gap_lower": 71755048186
+    },
+    {
+      "additive_lower": 14142648663,
+      "controls": [
+        [
+          -10,
+          4
+        ],
+        [
+          -9,
+          4
+        ],
+        [
+          3,
+          -3
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "gap_lower": 28285311468,
+      "max_error_rule_gap_lower": 19745944085,
+      "maximum_foreground_upper": [
+        -890007,
+        -889894
+      ],
+      "target": [
+        1,
+        -6
+      ],
+      "zone_gap_lower": 21757101311
+    },
+    {
+      "additive_lower": 12633423239,
+      "controls": [
+        [
+          -11,
+          3
+        ],
+        [
+          4,
+          -3
+        ],
+        [
+          -5,
+          -22
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "gap_lower": 25266859113,
+      "max_error_rule_gap_lower": 14700496363,
+      "maximum_foreground_upper": [
+        -888916,
+        -893177
+      ],
+      "target": [
+        1,
+        -6
+      ],
+      "zone_gap_lower": 15279845493
+    },
+    {
+      "additive_lower": 9822580318,
+      "controls": [
+        [
+          -10,
+          3
+        ],
+        [
+          -9,
+          5
+        ],
+        [
+          -3,
+          -3
+        ],
+        [
+          3,
+          -4
+        ],
+        [
+          -11,
+          -24
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "gap_lower": 19645170459,
+      "max_error_rule_gap_lower": 7316106452,
+      "maximum_foreground_upper": [
+        -891911,
+        -933219
+      ],
+      "target": [
+        1,
+        -6
+      ],
+      "zone_gap_lower": 8374259839
+    },
+    {
+      "additive_lower": 8158063650,
+      "controls": [
+        [
+          2,
+          -4
+        ],
+        [
+          4,
+          -2
+        ],
+        [
+          -11,
+          4
+        ],
+        [
+          0,
+          -3
+        ],
+        [
+          9,
+          -4
+        ],
+        [
+          26,
+          -31
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ]
+      ],
+      "gap_lower": 16316135459,
+      "max_error_rule_gap_lower": 5228887136,
+      "maximum_foreground_upper": [
+        -896149,
+        -902853
+      ],
+      "target": [
+        1,
+        -6
+      ],
+      "zone_gap_lower": 6130942427
+    }
+  ]
+}

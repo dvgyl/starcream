@@ -1,0 +1,10 @@
+{
+  "X_over_k_cubed": "26069/100",
+  "cells": 12000,
+  "central_pressure_numerator": "138866943480432942561276480314701303331",
+  "compactness_cube_over_energy_k_cubed": "3/2",
+  "max_volume_ratio_numerator": "999999989255539287517319600517493646",
+  "scale": "1000000000000000000000000000000000000",
+  "steps": 40,
+  "trial_sha256": "3748a81edbd8bd3d0a5b9608b26ba0d221453cbc41dc0bd6ced1dd0adb91a306"
+}
