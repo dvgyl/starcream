@@ -1,0 +1,28 @@
+# Data: not in this repository. See README.md, Section 6, for the public sources.
+# datasets/cowls/ holds blinded data. Never add it.
+datasets/
+
+# Python build and cache files
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Local tool caches and build folders from experiments
+.mpl/
+.cache/
+.tmp/
+.class_build/
+*.lock
+*.so
+
+# Editor and OS files
+.DS_Store
+*.swp
+*~
+.env
+.venv/
+
+# STARCREAM_MASTER_PLAN.md is kept for provenance. STARCREAM_FINAL_SPEC.md replaces it.

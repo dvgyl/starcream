@@ -1,0 +1,3 @@
+# Store every file byte-for-byte. Certificates pin SHA-256 hashes of input files,
+# so line-ending conversion must never change them.
+* -text

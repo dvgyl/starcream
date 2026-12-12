@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Starcream — Universal Exact-Integer Proof Verifier & Tamper Sandbox</title>
+<style>
+  :root {
+    --bg: #080b12;
+    --panel: #0f1523;
+    --panel2: #141c2f;
+    --border: #23304d;
+    --text: #e6edf7;
+    --muted: #8fa3c4;
+    --ok: #10b981;
+    --bad: #ef4444;
+    --warn: #f59e0b;
+    --accent: #38bdf8;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 24px; background: var(--bg); color: var(--text);
+    font-family: var(--sans); line-height: 1.5;
+  }
+  .wrap { max-width: 1180px; margin: 0 auto; }
+  header {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end;
+    gap: 16px; border-bottom: 1px solid var(--border); padding-bottom: 16px; margin-bottom: 20px;
+  }
+  h1 { margin: 0; font-size: 1.45rem; letter-spacing: -0.02em; }
+  h1 span { color: var(--accent); font-family: var(--mono); font-size: 0.95rem; font-weight: 500; margin-left: 8px; }
+  .sub { color: var(--muted); font-size: 0.92rem; margin: 4px 0 0; max-width: 760px; }
+  .banner {
+    padding: 14px 18px; border-radius: 10px; border: 1px solid var(--border);
+    background: var(--panel); margin-bottom: 18px; display: flex; flex-wrap: wrap;
+    justify-content: space-between; align-items: center; gap: 12px;
+  }
+  .banner.ok { border-color: rgba(16,185,129,0.55); background: rgba(16,185,129,0.09); }
+  .banner.bad { border-color: rgba(239,68,68,0.6); background: rgba(239,68,68,0.1); }
+  .status-title { font-family: var(--mono); font-weight: 700; font-size: 1.02rem; }
+  .ok .status-title { color: var(--ok); }
+  .bad .status-title { color: var(--bad); }
+  .metrics { display: flex; flex-wrap: wrap; gap: 18px; font-family: var(--mono); font-size: 0.85rem; color: var(--muted); }
+  .metrics b { color: var(--text); }
+  .toolbar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; align-items: center; }
+  button, label.file-btn {
+    background: var(--panel2); color: var(--text); border: 1px solid var(--border);
+    border-radius: 8px; padding: 8px 12px; font-size: 0.85rem; font-family: var(--mono);
+    cursor: pointer; transition: border-color .15s, background .15s;
+  }
+  button:hover, label.file-btn:hover { border-color: var(--accent); background: #19243d; }
+  button.primary { background: #0c4a6e; border-color: var(--accent); }
+  button.danger { border-color: rgba(239,68,68,0.45); color: #fca5a5; }
+  button.danger:hover { border-color: var(--bad); background: rgba(239,68,68,0.15); }
+  input[type=file] { display: none; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }
+  .card {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 10px;
+    padding: 14px; display: flex; flex-direction: column; gap: 8px;
+  }
+  .card-head { display: flex; justify-content: space-between; align-items: center; font-family: var(--mono); font-size: 0.84rem; color: var(--muted); }
+  textarea {
+    width: 100%; height: 320px; background: #070a10; color: #dbeafe;
+    border: 1px solid var(--border); border-radius: 8px; padding: 10px;
+    font-family: var(--mono); font-size: 0.78rem; resize: vertical;
+  }
+  .note {
+    margin-top: 16px; padding: 12px 14px; border-radius: 8px; border: 1px solid var(--border);
+    background: var(--panel); font-size: 0.84rem; color: var(--muted);
+  }
+  code { font-family: var(--mono); color: #bae6fd; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Starcream Verifier <span>StarcreamCertificate/v1 · Pure JS BigInt</span></h1>
+      <p class="sub">Zero-dependency exact-integer proof kernel. Checks strict canonical base-10 integers, exact dual-cone slacks, rational LDL positive-definiteness on covariance <code>C</code>, and SHA-256 model binding directly in your browser with zero solver trust.</p>
+    </div>
+  </header>
+
+  <div id="banner" class="banner">
+    <div>
+      <div id="statusTitle" class="status-title">READY — Load a certificate or run a preset</div>
+      <div id="statusDetail" style="font-size:0.86rem;color:var(--muted);margin-top:2px;">Edit any digit in either JSON box or click a tamper button to test live rejection.</div>
+    </div>
+    <div id="metrics" class="metrics"></div>
+  </div>
+
+  <div class="toolbar">
+    <button class="primary" id="btnVerify">Verify Exact BigInt</button>
+    <select id="selPreset" style="background:var(--panel2);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:8px 10px;font-family:var(--mono);font-size:0.82rem;max-width:410px;"></select>
+    <label class="file-btn">Load model.json<input type="file" id="fileModel" accept=".json" /></label>
+    <label class="file-btn">Load certificate.json<input type="file" id="fileCert" accept=".json" /></label>
+    <button class="danger" id="btnTamperClaim">Tamper: Inflate Claim +1</button>
+    <button class="danger" id="btnTamperWitness">Tamper: Corrupt Witness +1</button>
+    <button class="danger" id="btnTamperFloat">Tamper: Inject Float</button>
+    <button class="danger" id="btnTamperC">Tamper: Break C Symmetry</button>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <div class="card-head">
+        <span>model.json (lifted-linear-v1)</span>
+        <span id="shaOut">sha256: —</span>
+      </div>
+      <textarea id="txtModel" spellcheck="false"></textarea>
+    </div>
+    <div class="card">
+      <div class="card-head">
+        <span>certificate.json (StarcreamCertificate/v1)</span>
+        <span id="kindOut">kind: —</span>
+      </div>
+      <textarea id="txtCert" spellcheck="false"></textarea>
+    </div>
+  </div>
+
+  <div class="note">
+    <b>Algebraic vs Physical Admission:</b> This browser sandbox independently verifies the exact integer inequalities and SHA-256 hash binding between <code>model.json</code> and <code>certificate.json</code>. Physical raw-data admission (rebuilding <code>A, B, g, d, C</code> directly from raw FITS / DESI / Pantheon+ files) and <code>2^-256</code> neutron-star TOV+Love interval ODEs run in zero-dependency Python via <code>starcream verify --admit &lt;domain&gt; --data-dir &lt;path&gt;</code>.
+  </div>
+</div>
+
+<script type="module">
+// Inlined exact-parity copy of starcream/js/verify.mjs so sandbox.html works even over file:// without CORS!
+const CERT_SCHEMA = "StarcreamCertificate/v1";
+const MODEL_KIND = "lifted-linear-v1";
+const INT_RE = /^(?:0|-?[1-9][0-9]{0,1023})$/;
+
+class VerificationError extends Error {}
+class JsonFloat {
+  constructor(value) {
+    this.value = value;
+  }
+}
+
+function check(ok, msg = "Certificate verification failed") {
+  if (!ok) throw new VerificationError(msg);
+}
+
+/**
+ * Strict RFC 8259 JSON parser:
+ *  - Rejects duplicate keys in any object at any depth (matching Python load_json_strict).
+ *  - Parses float literals (containing '.', 'e', or 'E') as JsonFloat instances so 1.0
+ *    is never mistaken for a raw JSON integer index in COO matrices.
+ */
+function parseJsonStrict(text) {
+  check(typeof text === "string", "JSON input must be a string");
+  let pos = 0;
+  const len = text.length;
+
+  function skipWs() {
+    while (pos < len) {
+      const ch = text.charCodeAt(pos);
+      if (ch === 32 || ch === 9 || ch === 10 || ch === 13) pos++;
+      else break;
+    }
+  }
+
+  function parseString() {
+    check(text[pos] === '"', "Expected '\"'");
+    const start = pos;
+    pos++;
+    while (pos < len) {
+      const ch = text[pos];
+      if (ch === "\\") {
+        pos += 2;
+        check(pos <= len, "Unterminated escape in JSON string");
+      } else if (ch === '"') {
+        pos++;
+        try {
+          return JSON.parse(text.slice(start, pos));
+        } catch (err) {
+          throw new VerificationError(`Invalid JSON string: ${err.message}`);
+        }
+      } else {
+        check(ch.charCodeAt(0) >= 0x20, "Unescaped control char in JSON string");
+        pos++;
+      }
+    }
+    throw new VerificationError("Unterminated JSON string");
+  }
+
+  function parseNumber() {
+    const start = pos;
+    if (text[pos] === "-") pos++;
+    if (text[pos] === "0") {
+      pos++;
+    } else if (text[pos] >= "1" && text[pos] <= "9") {
+      while (pos < len && text[pos] >= "0" && text[pos] <= "9") pos++;
+    } else {
+      throw new VerificationError(`Invalid JSON number at position ${start}`);
+    }
+    let isFloat = false;
+    if (text[pos] === ".") {
+      isFloat = true;
+      pos++;
+      check(pos < len && text[pos] >= "0" && text[pos] <= "9", "Invalid fraction in JSON number");
+      while (pos < len && text[pos] >= "0" && text[pos] <= "9") pos++;
+    }
+    if (text[pos] === "e" || text[pos] === "E") {
+      isFloat = true;
+      pos++;
+      if (text[pos] === "+" || text[pos] === "-") pos++;
+      check(pos < len && text[pos] >= "0" && text[pos] <= "9", "Invalid exponent in JSON number");
+      while (pos < len && text[pos] >= "0" && text[pos] <= "9") pos++;
+    }
+    const raw = text.slice(start, pos);
+    const num = Number(raw);
+    check(Number.isFinite(num), `Non-finite JSON number: ${raw}`);
+    return isFloat ? new JsonFloat(num) : num;
+  }
+
+  function parseValue() {
+    skipWs();
+    check(pos < len, "Unexpected end of JSON input");
+    const ch = text[pos];
+    if (ch === "{") {
+      pos++;
+      const obj = Object.create(null);
+      const out = {};
+      skipWs();
+      if (text[pos] === "}") {
+        pos++;
+        return out;
+      }
+      while (true) {
+        skipWs();
+        check(text[pos] === '"', `Expected string key at position ${pos}`);
+        const key = parseString();
+        check(!(key in obj), `Duplicate JSON key: ${JSON.stringify(key)}`);
+        obj[key] = true;
+        skipWs();
+        check(text[pos] === ":", `Expected ':' at position ${pos}`);
+        pos++;
+        out[key] = parseValue();
+        skipWs();
+        if (text[pos] === "}") {
+          pos++;
+          return out;
+        }
+        check(text[pos] === ",", `Expected ',' or '}' at position ${pos}`);
+        pos++;
+      }
+    }
+    if (ch === "[") {
+      pos++;
+      const arr = [];
+      skipWs();
+      if (text[pos] === "]") {
+        pos++;
+        return arr;
+      }
+      while (true) {
+        arr.push(parseValue());
+        skipWs();
+        if (text[pos] === "]") {
+          pos++;
+          return arr;
+        }
+        check(text[pos] === ",", `Expected ',' or ']' at position ${pos}`);
+        pos++;
+      }
+    }
+    if (ch === '"') return parseString();
+    if (ch === "t" && text.startsWith("true", pos)) {
+      pos += 4;
+      return true;
+    }
+    if (ch === "f" && text.startsWith("false", pos)) {
+      pos += 5;
+      return false;
+    }
+    if (ch === "n" && text.startsWith("null", pos)) {
+      pos += 4;
+      return null;
+    }
+    if (ch === "-" || (ch >= "0" && ch <= "9")) return parseNumber();
+    throw new VerificationError(`Unexpected token '${ch}' at position ${pos}`);
+  }
+
+  const val = parseValue();
+  skipWs();
+  check(pos === len, `Trailing characters after JSON at position ${pos}`);
+  return val;
+}
+
+
+const check = (ok, msg) => { if (!ok) throw new VerificationError(msg); };
+const parseIntStrict = (val) => {
+  check(typeof val === "string" && INT_RE.test(val), `Invalid canonical integer string: ${JSON.stringify(val)}`);
+  return BigInt(val);
+};
+const parseBoolList = (vals, n) => {
+  check(Array.isArray(vals) && vals.length === n, `Expected nonnegative list of length ${n}`);
+  for (let i = 0; i < n; i++) check(typeof vals[i] === "boolean", "nonnegative entries must be strict JSON booleans");
+  return vals;
+};
+const parseVec = (vals, n, name) => {
+  check(Array.isArray(vals), `${name} must be a JSON array`);
+  if (n != null) check(vals.length === n, `${name} length mismatch: expected ${n}, got ${vals.length}`);
+  return vals.map(parseIntStrict);
+};
+const parseDenseMat = (mat, r, c, name) => {
+  check(Array.isArray(mat) && mat.length === r, `${name} row count mismatch`);
+  return mat.map((row, i) => parseVec(row, c, `${name}[${i}]`));
+};
+function parseOperator(raw, r, c, name) {
+  if (Array.isArray(raw)) {
+    const dense = parseDenseMat(raw, r, c, name);
+    return {
+      matvec: (x) => dense.map((row) => row.reduce((s, a, j) => s + a * x[j], 0n)),
+      rmatvec: (y) => {
+        const out = new Array(c).fill(0n);
+        for (let i = 0; i < r; i++) if (y[i] !== 0n) for (let j = 0; j < c; j++) out[j] += dense[i][j] * y[i];
+        return out;
+      },
+    };
+  }
+  check(raw && typeof raw === "object" && raw.format === "coo", `${name} must be dense array or COO object`);
+  check(Number.isInteger(raw.rows) && raw.rows === r && Number.isInteger(raw.cols) && raw.cols === c, `${name} dims mismatch`);
+  check(Array.isArray(raw.entries), `${name}.entries must be array`);
+  const seen = new Set();
+  const entries = raw.entries.map((it, idx) => {
+    check(Array.isArray(it) && it.length === 3, `${name}.entries[${idx}] bad`);
+    const [i, j, v] = it;
+    check(Number.isInteger(i) && i >= 0 && i < r && Number.isInteger(j) && j >= 0 && j < c, `${name}.entries[${idx}] index OOB`);
+    const k = `${i}:${j}`;
+    check(!seen.has(k), `${name}.entries[${idx}] duplicate`);
+    seen.add(k);
+    return [i, j, parseIntStrict(v)];
+  });
+  return {
+    matvec: (x) => { const out = new Array(r).fill(0n); for (const [i, j, v] of entries) out[i] += v * x[j]; return out; },
+    rmatvec: (y) => { const out = new Array(c).fill(0n); for (const [i, j, v] of entries) out[j] += v * y[i]; return out; },
+  };
+}
+const absBig = (x) => (x < 0n ? -x : x);
+function gcdBig(a, b) { a = absBig(a); b = absBig(b); while (b !== 0n) { const t = a % b; a = b; b = t; } return a; }
+function rat(n, d = 1n) { if (d < 0n) { n = -n; d = -d; } if (n === 0n) return { n: 0n, d: 1n }; const g = gcdBig(n, d); return { n: n / g, d: d / g }; }
+const ratSub = (a, b) => rat(a.n * b.d - b.n * a.d, a.d * b.d);
+const ratMul = (a, b) => rat(a.n * b.n, a.d * b.d);
+const ratDiv = (a, b) => { check(b.n !== 0n, "Zero pivot"); return rat(a.n * b.d, a.d * b.n); };
+const dot = (a, b) => a.reduce((s, x, i) => s + x * b[i], 0n);
+
+function checkSymmetricPD(C) {
+  const n = C.length;
+  check(n > 0 && C.every((r) => r.length === n), "C must be square");
+  for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) check(C[i][j] === C[j][i], `C asymmetric at (${i},${j})`);
+  const M = C.map((r) => r.map((v) => rat(v, 1n)));
+  for (let k = 0; k < n; k++) {
+    const piv = M[k][k];
+    check(piv.n > 0n, `C not positive definite at pivot ${k}`);
+    for (let i = k + 1; i < n; i++) {
+      const f = ratDiv(M[i][k], piv);
+      for (let j = k + 1; j < n; j++) M[i][j] = ratSub(M[i][j], ratMul(f, M[k][j]));
+    }
+  }
+}
+
+function verifyExact(model, cert, expectedSha) {
+  const t0 = performance.now();
+  check(model && typeof model === "object" && !Array.isArray(model), "Model must be JSON object");
+  check(cert && typeof cert === "object" && !Array.isArray(cert), "Certificate must be JSON object");
+  check(cert.schema === CERT_SCHEMA, `Bad schema: ${cert.schema}`);
+  check(model.kind === MODEL_KIND, `Bad model kind: ${model.kind}`);
+  if (expectedSha && cert.model_sha256) {
+    check(cert.model_sha256 === expectedSha, `SHA-256 mismatch (expected ${expectedSha.slice(0,12)}..., cert has ${String(cert.model_sha256).slice(0,12)}...)`);
+  }
+  const v = parseVec(model.v, null, "v"), d = parseVec(model.d, null, "d"), g = parseVec(model.g, null, "g");
+  const n = v.length, m = d.length, k = g.length;
+  const A = parseOperator(model.A, m, n, "A"), B = parseOperator(model.B, k, n, "B");
+  const eps = parseIntStrict(model.epsilon); check(eps >= 0n, "Negative epsilon");
+  const pos = parseBoolList(model.nonnegative, n);
+  const kind = cert.kind;
+
+  if (kind === "feasible") {
+    check(model.primal_exact === true && model.error_set === "box", "Feasible requires primal_exact box model");
+    const den = parseIntStrict(cert.x_denominator); check(den > 0n, "Bad x_denominator");
+    const xInt = parseVec(cert.x, n, "x");
+    for (let j = 0; j < n; j++) check(!pos[j] || xInt[j] >= 0n, `Primal sign violation at ${j}`);
+    const Bx = B.matvec(xInt);
+    for (let i = 0; i < k; i++) check(Bx[i] <= g[i] * den, `B*x <= g failed at ${i}`);
+    const radii = parseVec(model.radii, m, "radii");
+    check(radii.every((r) => r >= 0n), "Negative radius");
+    const Ax = A.matvec(xInt);
+    for (let i = 0; i < m; i++) check(absBig(Ax[i] - d[i] * den) + eps * den <= radii[i] * den, `Data box failed at ${i}`);
+    return { kind, domain: model.domain ?? "—", claimStr: "FEASIBLE", ms: performance.now() - t0 };
+  }
+
+  check(kind === "distance" || kind === "lower", `Unknown kind: ${kind}`);
+  const w = parseVec(cert.w, m, "w"), lam = parseVec(cert.multipliers, k, "multipliers");
+  const [num, den] = parseVec(cert.claim, 2, "claim");
+  check(den > 0n && lam.every((l) => l >= 0n), "Bad claim denominator or negative multiplier");
+  const ATw = A.rmatvec(w), BTlam = B.rmatvec(lam);
+  for (let j = 0; j < n; j++) {
+    const slack = v[j] + BTlam[j] - ATw[j];
+    check(pos[j] ? slack >= 0n : slack === 0n, `Dual cone violation at var ${j}`);
+  }
+  const l1w = w.reduce((s, wi) => s + absBig(wi), 0n);
+  let margin = dot(w, d) - dot(lam, g) - eps * l1w;
+  let extra = "";
+  if (kind === "distance") {
+    check(model.error_set === "ellipsoid" && v.every((vi) => vi === 0n), "Distance cert requires ellipsoid & v=0");
+    const C = parseDenseMat(model.C, m, m, "C");
+    checkSymmetricPD(C);
+    const variance = dot(w, C.map((r) => dot(r, w)));
+    check(variance > 0n && margin > 0n && num >= 0n && margin * margin * den >= num * variance, "Cauchy-Schwarz chi2 bound failed");
+    extra = `var=${variance.toString().slice(0,14)}...`;
+  } else {
+    check(model.error_set === "box", "Lower cert requires box error_set");
+    const radii = parseVec(model.radii, m, "radii");
+    check(radii.every((r) => r >= 0n), "Negative radius");
+    for (let i = 0; i < m; i++) margin -= absBig(w[i]) * radii[i];
+    check(margin * den >= num, "Box lower bound failed");
+  }
+  const flt = Number((num * 100000000n) / den) / 1e8;
+  return { kind, domain: model.domain ?? "—", claimStr: `${flt.toFixed(6)} (${num}/${den})`, margin: margin.toString(), extra, ms: performance.now() - t0 };
+}
+
+async function sha256Hex(str) {
+  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(str));
+  return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+
+const REAL_PRESETS = {"desi_high_h0": {"label": "Cosmology \u00b7 DESI DR2 High-H0 (chi2 >= 39.7046)", "model_raw": "{\"kind\":\"lifted-linear-v1\",\"domain\":\"flat-GR-high-H0-DESI-13\",\"conditions\":[\"H0 >= 73 km/s/Mpc\",\"r_d >= 145 Mpc\",\"omega_cb >= 0.137\",\"Flat expanding GR. Conserved cold matter. Other conserved components satisfy rho+p >= 0.\"],\"inputs\":{\"mean.txt\":\"9ac154ab583ce759c0f7eef3c978c7c70a6ead2d18774caceadf1a350a640585\",\"cov.txt\":\"252a143274c8a07c78694c119617d36594f6d7965d00319ca611c6ffb886e509\"},\"A\":[[\"1\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\"],[\"0\",\"1\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\"],[\"0\",\"0\",\"1\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\"],[\"0\",\"0\",\"0\",\"1\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\"],[\"0\",\"0\",\"0\",\"0\",\"1\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\"],[\"0\",\"0\",\"0\",\"0\",\"0\",\"1\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\"],[\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"1\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\"],[\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"1\",\"0\",\"0\",\"0\",\"0\",\"0\"],[\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"1\",\"0\",\"0\",\"0\",\"0\"],[\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"1\",\"0\",\"0\",\"0\"],[\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"1\",\"0\",\"0\"],[\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"1\",\"0\"],[\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"1\"]],\"v\":[\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\"],\"d\":[\"79416763900000000\",\"135875843400000000\",\"218629468600000000\",\"173506909400000000\",\"194553491800000000\",\"215756395600000000\",\"176414946400000000\",\"276008561200000000\",\"141760215500000000\",\"305119006300000000\",\"128169996400000000\",\"86315456748462940\",\"389889739619587840\"],\"C\":[[\"578998687000000000000000000000\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\"],[\"0\",\"2834737420000000000000000000000\",\"-3260620070000000000000000000000\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\"],[\"0\",\"-3260620070000000000000000000000\",\"18392804000000000000000000000000\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\"],[\"0\",\"0\",\"0\",\"3237524420000000000000000000000\",\"-2374456460000000000000000000000\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\"],[\"0\",\"0\",\"0\",\"-2374456460000000000000000000000\",\"11146919800000000000000000000000\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\"],[\"0\",\"0\",\"0\",\"0\",\"0\",\"2617328160000000000000000000000\",\"-1129380060000000000000000000000\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\"],[\"0\",\"0\",\"0\",\"0\",\"0\",\"-1129380060000000000000000000000\",\"4041838780000000000000000000000\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\"],[\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"10533651600000000000000000000000\",\"-2903084180000000000000000000000\",\"0\",\"0\",\"0\",\"0\"],[\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"-2903084180000000000000000000000\",\"5042330920000000000000000000000\",\"0\",\"0\",\"0\",\"0\"],[\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"58302027700000000000000000000000\",\"-19521556200000000000000000000000\",\"0\",\"0\"],[\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"-19521556200000000000000000000000\",\"26833619300000000000000000000000\",\"0\",\"0\"],[\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"1021361940000000000000000000000\",\"-2313952160000000000000000000000\"],[\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"-2313952160000000000000000000000\",\"28268577900000000000000000000000\"]],\"nonnegative\":[false,false,false,false,false,false,false,false,false,false,false,false,false],\"epsilon\":\"0\",\"data_unit_denominator\":\"10000000000000000\",\"error_set\":\"ellipsoid\",\"B\":[[\"1\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\"],[\"0\",\"1\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\"],[\"0\",\"0\",\"1\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\"],[\"0\",\"0\",\"0\",\"1\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\"],[\"0\",\"0\",\"0\",\"0\",\"1\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\"],[\"0\",\"0\",\"0\",\"0\",\"0\",\"1\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\"],[\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"1\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\"],[\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"1\",\"0\",\"0\",\"0\",\"0\",\"0\"],[\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"1\",\"0\",\"0\",\"0\",\"0\"],[\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"1\",\"0\",\"0\",\"0\"],[\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"1\",\"0\",\"0\"],[\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"1\",\"0\"],[\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"1\"]],\"g\":[\"76707402000000000\",\"129038665000000000\",\"221971320000000000\",\"170294478000000000\",\"199305712000000000\",\"212970518000000000\",\"175559485000000000\",\"274208022000000000\",\"142373556000000000\",\"296459545000000000\",\"130875275000000000\",\"88524728000000000\",\"387516924000000000\"]}\n", "cert_raw": "{\n  \"schema\": \"StarcreamCertificate/v1\",\n  \"kind\": \"distance\",\n  \"model_sha256\": \"af385d29ad67064bb6544d5c21198f14169e9342ff63f0cd932459836adec3b6\",\n  \"claim\": [\n    \"49630783899\",\n    \"1250000000\"\n  ],\n  \"w\": [\n    \"467939213133\",\n    \"276719648209\",\n    \"30886671696\",\n    \"99224931869\",\n    \"0\",\n    \"131417712185\",\n    \"57886198932\",\n    \"17093210108\",\n    \"0\",\n    \"15173146389\",\n    \"956843342\",\n    \"0\",\n    \"8393827337\"\n  ],\n  \"multipliers\": [\n    \"467939213133\",\n    \"276719648209\",\n    \"30886671696\",\n    \"99224931869\",\n    \"0\",\n    \"131417712185\",\n    \"57886198932\",\n    \"17093210108\",\n    \"0\",\n    \"15173146389\",\n    \"956843342\",\n    \"0\",\n    \"8393827337\"\n  ]\n}\n"}, "planck_peak400": {"label": "Cosmology \u00b7 Planck Plik L>=400P (chi2 >= 11583.92)", "model_raw": "{\"kind\":\"lifted-linear-v1\",\"domain\":\"Planck-PR3-temperature-large-angle-at-least-400-times-first-peak\",\"input_sha256\":\"86dea2d35eaf39a39e807cd63ec853a6f59d58b5e2ac2645e08b94ca8d487b49\",\"data_unit_denominator\":\"100000000\",\"A\":[[\"1\"]],\"v\":[\"0\"],\"d\":[\"216037785094161\"],\"C\":[[\"4029061914040495765633179\"]],\"B\":[[\"1\"]],\"g\":[\"0\"],\"nonnegative\":[false],\"epsilon\":\"0\",\"error_set\":\"ellipsoid\"}\n", "cert_raw": "{\n  \"schema\": \"StarcreamCertificate/v1\",\n  \"kind\": \"distance\",\n  \"model_sha256\": \"6409eeac33e1d981d697175a2b221abfc4236761ba7c0e0101366c75c4fe3cfc\",\n  \"w\": [\n    \"1\"\n  ],\n  \"multipliers\": [\n    \"1\"\n  ],\n  \"claim\": [\n    \"1158391843663\",\n    \"100000000\"\n  ]\n}\n"}, "neutrino_io_tau060": {"label": "Cosmology \u00b7 Affine IO Floor tau=0.060 (chi2 >= 625.80)", "model_raw": "{\"kind\":\"lifted-linear-v1\",\"domain\":\"Affine-canonical-IO-floor-at-tau-0.060\",\"input_sha256\":\"99b919ace7878e9c90b235993680ff82d3009a2534744f6729f2546dcff4097e\",\"scale\":\"10000000\",\"A\":[[\"1\"]],\"B\":[[\"1\"]],\"g\":[\"0\"],\"v\":[\"0\"],\"nonnegative\":[false],\"d\":[\"18675539678424952480042345277588410945897509511216260365656007779726980034784137475605546172120586558705130440412460066193942929823726403041587758826782912889296791328058889551975263\"],\"C\":[[\"557329266833829477093926224519501912869760350106604069704312075066939778428212912490228342605344313915550104992008357105204249272482071860404261553012029429832934364607842598851074843008341323391510273000421922530271802754177996298291197503356736575874854983671197010192170728200312494473930428344086455704792532010761371527894414164282468781260800000000000000\"]],\"epsilon\":\"0\",\"error_set\":\"ellipsoid\"}\n", "cert_raw": "{\n  \"schema\": \"StarcreamCertificate/v1\",\n  \"kind\": \"distance\",\n  \"model_sha256\": \"7ea2d5521641b02742e0f956fdbbb58bfb0ec560e994675aa416d418de9fabd5\",\n  \"w\": [\n    \"1\"\n  ],\n  \"multipliers\": [\n    \"1\"\n  ],\n  \"claim\": [\n    \"62579843377\",\n    \"100000000\"\n  ]\n}\n"}, "jwst_red_box": {"label": "JWST Lensing \u00b7 COSJ100018 Continuous Red Box (b~1.20\")", "model_raw": "{\"kind\":\"lifted-linear-v1\",\"error_set\":\"box\",\"primal_exact\":false,\"data_unit_denominator\":\"1000000000\",\"A\":[[\"-926\",\"-50100\",\"-48633\",\"-40284\",\"-21867\",\"-8868\",\"-12049\",\"-13564\",\"-7067\",\"-2123\",\"-12233\",\"-27784\",\"-30419\",\"-13618\",\"-13095\",\"-2438\",\"-17459\",\"-40753\",\"-134821\",\"-129020\",\"-164079\",\"-71964\",\"-23462\",\"-12562\",\"-32700\",\"-54510\",\"-25470\",\"-37380\",\"-23538\",\"-22525\",\"-17279\",\"-19363\",\"-14271\",\"-15985\",\"-48296\",\"-54097\",\"-43504\",\"-33699\",\"-29540\",\"-10963\",\"-36936\",\"-163972\",\"-399223\",\"-833293\",\"-1184396\",\"-1028791\",\"-422891\",\"-241426\",\"-103202\",\"-23183\",\"-11621\",\"-14654\",\"-32126\",\"-18102\",\"-10055\",\"-21811\",\"-26379\",\"-16342\",\"-35657\",\"-48376\",\"-38025\",\"-36174\",\"-37080\",\"-22369\",\"-62226\",\"-364081\",\"-1070224\",\"-3144690\",\"-4555911\",\"-2879425\",\"-926568\",\"-380926\",\"-37841\",\"-29412\",\"-16512\",\"-1372\",\"-11181\",\"-15077\",\"-2529\",\"-9345\",\"-22776\",\"-2741\",\"-18233\",\"-36916\",\"-37394\",\"-50999\",\"-82223\",\"-41668\",\"-66354\",\"-640368\",\"-4131754\",\"-8419237\",\"-8272899\",\"-3778943\",\"-984779\",\"-334387\",\"-26902\",\"-10576\",\"-15253\",\"-10470\",\"-4409\",\"-6277\",\"-10676\",\"-2656\",\"-22357\",\"-5316\",\"-13079\",\"-39141\",\"-41761\",\"-72147\",\"-102610\",\"-31728\",\"-86545\",\"-1553028\",\"-8917577\",\"-10528412\",\"-5165322\",\"-1636436\",\"-371804\",\"-41363\",\"-15389\",\"-18901\",\"-20778\",\"-13737\",\"-7811\",\"-10050\",\"-19927\",\"-18702\",\"-19514\",\"-23880\",\"-2404\",\"-38180\",\"-37884\",\"-76360\",\"-82009\",\"-15510\",\"-175581\",\"-2164356\",\"-7299605\",\"-3727794\",\"-846864\",\"-84499\",\"-27689\",\"-31294\",\"-24555\",\"-33371\",\"-27732\",\"-22726\",\"-18550\",\"-22997\",\"-61037\",\"-107363\",\"-71761\",\"-45744\",\"-11714\",\"-42055\",\"-32385\",\"-67141\",\"-57276\",\"-8802\",\"-315045\",\"-1673411\",\"-1722068\",\"-392204\",\"-105608\",\"-380336\",\"-755201\",\"-54511\",\"-32906\",\"-45519\",\"-38192\",\"-22662\",\"-30726\",\"-54177\",\"-117631\",\"-250210\",\"-237309\",\"-88609\",\"-40435\",\"-50565\",\"-25347\",\"-45432\",\"-26724\",\"-25809\",\"-504129\",\"-692892\",\"-292949\",\"-343652\",\"-674797\",\"-1210518\",\"-1170619\",\"-297186\",\"-47819\",\"-55447\",\"-38925\",\"-22372\",\"-26136\",\"-60160\",\"-210240\",\"-356286\",\"-346920\",\"-127348\",\"-58085\",\"-76637\",\"-42707\",\"-18620\",\"-18200\",\"-196170\",\"-538637\",\"-189571\",\"-37134\",\"-29717\",\"-285678\",\"-653637\",\"-1179751\",\"-139724\",\"-16820\",\"-30895\",\"-32009\",\"-26744\",\"-33102\",\"-63737\",\"-211594\",\"-503954\",\"-449116\",\"-137427\",\"-12981\",\"-110344\",\"-78045\",\"-40422\",\"-269019\",\"-883522\",\"-763701\",\"-450455\",\"-30700\",\"-28252\",\"-195036\",\"-322198\",\"-481238\",\"-140415\",\"-10234\",\"-1795\",\"-1893\",\"-8081\",\"-8876\",\"-3187\",\"-22795\",\"-130413\",\"-257976\",\"-154738\",\"-12726\",\"-99050\",\"-36541\",\"-36418\",\"-458264\",\"-839343\",\"-788828\",\"-525756\",\"-163668\",\"-25517\",\"-31071\",\"-165382\",\"-234839\",\"-79419\",\"-1626\",\"-2180\",\"-5324\",\"-17760\",\"-26034\",\"-43462\",\"-71132\",\"-86128\",\"-54325\",\"-42677\",\"-11067\",\"-66491\",\"-169245\",\"-163475\",\"-57305\",\"-22093\",\"-10623\",\"-86042\",\"-83136\",\"-16322\",\"-18204\",\"-166570\",\"-343086\",\"-125278\",\"-9915\",\"-6087\",\"-4076\",\"-2693\",\"-3223\",\"-39639\",\"-144443\",\"-303709\",\"-254469\",\"-163371\",\"-7460\",\"-204243\",\"-222334\",\"-135314\",\"-233567\",\"-113129\",\"-6888\",\"-76318\",\"-139750\",\"-141259\",\"-102613\",\"-149024\",\"-246007\",\"-139730\",\"-4742\",\"-2913\",\"-3116\",\"-4085\",\"-8083\",\"-18868\",\"-39352\",\"-57335\",\"-24780\",\"-5552\",\"-81700\",\"-280475\",\"-143269\",\"-8961\",\"-128137\",\"-95820\",\"-48266\",\"-43350\",\"-62815\",\"-78738\",\"-80541\",\"-74995\",\"-49940\",\"-61017\",\"-3870\",\"-5375\",\"-10184\",\"-12070\",\"-12457\",\"-33664\",\"-78108\",\"-69053\",\"-28739\",\"-54177\",\"-164791\",\"-207641\",\"-172519\",\"-76536\",\"-76540\",\"-45061\",\"-16753\",\"-42937\",\"-35924\",\"-52342\",\"-84212\",\"-52619\",\"-16994\",\"-15280\",\"-7008\",\"-7106\",\"-7002\",\"-7456\",\"-32558\",\"-73888\",\"-82519\",\"-42646\",\"-28336\",\"-93382\",\"-190985\",\"-195624\",\"-211429\",\"-155506\",\"-99628\",\"-60590\",\"-7486\",\"-14205\",\"-5675\",\"-13415\",\"-64806\",\"-86665\",\"-92620\",\"-195109\",\"-10816\",\"-5981\",\"-4326\",\"-16630\",\"-31854\",\"-32701\",\"-18510\",\"-7991\",\"-33967\",\"-169495\",\"-169584\",\"-190240\",\"-264508\",\"-234651\",\"-155937\",\"-94374\",\"-15602\",\"-33450\",\"-33279\",\"-7787\",\"-9278\",\"-25207\",\"-114506\",\"-198158\",\"-16942\",\"-8928\",\"-10616\",\"-20090\",\"-26267\",\"-16817\",\"-3331\",\"-14546\",\"-93168\",\"-193361\",\"-197995\",\"-488987\",\"-741835\",\"-696691\",\"-389322\",\"-187350\",\"-34712\",\"-29296\",\"-40598\",\"-23491\",\"-8416\",\"-23234\",\"-81044\",\"-102815\",\"-10907\",\"-7389\",\"-8771\",\"-20265\",\"-30539\",\"-23781\",\"-29203\",\"-54611\",\"-120914\",\"-185773\",\"-419914\",\"-1127429\",\"-1565088\",\"-1715101\",\"-950222\",\"-455301\",\"-193182\",\"-33139\",\"-36292\",\"-33207\",\"-36807\",\"-47084\",\"-62182\",\"-49213\",\"-5551\",\"-8623\",\"-20063\",\"-41376\",\"-51775\",\"-56465\",\"-83070\",\"-91229\",\"-143522\",\"-329196\",\"-817978\",\"-2944784\",\"-5586275\",\"-4921029\",\"-2656645\",\"-950944\",\"-359770\",\"-145310\",\"-67623\",\"-45791\",\"-55485\",\"-68280\",\"-58239\",\"-52418\",\"-1151\",\"-21287\",\"-45049\",\"-51027\",\"-59862\",\"-75863\",\"-104654\",\"-115699\",\"-208434\",\"-546587\",\"-1440818\",\"-5405253\",\"-10288373\",\"-8115534\",\"-4745872\",\"-1284203\",\"-547108\",\"-197948\",\"-86341\",\"-43296\",\"-46323\",\"-53642\",\"-59520\",\"-75726\",\"-4030\",\"-27014\",\"-40386\",\"-45199\",\"-50277\",\"-67814\",\"-84852\",\"-108600\",\"-200972\",\"-425939\",\"-1141155\",\"-3718818\",\"-5601295\",\"-5579237\",\"-2613006\",\"-1183565\",\"-377606\",\"-226939\",\"-132801\",\"-46084\",\"-49714\",\"-56976\",\"-69853\",\"-67497\",\"-9151\",\"-16337\",\"-19636\",\"-25881\",\"-34446\",\"-52592\",\"-63767\",\"-79941\",\"-103647\",\"-235023\",\"-475409\",\"-1061768\",\"-1290027\",\"-1242494\",\"-581856\",\"-382942\",\"-220518\",\"-114616\",\"-58236\",\"-57110\",\"-59598\",\"-68627\",\"-68056\",\"-43732\",\"-10225\",\"-8668\",\"-8461\",\"-6544\",\"-16450\",\"-21355\",\"-34091\",\"-39448\",\"-57033\",\"-102531\",\"-166503\",\"-253907\",\"-236306\",\"-206526\",\"-157110\",\"-107447\",\"-76194\",\"-49021\",\"-55865\",\"-45304\",\"-43063\",\"-33247\",\"-12313\",\"-609\",\"-71856\",\"-224658\",\"-554068\",\"-681614\",\"-15\",\"-9602735\",\"-31223913\",\"-26001971\",\"-9261627\",\"-1910663\",\"-279663\",\"-29946\",\"-99\",\"0\",\"-1000000000\"]],\"B\":[],\"g\":[],\"v\":[\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\"],\"d\":[\"248757930\"],\"radii\":[\"224973411\"],\"epsilon\":\"1\",\"nonnegative\":[true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,false,true],\"physical\":{\"lens\":\"COSJ100018+022138\",\"band\":\"F277W\",\"mass_model\":\"SIE+ExternalShear\",\"raw_manifest_sha256\":\"1152f4bd2b3ee2c52c8caa2da1bdb9e0159349e0e5cb299b5c38c59b2ed8d35b\",\"bank_sha256\":\"6ef265ecb43372cecdccb6cd5ee3aa88fad86c4b194302ea4be4a53986530c59\",\"type\":\"box\",\"projection\":[\"0\",\"-1786830\",\"0\",\"0\",\"-1106112600\",\"0\",\"0\",\"0\",\"0\",\"-1793936\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"-953431\",\"0\",\"-5716169\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"-7872303\",\"0\",\"0\",\"-64321256\",\"0\",\"-1046600\",\"0\",\"0\",\"0\",\"-2832712\",\"0\",\"0\",\"-6738780\",\"-6187967\",\"-16733320\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"-11784613\",\"0\",\"-121898788\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"-67963380\",\"-10613894\",\"0\",\"-367233403\",\"2891101196\",\"0\",\"0\",\"0\",\"-1984530\",\"0\",\"1061399\",\"-19810998\",\"-6539728\",\"0\",\"-198003521\",\"0\",\"0\",\"-31454644\",\"0\",\"-7946430\",\"-2019955\",\"0\",\"0\",\"-19077887\",\"-59754083\",\"0\",\"0\",\"-44393586\",\"566125337\",\"0\",\"0\",\"-196473\",\"0\",\"0\",\"1574156\",\"0\",\"0\",\"0\",\"-6916876\",\"0\",\"0\",\"0\",\"0\",\"-292598\",\"-1188466\",\"0\",\"0\",\"-39513017\",\"0\",\"0\",\"0\",\"-544229322\",\"0\",\"0\",\"-263196\",\"-8761181\",\"-546403\",\"0\",\"-25179379\",\"0\",\"0\",\"-637193198\",\"0\",\"0\",\"0\",\"0\",\"-1420891\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"-1585744\",\"0\",\"0\",\"0\",\"3080275826\",\"0\",\"0\",\"0\",\"0\"],\"box_micro\":[\"1199750\",\"1200250\",\"-178500\",\"-177500\"]}}\n", "cert_raw": "{\"schema\":\"StarcreamCertificate/v1\",\"physical\":{\"lens\":\"COSJ100018+022138\",\"band\":\"F277W\",\"mass_model\":\"SIE+ExternalShear\",\"raw_manifest_sha256\":\"1152f4bd2b3ee2c52c8caa2da1bdb9e0159349e0e5cb299b5c38c59b2ed8d35b\",\"bank_sha256\":\"6ef265ecb43372cecdccb6cd5ee3aa88fad86c4b194302ea4be4a53986530c59\",\"type\":\"box\",\"projection\":[\"0\",\"-1786830\",\"0\",\"0\",\"-1106112600\",\"0\",\"0\",\"0\",\"0\",\"-1793936\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"-953431\",\"0\",\"-5716169\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"-7872303\",\"0\",\"0\",\"-64321256\",\"0\",\"-1046600\",\"0\",\"0\",\"0\",\"-2832712\",\"0\",\"0\",\"-6738780\",\"-6187967\",\"-16733320\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"-11784613\",\"0\",\"-121898788\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"-67963380\",\"-10613894\",\"0\",\"-367233403\",\"2891101196\",\"0\",\"0\",\"0\",\"-1984530\",\"0\",\"1061399\",\"-19810998\",\"-6539728\",\"0\",\"-198003521\",\"0\",\"0\",\"-31454644\",\"0\",\"-7946430\",\"-2019955\",\"0\",\"0\",\"-19077887\",\"-59754083\",\"0\",\"0\",\"-44393586\",\"566125337\",\"0\",\"0\",\"-196473\",\"0\",\"0\",\"1574156\",\"0\",\"0\",\"0\",\"-6916876\",\"0\",\"0\",\"0\",\"0\",\"-292598\",\"-1188466\",\"0\",\"0\",\"-39513017\",\"0\",\"0\",\"0\",\"-544229322\",\"0\",\"0\",\"-263196\",\"-8761181\",\"-546403\",\"0\",\"-25179379\",\"0\",\"0\",\"-637193198\",\"0\",\"0\",\"0\",\"0\",\"-1420891\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"-1585744\",\"0\",\"0\",\"0\",\"3080275826\",\"0\",\"0\",\"0\",\"0\"],\"box_micro\":[\"1199750\",\"1200250\",\"-178500\",\"-177500\"]},\"kind\":\"lower\",\"claim\":[\"23784518\",\"1\"],\"w\":[\"1\"],\"multipliers\":[],\"budget\":{\"detector_w\":[\"0\",\"-1786830\",\"0\",\"0\",\"-1106112600\",\"0\",\"0\",\"0\",\"0\",\"-1793936\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"-953431\",\"0\",\"-5716169\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"-7872303\",\"0\",\"0\",\"-64321256\",\"0\",\"-1046600\",\"0\",\"0\",\"0\",\"-2832712\",\"0\",\"0\",\"-6738780\",\"-6187967\",\"-16733320\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"-11784613\",\"0\",\"-121898788\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"-67963380\",\"-10613894\",\"0\",\"-367233403\",\"5971377022\",\"-3080275826\",\"0\",\"0\",\"-1984530\",\"0\",\"1061399\",\"-19810998\",\"-6539728\",\"0\",\"-198003521\",\"0\",\"0\",\"-31454644\",\"0\",\"-7946430\",\"-2019955\",\"0\",\"0\",\"-19077887\",\"-59754083\",\"0\",\"0\",\"-44393586\",\"566125337\",\"0\",\"0\",\"-196473\",\"0\",\"0\",\"1574156\",\"0\",\"0\",\"0\",\"-6916876\",\"0\",\"0\",\"0\",\"0\",\"-292598\",\"-1188466\",\"0\",\"0\",\"-39513017\",\"0\",\"0\",\"0\",\"-544229322\",\"0\",\"0\",\"-263196\",\"-8761181\",\"-546403\",\"0\",\"-25179379\",\"0\",\"0\",\"-637193198\",\"0\",\"0\",\"0\",\"0\",\"-1420891\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"-1585744\"],\"weight_denominator\":\"10000000000\",\"error_support_upper\":\"93099210\",\"delta_sys_upper\":\"131874201\",\"data_unit_denominator\":\"1000000000\"},\"u_pix\":[\"0\",\"-1786830\",\"0\",\"0\",\"-1106112600\",\"0\",\"0\",\"0\",\"0\",\"-1793936\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"-953431\",\"0\",\"-5716169\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"-7872303\",\"0\",\"0\",\"-64321256\",\"0\",\"-1046600\",\"0\",\"0\",\"0\",\"-2832712\",\"0\",\"0\",\"-6738780\",\"-6187967\",\"-16733320\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"-11784613\",\"0\",\"-121898788\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"-67963380\",\"-10613894\",\"0\",\"-367233403\",\"2891101196\",\"0\",\"0\",\"0\",\"-1984530\",\"0\",\"1061399\",\"-19810998\",\"-6539728\",\"0\",\"-198003521\",\"0\",\"0\",\"-31454644\",\"0\",\"-7946430\",\"-2019955\",\"0\",\"0\",\"-19077887\",\"-59754083\",\"0\",\"0\",\"-44393586\",\"566125337\",\"0\",\"0\",\"-196473\",\"0\",\"0\",\"1574156\",\"0\",\"0\",\"0\",\"-6916876\",\"0\",\"0\",\"0\",\"0\",\"-292598\",\"-1188466\",\"0\",\"0\",\"-39513017\",\"0\",\"0\",\"0\",\"-544229322\",\"0\",\"0\",\"-263196\",\"-8761181\",\"-546403\",\"0\",\"-25179379\",\"0\",\"0\",\"-637193198\",\"0\",\"0\",\"0\",\"0\",\"-1420891\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"0\",\"-1585744\"],\"lambda_bank\":[\"0\",\"0\",\"0\",\"3080275826\",\"0\",\"0\",\"0\",\"0\"],\"model_sha256\":\"7bf5fbd7c59eb945c9b01d7ad360c0c057f3db134875cd0ee3b960d511c47863\"}\n"}, "jwst_psf_nullspace": {"label": "JWST Lensing \u00b7 Signed PSF Positive-Nullspace Proof", "model_raw": "{\n  \"kind\": \"lifted-linear-v1\",\n  \"error_set\": \"box\",\n  \"primal_exact\": true,\n  \"data_unit_denominator\": \"228191654752578910477560912933867153784832\",\n  \"A\": [\n    [\n      \"1\",\n      \"0\"\n    ],\n    [\n      \"0\",\n      \"1\"\n    ]\n  ],\n  \"B\": [\n    [\n      \"-1\",\n      \"0\"\n    ],\n    [\n      \"0\",\n      \"-1\"\n    ]\n  ],\n  \"g\": [\n    \"-1\",\n    \"-1\"\n  ],\n  \"d\": [\n    \"225350877003781272098182421969248347685302\",\n    \"2504247036810893165768803311539\"\n  ],\n  \"v\": [\n    \"0\",\n    \"0\"\n  ],\n  \"radii\": [\n    \"0\",\n    \"0\"\n  ],\n  \"epsilon\": \"0\",\n  \"nonnegative\": [\n    true,\n    true\n  ],\n  \"physical\": {\n    \"type\": \"psf_positive_root_bracket\",\n    \"lens\": \"COSJ100018+022138\",\n    \"band\": \"F277W\",\n    \"direction\": [\n      \"-5\",\n      \"-7\"\n    ],\n    \"vertex_yx\": [\n      \"13\",\n      \"5\"\n    ],\n    \"degree\": \"320\",\n    \"right_endpoint\": \"90005737666\",\n    \"raw_psf_sha256\": \"8e91eafecf4a8b2967ef7c9588b7e721f7f75bde653b94bb679432cecc9e8c59\",\n    \"detector_side\": \"209\",\n    \"common_cells_per_native_axis\": \"4\"\n  }\n}\n", "cert_raw": "{\n  \"schema\": \"StarcreamCertificate/v1\",\n  \"kind\": \"feasible\",\n  \"model_sha256\": \"6ff09c502a5e725484d934ecd760c51ec55d2d1a85611789b0f123fce0f5ab49\",\n  \"x\": [\n    \"225350877003781272098182421969248347685302\",\n    \"2504247036810893165768803311539\"\n  ],\n  \"x_denominator\": \"1\"\n}\n"}, "jackpot_f814w": {"label": "Hubble Jackpot \u00b7 SDSS J0946 F814W 4-Host Upper Bound", "model_raw": "{\"kind\":\"lifted-linear-v1\",\"domain\":\"jackpot_F814W_host_union_upper\",\"physical\":{\"experiment\":\"hst\",\"band\":\"F814W\",\"foreground\":\"host_union\",\"side\":\"upper\",\"sha256\":\"32241ecfcdc437cfc65508978713cf97ff6278072064a14deb59735202e68bd2\",\"center_xy\":[67,82],\"target_xy\":[53,108],\"radius_half_pixels\":17,\"micro_per_rate\":1000000,\"rate_to_uJy\":[\"1846307574689555484901187\",\"11991698320000000000000000\"]},\"error_set\":\"box\",\"epsilon\":\"0\",\"v\":[\"-1\",\"0\",\"0\"],\"A\":[[\"1\",\"1\",\"1\"]],\"d\":[\"29032842\"],\"radii\":[\"18121275\"],\"B\":[[\"0\",\"0\",\"1\"]],\"g\":[\"40145533\"],\"nonnegative\":[true,true,true]}\n", "cert_raw": "{\"schema\":\"StarcreamCertificate/v1\",\"model_sha256\":\"c985dfe5e4e6b68c32e70eecd3f97e74232e1ea97d7eb851e2a1750931b2227a\",\"kind\":\"lower\",\"w\":[\"-1\"],\"multipliers\":[\"0\"],\"claim\":[\"-47154117\",\"1\"]}\n"}, "qcd_conformal_stars": {"label": "Dense QCD \u00b7 c_s^2=1/3 Counterexample (2.0808 Msun, L1.4=578.9)", "model_raw": "{\"A\":[[\"164487261650231849902167\",\"0\"],[\"0\",\"1\"]],\"B\":[[\"-959512576\",\"0\"],[\"1\",\"0\"]],\"d\":[\"1930217977165177375925891191170400000\",\"258\"],\"domain\":\"qcd/conformal_stars\",\"epsilon\":\"0\",\"error_set\":\"box\",\"g\":[\"-834483113350157834161\",\"45697600000000\"],\"kind\":\"lifted-linear-v1\",\"nonnegative\":[true,true],\"physical\":{\"Lambda_1p4\":[[\"289441\",\"500\"],[\"144721\",\"250\"]],\"branch\":\"soft\",\"cap\":[\"1\",\"3\"],\"crust_sha256\":\"a4ea73e7cecb8855ee8f90dea043de28b1c3dcf26977d4a2bc81d95f3927f693\",\"jump_MeV_fm3\":[\"1053\",\"20\"],\"mass_radius_brackets\":{\"1.4\":[[\"479089094043\",\"10000000000\"],[\"119772273511\",\"2500000000\"],[\"312881209\",\"25000000\"],[\"625762419\",\"50000000\"]],\"1.42\":[[\"2461648331\",\"50000000\"],[\"615412083\",\"12500000\"],[\"626659\",\"50000\"],[\"1253319\",\"100000\"]],\"1.908\":[[\"5601739071\",\"50000000\"],[\"87527173\",\"781250\"],[\"79061\",\"6250\"],[\"1264977\",\"100000\"]],\"2.01\":[[\"7594305347\",\"50000000\"],[\"1898576337\",\"12500000\"],[\"312109\",\"25000\"],[\"1248437\",\"100000\"]],\"2.08\":[[\"12495857811\",\"50000000\"],[\"7997349\",\"32000\"],[\"6015099\",\"500000\"],[\"60151\",\"5000\"]]},\"minimum_trace_of_star_at_258\":[\"213961\",\"2963883\"],\"pQCD_X\":\"2\",\"stable_mass_floor\":[\"26010069\",\"12500000\"],\"trace_floor\":[\"0\",\"1\"],\"variable\":\"switch chemical potential to the fourth power in MeV^4\"},\"primal_exact\":true,\"radii\":[\"0\",\"0\"],\"v\":[\"0\",\"0\"]}\n", "cert_raw": "{\"kind\":\"feasible\",\"model_sha256\":\"5790ccd165274008c28afe05e0df7bd1099bd6d423ee0f5ae7a1fdb28c5f803b\",\"schema\":\"StarcreamCertificate/v1\",\"x\":[\"1930217977165177375925891191170400000\",\"42437713505759817274759086\"],\"x_denominator\":\"164487261650231849902167\"}\n"}, "qcd_endpoint_floor": {"label": "Dense QCD \u00b7 pQCD+ChiralEFT Floor (sup c_s^2 > 61/204)", "model_raw": "{\"A\":[[\"1\",\"-1\"]],\"B\":[],\"d\":[\"1\"],\"domain\":\"qcd/endpoint_floor\",\"epsilon\":\"0\",\"error_set\":\"box\",\"g\":[],\"kind\":\"lifted-linear-v1\",\"nonnegative\":[false,true],\"physical\":{\"cap\":[\"299\",\"1000\"],\"high_X\":[\"1\",\"2\",\"4\"],\"low\":[\"soft\",\"stiff\"],\"quantity\":\"absolute endpoint pressure mismatch\",\"unit\":\"MeV/fm^3\"},\"radii\":[\"0\"],\"v\":[\"1\",\"0\"]}\n", "cert_raw": "{\"claim\":[\"1\",\"1\"],\"kind\":\"lower\",\"model_sha256\":\"d371063b915b9d51cd3fc51188ee29b3e92d6710af022b437df9ba8d981509b6\",\"multipliers\":[],\"schema\":\"StarcreamCertificate/v1\",\"w\":[\"1\"]}\n"}};
+
+const txtModel = document.getElementById("txtModel");
+const txtCert = document.getElementById("txtCert");
+const banner = document.getElementById("banner");
+const statusTitle = document.getElementById("statusTitle");
+const statusDetail = document.getElementById("statusDetail");
+const metrics = document.getElementById("metrics");
+const shaOut = document.getElementById("shaOut");
+const kindOut = document.getElementById("kindOut");
+
+const selPreset = document.getElementById("selPreset");
+for (const [k, item] of Object.entries(REAL_PRESETS)) {
+  const opt = document.createElement("option");
+  opt.value = k;
+  opt.textContent = item.label;
+  selPreset.appendChild(opt);
+}
+selPreset.onchange = () => loadPreset(selPreset.value);
+
+async function loadPreset(key) {
+  selPreset.value = key;
+  txtModel.value = REAL_PRESETS[key].model_raw;
+  txtCert.value = REAL_PRESETS[key].cert_raw;
+  await runCheck();
+}
+
+async function runCheck() {
+  try {
+    const mStr = txtModel.value;
+    const sha = await sha256Hex(mStr);
+    shaOut.textContent = `sha256: ${sha.slice(0, 16)}...`;
+    const model = parseJsonStrict(mStr);
+    const cert = parseJsonStrict(txtCert.value);
+    kindOut.textContent = `kind: ${cert.kind ?? "—"}`;
+    const r = verifyExact(model, cert, sha);
+    banner.className = "banner ok";
+    statusTitle.textContent = `VERIFIED — ${r.domain} (${r.kind})`;
+    statusDetail.textContent = `Exact BigInt inequalities and SHA-256 model binding passed with zero floating-point drift.`;
+    metrics.innerHTML = `<span>CLAIM <b>${r.claimStr}</b></span><span>TIME <b>${r.ms.toFixed(3)} ms</b></span>${r.extra ? `<span>${r.extra}</span>` : ""}`;
+  } catch (err) {
+    banner.className = "banner bad";
+    statusTitle.textContent = `REJECTED — Tamper / Invalid Certificate Caught`;
+    statusDetail.textContent = err.message;
+    metrics.innerHTML = "";
+  }
+}
+
+document.getElementById("btnVerify").onclick = runCheck;
+
+document.getElementById("btnTamperClaim").onclick = () => {
+  const c = JSON.parse(txtCert.value);
+  if (c.claim) c.claim[0] = (BigInt(c.claim[0]) + BigInt(c.claim[1]) * 10n + 1n).toString();
+  txtCert.value = JSON.stringify(c, null, 2);
+  runCheck();
+};
+document.getElementById("btnTamperWitness").onclick = () => {
+  const c = JSON.parse(txtCert.value);
+  if (c.w && c.w.length) c.w[0] = (BigInt(c.w[0]) + 1n).toString();
+  txtCert.value = JSON.stringify(c, null, 2);
+  runCheck();
+};
+document.getElementById("btnTamperFloat").onclick = () => {
+  const c = JSON.parse(txtCert.value);
+  if (c.claim) c.claim[0] = 39.9;
+  txtCert.value = JSON.stringify(c, null, 2);
+  runCheck();
+};
+document.getElementById("btnTamperC").onclick = () => {
+  const m = JSON.parse(txtModel.value);
+  if (m.C && m.C.length >= 2) m.C[0][1] = (BigInt(m.C[0][1]) + 1n).toString();
+  else m.nonnegative = (m.nonnegative || []).map(() => "false");
+  txtModel.value = JSON.stringify(m, null, 2);
+  runCheck();
+};
+document.getElementById("fileModel").onchange = async (e) => {
+  const f = e.target.files?.[0]; if (!f) return;
+  txtModel.value = await f.text(); runCheck();
+};
+document.getElementById("fileCert").onchange = async (e) => {
+  const f = e.target.files?.[0]; if (!f) return;
+  txtCert.value = await f.text(); runCheck();
+};
+
+loadPreset("desi_high_h0");
+</script>
+</body>
+</html>

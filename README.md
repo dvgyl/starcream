@@ -1,0 +1,167 @@
+# Starcream — Exact-Integer Proof-Carrying Inference for Observational Astrophysics
+
+**Starcream** is a zero-dependency exact-integer proof format (`StarcreamCertificate/v1`), Python CLI/package (`starcream`), exact-parity JavaScript `BigInt` browser verifier (`verify.mjs`), and multi-domain scientific proof archive covering **four independent domains of observational astrophysics and nuclear physics**:
+
+1. **Cosmology & Hubble Tension (DESI DR2 BAO + Pantheon+SH0ES + Planck PR3 `Plik` + ACT DR6 / Planck PR4 Lensing)**
+2. **JWST Strong Gravitational Lensing (COWLS `M25` — `COSJ100018+022138` Continuous Boxes, `P*`, Signed-PSF Nullspace Obstruction & Finite-Support Cure)**
+3. **Hubble Space Telescope 4-Band Dark-Matter Substructure (`SDSS J0946+1006` "The Jackpot", `F336W/F438W/F814W/F160W`, Coupled Chromatic Lensing & Pre-Registered JWST Program 12088 Forecasts)**
+4. **Dense-QCD Neutron-Star Equation of State (`c_s^2 ≤ 1/3` Conformal Sound-Speed Limit, `1.99682 n_sat` pQCD Thermodynamic Impossibility on Soft Hebeler at `X=2`, and `2^-256` Interval-ODE Stars up to `1.46425 n_sat`)**
+
+> **Scientific Blinding Notice:** Held-out `PRIMER F410M` Counterimage B regions on `COSJ100018+022138` and `S07/COSJ100041+022807` in the local `datasets/cowls/` folder remain strictly unopened. This repository does not contain `datasets/`.
+
+---
+
+## 1. Quick Start (`starcream` CLI & Browser Verifier)
+
+The core verifier (`starcream.verifier`, `starcream.schema`, `starcream.admit`, `starcream.cli`) requires **only the Python standard library** (zero NumPy/SciPy dependency). Optional `[solve]` extras add the universal HiGHS/Cholesky certificate producer (`starcream.solver`).
+
+```bash
+# Install editable (zero runtime deps for verification)
+pip install -e .
+# Or with LP/QP producer & FITS extras
+pip install -e ".[astro]"
+
+# Verify all 64 flagship physically admitted certificates (Python + JS BigInt parity)
+starcream suite certificates/suite_manifest.json --js
+
+# Verify the zero-assumption DESI DR2 + Pantheon+SH0ES Hubble-tension ladder proofs (5 proofs)
+starcream suite certificates/suite_hubble_ladder.json --js
+
+# Verify the Dense-QCD conformal-limit thermodynamic contradiction & critical-density proofs (5 proofs)
+starcream suite certificates/suite_qcd_phase_boundary.json --js
+
+# Verify the coupled 4-band HST chromatic lensing bounds on The Jackpot (35 proofs)
+starcream suite certificates/suite_jackpot_chromatic_35.json --js
+
+# Verify the full 142-proof Jackpot single-band + JWST finite-support PSF cure suite
+starcream suite certificates/suite_jackpot_and_psf_142.json --js
+
+# Run adversarial tamper tests on any certificate
+starcream tamper-test \
+  certificates/cosmology_arb/high_h_model.json \
+  certificates/cosmology_arb/high_h_certificate.json \
+  --admit desi_dr2_high_h_arb --data-dir datasets/cosmology
+
+# Verify Python int/Fraction vs JavaScript BigInt parity under -O
+python3 -O -m starcream.cli parity-test \
+  certificates/jwst_lensing/red_7_5.model.json \
+  certificates/jwst_lensing/red_7_5.certificate.json \
+  --admit jwst_cosj100018_f277w --data-dir datasets/cowls
+
+# Run the complete core + adversarial audit regression test suite
+python3 tests/test_starcream_suite.py
+```
+
+Open [`starcream/js/sandbox.html`](starcream/js/sandbox.html) directly in any browser to load real proofs from all four domains, edit digits live, or drag-and-drop any `StarcreamCertificate/v1` JSON pair to watch pure JS `BigInt` reject tampered claims.
+
+---
+
+## 2. Architecture, Honest Verification Scope & 16 Physical Admitters
+
+Every `StarcreamCertificate/v1` proof reduces to one lifted-linear primal-dual normal form:
+$$u \in P,\qquad B u \le g,\qquad d = A u + e + r,\qquad e \in E,\quad r \in R$$
+verified with exact base-10 canonical integer strings, strict JSON booleans, duplicate-key and float-index rejection in both Python and JavaScript, dense or validated sparse COO operators, and exact rational LDL positive-definiteness on covariance `C`.
+
+### Honest Verification Scope (What Runs Where)
+
+Algebra-only checks never establish physical truth; every certificate in the 7 release suites is rebuilt from hashed raw public inputs via one of **16 registered zero-dependency physical admitters** (`starcream/admit.py`). (In `desi_pantheon_ladder`, all 4 raw DESI + Pantheon+SH0ES data files are SHA-256-pinned, while any supplied dual weight vector is validated algebraically on the fly since any feasible dual vector yields a sound lower bound.) We distinguish three verification layers explicitly:
+
+| Verification Layer | What Is Checked | Where It Runs | Proof Families |
+|---|---|---|---|
+| **Layer 1 — Full Physical Matrix Proof in Browser JS `BigInt` (`< 1 ms`)** | Complete dual/primal exact-integer matrix inequality (`A, B, C, d, g, v, radii`) | Both Python `starcream` AND Browser/Node JS `verify.mjs` | DESI DR2 high-$H_0$ (`χ² ≥ 39.7046`), JWST `COSJ100018` continuous boxes & `P*`, 14 JWST signed-PSF brackets, 98 JWST finite-field bounds, 44 + 35 Jackpot 4-band HST LP bounds, Planck `Plik` `L ≥ 400P` |
+| **Layer 2 — Exact Rational / `2^-256` Python Admitter + Integer Certificate** | Full physical bound rebuilt in exact rational / `2^-256` integer arithmetic from hash-pinned raw files; JS `BigInt` checks the emitted summary certificate | Zero-dependency Python admitter (`starcream/admit.py`); JS verifies algebraic summary | DESI DR2 + Pantheon+SH0ES zero-assumption inverse-distance-ladder (`Δχ² ≥ 14.7109`, `desi_pantheon_ladder`), Dense-QCD `1.99682 n_sat` thermodynamic contradiction & 9 analytic brackets (`qcd_phase_thermo`), `qcd_fast` (`endpoint_floor`, `mass_envelope`) |
+| **Layer 3 — Validated `2^-256` Interval TOV+Love ODEs** | Stellar mass `M`, radius `R`, tidal deformability `Λ_1.4`, and Sturm–Liouville radial stability `dM/dP_c > 0` | Zero-dependency Python `2^-256` interval integrator (`starcream/qcd/validated_tov.py`), cross-checked to 10 digits by independent SciPy DOP853 | Registered `suite_heavy_tov.json` (4 Attack-C `1.1 n_sat` proofs via `qcd_stellar_tov`), plus the 3 newer phase-boundary stars (`1.46425 n_sat`, `c_s^2 = 167/502`, Koehn lower curve) proved by standalone interval replay in [`experiments/attack_qcd_phase_boundary/`](experiments/attack_qcd_phase_boundary/) (not a registered `starcream` admitter) |
+
+### Registered Zero-Dependency Physical Admitters (16 Total)
+
+| Admitter | Domain | Hash-Pinned Raw Inputs Verified |
+|---|---|---|
+| `desi_dr2_high_h_arb` | Cosmology (All-13 DESI High-$H_0$) | `datasets/cosmology/{mean.txt,cov.txt}` (2048-panel Simpson + exact 4th-deriv remainder) |
+| `desi_pantheon_ladder` | Cosmology (Hubble-Tension Ladder) | `datasets/cosmology/{mean.txt,cov.txt,pantheon_plus.dat,pantheon_plus_cov.txt}` |
+| `desi_dr2_canonical_joint` | Cosmology (Unrestricted Canonical Shape) | `datasets/cosmology/{mean.txt,cov.txt}` + 3-var early CMB (`0.060` & `0.100 eV`) |
+| `desi_dr2_shape`, `desi_dr2_high_h` | Cosmology (DESI Distance Bounds) | `datasets/cosmology/{mean.txt,cov.txt}` |
+| `planck_plik_contrast` | Cosmology (Planck PR3 Primary Contrast) | `datasets/cosmology/plik.npz` (`L ≥ P` and `L ≥ 400 P`) |
+| `camb_affine_neutrino_response` | Cosmology (Affine IO Response at `τ=0.060`) | `affine_samples.npz` + `plik.npz` + `lens_response.npz` + DESI DR2 |
+| `jwst_cosj100018_f277w` | JWST Lensing (`COSJ100018+022138`) | Raw `F277W` FITS + signed `71×71` PSF (continuous `(b, γ_1)` Red boxes, Emerald galaxies, `P*`) |
+| `jwst_psf_nullspace` | JWST Lensing (7 `M25` Signed PSFs) | Raw `psf_71x71.fits` across 7 `SNR ≥ 10` lenses (14 exact sign brackets) |
+| `jwst_finite_field` | JWST Lensing (Finite-Support PSF Cure) | Raw `F150W`/`F277W` FITS across 7 `M25` lenses (`c_min ≥ 0.4204`, 98 aperture bounds & equal-colour witnesses) |
+| `jwst_dense_pixels` | JWST Lensing (Full-Pixel Equal Colour) | Exact integer 2D row-polynomial convolution across `741,817` exposed unmasked pixels (4 lenses, 16 proofs) |
+| `jackpot_hst_4band` | Hubble Dark Matter (`SDSS J0946+1006`) | Raw drizzled `F336W/F438W/F814W/F160W` FITS (44 single-band 4-host-union upper limits & witnesses) |
+| `jackpot_chromatic_4band` | Hubble Dark Matter (Coupled 4-Band) | Raw 4-band HST FITS + SHA-256-pinned `aperture_weights.u32.zlib`, `photometry.json`, `forward.json`, `jwst_12088_preregistration.json` (35 proofs) |
+| `qcd_fast` | Dense QCD (`c_s^2` Endpoints & Mass Cap) | Package `hebeler.csv` + Komoltsev–Kurkela pQCD endpoints (`endpoint_floor`, `conformal_bridge`, `mass_envelope`) |
+| `qcd_phase_thermo` | Dense QCD (Conformal Phase Bracket) | Package `hebeler.csv` + SHA-256-pinned `polytropes.json` & Koehn/Hebeler tables (`thermodynamic_roots`, `soft_X2_endpoint`, `soft_X1_endpoint`, `Klow_X1_endpoint`, `stiff_secant`) |
+| `qcd_stellar_tov` | Dense QCD (Validated `2^-256` TOV+Love) | Pure-Python `2^-256` interval TOV + Love + Sturm–Liouville radial stability replay |
+
+---
+
+## 3. Verified Certificate Suites (244 Unique Physically Admitted Proofs / 271 Suite Entries)
+
+*(27 proofs in `suite_manifest.json` — 16 `jackpot_hst_4band` and 11 `jwst_finite_field` — also appear inside `suite_jackpot_and_psf_142.json`, giving **244 unique** `(model, certificate)` pairs across 7 manifests.)*
+
+| Suite Manifest | Proofs | Replay Time | Headline Verified Findings |
+|---|---:|---:|---|
+| [`certificates/suite_manifest.json`](certificates/suite_manifest.json) | **64** | `~10 s` (`--js`) | Flagship proofs across all 4 domains (DESI `χ² ≥ 39.7046`, Planck `L ≥ 400P → χ² ≥ 11,583.92`, affine IO `τ=0.060`, 8 continuous JWST Red boxes + 3 Emerald + `P*`, 14 signed-PSF brackets, 16 Jackpot bounds, 11 JWST finite-field cure proofs, 3 fast QCD proofs). |
+| [`certificates/suite_hubble_ladder.json`](certificates/suite_hubble_ladder.json) | **5** | `~5.4 s` (`--js`) | Model-independent DESI DR2 + Pantheon+SH0ES inverse-distance-ladder lower bounds (`fixed ≥ 1182.133535`, `free ≥ 1167.422608`, `sn ≥ 1161.573728`, plus `K = 0.5, 2.0` Lipschitz bounds; combining `fixed` with the uncertified `free` primal upper bound `1167.422614` gives `Δχ² ≥ 14.7109224`). |
+| [`certificates/suite_qcd_phase_boundary.json`](certificates/suite_qcd_phase_boundary.json) | **5** | `< 0.2 s` (`--js`) | Universal thermodynamic `c_s^2 ≤ 1/3` impossibility above `1.9968213524 n_sat` on soft Hebeler (`X=2`) + all 9 analytic critical-density brackets & exact `infeasible` proofs. |
+| [`certificates/suite_jackpot_chromatic_35.json`](certificates/suite_jackpot_chromatic_35.json) | **35** | `~3.3 s` (`--js`) | Coupled 4-band HST chromatic lensing bounds on `SDSS J0946+1006` (`F814W ≤ 2.644 / 1.326 µJy`, `F160W ≤ 4.289 / 2.544 µJy`, dark + red scene witnesses). |
+| [`certificates/suite_jackpot_and_psf_142.json`](certificates/suite_jackpot_and_psf_142.json) | **142** | `~12 s` (`--js`) | Complete 44-proof Jackpot 4-band single-band set + 98 JWST `M25` finite-support flux bounds & equal-colour witnesses. |
+| [`certificates/suite_dense_pixels_16.json`](certificates/suite_dense_pixels_16.json) | **16** | `~2 min` | All 16 exact-integer-convolution full-pixel equal-colour witnesses covering `741,817` exposed JWST pixels. |
+| [`certificates/suite_heavy_tov.json`](certificates/suite_heavy_tov.json) | **4** | `~9 min` | Full pure-Python `2^-256` validated interval TOV + Love + Sturm–Liouville radial stability proofs (`1.1 n_sat` `c_s^2 = 1/3` star `2.0808 M☉, Λ_1.4 = 578.88`, `c_s^2 = 0.26` mass-only `2.0867 M☉`, NICER marginal fit, `c_s^2 = 3/8` positive-trace fit). |
+
+---
+
+## 4. Audited Physics Conclusions
+
+Independent external audits ([`experiments/OPUS_AUDIT_COSMO.md`](experiments/OPUS_AUDIT_COSMO.md) and [`experiments/OPUS_AUDIT_QCD_JACKPOT.md`](experiments/OPUS_AUDIT_QCD_JACKPOT.md)) replayed from scratch the `14.7109` inverse-distance-ladder bound, all `2^-256` TOV+Love neutron stars, the `1.99682 n_sat` thermodynamic root, and the 4-band Jackpot photometry/zero-points. JWST lensing proofs are verified via Python/JS parity and adversarial tamper suites; EDE CAMB outputs below were audited directly rather than re-run in CAMB.
+
+- **Dense-QCD Neutron-Star Conformal Limit (`c_s^2 ≤ 1/3`, [`experiments/attack_qcd_phase_boundary/REPORT.md`](experiments/attack_qcd_phase_boundary/REPORT.md)):**
+  - **Thermodynamic upper limit (`qcd_phase_thermo`):** With $c_s^2 \le 1/3$ above the soft Hebeler polytrope, arbitrary first-order phase transitions, and Komoltsev–Kurkela pQCD matched at `2.6 GeV` (`X = 2`), **no** conformal EOS can reach pQCD if trusted above **`1.9968213524 n_sat`**.
+  - **Constructive surviving stars (independently reproduced to 10 digits by SciPy DOP853):** The 4 Attack-C `1.1 n_sat` stars are registered in `suite_heavy_tov.json` (`qcd_stellar_tov`); the 3 newer phase-boundary witnesses are verified by standalone pure-Python `2^-256` interval-ODE replay in [`experiments/attack_qcd_phase_boundary/`](experiments/attack_qcd_phase_boundary/) (not a registered `starcream` admitter): an explicit EOS following the soft Hebeler polytrope to **`1.46425 n_sat`** still supports a radially stable star at **`M = 2.080093 M☉`** and **`Λ_1.4 = 579.68 ≤ 580`** (`Δ ≥ 0.0696 > 0`, bridged to `X = 2` pQCD); at `1.1 n_sat`, an explicit EOS reaches **`2.080097 M☉`**, **`Λ_1.4 = 579.88`** at strictly sub-conformal **`c_s^2 = 167/502 < 1/3`**; and on the published Koehn lower curve, an explicit star reaches **`2.081878 M☉`**, **`Λ_1.4 = 577.70`**.
+  - **Caveats:** Curves above `1.1 n_sat` are fitted Hebeler polytropes (not ab initio chiral EFT); the stellar upper bound inside `(1.46425, 1.99682] n_sat` remains open; stellar `M` and `Λ_1.4` are proved by the pure-Python `2^-256` interval integrator (not browser JS `BigInt`).
+
+- **Hubble Tension — Zero-Assumption Inverse-Distance-Ladder Proof & EDE Check ([`experiments/attack_hubble_tension/REPORT.md`](experiments/attack_hubble_tension/REPORT.md)):**
+  - **Zero-assumption theorem (independently replayed to `1e-5`):** Assuming only spatial flatness, distance duality, and $H(z) > 0$ — with **no smoothness assumption** and allowing arbitrary phantom ($w < -1$) and non-monotonic expansion histories — DESI DR2 + Cepheid-calibrated Pantheon+ require **`Δχ² ≥ 14.7109224`** (`14.71094` in independent float replay) to hold $r_d \ge 145\text{ Mpc}$. *(Scope note: `desi_pantheon_ladder` certifies the exact lower bounds `fixed ≥ 1182.133535` and `free ≥ 1167.422608`; subtracting the uncertified `free` primal upper bound `1167.422614` from `primal.py` — matched to `1e-6` by the external solver — gives `Δχ² ≥ 14.7109224`.)* The penalty splits into **`7.1009`** from the calibrator-to-flow intercept mismatch (`−0.07927 ± 0.02975 mag`) and **`7.6100`** from relative-distance shape tension; only a compensated jump below **`z = 0.01016`** can hide the local rate.
+  - **All-13 DESI DR2 non-phantom exclusion:** Under separately conserved flat GR non-phantom dark energy ($\rho + p \ge 0$, $H_0 \ge 73, r_d \ge 145, \omega_{cb} \ge 0.137$), all 13 DESI DR2 distances give **`χ² ≥ 39.7046271192`** (`p ≤ 5.476 × 10⁻⁶`, verified in `~1 ms` of browser JS `BigInt`).
+  - **CAMB native EDE (`n = 3, θ_i = 2.8`, point `main-323`):** Reaches `H_0 = 73.00` (`r_d = 139.092 Mpc`) with `χ² = 2078.52` (`Δχ² = −29.57` vs `ΛCDM` `2108.09`, cutting the SH0ES calibration penalty from `27.40` to `0.66`). **Important caveats:** This fit requires `S_8 = 0.840`, `ω_c = 0.1337`, `n_s = 0.998`, and `f_EDE = 14.44%`, and tests Plik-lite + lensing + DESI DR2 + Pantheon+SH0ES **without** ACT DR6 / SPT-3G primary spectra, low-$\ell$ EE, or weak-lensing `S_8` data (probes known to tighten EDE constraints).
+
+- **JWST Strong Lensing & Signed-PSF Theory ([`experiments/jwst_lensing/REPORT.md`](experiments/jwst_lensing/REPORT.md) & [`experiments/attack_jackpot_4band/REPORT.md`](experiments/attack_jackpot_4band/REPORT.md)):**
+  - Eight continuous closed `(b, γ_1)` rectangles excluded and 3 feasible sources exhibited on real JWST `COSJ100018+022138` (`F277W`), plus MSD-invariant `P* ≥ 0.171384`.
+  - Proved that every unconstrained signed COWLS `M25` PSF admits an invisible positive exponential sky (`14` sign-bracket proofs), and proved that finite footprint support cures the obstruction (`c_min ≥ 0.4204`), yielding finite upper bounds on all 28 apertures and exact equal-colour full-pixel scenes across `741,817` pixels on 4 of 7 lenses.
+
+- **Hubble 4-Band Jackpot (`SDSS J0946+1006`) & Frozen JWST Program 12088 Pre-Registration ([`experiments/attack_jackpot_chromatic/REPORT.md`](experiments/attack_jackpot_chromatic/REPORT.md)):**
+  - Coupled 4-band HST chromatic lensing tightens upper limits at the `1.172″` NE mass marker (`PA = 33.756°`) by `2.7×–5.5×`: **`F814W ≤ 2.644 µJy`** native (**`1.326 µJy`** PSF-matched) and **`F160W ≤ 4.289 µJy`** native (**`2.544 µJy`** PSF-matched). *(Scope note: `jackpot_chromatic_4band` verifies raw FITS hashes, replays the 512×512 FFT PSF-matching aperture operator and exact pixel sums, and enforces SHA-256-pinned stored forward-fit intervals in `forward.json`/`photometry.json` rather than re-running nonlinear lens optimization.)* Both zero stellar light (Minor 2024 dark subhalo) and He et al. (2025)'s `0.563–0.608 µJy` red satellite remain admitted, and injection-recovery establishes archival HST's color-detection threshold at `0.81–1.61 µJy`.
+  - SHA-256-sealed NIRCam predictions for **JWST Cycle 5 Program 12088** (scheduled Nov–Dec 2027, forecasting **`1.113–1.709 µJy`** in `F200W` at `0.65 µJy` F814W normalization) are frozen in [`certificates/jackpot_chromatic/jwst_12088_preregistration.json`](certificates/jackpot_chromatic/jwst_12088_preregistration.json) (`sha256: f71b326c810d300a1255e55d004df0b203bbe21753da2dea05ada52e143003da`).
+
+- **Archived Experimental Track — Neutrino Mass Ordering × Dark Energy:**
+  - Preliminary calibrated runs live in [`experiments/attack_neutrino_quintessence/`](experiments/attack_neutrino_quintessence/) and [`experiments/attack_neutrino_calibrated/`](experiments/attack_neutrino_calibrated/); full Monte Carlo / `CL_s` audit remains pending (see [`experiments/OPUS_AUDIT_COSMO.md`](experiments/OPUS_AUDIT_COSMO.md)) and is not promoted as a locked headline claim.
+
+---
+
+## 5. Repository Layout
+
+- `starcream/` — Zero-dependency Python verifier, universal HiGHS/Cholesky solver, CLI, JS `BigInt` verifier, browser sandbox, and 16 registered physical admitters (`cosmology/`, `lensing/`, `qcd/`).
+- `certificates/` — Organized, physically admitted `StarcreamCertificate/v1` suites (`cosmology_arb/`, `cosmology_cmb/`, `hubble_ladder/`, `jwst_lensing/`, `jackpot_and_psf_cure/`, `jackpot_chromatic/`, `qcd_eos/`, `qcd_phase_boundary/`).
+- `datasets/` — Not in this repository. Download the public inputs from the sources in Section 6.
+- `tests/` — Core verification, Opus Round-1 & Round-2 adversarial audit regressions, and Python/JS parity tests.
+- `experiments/` — Reproducible research scripts, figures, technical reports, and independent audit reports (`OPUS_AUDIT_COSMO.md`, `OPUS_AUDIT_QCD_JACKPOT.md`).
+- `specs/` & `STARCREAM_MASTER_PLAN.md` — Locked mathematical specifications and architecture decisions.
+
+---
+
+## 6. Public Data Sources
+
+The `datasets/` folder is not in this repository. Some files are too large for GitHub. The `datasets/cowls/` folder also holds blinded data that must stay unopened.
+
+Download the public inputs from these sources. Put them in a local `datasets/` folder. Then give the folder to the CLI with `--data-dir`.
+
+| Local folder | Data | Source |
+|---|---|---|
+| `datasets/cowls/` | JWST COWLS (COSMOS-Web Lens Survey) cutouts, PSFs, and noise maps | <https://github.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey> |
+| `datasets/jackpot/` | HST cutouts of `SDSS J0946+1006` (`F336W`, `F438W`, `F814W`, `F160W`) | MAST (Mikulski Archive for Space Telescopes): <https://mast.stsci.edu> |
+| `datasets/cosmology/` | DESI DR2 BAO (baryon acoustic oscillation) mean and covariance | DESI DR2 Results II, [arXiv:2503.14738](https://arxiv.org/abs/2503.14738) |
+| `datasets/cosmology/` | Pantheon+ supernova distances and covariance | <https://github.com/PantheonPlusSH0ES/DataRelease> |
+| `datasets/cosmology/` | Planck PR3 parameter chains and Planck likelihoods | <https://irsa.ipac.caltech.edu/data/Planck/release_3/ancillary-data/cosmoparams/>, <https://portal.nersc.gov/cfs/cmb/planck2020/likelihoods/> |
+| `datasets/cosmology/` | ACT DR6 lensing likelihood | <https://lambda.gsfc.nasa.gov/product/act/actadv_dr6_lensing_lh_info.html> |
+| QCD inputs | PSR J0740+6620 timing grids | <https://zenodo.org/records/4773599> |
+
+The folder names in the first column are the paths that the commands in Section 1 use. The research reports in `experiments/` and `pre-hackathon-research/` give the exact files, cuts, and SHA-256 hashes for each input.

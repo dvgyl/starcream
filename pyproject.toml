@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "starcream"
+version = "0.1.0"
+description = "Exact-integer proof-carrying inference certificates and zero-trust verifiers for observational astrophysics."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+solve = ["numpy>=1.26", "scipy>=1.13"]
+astro = ["numpy>=1.26", "scipy>=1.13", "astropy>=6.0"]
+
+[project.scripts]
+starcream = "starcream.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["starcream*"]
