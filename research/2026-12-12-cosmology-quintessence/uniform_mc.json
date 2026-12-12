@@ -1,0 +1,46 @@
+{
+ "BAO": {
+  "rank": 16,
+  "seed": 992701,
+  "N": 262143,
+  "T_millionths": 5781887,
+  "exceedances": 259587,
+  "rank_numerator": 259588,
+  "rank_denominator": 262144,
+  "rank_p": 0.9902496337890625,
+  "simultaneous_upper": 0.9909
+ },
+ "Pantheon": {
+  "rank": 1419,
+  "seed": 992702,
+  "N": 262143,
+  "T_millionths": 0,
+  "exceedances": 262143,
+  "rank_numerator": 262144,
+  "rank_denominator": 262144,
+  "rank_p": 1.0,
+  "simultaneous_upper": 1.0
+ },
+ "Dovekie": {
+  "rank": 1793,
+  "seed": 992703,
+  "N": 262143,
+  "T_millionths": 992544,
+  "exceedances": 262143,
+  "rank_numerator": 262144,
+  "rank_denominator": 262144,
+  "rank_p": 1.0,
+  "simultaneous_upper": 1.0
+ },
+ "Union": {
+  "rank": 37,
+  "seed": 992704,
+  "N": 262143,
+  "T_millionths": 1434565,
+  "exceedances": 262143,
+  "rank_numerator": 262144,
+  "rank_denominator": 262144,
+  "rank_p": 1.0,
+  "simultaneous_upper": 1.0
+ }
+}

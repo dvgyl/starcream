@@ -1,0 +1,43 @@
+============
+INTRODUCTION
+============
+
+This Zenodo entry contains files for data used by Fonseca et al. (2021), The Astrophysical Journal Letters, 915, L12, which presents an analysis of radio-timing data for PSR J0740+6620 observed with the Green Bank Telescope and the Canadian Hydrogen Intensity Mapping Experiment telescope. This README presents a description of the attached data products and their use.
+
+=======
+FORMATS
+=======
+
+All data in this Zenodo entry use the following formats:
+
+- ".npz": a Python saved-state file containing probability density functions (PDFs) for component masses, system inclination, and distance;
+
+- ".par": an ASCII file containing timing-model parameters in a format used by the "tempo" pulsar-timing software.
+
+- ".tim": an ASCII file containing pulse times of arrival (TOAs) in "tempo2" format, with each line containing TOAs, TOA uncertainties, channel frequencies, and informational "flags" (labeled with a dashed line) derived in addition to TOA data;
+
+- ".py": a Python3 script that interacts with the grid data in .npz format.
+
+==========
+GRID TYPES
+==========
+
+The PDF grid data (i.e., ".npz" files) were generated using the wideband timing data and methods described in Section 3 of Fonseca et al. (2021), The Astrophysical Journal Letters, 915, L12. For nearly all files, unique substrings in each filename are used to label which timing model (".par" file) was used to generate the corresponding grid of goodness-of-fit/PDF data. 
+
+The only exception is, e.g., "gridPDFs.J0740+6620.ModelAveraged.npz", which contains PDF data computed using the Bayesian modeling average method described in the aforementioned manuscript using the three "DMX" grid data sets. (The "ModelAveraged" substring in this filename indicates the data obtained using Bayesian model averaging of all other data sets.)
+
+The files containing the "noGLS" substring denote initial grid data generated using the tempo software suite and its weighted least-square solver. These data were initially used by external collaborators to devevlop and test their Bayesian analyses of X-ray data for inferring the radius of PSR J0740+6620 while we continued our analysis of the radio-timing data described in the manuscript.
+
+In our finalized analysis, we used the generalized least-squares solver -- instantiated using the "-G" option of tempo -- when generating PDF grids. These data, that do not have the "noGLS" substring in their filenames, were then supplied to external collaborators for use in their radius analysis.
+
+=====
+USAGE
+=====
+
+An example Python script that interacts with the grid PDF data is attached to this Zenodo entry. Use the following call to execute the call on one of the attached grid data files:
+
+> python read_data.py gridPDFs.J0740+6620.ModelAveraged.npz
+
+For use of the timing data, use the following tempo call:
+
+> tempo -G -f J0740+6620.FCP+21.wb.DMXhybrid.par J0740+6620.FCP+21.wb.tim

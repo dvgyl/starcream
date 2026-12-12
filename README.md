@@ -11,6 +11,47 @@
 
 ---
 
+## Dec 12, 2026 Research Updates
+
+GPT 6.3 Astra did the two studies below. Claude Opus 5.5 audited each study independently and replayed the numbers with its own code. The audits are computational cross-checks, not external peer review. The results are conditional on the stated assumptions. They have no statistical significance level.
+
+### PSR J0740+6620 timing tables and chiral-EFT conformal brackets
+
+Folder: [`research/2026-12-12-pulsar-qcd/`](research/2026-12-12-pulsar-qcd/). Read [`REPORT.md`](research/2026-12-12-pulsar-qcd/REPORT.md), [`STELLAR.md`](research/2026-12-12-pulsar-qcd/STELLAR.md) and [`OPUS_AUDIT.md`](research/2026-12-12-pulsar-qcd/OPUS_AUDIT.md).
+
+- **Two-step regridding mechanism (Zenodo 4773599, Fonseca et al. 2021).** A two-step regridding of `pdf2D_M2COSI` reproduces every occupied cell of the released two-mass table `pdf2D_M2M1`. The total variation (TV) is below `8 × 10⁻¹⁴` (calculated `7.58 × 10⁻¹⁴` on the model average). Step 1 averages Jacobian-weighted density values in each `M1` bin. Step 2 drops the highest occupied `M1` bin for each `M2`. Opus verdict: **SOLID WITH CAVEATS**.
+- **Closed-cell unmatched weight against `pdf_M1`:** `4.162%` for the released table. Keep the dropped bin and the value falls to `0.721%`. Replace density averaging with mass transport and it falls to `0.000%`. The dropped bin thus explains about 83% of the deficit and the full gap at `2.08 M☉`. The averaging step explains the rest.
+- **Common-mixture floor (event-new theorem).** For any common weighting of the three timing models, at least `3.6250014050%` of the weight stays unmatched. DMX3.0 alone attains this minimum. Opus verdict: **SOLID** (mathematics). The value itself is pre-event (DMX3.0 per-model value). Only the theorem over all mixtures is event-new.
+- **Caveats.** The archives show a numerical mechanism. They do not show the production code or its intent, and they give no evidence that the published mass is wrong. Do not call the mechanism a bug. The values `4.1623859519%`, `3.9188599449 pp` and `3.3013038340 pp` are pre-event results, recomputed at the event. The archives were read by literal pickle-opcode extraction, with no pickle execution.
+- **Koehn chiral-EFT conformal brackets.** Assume the Koehn et al. chiral-EFT pressure band from `1.1 n_sat` to the match density `n⋆`, `c_s² ≤ 1/3` above `n⋆`, a stable `2.08 M☉` star and `Λ₁.₄ ≤ 580`. Then:
+  - Fixed soft crust: `n⋆/n_sat ∈ [1.584125910098, 1.588]` (previously `[1.583394217440, 1.595]`). Opus verdict on the example star (`M = 2.0800102164 M☉`, `Λ₁.₄ ≤ 579.0063`): **SOLID**.
+  - Variable outer layers: `n⋆/n_sat ∈ [1.62278007155, 1.638]` (previously `[1.583394217440, 1.70]`). Opus verdict: **SOLID WITH CAVEATS**.
+  - **Self-bound surface caveat for `1.62278007155`.** The lower example is a feasibility point of the stated assumptions, not a realistic neutron star. It has a self-bound surface (`ε = 159.462 MeV/fm³` at zero pressure, about `937 MeV` per baryon). Below `1.1 n_sat` its pressure is under the chiral-EFT band.
+  - The lower endpoints come from explicit examples. The upper endpoints come from 26,375 interval proofs. Opus checked their structure and found no counterexample in a numerical search, but did not prove each interval again.
+
+### Canonical quintessence bounds: DESI DR2 + CMB + supernovae
+
+Folder: [`research/2026-12-12-cosmology-quintessence/`](research/2026-12-12-cosmology-quintessence/). Read [`REPORT.md`](research/2026-12-12-cosmology-quintessence/REPORT.md) and [`OPUS_AUDIT.md`](research/2026-12-12-cosmology-quintessence/OPUS_AUDIT.md).
+
+The study bounds the best fit of every flat-space dark-energy history from a canonical scalar with non-negative potential (`0 ≤ d ln ρ_DE / d ln(1+z) ≤ 6`, no crossing of `w = −1`). It uses no parameters for the history shape. The data are DESI DR2 BAO, an early-Planck CMB compression and one supernova catalogue at a time: Pantheon+, DES-Dovekie or Union3.1. Every certified χ² interval has a width `≤ 0.1234` (largest `0.123377`).
+
+| Data | Canonical χ² interval | Canonical minus best `CPL (w0-wa)` |
+|---|---:|---:|
+| BAO + CMB | `[12.769912, 12.873943]` | `≥ 5.781887` (certified) |
+| + Pantheon+ | `[1412.189205, 1412.312582]` | `−0.324` (explicit history vs best CPL fit found) |
+| + DES-Dovekie | `[1639.900774, 1640.017177]` | `≥ 0.992544` (certified) |
+| + Union3.1 | `[36.750709, 36.851830]` | `≥ 1.434565` (certified) |
+
+- **Opus verdicts.** Witness χ² values: **SOLID**, matched to better than `4 × 10⁻⁸`. ΛCDM optima: **SOLID**. Pantheon+ result and certified CPL gaps: **SOLID WITH CAVEATS**. The audit found one wording defect in the source report. The CPL-scope caveat below corrects it.
+- Canonical histories improve on ΛCDM by a certified `7.08–7.34` (Pantheon+), `8.74–9.00` (DES-Dovekie) and `7.35–7.58` (Union3.1).
+- **CPL-scope caveat.** The comparator is the two-parameter CPL family only. Write "best CPL (w0-wa) fit", never "best crossing history". A crossing history with the same flexibility fits Pantheon+ with χ² = `1395.58`, which is `16.6` below the canonical lower bound. For Pantheon+, the sign against the CPL global minimum is not certified (certified lower bound `−0.447`). Two independent multi-start searches found no CPL fit below `1412.635896`.
+- **Extremal-history caveat.** The best canonical histories are near-instant switches (width `2 × 10⁻⁶` in `ln(1+z)`). During a switch the potential falls to about `10⁻¹¹` of its plateau. The switch edges sit exactly on DESI effective redshifts (`z = 0.510` in 3 of 4 cases, `z = 0.295` for Pantheon+). Call them extremal or limiting histories, not physical scalar-field models.
+- **Other caveats.** No penalty for model flexibility enters the χ² differences, so give no σ value. The model is a surrogate: background distances only, `Σm_ν` at the `0.06 eV` limit, and a CAMB ruler interpolation (effect `≤ 0.0026` in χ²). The supernova catalogues share supernovae, so do not combine the rows. `checker.html` verifies only the nuisance stage.
+
+This repository does not store the raw inputs. Each folder's `PROVENANCE.md` gives the download URLs and SHA-256 values, and lists the copied files that differ from the source manifest (`SHA256SUMS.source`) because private paths were removed.
+
+---
+
 ## 1. Quick Start (`starcream` CLI & Browser Verifier)
 
 The core verifier (`starcream.verifier`, `starcream.schema`, `starcream.admit`, `starcream.cli`) requires **only the Python standard library** (zero NumPy/SciPy dependency). Optional `[solve]` extras add the universal HiGHS/Cholesky certificate producer (`starcream.solver`).
@@ -144,6 +185,7 @@ Independent external audits ([`experiments/OPUS_AUDIT_COSMO.md`](experiments/OPU
 - `datasets/` — Not in this repository. Download the public inputs from the sources in Section 6.
 - `tests/` — Core verification, Opus Round-1 & Round-2 adversarial audit regressions, and Python/JS parity tests.
 - `experiments/` — Reproducible research scripts, figures, technical reports, and independent audit reports (`OPUS_AUDIT_COSMO.md`, `OPUS_AUDIT_QCD_JACKPOT.md`).
+- `research/` — Dated research dossiers with source scripts, compact JSON records, SHA-256 manifests and independent Opus audits (`2026-12-12-pulsar-qcd/`, `2026-12-12-cosmology-quintessence/`).
 - `specs/` & `STARCREAM_MASTER_PLAN.md` — Locked mathematical specifications and architecture decisions.
 
 ---

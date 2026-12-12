@@ -1,0 +1,56 @@
+{
+  "mean.txt": {
+    "url": "https://raw.githubusercontent.com/CobayaSampler/bao_data/master/desi_bao_dr2/desi_gaussian_bao_ALL_GCcomb_mean.txt",
+    "archive": "9ac154ab583ce759c0f7eef3c978c7c70a6ead2d18774caceadf1a350a640585",
+    "public": "9ac154ab583ce759c0f7eef3c978c7c70a6ead2d18774caceadf1a350a640585",
+    "match": true
+  },
+  "cov.txt": {
+    "url": "https://raw.githubusercontent.com/CobayaSampler/bao_data/master/desi_bao_dr2/desi_gaussian_bao_ALL_GCcomb_cov.txt",
+    "archive": "252a143274c8a07c78694c119617d36594f6d7965d00319ca611c6ffb886e509",
+    "public": "252a143274c8a07c78694c119617d36594f6d7965d00319ca611c6ffb886e509",
+    "match": true
+  },
+  "union3p1.fits": {
+    "url": "https://raw.githubusercontent.com/rubind/union3_release/main/mu_mat_union3.1_UNITY1.8_template_cosmo=2_0_mu.fits",
+    "archive": "bfebb15f64f2c39eb33fca91a6b370cfaebbe8946fcdd58c8d1019ea302482b9",
+    "public": "bfebb15f64f2c39eb33fca91a6b370cfaebbe8946fcdd58c8d1019ea302482b9",
+    "match": true
+  },
+  "des_dovekie_hd.csv": {
+    "url": "https://raw.githubusercontent.com/des-science/DES-SN5YR/main/4_DISTANCES_COVMAT/DES-Dovekie_HD.csv",
+    "archive": "2f57019d783eaa976df80a41b0054171a2d994ee9808d715ce850c2df5720aaf",
+    "public": "2f57019d783eaa976df80a41b0054171a2d994ee9808d715ce850c2df5720aaf",
+    "match": true
+  },
+  "des_dovekie_cov.npz": {
+    "url": "https://raw.githubusercontent.com/des-science/DES-SN5YR/main/4_DISTANCES_COVMAT/STAT+SYS.npz",
+    "archive": "ffd3124b32148b1372bd95fda9299269f0352a9f8eee02d416c610e38495463b",
+    "public": "ffd3124b32148b1372bd95fda9299269f0352a9f8eee02d416c610e38495463b",
+    "match": true
+  },
+  "des_dovekie_lik.py": {
+    "url": "https://raw.githubusercontent.com/des-science/DES-SN5YR/main/4_DISTANCES_COVMAT/DES-Dovekie-SN_Likelihood.py",
+    "archive": "78526c0e6013619e3586a5509be504f0bc5f0461d1e55a3d5bec0154353645ff",
+    "public": "78526c0e6013619e3586a5509be504f0bc5f0461d1e55a3d5bec0154353645ff",
+    "match": true
+  },
+  "pantheon_plus.dat": {
+    "url": "https://raw.githubusercontent.com/PantheonPlusSH0ES/DataRelease/main/Pantheon+_Data/4_DISTANCES_AND_COVAR/Pantheon+SH0ES.dat",
+    "archive": "1cb0fc379ef066afdc2ffd1857681cc478024570d8a3eba284fb645775198cf8",
+    "public": "1cb0fc379ef066afdc2ffd1857681cc478024570d8a3eba284fb645775198cf8",
+    "match": true
+  },
+  "pantheon_plus_cov.txt": {
+    "url": "https://raw.githubusercontent.com/PantheonPlusSH0ES/DataRelease/main/Pantheon+_Data/4_DISTANCES_AND_COVAR/Pantheon+SH0ES_STAT+SYS.cov",
+    "archive": "abf806d966485e64afdb359c87bffc0ecc00d05eff0a31ced66f247385df0fdc",
+    "public": "abf806d966485e64afdb359c87bffc0ecc00d05eff0a31ced66f247385df0fdc",
+    "match": true
+  },
+  "Planck.md": {
+    "url": "https://raw.githubusercontent.com/cmbant/PlanckEarlyLCDM/b1b60b5381fc88d4bf63a6df3ebf97fd8afef467/README.md",
+    "archive": "0e3065103bb45b75a675313319d3ec9e95e468c10fb697da6b60ceff4bc93165",
+    "public": "0e3065103bb45b75a675313319d3ec9e95e468c10fb697da6b60ceff4bc93165",
+    "match": true
+  }
+}

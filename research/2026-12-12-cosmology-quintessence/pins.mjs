@@ -1,0 +1,6 @@
+export const pins=Object.freeze({
+ "BAO": "3ce7524fe033ff949498d9e2142e38a3789ac4288154cc0922f8b44012529693",
+ "Dovekie": "283f92f599618095c80ec2dcf5f0fa394a8c0b279b0b8be1960e635cecc6aa9f",
+ "Pantheon": "4ecefa81c316ccb012a88dc4dad401abe3eabcef8d4e308d286713a323932e90",
+ "Union": "4cae1ba465fc8903eb6967d938922fe3a3afb768c298a47b678d588141fbbd40"
+});

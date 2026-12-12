@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<style>
+body{margin:0;font:14px/1.4 var(--font-sans,system-ui);color:var(--foreground,#213947)}
+h2{font-size:17px;margin:0 0 4px;font-weight:620}
+p{margin:0 0 14px;color:var(--foreground,#697887);opacity:.82;font-size:13px}
+.row{display:grid;grid-template-columns:124px 1fr 52px;align-items:center;height:38px;gap:10px}
+.val{font-variant-numeric:tabular-nums;text-align:right;font-weight:600}
+.track{height:100%;position:relative;background:linear-gradient(to right, transparent calc(14.2857% - .5px),var(--muted-foreground,#8794a0) calc(14.2857% - .5px) calc(14.2857% + .5px),transparent calc(14.2857% + .5px))}
+.bar{height:14px;position:absolute;top:12px;border-radius:2px;background:var(--chart-1,#15737d)}
+.dot{display:block;width:5px;position:absolute;top:7px;height:24px;background:var(--foreground,#26313e);border-radius:2px}
+small{font-size:12px;color:var(--foreground,#677887);opacity:.82}
+.axis{position:relative;height:22px;margin:2px 62px 6px 134px;font-size:12px}
+.axis span{position:absolute;transform:translateX(-50%);font-variant-numeric:tabular-nums}
+@media(max-width:460px){.row{grid-template-columns:102px 1fr 44px;gap:6px;font-size:12px}.axis{margin-left:108px;margin-right:50px}}
+</style>
+<h2>How much of the CPL fit advantage remains?</h2>
+<p>Each row includes DESI DR2 and the early Planck Gaussian. Positive values favour CPL. The scale is Δχ².</p>
+<div id="chart"></div>
+<div class="axis" id="axis"></div>
+<small>Bars show the smooth field minus the fitted CPL example. Vertical marks show the lower bound for the difference of the two infima. These marks are one-sided bounds. They do not measure statistical significance.</small>
+<script>
+for(const [name,gap,low] of [['No supernovae',5.885905,5.781887],['+ Pantheon+',-.324236,-.446990],['+ DES-Dovekie',1.108727,.992544],['+ Union3.1',1.535663,1.434565]]){
+ const row=document.createElement('div');row.className='row';
+ row.innerHTML='<div>'+name+'</div><div class="track"><div class="bar" style="left:'+((1+Math.min(gap,0))*100/7)+'%;width:'+Math.abs(gap)*100/7+'%"></div><i class="dot" title="Lower bound '+low.toFixed(6)+'" style="left:calc('+(low+1)*100/7+'% - 2px)"></i></div><div class="val">'+(gap>0?'+':'')+gap.toFixed(2)+'</div>';
+ document.getElementById('chart').append(row)
+}
+for(const n of [-1,0,2,4,6]){
+ const el=document.createElement('span');el.style.left=(n+1)*100/7+'%';el.textContent=n;document.getElementById('axis').append(el)
+}
+</script></html>

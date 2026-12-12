@@ -1,0 +1,4 @@
+{"catalog":"BAO","scope":"NUISANCE_ONLY","results":{"switch":{"leaves":1116,"deepest":11,"lower_millionths":12769912},"LCDM":{"leaves":1118,"deepest":11,"lower_millionths":13469543}}}
+{"catalog":"Dovekie","scope":"NUISANCE_ONLY","results":{"switch":{"leaves":1114,"deepest":11,"lower_millionths":1639900774},"LCDM":{"leaves":1120,"deepest":11,"lower_millionths":1648754551}}}
+{"catalog":"Pantheon","scope":"NUISANCE_ONLY","results":{"switch":{"leaves":1120,"deepest":11,"lower_millionths":1412189205},"LCDM":{"leaves":1115,"deepest":11,"lower_millionths":1419391414}}}
+{"catalog":"Union","scope":"NUISANCE_ONLY","results":{"switch":{"leaves":1120,"deepest":11,"lower_millionths":36750709},"LCDM":{"leaves":1113,"deepest":11,"lower_millionths":44205605}}}
